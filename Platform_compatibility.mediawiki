@@ -79,7 +79,7 @@ Here is an answer from gnustep irc channel:
 === Windows ===
 ==== Cygwin ====
 ==== MingW ====
-=== SFU ===
+==== SFU ====
 Microsfot's Service For Unix.
 
 === Others ===

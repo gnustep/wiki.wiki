@@ -1,3 +1,5 @@
 [[Platform compatibility]]
 
+[[Writing portable code]]
+
 [[GNUstep on MS Windows]]

@@ -33,10 +33,11 @@ With 10 years of effort on the fundation works other steppers has done, we hope 
 === Who ===
 
 ==== TWW Inc. http://www.thewrittenword.com ====
-The commpany created TWW tool sets to help cross-platform opensource package creation and deployment. Currently  GNUstep is not avaible in the list of their supported packages. The good thing is that we have a chance to invite steppers create the package sources together.
+This project is using CPAM tools created by TWW Inc.The commpany created TWW tool sets to help cross-platform open-source package creation and deployment. Currently GNUstep is not avaible in the list of their supported packages. The good thing is that we have a chance to invite steppers create the package sources together. All source of their supported packages are avaiable at ftp://support.thewrittenword.com.  Those package sources need to be compiled with vendor compiler. gcc compiler is used only on RedHat plaform. 
 
 ==== Motorola Inc. http://www.motorola.com  ====
-They have a simliar CPAM homegrown solution to deal with supporting opensource across OS platform. That tool was dropped in favor of TWW's GPL opensourced tool sets.
+
+They have a simliar CPAM homegrown solution to deal with supporting open-source across OS platform. That tool was dropped in favor of TWW's GPL opensourced tool sets. Currently TWW HPMS tool is used in certain part of the company.
 
 === Plan ===
 

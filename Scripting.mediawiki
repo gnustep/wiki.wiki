@@ -37,9 +37,15 @@ See: [[Scripting language bundle]]
 
 == References ==
 
-* [[Scripting language bundle|Language bundle]] - how to add a new language
-* [[Scripting support]] - how to make your product scriptable
+'''For developers (mainly)'''
 * [[Scripting of frameworks]] - how to make your framework or bundle scriptable
+* [[Scripting support]] - how to make your product scriptable
+* [[Scripting language bundle|Language bundle]] - how to add a new language
+* [[Script management]]
+
+'''For users (mainly)'''
+* [[Scripting context]] - what object do you know in scripts? what you should do with them?
+* [[Script objects]] - how to build objects with script-defined behaviour
 
 * [[:Category:Scripting]] - everything about scripting in GNUstep
 

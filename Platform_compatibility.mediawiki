@@ -31,3 +31,6 @@ Wish list for next version:
 === SGI IRIX ===
 === IBM AIX ===
 === Microsoft Windows ===
+=== Linksys nslu2 ===
+
+References: http://lists.gnu.org/archive/html/discuss-gnustep/2005-02/msg00124.html

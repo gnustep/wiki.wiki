@@ -11,16 +11,17 @@ In this project we like to use GNUstep application as an example to demostrate t
 ==== Project Overview slides ====
  TBA.
 
-==== What is CPAM, CPAD and HPMS  ? ====
-In order to better describe the cross-platform package management activities, following terms are defined.
+==== What are PMS, HPMS, CPAD and CPAM ? ====
+In order to better describe the cross-platform package management activities, following terms are defined for easy reference.
 
-* PMS: Package Management system is a groups software tools design to create and maintain software in a package format.
+* PMS: Package Management system is a group of software tools design to create and maintain software in a package format. Example of software tools are rpm,pkgadd,dpkg,ipkg,inst and lpp
+in AIX.
 
-* CPAM: Cross-platform Application Management.
+* CPAM: Cross-platform Application Management, is the activities to manage application on different OS platforms. The goal is to use better software solution to minimize the administration cost.
 
-* CPAD: Cross-platform Application Developement.
+* CPAD: Cross-platform Application Developement is the activities on devloping a software that can run on different OS platforms to maxmize the software deployment. 
 
-* HPMS: Hyper Package Management System.
+* HPMS: Hyper Package Management System is a software tool for CPAM. It will respect and work with the local PMS to create and manage software package. When a package need to be created, the HPMS will call 
 
 * Brief introduction  of a few PMS.
 ** RPM

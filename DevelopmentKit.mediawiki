@@ -74,6 +74,19 @@ Example:
 
 == Classes ==
 
-''(not yet)''
+* DKBuildMessage
+* DKClass
+* DKFramework
+* DKFrameworkManager
+* DKMethod
+* DKObjectiveCParser
+* DKProjectBuilder
+* DKProject
+* DKSourceGenerator
+* DKTemplateMerger
+* DKVariable
+
+DevelKit reuses class [[AGSParser]] from [[autogsdoc]].
+
 
 [[Category:Frameworks]]

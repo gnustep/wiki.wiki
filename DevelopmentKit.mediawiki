@@ -33,6 +33,7 @@ Instance variable keywords
   readonly       - instance variable is read only (setter is not generated)
   notarchived    - ignore in archiving
   object         - instance variable is an object (see below)
+  customaccess   - do not generate implementation of accessor methods, generate interface only
 
 Class keywords (defaults for all instance variables)
 

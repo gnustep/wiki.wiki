@@ -1,0 +1,2 @@
+Compiling The GNUStep system is not an easy task unless you do it everyday. 
+The goal of this page is to list out the avaiable scripts to automate the creation process.

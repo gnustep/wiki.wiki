@@ -8,6 +8,9 @@ Given GNUstep's cross-platform declaration on application development activities
 
 In this project we like to use GNUstep application as an example to demostrate the benifits of using CPAM. There are currently different package sources to create GNUstep package for different OS paltforms. We will demostrate using one package source to create native package for different OS. and also using same tool to maintain GNUstep package.
 
+== Project Overview slides ==
+ TBA.
+
 === What is CPAM, CPAD and HPMS  ? ===
 
 CPAM: Cross-platform Application Management.

@@ -38,7 +38,6 @@ References:
 ==== OpenBSD ====
 
 === HP/UX  ===
-We should stay away from HPUX-10.20, it is not supported by HP anymore.
 
 === Irix ===
 

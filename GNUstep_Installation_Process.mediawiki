@@ -12,6 +12,8 @@ Plan
 
 2. Release GNUstep package source implemented by TWW CPAM. 
 
+    I will release a working package source for others to try and review. The package soruces can generate native package format for RHAS rpm,Solaris pkgadd and HP-UX depot formats. 
+
 3. Write tutorial on learning TWW CPAM.
 
 4. Integrate GNUstep developement process with TWW CPAM.

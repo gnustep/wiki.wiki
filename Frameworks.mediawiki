@@ -31,6 +31,12 @@ drawing diagrams.
 === Networking ===
 * [[GNUstepWeb]] - WebObjects 4.x compatible framework that provides an MVC approach to building web applications and which integrates tightly with [[GDL2]] to provide easy access to database objects.
 
+* [http://www.collaboration-world.com/cgi-bin/project/index.cgi?pid=3 Pantomime] : The Pantomime framework supports the major mail protocols: POP3, IMAP, and SMTP. It's free and it's fast. Use it in your open source projects!
+
+* [http://sope.opengroupware.org/en/sope_mime/index.html sope-mime] :  The MIME libraries (sope-mime) contain classes for processing MIME entities (NGMime), a full IMAP4 implementation (NGImap4), prototypical POP3 and SMTP processors (NGMail).
+
+* [http://sope.opengroupware.org/en/sope_ldap/index.html sope-ldap] :  The LDAP libraries (sope-ldap) contains an Objective-C wrapper for libldap.
+
 === PIM ===
 
 [http://sope.opengroupware.org/en/sope_ical/index.html SOPE iCalendar] :  The SOPE iCal package (sope-ical) contains a SaxObjC driver for processing iCalendar files using libical (iCalSaxDriver) and a library which contains model classes for iCalendar/vCard objects.

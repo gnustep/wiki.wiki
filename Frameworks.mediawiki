@@ -4,11 +4,8 @@ Please try to stay '''alphabetically''' ...
 
 
 == Core frameworks ==
-[[Base]] - Foundation kit
-
-[[GUI]] - Application kit
-
-
+* [[Base]] - Foundation kit
+* [[GUI]] - Application kit
 
 == Extension frameworks ==
 ''(official parts of GNUstep project)''

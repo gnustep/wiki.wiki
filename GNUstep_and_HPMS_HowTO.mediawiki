@@ -53,7 +53,7 @@ They have a simliar CPAM homegrown solution to deal with supporting open-source 
 === Current TWW HPMS supported Systems ===
 === Porting TWW HPMS to other OS ===
 
-Like perl or python, TWW HPMS is like a duct tape to gule different PMS together. 
+Like perl or python, TWW HPMS is like a duct tape to glue different PMS together. 
 
 sbutils
 pbutils

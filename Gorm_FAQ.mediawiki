@@ -36,12 +36,11 @@
 
 4) How can I avoid loading GSAppKitUserBundles in Gorm?
 
-    You need to write to Gorm's defaults like this:
+'''You need to write to Gorm's defaults like this:'''
 
         defaults write Gorm GSAppKitUserBundles '()' 
 
-    Doing this overrides the settings in NSGlobalDomain for Gorm and forces 
-    Gorm not to load any user bundles at all.  To eliminate this simply do:
+'''Doing this overrides the settings in NSGlobalDomain for Gorm and forces Gorm not to load any user bundles at all.  To eliminate this simply do:'''
 
         defaults delete Gorm GSAppKitUserBundles 
 

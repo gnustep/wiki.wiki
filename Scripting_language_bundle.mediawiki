@@ -52,3 +52,5 @@ If your language can execute scripts from files, you may specify the file type i
      /* Array of file types of your language scripts */
      STFileTypes = ( "mylang" );
  }
+
+[[Category:Scripting]]

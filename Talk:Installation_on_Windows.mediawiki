@@ -2,6 +2,8 @@ Are the *-bin.zip files needed? Are not the *-lib files sufficient?
 
 [[User:Stefan Urbanek|Stefan Urbanek]] 16:06, 10 Mar 2005 (CET)
 
+=== Installation quirks ===
+
 I had to do:
 
 configure CPPFLAGS=-I/C/GNUstep/msys/1.0/include LDFLAGS=-I/C/GNUstep/msys/1.0/lib

@@ -1,0 +1,29 @@
+References: 
+1. http://www.gnustep.org/resources/documentation/User/GNUstep/gnustep-howto_toc.html
+
+Note, Anyone know how to convert R.1 source into wiki language ? 
+So we can work on others' effort.
+
+Following are procedures for installing GNUstep on different OS.
+
+=== Sun Solaris Sparc ===
+
+=== Sun Solaris Intel ===
+=== HPUX 11.11 ===
+=== Debian  ===
+
+Since Debian "Sarge" you can just say
+
+apt-get install x-window-system-core wmaker gnustep gnustep-devel gnustep-games
+
+to get GNUstep, X11 and Window Maker installed.
+
+=== LiveCD for Intel ===
+
+Find the instructions to install and the CD itself here http://livecd.gnustep.org/
+
+=== RedHat Linux ===
+=== FreeBSD === 
+=== SGI IRIX ===
+=== IBM AIX ===
+=== Microsoft Windows ===

@@ -44,4 +44,4 @@ Plan
   nightmare under control. TWW CPAM tool is battle field tested ;)
 
   All the TWW tools and sources of their supported packages are GPL open-source compliant. 
-  They are freely avaiable but not their support labor.
+  They are freely avaiable( ftp://support.thewrittenword.com ) but their support labor is not.

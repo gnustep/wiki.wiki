@@ -4,6 +4,8 @@ NSView is ...
 
 === Dragging objects ===
 
+''Note: following code can be somehow optimised by adding small 0.01s delay or something like that. If someone knows how to, please write it here.''
+
 Implement the '''mouseDown:''' method:
 
  - (void)mouseDown:(NSEvent *)event

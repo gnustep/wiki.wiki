@@ -18,4 +18,4 @@
 
 == Quick links to my gnustep wiki stuff ==
 
-* [[GNUstep_and_HPMS_HowTO]] Avoid the OS lock-in, be Cross-Platform.
+* Avoid the OS lock-in, be Cross-Platform. [[GNUstep_and_HPMS_HowTO]]

@@ -166,13 +166,12 @@ total 542
 * How to get TWW tools ?
 
 === TWW Inc. ===
-<pre>
+
   All the TWW tools and sources of their supported packages are GPL compliant. 
   They are freely avaiable at their ftp site ftp://support.thewrittenword.com. 
   But their support labor and binary packages are not free of charge.
   We are glad TWW Inc. find a way to do open-source works and still can make a living out of it.     
-  Please support TWW Inc. if your workplace need such kind of service ( http://shopping.netsuite.com/tww ). 
-</pre>
+  Please support TWW Inc. if your workplace need such kind of service ( http://shopping.netsuite.com/tww ).
 
 == Examples ==
 Following are quick examples for GNUsteppers. It is not a HellowWorld type of easy example. The package source still need to be refined 

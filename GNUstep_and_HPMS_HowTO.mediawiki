@@ -20,6 +20,14 @@ In this project we like to use GNUstep application as an example to demostrate t
 * HPMS: Hyper Package Management System.
 
 * PMS: Package Management system.
+** Overview of a few PMS.
+*** RPM
+*** Solaris pkgadd
+*** HP-UX SD-UX
+*** GNUstep .app (What is the name of GNUstep PMS ?)
+*** MacOS X
+*** Debian dpkg
+*** ipkg for Embeded Linux system.
 
 This is a project to automate the process of creating GNUstep environment for a perticular OS platform.
 ===== Architecture of a HPMS =====

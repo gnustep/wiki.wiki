@@ -1,16 +1,17 @@
-==== Mailing Lists ====
+== Mailing Lists ==
 
 For mailing lists see: http://www.gnustep.org/information/gethelp.html
 
-==== IRC ====
+== IRC ==
 
 You can talk to some (not all use IRC) GNUstep developers on IRC:
 
-'''Server:''' irc.freenode.net
-'''Channel:''' #gnustep
+'''Server''': ''irc.gnustep.org'' or ''irc.freenode.net''
+<br>
+'''Channel''': #GNUstep
 
 Configure your IRC client and join the channel:
 
- /join #gnustep
+ /join #GNUstep
 
-Examples of IRC clients you can use: xchat (linux and windows), gaim (linux and windows), mirc (windows) or TalkSoup in GNUstep LiveCD for Intel.
+Examples of IRC clients you can use: [http://www.xchat.org/ xchat] (Linux and Windows), [http://gaim.sourceforge.net gaim] (Linux and Windows), [http://www.mirc.com/ mirc] (Windows) or [http://www.aeruder.net/talksoup/ TalkSoup] in GNUstep LiveCD for Intel.

@@ -4,11 +4,18 @@
 [[GUI]] - Application kit
 
 == Extension frameworks ==
+''(official part of the GNUstep)''
+
 [[GDL2]] - Database frameworks (Enterprise Objects/EO)
 
 [[StepTalk]] - Scripting framework
 
 [[GSWeb]] - Web Objects framework
+
+== Other frameworks ==
+''(not official part of the GNUstep)''
+
+[[DevelopmentKit]] - computer aided development
 
 == Bundles ==
 [[Backend]] - obligatory bundle for GNUstep backed graphics system

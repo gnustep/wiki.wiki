@@ -131,10 +131,10 @@ The above was a general guide to upgrade from Debian stable to unstable, not exa
 
 This will probably upgrade some other packages to satisfy dependencies, but will have a much small impact on the system since only the packages on which GNUstep depends will be upgraded.
 
-Yet another way is to add tarzeau's repository; he packages a huge ammount of GNUstep packages. Just add this to your sources.list:
+Yet another way is to add tarzeau's repository (powerpc and source); he packages a huge ammount of GNUstep packages. Just add this to your sources.list:
 <pre>
-deb http://www.linuks.mine.nu/i_debian/ ./   
-deb-src http://www.linuks.mine.nu/i_debian/ ./
+deb http://www.linuks.mine.nu/debian/ ./   
+deb-src http://www.linuks.mine.nu/debian/ ./
 </pre>
 
 This repository contains packages made in unstable, so it's possible that the dependencies only are satisfied in unstable systems.

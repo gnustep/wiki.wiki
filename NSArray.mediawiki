@@ -4,7 +4,7 @@ Well ... array.
 
 === Create index dictionary ===
 
-Following method creates a dictionary which works as index by an attribute of contained objects.
+Following NSArray category method creates a dictionary which works as an index by an attribute of contained objects. It uses [[Key Value Coding]].
 
  - (NSDictionary *)indexDictionaryForKey:(NSString *)key
  {

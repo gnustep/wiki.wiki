@@ -28,6 +28,6 @@ Plan
   Please leave your comment here. or use the discussion(which I don't know how to use it yet). 
   
   For detail about TWW, please see http://www.thewrittenword.com, 
-  I have used their CPAM at work to bring open-source software nightmare under control. 
+  I have used their CPAM at work to bring cross-platform open-source software support nightmare under control. 
   The TWW tools and sources of their supported packages are GPL open-source 
   free of charge but not their support labor.

@@ -8,6 +8,7 @@ To make a tool or an application scriptable you need to prepare:
 * scripting context
 * mechanism for script execution
 
+For applications, there are two possibilities, to make them scriptable. One is custom, that means, that you have to create scripting mechanisms by yourself. The other is automatic, where the developer only needs to add few lines of code and several menu items to his application.
 
 === Objects to be used for scripting ===
 

@@ -130,7 +130,7 @@ See [Fosdem 2005 Survey].
 
 == Marketing CD ==
 
-See [Marketing CD]
+See [[Marketing CD]]
 
 == Additional Talks ==
 

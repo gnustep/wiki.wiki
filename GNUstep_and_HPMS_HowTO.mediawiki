@@ -85,7 +85,9 @@ They have a simliar CPAM homegrown solution to deal with supporting open-source 
 please see http://www.thewrittenword.com/evaluate/ for current supported OS platforms.
 
 === Porting TWW HPMS to other OS ===
-You can help porting TWW tool to other OS, Currently following are being worked on alone. Helps are appreciated.
+
+* You can help porting TWW tool to other OS, Currently following are being worked on. Helps are appreciated.
+* There is a makefile to automate the TWW tools porting. 
 
 ==== Linksys NSLU2 ====
 
@@ -94,6 +96,8 @@ You can help porting TWW tool to other OS, Currently following are being worked 
 ==== Microsoft Windows ====
 * Unix foundation software
 ** cygwin
+** mingw
+** SFU
 * PMS foundation
 ** Wix at http://sourceforge.net/projects/wix
 

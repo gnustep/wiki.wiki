@@ -115,11 +115,11 @@ We can divide software packagement into three general steps.
 ** call up local PMS to pack the binary,documentation and scripts into local PMS format.
 
 * Package Management (PKGUTIL) Process
+** upload and administration packages on package depot server.
 ** install 
 ** remove
 ** upgrade
 ** auto installation upon package dependence.
-** installation from application depot.
 
 === TWW HPMS introduction ===
 TWW Inc. design their tool to match the software engineering processes. 

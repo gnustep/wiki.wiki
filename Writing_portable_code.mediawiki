@@ -11,7 +11,7 @@ GNUstep using the nib2gmodel tool.
 
 === Porting from NeXTSTEP (NX*) to GNUstep ===
 
-For this you should have access to an old OPENSTEP installation, otherwise you're simply better off just rewriting the application from scratch.
+For this you should have access to an old OPENSTEP installation, or finding a friend who has one, otherwise you're simply better off just rewriting the application from scratch.
 
 There are some scripts which can be used to convert an application from NeXTSTEP to OPENSTEP located in:
 
@@ -32,13 +32,13 @@ You can also run the tops scripts on a Mac simply by saying:
 
 All of the files are converted in place.  You must run all of the tops scripts in the ConversionScripts directory against the application code.  It is considerably simply to use the existing applications.  Unfortunately these scripts do not exist on Mac OS X, otherwise porting the Conversion application might be useful.
 
-Once this is done, there is still a long way to go.
+When you start the scripts, if you're running them on black hardware you should go get a cup of coffe and watch a movie with your wife or go code something else for a while.   The conversion will take a good long while on an older machine.   I haven't timed it on the Mac, though.  Once this is done, there is still a long way to go.  Read on.
 
 OPENSTEP4.2/Mach had a class called NSCStringText.  This class was primarily for apps which were converted from NeXTSTEP to use as a stop-gap measure in OpenStep.  This is the main reason it isn't in openstep.  You will need to make sure that any objects modified by the scripts to use NSCStringText will use NSText and it's related classes as appropriate.
 
 OPENSTEP4.2/Mac also had some other extensions on the OpenStep standard such as NXStreams.  You will also need to convert any and all instances of NXStream to use NSData instead in order to make your app work with GNUstep.
 
-If your app is fairly small, you shouldn't be in for a great shock, but if your app is heavily reliant on the old Text object from NeXTSTEP, you have a lot of work ahead.
+If your app is fairly small, you shouldn't be in for a great shock, but if your app is heavily reliant on the old Text object from NeXTSTEP, you have a lot of work ahead.  Other gaps which the scripts might leave are problems with NSUserDefaults which it can't fix on it's own.
 
 === Porting from OPENSTEP (NS*) to GNUstep ===
 

@@ -45,5 +45,5 @@ Plan
   I have used their CPAM at work to bring cross-platform open-source software support 
   nightmare under control. TWW CPAM tool is battle field tested ;)
 
-  All the TWW tools and sources of their supported packages are GPL open-source 
-  free of charge but not their support labor.
+  All the TWW tools and sources of their supported packages are GPL open-source compliant. 
+  They are freely avaiable but not their support labor.

@@ -15,7 +15,6 @@
 == HowTos ==
 Following are procedures for installing GNUStep on different OS.
 
-=== Microsoft Windows ===
 === Sun Solaris Sparc ===
 === Sun Solaris Intel ===
 === HPUX 11.11 ===
@@ -25,6 +24,7 @@ Following are procedures for installing GNUStep on different OS.
 === FreeBSD === 
 === SGI IRIX ===
 === IBM AIX ===
+=== Microsoft Windows ===
 
 == [[Glossary]] ==
 

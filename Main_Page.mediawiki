@@ -13,8 +13,13 @@
 [[Frameworks]]
 
 == HowTos ==
+Following are procedures for installing GNUStep on different OS.
+
 === GNUStep on Win32 ===
 === GNUStep on Solaris ===
+=== GNUStep on HPUX ===
+=== GNUStep on Debian ===
+=== GNUStep LiveCD for Intel ===
 == [[Glossary]] ==
 
 == About Wiki ==

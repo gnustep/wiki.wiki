@@ -151,7 +151,7 @@ This repository contains packages made in unstable, so it's possible that the de
 ''To be provided.''
 
 ===== Advance Server 3.0 =====
-* GNUstep-core-1.0, please see http://en.wikibooks.org/wiki/CPAM_with_TWW#GNUstep_and_TWW_HPMS. look the gnustep-core-1.0.sb and gnustep-core-1.0.pb file for building and packaging information.
+* GNUstep-core-1.0, please see http://en.wikibooks.org/wiki/CPAM_with_TWW#GNUstep_and_TWW_HPMS. look for the gnustep-core-1.0.sb and gnustep-core-1.0.pb file for building and packaging information.
 
 ===== FC 3 =====
 ''To be provided.''

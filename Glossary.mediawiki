@@ -1,83 +1,92 @@
 ''Please add mainly GNUstep related terms here.''
 
 == A ==
-
 * [[Application]]
 
 == B ==
-
 * [[Back]]
 * [[Bundle]]
 * [[Bundle|Bundle, main]]
 
 == C ==
-
 * [[Category]]
 * [[Class]]
 * [[Controller]]
 
 == D ==
-
 * [[Delegate]]
 * [[DPS]]
 * [[Drag and Drop]]
 
-== F ==
+== E ==
 
+== F ==
 * First responder - see [[Responder]]
 * [[Framework]]
 
 == G ==
-
 * [[GUI]]
 * [[GNUstep]]
 
-== I ==
+== H ==
 
+== I ==
 * [[Instance variable]]
 * [[Invocation]]
 
-== K ==
+== J ==
 
+== K ==
 * [[Key Value Coding]]
 * [[Key Value Observing]]
 * Key window - see [[Window]]
 * KVC - see [[Key Value Coding]]
+
+== L ==
 
 == M ==
 * Main window - see [[Window]]
 * [[Makefile]]
 * [[MVC]]
 
-== O ==
+== N ==
+* NeXTSTEP
 
+== O ==
+* Objective-C
 * [[OpenStep]] - API standard
 * [[OPENSTEP]] - operating system
 * Outlet - see FIXME
 
 == P ==
-
 * [[Protocol]]
 
-== R ==
+== Q ==
 
+== R ==
 * [[Responder]]
 * Responder, first - see [[Responder]]
 * Responder chain - see [[Responder]]
 
 == S ==
-
 * [[Scripting]]
 * [[Service]]
 * [[Application Services|Services, application]]
 
 == T ==
-
 * [[Target-Action]]
 * [[Tool]]
+
+== U ==
+
+== V ==
+* [[View]]
 
 == W ==
 * [[Window]], ~ key, ~ main
 
-== V ==
-* [[View]]
+== X ==
+
+== Y ==
+
+== Z ==

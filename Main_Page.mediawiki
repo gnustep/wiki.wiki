@@ -20,7 +20,7 @@
 
 [[GNUstep environments]]
 
-== Development ==
+== Developers ==
 
 '''[[Development Subprojects]]'''
 

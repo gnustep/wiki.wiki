@@ -127,7 +127,10 @@ tjyang@debian:~/unslung$ pwd
 tjyang@debian:~/unslung$ rm toolchain/crosstool/.configured
 tjyang@debian:~/unslung$ rm toolchain/crosstool/.built
 tjyang@debian:~/unslung$make toolchain
+</pre>
 
+* A arm gcc with objective-C enabled.
+<pre>
 /export/home/tjyang/slug/unslung/toolchain/armv5b-softfloat-linux/gcc-3.3.5-glibc-2.2.5/bin/armv5b-softfloat-linux-gcc -v
 
 Reading specs from /export/home/tjyang/slug/unslung/toolchain/armv5b-softfloat-linux/gcc-3.3.5-glibc-2.2.5/lib/gcc-lib/armv5b-softfloat-linux/3.3.5/specs

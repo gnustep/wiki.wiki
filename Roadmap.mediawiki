@@ -4,7 +4,7 @@ Anyway, here is small list of what has to be done. Refine the list, prioritize a
 
 == Version 1.0 ==
 
-''What needs to be done for GNUstep 1.0? Can someone provide a check-list?''
+''What needs to be done for GNUstep 1.0? Can someone provide a check-list? In the checklist, please provide a severity of the task, whether it is a blocker or if we can live without that.''
 
 There are many parts of GUI that are not finished, though they do not come up as often in applications as the parts that are finished.  They are marked in the code by "//FIXME" usually.  One example is handling of scrollbars of multiple widths.  OpenStep provides for both two fixed scrollbar widths (normal and small) and a variable-width option.  Neither are supported in GUI (but are not used that often).
 

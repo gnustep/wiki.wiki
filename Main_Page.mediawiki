@@ -12,14 +12,14 @@
 
 [[Frameworks]]
 
-[[GNUStep Architecture ]]
+[[GNUstep Architecture ]]
 
-[[GNUStep Software Dependence ]]
+[[GNUstep Software Dependence ]]
 
-[[GNUStep Software Package Creation Sources ]]
+[[GNUstep Software Package Creation Sources ]]
 
 == HowTos ==
-Following are procedures for installing GNUStep on different OS.
+Following are procedures for installing GNUstep on different OS.
 
 === Sun Solaris Sparc ===
 

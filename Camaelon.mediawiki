@@ -5,3 +5,5 @@ Home page: http://www.roard.com/camaelon/
 ----
 
 See also: [[Themability]]
+
+[[Category:Themes]]

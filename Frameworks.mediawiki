@@ -4,7 +4,7 @@
 [[GUI]] - Application kit
 
 == Extension frameworks ==
-''(official part of GNUstep)''
+''(official parts of GNUstep project)''
 
 [[GDL2]] - Database frameworks (Enterprise Objects/EO)
 

@@ -19,6 +19,8 @@ This is a project to automate the process of creating GNUstep environment for a 
 
 === Why doing it ===
 
+The computing world we live with is a reflection of real world we live in. We have different kind of human races, countrie, speaking languages exists today. In computing world we have different kind of CPU, TBA.
+
 * Lots of time is spent by experienced GNUsteppers to assist new GNUsteppers with compiling the source, and this waste will continue to occur unless we resolve certain issues.
 * Time can be better spent on GNUstep developement, and not on the compling and packaging process.
 * Easy installation and removal of GNUstep encourges the deployment of GNUstep in corporate environments.

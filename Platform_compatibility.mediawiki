@@ -42,13 +42,21 @@ In general, it's easier to install dependency packages from pkgsrc rather than d
 
 '''Prerequisites'''
 
-To get the dependency packages installed, cd to your pkgsrc tree and cd to the right package directories and issue the command 
+To get the dependency packages installed, cd to your pkgsrc tree and cd to the right package directories, on my system:
+
+  cd /usr/pkgsrc
+
+then go to the package you wish to install, for example:
+
+  cd devel/gmake
+
+and issue the command:
 
   make install
 
-in each one, this will even download dependencies on dependencies and install them.
+This command will download source code and even dependencies on dependencies and compile and install them. Move back to the pkgsrc directory and do this again until all the packages are installed.
 
-The dependency packages follow:
+The dependency packages are:
 
 * devel/gmake
 * graphics/jpeg

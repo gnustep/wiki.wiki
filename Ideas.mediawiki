@@ -11,3 +11,4 @@ The class documentation should have simpler syntax than XML. For example a wiki-
 </nowiki>
 
 XML is a bit complicated for such simple task as documentation.
+ack, I'd suggest something like ruby's rdoc [http://www.ruby-doc.org/stdlib/libdoc/rdoc/rdoc/index.html]

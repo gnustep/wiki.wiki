@@ -6,6 +6,8 @@
 
 * [[Ideas]]
 
+* [[User knowledge requirements]]
+
 == Marketing ==
 
 * [[Marketing CD]]

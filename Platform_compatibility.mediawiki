@@ -127,6 +127,7 @@ tjyang@debian:~/unslung$ pwd
 /home/tjyang/unslung
 tjyang@debian:~/unslung$ rm toolchain/crosstool/.configured
 tjyang@debian:~/unslung$ rm toolchain/crosstool/.built
+tjyang@debian:~/unslung$ unset LD_LIBRARY_PATH
 tjyang@debian:~/unslung$make toolchain
 </pre>
 

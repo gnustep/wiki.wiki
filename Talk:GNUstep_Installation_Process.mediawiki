@@ -1,0 +1,1 @@
+Peter Cooper: I actually disagree with the last part of the aspirations; depending on the platform, I'd like to be able to be fully-integrated into the automatic security and dependency checking, the package removal and addition process that is used on my platform. Not all of us will always use a "GNUstep only" environment.

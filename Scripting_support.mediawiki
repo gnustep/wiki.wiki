@@ -74,4 +74,62 @@ To change a language of script conversation, just use:
 
   [conversation setLanguage:@"ObjectiveC"]
 
+== Automated scripting in applications ==
+
+StepTalk provideas a bundle that allows users to 'script' their applications automatically. With this bundle, it instantly allows users of the application to:
+
+* extend the behaviour of application by adding their own functionality
+* automate tasks in the application
+* create a batch task
+
+The Application Scripting bundle is installed together with StepTalk. ''Note: the bundle needs a refresh, as it is quite out-dated.''
+
+=== Creating a scriptable application ===
+
+As usual, first think of objects you want to provide for scripting. Then create ''ScriptingInfo.plist'' file as described above. For example a file for a Mail application would be:
+
+ {
+     STClasses =
+     (
+         MessageComposition,
+         InternetAddress
+     );
+ }
+
+Use the [[Project Center]] application to include the file or put this line to your makefile:
+
+ MyApp_RESOURCE_FILES = ScriptingInfo.plist
+
+Then include the bundle loading code. Copy files ''STScriptingSupport.h'' and ''STScriptingSupport.m'' from '''ApplicationScripting/Support''' directory to your project and add them to your project or add the following line to your makefile:
+
+    MyApp_OBJC_FILES += STScriptingSupport.m
+
+Funally, make scripting available to the user:
+
+    #import "STScriptingSupport.h"
+    ...
+        if([[NSApp isScriptingSupported])
+        {
+            [[menu addItemWithTitle: @"Scripting"
+	                    action: NULL
+                     keyEquivalent: @""];
+ 
+            [[menu setSubmenu: [[NSApp scriptingMenu]
+                     forItem: [[menu itemWithTitle:@"Scripting"]];
+        }
+    ...
+
+''Note: what is needed to do that with [[Gorm]]in a simple way?''
+
+=== The scripts ===
+
+Application is looking for scripts in:
+
+* applications resource directory  ''(ApplicationName.app/Resources/Scripts)''
+* application specific scripts in all GNUstep Library directories ''(*/Library/StepTalk/Scripts/ApplicationName)''
+* shared scriptins in all GNUstep Library directories ''(*/Library/StepTalk/Scripts/Shared)''
+* resource directories of all bundles loaded by the application ''(BundleName.bundle/Resources/Scripts)''
+
+(*) can be any of GNUstep System, Local, Network or user home path
+
 [[Category:Scripting]]

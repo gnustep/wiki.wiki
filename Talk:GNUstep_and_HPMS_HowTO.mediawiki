@@ -1,0 +1,1 @@
+This is the source of documenation for "GNUstep and HPMS HowTo", It is not well thought-out final  document. Please bear with alpha grade of document quality.

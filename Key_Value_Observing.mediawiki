@@ -101,7 +101,7 @@ You change the isa variable of the object being observed to be a pointer to the 
           /* last observer was removed, we should put the target to its original state */
           target->isa = originalClass;
           [observedProxies removeObject:self];
-
+ 
           /* FIXME: somehow release and dealloc self */
       }
  }

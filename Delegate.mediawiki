@@ -1,0 +1,1 @@
+Extend with Delegates: http://cocoadevcentral.com/articles/000075.php

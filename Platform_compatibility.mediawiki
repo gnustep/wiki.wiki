@@ -3,12 +3,26 @@
 Following are procedures for installing GNUstep on different Operating Systems.<br>
 
 
+
 === AIX ===
+''To be provided.''
+
+
 
 === BSD ===
+
 ==== Darwin ====
+''To be provided.''
+
 ===== Intel =====
+''To be provided.''
+
 ===== PowerPC =====
+''To be provided.''
+
+==== DragonFly ====
+[http://www.dragonflybsd.org/main/ DragonFly] is an operating system and environment designed to be the logical continuation of the FreeBSD-4.x OS series.
+
 ==== FreeBSD ==== 
 You can install GNUstep via ''/usr/ports/devel/gnustep''. However, not all required dependancies are installed.
 
@@ -33,9 +47,11 @@ There is a bug in libkvm that '''requires''' a mounted ''/proc''. Until this bug
 References:
 [http://www.freebsd.org/cgi/ports.cgi?query=gnustep&stype=all FreeBSD GNUstep ports], 
 [http://www.freshports.org/search.php?query=gnustep&search=go&num=10&stype=name&method=match&deleted=excludedeleted&start=1&casesensitivity=caseinsensitive Freshports GNUstep]
-==== Mac OS X ====
-==== NetBSD ====
 
+==== Mac OS X ====
+''To be provided.''
+
+==== NetBSD ====
 Building GNUstep from source is fairly straight-forward for NetBSD 1.6 and 2.0: it is suggested however to upgrade to 2.0 if possible. NetBSD/i386 has no known problems right now, however there are reports of crashout problems for gdomap on NetBSD/sparc which may be related to ffi/ffcall issues.
 
 In general, it's easier to install dependency packages from pkgsrc rather than downloading the sources and tweaking them to build and install.
@@ -74,12 +90,25 @@ The dependency packages are:
 ''To be provided.''
 
 ==== OpenBSD ====
+''To be provided.''
+
+==== PicoBSD ====
+[http://people.freebsd.org/~picobsd/picobsd.html PicoBSD] is a one floppy version of FreeBSD 3.0-current.
+
+
 
 === HP/UX  ===
+''To be provided.''
+
+
 
 === Irix ===
+''To be provided.''
+
+
 
 === Linux ===
+
 ==== Debian ====
 Since Debian "Sarge" you can just say
 
@@ -119,43 +148,64 @@ deb-src http://www.linuks.mine.nu/i_debian/ ./
 This repository contains packages made in unstable, so it's possible that the dependencies only are satisfied in unstable systems.
 
 ==== RedHat ====
+''To be provided.''
+
 ===== Advance Server 3.0 =====
+''To be provided.''
+
 ===== FC 3 =====
+''To be provided.''
 
 ==== Slackware ====
+''To be provided.''
+
 ==== SuSE ====
+''To be provided.''
+
+
 
 === Solaris ===
 http://www.linuks.mine.nu/gnustep/solaris is one package sources to create solaris packages for GNUstep.
+
 ==== Intel ====
+''To be provided.''
+
 ==== Sparc ====
+''To be provided.''
+
+
 
 === Windows ===
+
 ==== Cygwin ====
+''To be provided.''
+
 ==== MingW ====
+''To be provided.''
+
 ==== SFU ====
 Microsfot's Service For Unix.
 
+
+
 === Others ===
+
 ==== LiveCD for Intel ====
 Current version is 0.9.4.2
 
 Find the instructions to install and the CD itself [http://livecd.gnustep.org/ here]
 
 ==== Linksys NSLU2 ====
-
 * First thing need to happen is to gnerate a gcc cross compiler with objc enabled.
  Current nslu2 supported gcc only has c and c++ enabled when building the crosstool-native package.
 * check out unslung source using follow command.
 
-cvs -z3 -d:pserver:anonymous@cvs.sourceforge.net:/cvsroot/nslu co unslung
+ cvs -z3 -d:pserver:anonymous@cvs.sourceforge.net:/cvsroot/nslu co unslung
+
 * add in objc as language need to be enabled.
 
-perl -pi -e 's!^GCC_LANGUAGES=.*!GCC_LANGUAGES="c,c++,objc"!' toolchain/crosstool/nslu2-cross335.sh
-
-perl -pi -e 's!^GCC_LANGUAGES=.*!GCC_LANGUAGES="c,c++,objc"!' sources/crosstool-native/nslu2-native335.sh
-
-
+ perl -pi -e 's!^GCC_LANGUAGES=.*!GCC_LANGUAGES="c,c++,objc"!' toolchain/crosstool/nslu2-cross335.sh
+ perl -pi -e 's!^GCC_LANGUAGES=.*!GCC_LANGUAGES="c,c++,objc"!' sources/crosstool-native/nslu2-native335.sh
 
 ** Compile cross-compiler for arm cpu using gcc compiler on debian 3.1 linux.
 

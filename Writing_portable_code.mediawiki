@@ -4,9 +4,12 @@ Some portability gotchas are listed below (please update when you run into a new
 
 == Porting Applications ==
 
+
 === Porting from GNUstep to Cocoa ===
 
 tbd.
+
+
 
 === Porting from Cocoa to GNUstep ===
 
@@ -19,8 +22,6 @@ Second you have all the additional frameworks and libraries programmers on Mac O
 Mac OS X developers should try and avoid CoreFoundation as this will complicate your dependency situation on non-Mac hosts, even if that part of CoreFoundation has actually been ported.
 
 GNUstep Base and the FoundationKit offer many parts of the CoreFoundation functionality in a natural Objective-C manner.
-
-
 
 ==== The porting itself ====
 
@@ -47,6 +48,8 @@ gcc mainline currently doesn't support ObjC++ although it is already in the work
 
 * don't use WebKit (currently)
 
+
+
 == Stumbling Blocks ==
 
 * Apple's Cocoa.h
@@ -71,6 +74,8 @@ So you can easily work around this by providing your own or replace your include
 ''' ''FIXME: add following:'' '''
 * how to port interface (.nib) files using [http://freshmeat.net/projects/nib2gmodel/ nib2gmodel]
 * how to convert xCode project to GNUstep project (creating a GNUstep [http://www.gnustep.it/nicola/Tutorials/WritingMakefiles/index.html Makefile] or [[ProjectCenter]])
+
+
 
 == Notes ==
 

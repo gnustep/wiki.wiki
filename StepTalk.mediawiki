@@ -36,4 +36,4 @@ Classes:
 
 See also: [http://www.smalltalk.org/ Smalltalk.org]
 
-[[Category:Scripting]]
+[[Category:Scripting]] [[Category:Frameworks]]

@@ -112,7 +112,7 @@ Thread model: posix
 gcc version 3.3.5
 [tjyang@dual unslung]$
    </pre> 
-* Testing objc on host linux machine.
+* A simple test of objc on host linux machine.
 <pre>
 [tjyang@dual bin]$ pwd
 /home/tjyang/slug/unslung/toolchain/armv5b-softfloat-linux/gcc-3.3.5-glibc-2.2.5/armv5b-softfloat-linux/bin

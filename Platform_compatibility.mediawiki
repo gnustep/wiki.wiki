@@ -20,7 +20,11 @@ to get GNUstep, X11 and Window Maker installed.
 
 === LiveCD for Intel ===
 
+Current version is 0.9.4.2
+
 Find the instructions to install and the CD itself here http://livecd.gnustep.org/
+
+Wish list for next version:
 
 === RedHat Linux ===
 === FreeBSD === 

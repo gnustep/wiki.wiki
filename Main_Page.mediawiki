@@ -6,6 +6,8 @@
 
 [[Contact]] - mailing lists, IRC channel
 
+[[Roadmap]]
+
 == Development ==
 
 [[Applications]]

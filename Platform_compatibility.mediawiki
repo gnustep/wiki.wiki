@@ -133,6 +133,27 @@ Linux dual 2.4.21-9.ELsmp #1 SMP Thu Jan 8 17:08:56 EST 2004 i686 i686 i386 GNU/
 
 </pre>
 ** Second step is to use this cross compiler to compile a native compiler for armv5b cpu.
+<pre>
+[tjyang@dual unslung]$ make crosstool-native;make crosstool-native-ipk
+[tjyang@dual unslung]$ ls -lrt builds/*.ipk
+-rw-rw-r--    1 tjyang   tjyang    5569523 Feb 17 13:32 builds/crosstool-native-bin_0.28-rc37-3_armeb.ipk
+-rw-rw-r--    1 tjyang   tjyang   12677163 Feb 17 13:33 builds/crosstool-native-lib_0.28-rc37-3_armeb.ipk
+-rw-rw-r--    1 tjyang   tjyang    1722660 Feb 17 13:33 builds/crosstool-native-inc_0.28-rc37-3_armeb.ipk
+-rw-rw-r--    1 tjyang   tjyang    7049858 Feb 17 13:34 builds/crosstool-native-arch-bin_0.28-rc37-3_armeb.ipk
+-rw-rw-r--    1 tjyang   tjyang    9032668 Feb 17 13:34 builds/crosstool-native-arch-lib_0.28-rc37-3_armeb.ipk
+-rw-rw-r--    1 tjyang   tjyang    7483945 Feb 17 13:35 builds/crosstool-native-arch-inc_0.28-rc37-3_armeb.ipk
+-rw-rw-r--    1 tjyang   tjyang       1058 Feb 17 13:35 builds/crosstool-native_0.28-rc37-3_armeb.ipk
+
+[tjyang@dual unslung]$ cp  /export/home/tjyang/slug/unslung/builds/*.ipk  /disk76/nslu2/tmp/
+[tjyang@dual unslung]$
+
+login into your nslu2, cd to where the ipk packages is.
+run following commands.
+
+</pre>
+** try to compile helloword.m objective-C file and run the helloworld binary on nslu2.
+<pre>
+</pre>
 * Using Objective-C enalbed gcc to compile gnustep-core,gnustep-* software.
 
 References: http://lists.gnu.org/archive/html/discuss-gnustep/2005-02/msg00124.html

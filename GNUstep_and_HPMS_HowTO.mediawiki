@@ -1,9 +1,15 @@
 === Overview ===
+Have you ever take a look of current computing environments on Earth from outerspace ? Seeing so many Operating Systems got created in the name of inovation(it is true in most cases). End users end up with lots of incompatible operating systems,programming languages and applications to deal with. Each OS vendor/supporter will make their OS as different as possible and label it as features. In some cases, they will spend exra efforts to make sure other OS users can't use their features.  All of these actions create high maintence cost. We need a solution to deal with these diversions to avoid the chaos. 
+
+The Java environment is a good example aim to do same "things" across different incompatible paltforms. GNUstep is another example aim to provide unified and consistent programming environment for software devlopers. 
+
+A solution to deal with application managment across different OS is needed. 
 Given GNUstep's cross-platform declaration on application development activities, so should the application mangement activies cross-platform united.
+
+In this article we like to use GNUstep application as an example to demostrate the benifits of using CPAM.
 
 GNUstep installation process should be and could be as simple as "pkg-inst GNUstep-1.0" across GNUstep supported OS plaforms. But in oder to get there, following need to be done. 
 
-GNUstep package creation automation project.
 === What is CPAM  ?===
  This is a project to automate the process of creating GNUstep environment for a perticular OS platform. 
 
@@ -13,7 +19,9 @@ GNUstep package creation automation project.
 ** Easy installation and removal of GNUstep encourges the deployment of GNUstep in corporate environments.
 ** The softare adn pacakge creation processes can be reproduced easliy by others with simple commands.
 ** Improves QA testing by generating GNUstep bug fixed instances quickly.
-
+=== How ===
+=== When ===
+=== Who ===
 === Plan ===
 
 * Introduce CPAM(Cross-Platform Application Management) tool implemented by TWW Inc. to GNUstep CPAD community

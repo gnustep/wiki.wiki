@@ -1,3 +1,3 @@
 My Name is T.J. Yang, I have been working as a system administator for the past decade. I am intrested to work on this todo. He is  my plan of attack to get this task done.
 
-1. Instroduce CPAM tool implemented by TWW Inc. (For detail please see http://www.thewrittenword.com)
+1. Instroduce CPAM tool implemented by TWW Inc. (For detail please see http://www.thewrittenword.com )

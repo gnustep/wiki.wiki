@@ -1,0 +1,15 @@
+'''E-mail:''' qmathe at club-internet dot fr
+
+'''Website:''' [http://www.quentinmathe.com Look here]
+
+'''IRC:''' server irc.freenode.net, channel #gnustep, nick qmathe
+
+'''Development related projects:''' [http://www.dromasoftware.com/etoile/mediawiki Étoilé]
+
+== About ==
+
+At this time I'm studying Mathematics and Computer science at Paris [http://www.cnam.fr CNAM].
+
+== Quick links to my wiki stuff ==
+
+* To come…

@@ -1,12 +1,16 @@
 == Core frameworks ==
 [[Base]] - Foundation kit
+
 [[GUI]] - Application kit
 
 == Extension frameworks ==
 [[GDL2]] - Database frameworks (Enterprise Objects/EO)
+
 [[StepTalk]] - Scripting framework
+
 [[GSWeb]] - Web Objects framework
 
 == Bundles ==
 [[Backend]] - obligatory bundle for GNUstep backed graphics system
+
 [[Camaeleon]] - theme bundle

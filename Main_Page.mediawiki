@@ -24,7 +24,7 @@
 
 == Developers ==
 
-'''[[Development Subprojects]]''' (Themability Portability, Package management, ...)
+'''[[Development Subprojects]]''' (Themability, Portability, Package management, ...)
 
 [[Development tools]]
 

@@ -31,6 +31,7 @@ Instance variable keywords
   retained       - object is retained
   notretained    - object is NOT retained (weak reference)
   readonly       - instance variable is read only (setter is not generated)
+  mutable        - instance variable is mutable (setter is generated despite "readonly" class default)
   notarchived    - ignore in archiving
   object         - instance variable is an object (see below)
   customaccess   - do not generate implementation of accessor methods, generate interface only

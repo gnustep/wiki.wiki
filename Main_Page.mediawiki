@@ -22,6 +22,8 @@
 
 [[GNUstep environments]]
 
+[[Wish list]]
+
 == Developers ==
 
 '''[[Development Subprojects]]''' (Themability, Portability, Package management, ...)

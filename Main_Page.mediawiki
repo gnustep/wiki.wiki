@@ -15,11 +15,17 @@
 == HowTos ==
 Following are procedures for installing GNUStep on different OS.
 
-=== GNUStep on Win32 ===
-=== GNUStep on Solaris ===
-=== GNUStep on HPUX ===
-=== GNUStep on Debian ===
-=== GNUStep LiveCD for Intel ===
+=== Microsoft Windows ===
+=== Sun Solaris Sparc ===
+=== Sun Solaris Intel ===
+=== HPUX 11.11 ===
+=== Debian  ===
+=== LiveCD for Intel ===
+=== RedHat Linux ===
+=== FreeBSD === 
+=== SGI IRIX ===
+=== IBM AIX ===
+
 == [[Glossary]] ==
 
 == About Wiki ==

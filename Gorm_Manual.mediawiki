@@ -1,37 +1,23 @@
 == Guide to the Gorm application ==
 
-Authors:
-    Gregory John Casamento <greg_casamento@yahoo.com>
-    Richard Frith-Macdonald <richard@brainstorm.co.uk>
+{| style="border:1px solid black; background-color:lavender; padding:10pt;"
+|+
+| 
+Documentation authors:
+* Gregory John Casamento <greg_casamento@yahoo.com>
+* Richard Frith-Macdonald <richard@brainstorm.co.uk>
 
-Copyright 1999,2000,2004,2005 Free Software Foundation, Inc.
+''Copyright 1999,2000,2004,2005 Free Software Foundation, Inc.''
+
+''License: FDL 1.2''
+|}
 
 
-Permission is granted to make and distribute verbatim copies of
-this manual provided the copyright notice and this permission notice
-are preserved on all copies.
-
-Permission is granted to copy and distribute modified versions of this
-manual under the conditions for verbatim copying, provided also that the
-section entitled "GNU Library General Public License" is included exactly as
-in the original, and provided that the entire resulting derived work is
-distributed under the terms of a permission notice identical to this one.
-
-Permission is granted to copy and distribute translations of this manual
-into another language, under the above conditions for modified versions,
-except that the section entitled "GNU Library General Public License" may be
-included in a translation approved by the author instead of in the original
-English.
-
-    Note: You will be performing a valuable service if you report any bugs 
-          you encounter.
-
-=== Contributors to Gorm ===
+=== Gorm Developers ===
 
 *  Gregory John Casamento <greg_casamento@yahoo.com> Is the current maintaner of Gorm.   Has implemented lots of new features and rewritten large portions of the existing code.
 *  Richard Frith-Macdonald <richard@brainstorm.co.uk> wrote the original version of Gorm as part of the GNUstep project.
 *  Pierre-Yves Rivaille <gnustep@rivaille.net> Is also a major contributor to the Gorm application.
-
 
 == Overview ==
 
@@ -54,26 +40,22 @@ re-loaded into Gorm for further editing, or can be loaded into a running
 GNUstep application in order to provide that application with a user
 interface or some subsystem.
 
-=== What You Must Know To Understand This Manual ===
-
 This manual assumes a working knowledge of Objective-C and C.  These are 
 necessary prerequisites to understanding some of the technical details and 
 examples given here.
 
+This manual is ment to cover basic operation of the Gorm application.  More about the GNUstep development and programming, please refer to the links at the end of this document.
+
 === Major features ===
 
 *  Drag-and-drop creation of GUI elements from palettes.
-*  Run-time loading of additional palettes that may be written using an API
-very similar to that of Apple/NeXTs interface Builder palette API.
 *  Direct on-screen manipulation of GUI elements
 *  Manipulation and examination of objects via inspectors.
 *  Drag-and-drop creation of connections between objects.
 *  Interactive test mode for interfaces/object-networks under development.
 *  Saving data in a format loadable by GNUstep applications.
+*  Run-time loading of additional palettes that may be written using an API
 
-=== About this Manual ===
-
-This manual is ment to cover basic operation of the Gorm application.  It is not meant to be a complete tutorial on GNUstep programming. 
 
 == First contact ==
 
@@ -476,3 +458,9 @@ Custom objects are an interesting challenge in Gorm.  By definition, custom clas
 *  '''Template''' - Probably the most interesting of the three.  This is a standin class which uses an existing instance created in Gorm to build a custom subclass from.   For instance when a window subclass is created, call it MyWindow, a template class called GSWindowTemplate is used to hold the NSWindow created in Gorm as well as the name of the subclass to be created when the class is unarchived outside of Gorm as well as some additional information.   When the classes are unarchived in the running app, the designated initializer for that class will be invoked, except in the case of [[NSControl]] subclasses.  See the Apple documentation for more information.
 
 All custom instances have awakeFromNib invoked on them when they are unarchived from the .gorm file.   This allows the user to do whatever additional setup that needs to be done, such as setting attribute.   Classes which are "known" are, of course, directly encoded into the .gorm file.
+
+== References ==
+
+[[PorjectCenter]] - GNUstep integrated development environment
+
+[[Category:Development]]

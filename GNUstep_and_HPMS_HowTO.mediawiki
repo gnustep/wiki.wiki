@@ -176,7 +176,19 @@ total 542
 === Software Build: gnustep-core-1.0.sb in a XML file ===
 This sb file can reproduce the build process with following command
 
-sb gnustep-core-1.10.sb;sb -i gnustep-core-1.10.sb
+ sb gnustep-core-1.10.sb;sb -i gnustep-core-1.10.sb
+
+Following command will list out the software modules in a GNUstep core
+
+ [root] sb -q module-names gnustep-core-1.10.sb
+ gnustep-base
+ ffcall
+ gnustep-examples
+ gnustep-gui
+ gworkspace
+ gnustep-make
+ gnustep-back
+ [root]
 
 Note: HPUX portion of instruction is most like not correct.
 

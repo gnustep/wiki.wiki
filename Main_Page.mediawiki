@@ -16,7 +16,7 @@
 [[Architecture]]
 
 == Users ==
-[[GNUstep_Installation_Process]]
+[[GNUstep_Installation_Process|GNUstep Installation Process]]
 
 [[Internationalisation]]
 

@@ -89,6 +89,6 @@ Current version is 0.9.4.2
 Find the instructions to install and the CD itself [http://livecd.gnustep.org/ here]
 
 ==== Linksys NSLU2 ====
-First thing need to have happen is to gnerate a gcc with objc enabled. Current nslu2 supported gcc only has c and c++ enabled when building the crosstool-native package.
+First thing need to happen is to gnerate a gcc with objc enabled. Current nslu2 supported gcc only has c and c++ enabled when building the crosstool-native package.
 
 References: http://lists.gnu.org/archive/html/discuss-gnustep/2005-02/msg00124.html

@@ -13,17 +13,17 @@
 
 == Development ==
 
+[[Architecture]]
+
 [[Applications]]
 
 [[Frameworks]]
 
-[[GNUstep Architecture]]
+[[Dependencies]]
 
-[[GNUstep Dependencies]]
+[[Installation process]]
 
-[[GNUstep Installation Process]]
-
-[[GNUstep Portability]]
+[[Portability]]
 
 [[HOWTO]]
 

@@ -1,4 +1,4 @@
-[http://www.gnustep.org/resources/documentation/User/GNUstep/README.MinGW MinGW]
+[http://www.gnustep.org/resources/documentation/User/GNUstep/README.MinGW GNUstep MinGW Readme]
 
 == Random notes == 
 

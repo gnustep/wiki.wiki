@@ -13,7 +13,7 @@
 [[GSWeb]] - Web Objects framework
 
 == Other frameworks ==
-''(not official part of the GNUstep)''
+''(not official parts of GNUstep project)''
 
 [[DevelopmentKit]] - computer aided development
 

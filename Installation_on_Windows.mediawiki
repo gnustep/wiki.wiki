@@ -51,7 +51,7 @@ Download gnustep-objc, and compile it
  make install
 
 
-Actually, recent versions of gcc (3.2+) have a working libobjc on Windows so this step probably isn't strictly necessary.
+''sheldon:'' Actually, recent versions of gcc (3.2+) have a working libobjc on Windows so this step probably isn't strictly necessary.
 
 == Reinstall GNUstep make (with ObjC this time ==
 

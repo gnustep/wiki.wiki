@@ -1,10 +1,10 @@
 <MrBIOS-TS> WELCOME TO GNUSTEP! Don't ever ask these questions. Before you ask them, here are the answers!
 </tongue-in-cheek>
 
-'''Q.''' Why don't you just have Gorm output Renaissance files?
+'''Q.''' Why don't you just have Gorm output Renaissance files?<br/>
 '''A.''' Philosophical and architectural incompatibilities.
 
-'''Q.''' Is there a way to install GNUStep on MacOS-X? Perhaps some howto?
-'''Q.''' Is there any way to use gnustep-make and gnustep-base without using openapp/opentool?
-'''Q.''' Can GNUStep help with porting applications from MacOS-X? Is there any HOWTO on that? See for example Tamsys http://sourceforge.net/projects/tamsys. How difficult it should be to port it to Linux+GNUStep?
+'''Q.''' Is there a way to install GNUStep on MacOS-X? Perhaps some howto?<br/>
+'''Q.''' Is there any way to use gnustep-make and gnustep-base without using openapp/opentool?<br/>
+'''Q.''' Can GNUStep help with porting applications from MacOS-X? Is there any HOWTO on that? See for example Tamsys http://sourceforge.net/projects/tamsys. How difficult it should be to port it to Linux+GNUStep?<br/>
 '''A.''' Somehow relevant may be discussion on http://groups.google.com/groups?th=f8a07de1a707dbeb. Is there anything more?

@@ -1,5 +1,15 @@
 {| border="1"
-| A || B || C
+| Program || en || fr || it || de || tr || hu || nl || es || ar || ro || jp || se || th || cz || ru || po || dk || bg 
 |-
-| GNU || Camel || Zebra
+| GWorkspace ||
+|-
+| Terminal || 
+|-
+| TextEdit || 
+|-
+| Preferences ||
+|-
+| GNUMail ||
+|-
+| Gomoku ||
 |}

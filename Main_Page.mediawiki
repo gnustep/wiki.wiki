@@ -31,6 +31,8 @@
 
 [[ Asian Language support HowTO]]
 
+[[ GNUstep and HPMS HowTO ]]
+
 == [[Glossary]] ==
 CPAD: Cross-Plaform Application Development, a solution to enable software application developement easily for man-made imcompatiable different operating system. Java,OpenStep and GNUstep are three example solutions.
 CPAM: Cross-Platform Application Management, a solution to enable easy and consistent application management. TWW's HPMS is one of the solutions.

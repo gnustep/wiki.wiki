@@ -42,6 +42,8 @@
 
 == About Wiki ==
 
+[http://www.possibility.com/epowiki/Wiki.jsp?page=HowToOrganizeWiki How To Organize Wiki]
+
 [http://meta.wikimedia.org/wiki/MediaWiki_development Wiki Dev Doc]
 
 [http://meta.wikimedia.org/wiki/MediaWiki_User%27s_Guide User'sGuide]

@@ -1,0 +1,3 @@
+Are the *-bin.zip files needed? Are not the *-lib files sufficient?
+
+[[User:Stefan Urbanek|Stefan Urbanek]] 16:06, 10 Mar 2005 (CET)

@@ -10,6 +10,8 @@ Following are procedures for installing GNUstep on different OS.
 
 === Sun Solaris Intel ===
 === HPUX 11.11 ===
+We should stay away from HPUX-10.20, it is not supported by HP anymore.
+
 === Debian  ===
 
 Since Debian "Sarge" you can just say

@@ -9,7 +9,7 @@ GNUstep package creation automation project.
 * Why ?: 
 ** There are lots of time spent from experienced GNUsteppers to new GNUsteppers on compiling the source and this waste will keep happen again and again.
 ** Time should be spent on the GNUstep developement not on compling and packaging process.
-** Install/remove GNUstep easily thus encourge the deployment of GNUstep in corporate environment.
+** Install/remove GNUstep easily encourge the deployment of GNUstep in corporate environment.
 ** The pacakge creation process can be reproduced easliy by others with commands.
 ** Improve QA testing by making GNUstep instances quickly.
 

@@ -1,0 +1,4 @@
+You can set your preference of language using the [[defaults]] command. It takes a list of languages, with the most left one being the most preferred.
+Here is an example for turkish.
+
+defaults write NSGlobalDomain NSLanguages "(Turkish)"

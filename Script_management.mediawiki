@@ -1,4 +1,4 @@
-Application and tool specific scripts are stored in Library/!StepTalk/Scripts/''domain_name'' directory where ''domain_name'' is a name of an application or tool. The place is called ''script repository'' and is being accessed by the script manager.
+Application and tool specific scripts are stored in Library/StepTalk/Scripts/''domain_name'' directory where ''domain_name'' is a name of an application or tool. The place is called ''script repository'' and is being accessed by the script manager.
 
 == Script repositories ==
 

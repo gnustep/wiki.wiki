@@ -88,6 +88,9 @@ They have a simliar CPAM homegrown solution to deal with supporting open-source 
 ==== Linksys NSLU2 ====
 ==== Mac OS X ====
 ==== Microsoft Windows ====
+* cygwin
+* wix
+
 ==== FreeBSD ====
 
 === TWW HPMS tool introduction  ===

@@ -81,6 +81,3 @@
 
 == V ==
 * [[View]]
-
-
-== Other - non GNUstep related ==

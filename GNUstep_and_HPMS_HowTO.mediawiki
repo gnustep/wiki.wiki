@@ -85,6 +85,9 @@ They have a simliar CPAM homegrown solution to deal with supporting open-source 
 === Integrate GNUstep developement process with TWW CPAM ===
 === Current TWW HPMS supported Systems ===
 === Porting TWW HPMS to other OS ===
+==== Linksys NSLU2 ====
+==== Mac OS X ====
+==== Microsoft Windows ====
 
 === TWW HPMS tool introduction  ===
 TWW Inc. design their tool to match the software engineering processes. Software engineering process include desgin and implement software to produce source codes. The source codes will then need to be built,packaged and be managed.

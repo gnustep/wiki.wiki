@@ -37,3 +37,5 @@ Concerning binary packages, the person responsible for the release should notify
 [http://groups-beta.google.com/group/gnu.gnustep.announce/browse_thread/thread/4dd4529968665bd6/75f5adfbd644cce9?_done=%2Fgroup%2Fgnu.gnustep.announce%3F&_doneTitle=Back+to+topics&_doneTitle=Back&&d#75f5adfbd644cce9 example of an announcement]
 
 ''FIXME: upload an announcement template for all core GNUstep packages here.''
+
+[[Category:Project procedures]]

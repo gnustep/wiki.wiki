@@ -1,14 +1,13 @@
 GNUstep package creation automation project/process.
 
-What: This is a project to digitilize the process of creating GNUstep environment for a perticular OS platform to install/remove GNUstep easily thus encourge the deployment of GNUstep in corporate environment.
+What: This is a project to digitilize the process of creating GNUstep environment for a perticular OS platform to install/remove GNUstep easily thus encourge the deployment of GNUstep in corporate environment. And the pacakge creation process can be reproduced easliy by others with commands.
 
-Why: There are lots of time spent from experienced GNUsteppers to new comers. Time should be spent  more on the GNUstep developement not on compling and packaging process.
+Why: There are lots of time spent from experienced GNUsteppers to new GNUsteppers. Time should be spent on the GNUstep developement not on compling and packaging process.
 
 Plan
 
-1. Introduce CPAM(Cross-Platform Application Management) tool implemented by TWW Inc. to GNUstep
-   CPAD community.
-   GNUStep is a CPAD(Cross-Platform Application Development) environment, 
+1. Introduce CPAM(Cross-Platform Application Management) tool implemented by TWW Inc. to GNUstep CPAD community.
+
    For detail about TWW, please see http://www.thewrittenword.com 
 
 2. Release GNUstep package source implemented by TWW CPAM. 

@@ -1,8 +1,8 @@
 This checklist details each step which needs to be taken in order to prepare a new version of apps and libs in the GNUstep repository for release.
 
-Special thanks to Larry Coleman, who sent me an e-mail asking what the release criteria was, so he could do his first release of RIGS (he's the new maintainer). He gave me the final impetus to type up this document which I'd been /intending/ to do for a long time.
+Special thanks to Larry Coleman, who sent me an e-mail asking what the release criteria was, so he could do his first release of RIGS (he's the new maintainer). He gave me the final impetus to type up this document which I'd been intending to do for a long time.
 
-1) make sure it compiles against the latest /RELEASES/ of GNUstep-core (not just CVS)...this is a common problem and it's simply embarressing. You can build a separate $PREFIX/GNUstep-Release dir or something which you can then execute the GNUstep.sh file from this tree, which will make it use those release libs without trouncing on your current (perhaps CVS) GNUstep build.
+1) make sure it compiles against the latest ''RELEASES'' of GNUstep-core, not just CVS...this is a common problem and it's simply embarressing. You can build a separate $PREFIX/GNUstep-Release dir or something which you can then execute the GNUstep.sh file from this tree, which will make it use those release libs without trouncing on your current (perhaps CVS) GNUstep build.
 
 2) grep for the version number in the source tree.... and change it everywhere...it's very embarressing when you forget to change it somewhere, as has recently happened with the ProjectCenter 0.4.2 release (which is still marked as 0.4.1 in numerous places, including the info panel and framework bundle, due to Serg's sloppy work)
 

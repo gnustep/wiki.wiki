@@ -6,6 +6,10 @@
 
 '''Random GNUstep stuff:''' [http://stefan.agentfarms.net/Download/GNUstep/]
 
+== About ==
+
+At this time I work as a data-warehouse analyst in a large international mobile telecomunications operator.
+
 == Quick links to my wiki stuff ==
 
 * [[StepTalk]]

@@ -1,5 +1,4 @@
 
-
 GNUstep package creation automation project/process.
 
 * What: This is a project to digitilize the process of creating GNUstep environment for a perticular OS platform to install/remove GNUstep easily thus encourge the deployment of GNUstep in corporate environment. And the pacakge creation process can be reproduced easliy by others with commands.
@@ -22,11 +21,11 @@ Plan
 
 
 # what are potential platforms?
-   A. anyplatform that TWW tools(sbuilts,pbuitls and pkgutils) can run on.
+## A. any platform that TWW tools(sbuilts,pbuitls and pkgutils) can run on.
 # what are their possibilities of installation?
-   A. 
+
 # how can installation be combined for several platforms (one installation package for more linux distros, for example)
-   A. 
+##A. 
 # how to distribute binary packages?
 # what should be in the binary package?
 # how should be the binary package installed? where? what should be configurable during installation?

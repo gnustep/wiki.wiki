@@ -25,6 +25,7 @@ Lighthouse Design
 - Diagram
 
 - WetPaint
+http://www.levenez.com/NeXTSTEP/WetPaint.gif
 
 - ParaSheet
 
@@ -35,3 +36,11 @@ Lighthouse Design
 - TaskMaster
 
 - VarioBuilder
+http://www.levenez.com/NeXTSTEP/VarioBuilder.gif
+http://www.levenez.com/NeXTSTEP/VarioData.gif
+
+= More Apps and Screenshots =
+
+http://www.linuks.mine.nu/openstep/
+
+http://www.levenez.com/NeXTSTEP/meApps.html

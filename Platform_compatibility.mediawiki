@@ -106,9 +106,10 @@ Current version is 0.9.4.2
 Find the instructions to install and the CD itself [http://livecd.gnustep.org/ here]
 
 ==== Linksys NSLU2 ====
-* First thing need to happen is to gnerate a gcc cross compiler with objc enabled. Current nslu2 supported gcc only has c and c++ enabled when building the crosstool-native package.
+* First thing need to happen is to gnerate a gcc cross compiler with objc enabled.
+ Current nslu2 supported gcc only has c and c++ enabled when building the crosstool-native package.
 
-** We got the first step done ;)
+** Compiler cross-compiler for arm cpu using gcc compiler on linux machine.
 
  <pre>
 [tjyang@dual slug]$ cat checkout.sh
@@ -133,22 +134,22 @@ gcc version 3.3.5
 [tjyang@dual bin]$ pwd
 /home/tjyang/slug/unslung/toolchain/armv5b-softfloat-linux/gcc-3.3.5-glibc-2.2.5/armv5b-softfloat-linux/bin
 [tjyang@dual bin]$
-[tjyang@dual bin]$ cat hellow.m
+[tjyang@dual bin]$ cat helloworld.m
 #include <stdio.h>
 
 int main(void)
 {
    printf("Hello World\n");
 }
-[tjyang@dual bin]$ ./gcc hellow.m -lobjc -o hellow
-[tjyang@dual bin]$ file hellow
+[tjyang@dual bin]$ ./gcc helloworld.m -lobjc -o helloworld
+[tjyang@dual bin]$ file helloworld
 hellow: ELF 32-bit MSB executable, ARM, version 1 (ARM), for GNU/Linux 2.4.3, dynamically linked (uses shared libs), not stripped
 [tjyang@dual bin]$ uname -a
 Linux dual 2.4.21-9.ELsmp #1 SMP Thu Jan 8 17:08:56 EST 2004 i686 i686 i386 GNU/Linux
 [tjyang@dual bin]$
 
 </pre>
-** Second step is to use this cross compiler to compile a native compiler for armv5b cpu.
+** Second step is to use this cross-compiler which generate binaries code for armb cpu to compile a native compiler. This complier can only be run on native machine nslu2 not on Inteln linux.
 <pre>
 [tjyang@dual unslung]$ make crosstool-native;make crosstool-native-ipk
 [tjyang@dual unslung]$ ls -lrt builds/*.ipk
@@ -163,7 +164,7 @@ Linux dual 2.4.21-9.ELsmp #1 SMP Thu Jan 8 17:08:56 EST 2004 i686 i686 i386 GNU/
 [tjyang@dual unslung]$ cp  /export/home/tjyang/slug/unslung/builds/*.ipk  /disk76/nslu2/tmp/
 [tjyang@dual unslung]$
 
-login into your nslu2, cd to where the ipk packages is.
+login into your nslu2, cd to where the ipk packages are.
 run following commands.
 bash-2.05b# for i in *.ipk; do ipkg -force-overwrite  install $i; done
 Installing crosstool-native-arch-bin (0.28-rc37-3) to root...
@@ -183,7 +184,7 @@ Installing crosstool-native-lib (0.28-rc37-3) to root...
 Configuring crosstool-native-lib
 Installing crosstool-native (0.28-rc37-3) to root...
 Configuring crosstool-native
-bash-2.05b# for i in *.ipk; do ipkg -force-overwrite  install $i; done
+
 bash-2.05b# for i in *.ipk; do ipkg -force-overwrite  install $i; done
 Installing crosstool-native-arch-bin (0.28-rc37-3) to root...
 ipkg: Cannot link from ./opt/armeb/armv5b-softfloat-linux/bin/g++ to './opt/armeb/armv5b-softfloat-linux/bin/c++': No such file or directory
@@ -207,9 +208,7 @@ bash-2.05b#
 </pre>
 ** try to compile helloworld.m objective-C file and run the helloworld binary on nslu2.
 <pre>
-bash-2.05b# ./gcc helloworld.m -lobjc -o hellow
-bash: ./gcc: No such file or directory
-bash-2.05b# gcc helloworld.m -lobjc -o hellow
+
 bash-2.05b# gcc helloworld.m -lobjc -o helloworld
 bash-2.05b# file helloworld
 helloworld: ELF 32-bit MSB executable, ARM, version 1 (ARM), for GNU/Linux 2.4.3, dynamically linked (uses shared libs), not stripped
@@ -236,6 +235,7 @@ export PATH TERM
 bash-2.05b#
 
 </pre>
+
 ** Of course more strong testing is needed. please add instructon below if you know how to run objective-c's testsuite in crosstool.
 
 * Using Objective-C enalbed gcc to compile gnustep-core,gnustep-* software.

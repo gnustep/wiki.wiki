@@ -2,6 +2,14 @@ StepTalk is the official GNUstep [[Scripting|scripting]] framework. In fact, Ste
 
 == Introduction ==
 
+Goal for StepTalk? is to provide an environment for gluing applications together - one uses StepTalk to make apps cooperate on a single user defined task. Other not-so-minor goals are:
+
+* simple and quick extensions of applications or tools
+* batch-processing of objects in applications or tools
+* fast prototyping of applications or new application features (play and tune a concept "online")
+
+It does not mean that the framewor should not be used for whole application development, however it was never designed for that purpose. I would call StepTalk application development a fast prototyping of an application.
+
 The StepTalk features a framework, set of tools, [[Scripting language bundle|language bundle]], modules and object finders. '''The framework''' provides an application interface for developers to make their products scriptable. For more information about the tools, see [[StepTalk tools]]. Concerning the scripting language, the StepTalk is a '''language independent framework''' It can be extended by the "language bundles" providing other scripting languages. One experimental language bundle for Guile is included in the sources package. 
 
 The default scripting language in StepTalk is [[Smalltalk]]. This is because Smalltalk is a very simple language and it is easy to learn. There are just a few basic principles that the user has to know to be able to use the language and it is close to the natural language.  [[Smalltalk]] uses a similar approach to that of [[Objective-C]], the language used in GNUstep itself. 

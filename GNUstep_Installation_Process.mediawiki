@@ -23,7 +23,7 @@ Plan
 ** The package soruces can generate native package format for RHAS rpm,Solaris pkgadd and HP-UX depot formats. 
 
 * Write tutorial on learning TWW CPAM.
-** I am willing to help/assist a few persons to get familliar with TWW tools if they promise me to write up what they learned in a tutorial article. As you can see I am really not good on documenation work.
+** I am willing to help/assist a few persons to get familliar with TWW tools if they promise to write up what they learned in a tutorial article. As you can see I am really not good on documenation work.
 
 * Integrate GNUstep developement process with TWW CPAM.
 

@@ -78,3 +78,11 @@
     implemented on every object in both gui and base which are capable of being
     encoded.   Gorm utilizes these methods and the above mentioned techniques to
     do it's job.
+
+=== Who should release the top level objects? ===
+
+    After the .gorm file is finished loading, all of the top level objects should
+    have a retain count of one.  It is the responsibility of the File's Owner/NSOwner
+    to release these objects.  The NSOwner, as previously described, is usually the 
+    controller class which loaded the file.  In the case of NSWindowController, the
+    window controller should release all of the top level objects for you.

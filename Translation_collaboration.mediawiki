@@ -1,15 +1,15 @@
 {| border="1"
 | Program || en || fr || it || de || tr || hu || nl || es || ar || ro || jp || se || th || cz || ru || po || dk || bg 
 |-
-| GWorkspace ||
+| GWorkspace || y || 
 |-
-| Terminal || 
+| Terminal || y || 
 |-
-| TextEdit || 
+| TextEdit || y ||
 |-
-| Preferences ||
+| Preferences || y ||
 |-
-| GNUMail ||
+| GNUMail || y ||
 |-
-| Gomoku ||
+| Gomoku || y ||
 |}

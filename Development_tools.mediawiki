@@ -12,3 +12,7 @@ ProjectCenter is GNUstep's integrated developement environment (IDE). It is base
 == Other tools ==
 
 [[DevelopmentKit]] framework
+
+== Ideas ==
+
+[http://ide.roard.com/wakka.php?wiki=Main GNUstep IDE]

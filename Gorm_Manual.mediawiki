@@ -462,6 +462,6 @@ All custom instances have awakeFromNib invoked on them when they are unarchived 
 
 == References ==
 
-[[PorjectCenter]] - GNUstep integrated development environment
+[[ProjectCenter]] - GNUstep integrated development environment
 
 [[Category:Development]]

@@ -126,10 +126,38 @@ TWW Inc. has three tools to match the package management processes.
 
 * Softeware build
 ** sbutils
+<pre>
+[root] ls -l /opt/TWWfsw/sbutils12/bin/
+total 164
+-rwxr-xr-x   1 root     root       38551 Dec  1 15:17 gen-sb-db
+-rwxr-xr-x   1 root     root       44418 Dec  1 15:17 sb
+[root]
+</pre>
 * Package build
 ** pbutils
+<pre>
+[root] ls -l /opt/TWWfsw/pbutils11/bin/
+total 186
+-rwxr-xr-x   1 root     root       29975 Apr 30  2004 gen-pb-db
+-rwxr-xr-x   1 root     root       29169 Apr 30  2004 gen-pkg-db
+-rwxr-xr-x   1 root     root       34023 Apr 30  2004 pb
+[root]
+
+</pre>
 * Package Management
 ** pkgutils
+<pre>
+[root] ls -l /opt/TWWfsw/pkgutils15/bin/
+total 542
+-rwxr-xr-x   1 root     root       32434 Jan 25  2004 chk-pkg-updates
+-rwxr-xr-x   1 root     root       18751 Jan 25  2004 pkg-config
+-rwxr-xr-x   1 root     root       48281 Jan 25  2004 pkg-info
+-rwxr-xr-x   1 root     root       70570 Jan 25  2004 pkg-inst
+-rwxr-xr-x   1 root     other      68887 May 18  2003 pkg-inst~
+-rwxr-xr-x   1 root     root       35692 Jan 25  2004 pkg-rm
+[root]
+
+</pre>
 
 === Notes about TWW Inc. ===
 

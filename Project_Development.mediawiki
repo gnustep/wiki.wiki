@@ -18,8 +18,8 @@ Contains:
 
 You can talk to some (not all use IRC) GNUstep developers on IRC:
 
-'''Server''': ''irc.gnustep.org'' or ''irc.gnu.org'' or ''irc.debian.org''
-<br>
+'''Server''': irc.freenode.net or ''irc.gnu.org'' or ''irc.debian.org'' - all are the same network
+
 '''Channel''': #gnustep
 
 Configure your IRC client and join the channel:

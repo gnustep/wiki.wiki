@@ -18,6 +18,8 @@
 
 [[Internationalisation]]
 
+[[GNUstep environments]]
+
 == Development ==
 
 '''[[Development Subprojects]]'''

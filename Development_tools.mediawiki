@@ -2,7 +2,15 @@ More abou development tools: http://www.gnustep.org/experience/DeveloperTools.ht
 
 ''' [http://www.gnustep.org/experience/Gorm.html Gorm] '''
 
-Gorm stands for "Graphical Object Relationship Modeller" and is GNUstep's easy-to-use interface designer. In the following sections you will learn more about it:
+Gorm stands for "Graphical Object Relationship Modeller" and is GNUstep's easy-to-use interface designer. 
+
+With Gorm designing tough and complex graphical interfaces for your applications can be done easily and quickl, using drag & drop, powerful inspectors and teamwork with ProjectCenter.
+
+Gorm allows developers to quickly create and edit graphical application interfaces using a whole lot of GUI elements: windows, menus, buttons, labels, sliders, tables, textfields, browsers, images, altert panels and more. Custom palettes can be dynamically loaded to add additional elements or functionality.
+
+After creating the interface, objects can be linked using mouse operations. Also Gorm features interactive testing of interfaces.
+
+Please see the following sections to learn tips on how to effectively utilize Gorm:
 
 [[Gorm FAQ]]
 

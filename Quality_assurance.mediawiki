@@ -14,12 +14,10 @@ message would be sent to -dev notifying the core team that this had
 happpened, the offending file, and the version of the file in CVS at 
 which the breakage occurred.
 
-Example of a test script:
+Idea of a test script:
 
  cd test_directory
  rm -rf core GNUstep-test-root
  cvs co core
  cd core
- ./build-all GNUstep-test-root &> test-log.txt
-
-''Please refine the code''
+ ./build-all $test_directory/GNUstep-test-root &> test-log.txt

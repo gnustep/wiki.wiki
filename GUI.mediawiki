@@ -1,8 +1,1 @@
-GUI Framework si this and that ...
-
-== Classes ==
-
-* [[NSView]]
-* [[NSTableView]]
-
-[[Category:Frameworks]]
+#REDIRECT [[AppKit]]

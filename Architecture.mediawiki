@@ -1,0 +1,2 @@
+Is this GraphVis support on this  mediawiki ready yet ?
+We can  describe the GNUstep Architecture using GraphViz.

@@ -8,7 +8,7 @@ OS-X developers should try and avoid CoreFoundation as this will complicate your
 
 GNUstep Base and the FoundationKit offer many parts of the CoreFoundation functionality in a natural Objective-C manner.
 
-Use following to distinguish between Cocoa and GNUstep
+When you need to distinguish between Cocoa and GNUstep, you may use the following
 
  #ifdef GNUSTEP
      ''/* GNUstep code goes here ... */''
@@ -16,9 +16,15 @@ Use following to distinguish between Cocoa and GNUstep
      ''/* OS-X Cocoa native code goes here ... */''
  #endif
 
+Replace your include of <Cocoa/Cocoa.h> with the following, which will also work on OS-X:
+
+ #import <Foundation/Foundation.h>
+ #import <AppKit/AppKit.h>
+
+
 ''' ''FIXME: add following:'' '''
-* how to port interface (.nib) files
-* how to convert xCode project to GNUstep project (makefile or [[ProjectCenter]])
+* how to port interface (.nib) files using [http://freshmeat.net/projects/nib2gmodel/ nib2gmodel]
+* how to convert xCode project to GNUstep project (creating a GNUstep [http://www.gnustep.it/nicola/Tutorials/WritingMakefiles/index.html Makefile] or [[ProjectCenter]])
 
 == Notes ==
 

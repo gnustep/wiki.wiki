@@ -98,7 +98,7 @@ They have a simliar CPAM homegrown solution to deal with supporting open-source 
 === Package Management Processes  ===
 
 Software engineering process include desgin and implement software via software developers to generate source codes. The source codes will then need to be built,packaged and be managed. 
-We can divide software packagement into three steps.
+We can divide software packagement into three general steps. 
 
 * Software build process(SB) and SB can be devided into following processes on a build machine
 ** source unpack

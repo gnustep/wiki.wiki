@@ -1,6 +1,7 @@
 ''Please add mainly GNUstep related terms here.''
 
 == A ==
+* [[AppKit]]
 * [[Application]]
 
 == B ==
@@ -22,6 +23,7 @@
 
 == F ==
 * First responder - see [[Responder]]
+* [[Foundation]]
 * [[Framework]]
 
 == G ==

@@ -63,15 +63,7 @@ This project is using CPAM tools created by TWW Inc.The commpany created TWW too
 They have a simliar CPAM homegrown solution to deal with supporting open-source across OS platform. That tool was dropped in favor of TWW's GPL opensourced tool sets. Currently TWW HPMS tool is used in certain parts of the company.
 
 ==== Team member ====
-* T.J. Yang: tj_yang at hotmail dot com.
-  I have been working as a system administator and I am interested 
-  to bring the CPAM experience to work on this project. I promised myslef to digitalize the 
-  compiling process when "Adam Fedor" kindly answered my emails regarding to the compiling issues
-  I econcuntered. 
-  Please email me if you have comment/questions. 
-  For detail about TWW, please see http://www.thewrittenword.com.
-  I have used CPAM tool at work to bring cross-platform open-source software support 
-  nightmare under control. TWW CPAM tool is battle field tested ;)
+* [[Tjyang]]
 
 * Put your name and contact information here if you are serious about this project.
 

@@ -50,7 +50,7 @@ Since Debian "Sarge" you can just say
 
 to get GNUstep, X11 and Window Maker installed.
 
-But what happen if you have stable (3.0) release ?
+But what happen if you are on Debian stable (3.0) release ?
 
 Here is an answer from gnustep irc channel:
 <pre>
@@ -77,7 +77,7 @@ Here is an answer from gnustep irc channel:
 ==== Cygwin ====
 ==== MingW ====
 === SFU ===
-Microsfot's Server For Unix.
+Microsfot's Service For Unix.
 
 === Others ===
 ==== LiveCD for Intel ====

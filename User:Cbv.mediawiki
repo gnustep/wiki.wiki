@@ -6,4 +6,4 @@
 
 == About ==
 I currently work as an IT-security consultant at a major German international airport.<br />
-Though I'm not a programmer by trade, my main interest is in providing frameworks for cryptography ([[KoCrypt]]), BSD socket networking ([[KoNet]]), and a framework collection, that extends the functionality of [http://www.gnustep.org/ GNUstep]'s Foundation and AppKit ([[KoKit]]). I also wrote preliminary GNUstep support for [http://www.apple.com/macosx/features/rendezvous/ Rendezvous]&trade;.
+Though I'm not a programmer by trade, my main interest is in providing frameworks for cryptography ([[KoKit#KoCrypt|KoCrypt]]), BSD socket networking ([[KoKit#KoNet|KoNet]]), and a framework collection, that extends the functionality of [http://www.gnustep.org/ GNUstep]'s Foundation and AppKit ([[KoKit]]). I also wrote preliminary GNUstep support for [http://www.apple.com/macosx/features/rendezvous/ Rendezvous]&trade;.

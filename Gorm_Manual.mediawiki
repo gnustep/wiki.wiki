@@ -259,7 +259,7 @@ In the Classes outline view select the new class you've created, now called MyCo
 
 This is different than saving, some people have gotten this confused with the idea of Gorm generating the code for the gui.  Gorm does nothing of the sort (grin).  
 
-Go to the Classes section in the Document window and select the MyController class yet again.  Now go to the Gorm menu and select Classes and the select "Create Class Files".  This will bring up a file panel and it allow you to select the directory in which to put the files.   It will first create the MyController.m file and then the MyController.h file.  Simply select the directory in which your app will reside and hit okay for both.  You can change the names, but the default ones, which are based on the class name, should be sufficient.  When you look at the .m for this class, you should see the buttonPressed: method with the commecnt /* insert your code here */ in it.  Delete this comment and add:
+Go to the Classes section in the Document window and select the MyController class yet again.  Now go to the Gorm menu and select Classes and the select "Create Class Files".  This will bring up a file panel and it allow you to select the directory in which to put the files.   It will first create the MyController.m file and then the MyController.h file.  Simply select the directory in which your app will reside and hit okay for both.  You can change the names, but the default ones, which are based on the class name, should be sufficient.  When you look at the .m for this class, you should see the buttonPressed: method with the comment /* insert your code here */ in it.  Delete this comment and add:
 
     [value setStringValue: @"Hello"];   
 

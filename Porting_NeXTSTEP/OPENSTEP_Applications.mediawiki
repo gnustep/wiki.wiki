@@ -1,57 +1,64 @@
 = Applications that have been ported from NeXTSTEP or OPENSTEP to GNUstep =
 
-Cenon
+== Cenon ==
 
-TimeMon
+== TextEdit ==
 
-TextEdit
+== TimeMon ==
+
+
 
 = Applications that are being ported =
 
-RailML
+== Chess ==
 
-LatinByrd
+== LatinByrd ==
 
-Chess
+== RailML ==
 
-= Applications that we don't have the sources for =
 
-Lighthouse Design 
 
-- OpenWrite
-http://www.levenez.com/NeXTSTEP/OpenWrite.gif
+= Closed-Source Applications =
 
-- Concurrence
+== Lighthouse Design ==
+
+=== Concurrence ===
 http://www.levenez.com/NeXTSTEP/Concurrence.gif
+
 http://www.levenez.com/NeXTSTEP/Concurrence2.gif
 
-- EquationBuilder
-http://www.levenez.com/NeXTSTEP/EquationBuilder.gif
-
-- Diagram
+=== Diagram ===
 http://www.levenez.com/NeXTSTEP/Diagram.gif
 
-- WetPaint
-http://www.levenez.com/NeXTSTEP/WetPaint.gif
+=== EquationBuilder ===
+http://www.levenez.com/NeXTSTEP/EquationBuilder.gif
 
-- ParaSheet
+=== OpenWrite ===
+http://www.levenez.com/NeXTSTEP/OpenWrite.gif
+
+=== ParaSheet ===
 http://www.levenez.com/NeXTSTEP/ParaSheet.gif
 
-- Tables
-http://www.levenez.com/NeXTSTEP/Tables.gif
-
-- Quantrix
+=== Quantrix ===
 http://www.levenez.com/NeXTSTEP/Quantrix.gif
 
-- TaskMaster
+=== Tables ===
+http://www.levenez.com/NeXTSTEP/Tables.gif
+
+=== TaskMaster ===
 http://www.levenez.com/NeXTSTEP/TaskMaster.gif
 
-- VarioBuilder
+=== VarioBuilder ===
 http://www.levenez.com/NeXTSTEP/VarioBuilder.gif
+
 http://www.levenez.com/NeXTSTEP/VarioData.gif
+
+=== WetPaint ===
+http://www.levenez.com/NeXTSTEP/WetPaint.gif
+
+
 
 = More Apps and Screenshots =
 
-http://www.linuks.mine.nu/openstep/
-
-http://www.levenez.com/NeXTSTEP/meApps.html
+* http://www.linuks.mine.nu/openstep/
+* http://www.levenez.com/NeXTSTEP/meApps.html

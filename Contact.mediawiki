@@ -6,7 +6,7 @@ For mailing lists see: http://www.gnustep.org/information/gethelp.html
 
 You can talk to some (not all use IRC) GNUstep developers on IRC:
 
-'''Server''': ''irc.gnustep.org'' or ''irc.freenode.net''
+'''Server''': ''irc.gnustep.org'' or ''irc.gnu.org''
 <br>
 '''Channel''': #GNUstep
 

@@ -86,8 +86,8 @@ like:
 === Array iteration ===
 
  array := #('one' 'two' 'three').
- array do: [[ :item | Transcript showLine: item ]
- array select: [[ :item | item hasPrefix:'t' ]
+ array do: [ :item | Transcript showLine: item ]
+ array select: [ :item | item hasPrefix:'t' ]
 
 {| border=1
 |+

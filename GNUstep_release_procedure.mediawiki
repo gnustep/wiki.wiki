@@ -30,7 +30,7 @@ Concerning binary packages, the person responsible for the release should notify
 
 ''FIXME: add a list in the following form: ''
 
- GNUstep Package | Packager | notify email addres (it should be a list)
+ GNUstep Package | Packager | notify email address (it should be a list)
 
 == Announcement ==
 

@@ -11,7 +11,7 @@ GNUstep using the nib2gmodel tool.
 
 === Porting from NeXTSTEP (NX*) to GNUstep ===
 
-For this you should have access to an old OPENSTEP installation, or finding a friend who has one, otherwise you're simply better off just rewriting the application from scratch.
+For this you should have access to an old OPENSTEP installation, or find a friend who has one, otherwise you're simply better off just rewriting the application from scratch.
 
 There are some scripts which can be used to convert an application from NeXTSTEP to OPENSTEP located in:
 

@@ -102,6 +102,6 @@ Thread model: posix
 gcc version 3.3.5
 [tjyang@dual unslung]$
    </pre> 
-* Second step is use this cross compiler to compile a native compiler for armv5b cpu.
+* Second step is to use this cross compiler to compile a native compiler for armv5b cpu.
 
 References: http://lists.gnu.org/archive/html/discuss-gnustep/2005-02/msg00124.html

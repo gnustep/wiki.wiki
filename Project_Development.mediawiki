@@ -21,3 +21,5 @@ Server: irc.freenode.net
 Channel: #gnustep
 
 (see [[Contact]])
+
+[[Category:Project procedures]]

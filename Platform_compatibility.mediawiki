@@ -98,7 +98,8 @@ The dependency packages are:
 ----
 
 === HP/UX  ===
-''To be provided.''
+* GNUstep-core-1.0, please see http://en.wikibooks.org/wiki/CPAM_with_TWW#GNUstep_and_TWW_HPMS. look for the gnustep-core-1.0.sb and gnustep-core-1.0.pb file for building and packaging information.
+
 
 ----
 

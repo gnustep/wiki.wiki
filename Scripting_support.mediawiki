@@ -123,13 +123,6 @@ Funally, make scripting available to the user:
 
 === The scripts ===
 
-Application is looking for scripts in:
-
-* applications resource directory  ''(ApplicationName.app/Resources/Scripts)''
-* application specific scripts in all GNUstep Library directories ''(*/Library/StepTalk/Scripts/ApplicationName)''
-* shared scriptins in all GNUstep Library directories ''(*/Library/StepTalk/Scripts/Shared)''
-* resource directories of all bundles loaded by the application ''(BundleName.bundle/Resources/Scripts)''
-
-(*) can be any of GNUstep System, Local, Network or user home path
+See: [[Script management]]
 
 [[Category:Scripting]]

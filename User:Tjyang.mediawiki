@@ -9,6 +9,6 @@
 
 
 
-== Quick links to my wiki stuff ==
+== Quick links to my gnustep wiki stuff ==
 
 * [[GNUstep_and_HPMS_HowTO]]

@@ -1,0 +1,5 @@
+The " Linksys NSLU2"contains too much gnustep-unrelated information. can be that moved to a file, that would be uploaded to the wiki? or perhaps create a separate node, something like: "Platform:Linksys NSLU2".
+
+I would suggest to maintain the list as brief as possible and put details in their own nodes/files/places/wherever. Platform:Debian, Platform:BSD ...
+
+[[User:Stefan Urbanek|Stefan Urbanek]] 21:58, 21 Feb 2005 (CET)

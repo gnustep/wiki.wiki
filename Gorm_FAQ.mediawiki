@@ -86,3 +86,29 @@
     to release these objects.  The NSOwner, as previously described, is usually the 
     controller class which loaded the file.  In the case of NSWindowController, the
     window controller should release all of the top level objects for you.
+
+
+=== Why doesn't Gorm/GNUstep read nib files? ===
+
+    Until recently, the format of the NeXT nibs has been simply a serialized binary.
+    Now that Apple's nibs are XML based using the NSKeyedArchiver and NSKeyedUnarchiver, 
+    it makes it easier to reverse engineer the format and allow GNUstep and Gorm to read
+    the nib files.
+
+    The older, non-xml, serialized format really isn't a "format" as much as it is a 
+    byte stream.   Part of the issue is that the data encoded in the nibs is
+    strongly tied to the implementation of each control.   Additionally, each control has
+    serveral versions and it's possible for different versions to be combined.   So, in
+    order to reverse engineer this we would need to understand the internal implementation
+    of each and every control and know in what sequence each of it's attributes is stored
+    as well as implement every version of each control and make whatever corrections need
+    to be made when loading an older version into a newer implementation, etc ,etc.   Add
+    to this that Apple/NeXT would likely change the encoding of some classes between each
+    version and may even change the internal implementation, which would require a full
+    investigation into all of the classes to ensure that our encoding matches for every
+    version of every class.
+
+    With the keyed nibs, this is no longer an issue.   Forward and backward compatibility
+    is possible with them and it eases the burden each time there is a new release.   The
+    Gorm maintainer and others are currently, as of this writing, working on implementation
+    of modern XML nib support in GNUstep.

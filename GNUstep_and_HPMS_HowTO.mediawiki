@@ -995,7 +995,7 @@ GNUstep is a cross-platform, object-oriented framework for desktop application d
 [root]
 
 </pre>
-=== Makefile entry to automate the sb,pb and package upload to package depot ==
+=== Makefile entry to automate the sb,pb and package upload to package depot ===
 <pre>
 #############################################################################
 gnustep-core-1.10:  \

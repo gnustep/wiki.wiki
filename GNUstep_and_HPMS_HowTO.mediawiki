@@ -12,8 +12,9 @@ GNUstep installation process should be and could be as simple as "pkg-inst GNUst
 
 Parden the dust, TBA.
 
-=== What is CPAM  ?===
- This is a project to automate the process of creating GNUstep environment for a perticular OS platform. 
+=== What is CPAM, CPAD and HPMS  ?===
+
+This is a project to automate the process of creating GNUstep environment for a perticular OS platform.
 
 === Why doing it ===
 ** Lots of time is spent by experienced GNUsteppers to assist new GNUsteppers with compiling the source, and this waste will continue to occur unless we resolve certain issues.

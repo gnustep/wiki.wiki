@@ -1,0 +1,27 @@
+Well ... array.
+
+== Code chunks ==
+
+=== Create index dictionary ===
+
+Following method creates a dictionary which works as index by an attribute of contained objects.
+
+ - (NSDictionary *)indexDictionaryForKey:(NSString *)key
+ {
+    NSMutableDictionary *dict = [[NSMutableDictionary alloc] init];
+    NSDictionary        *retval;
+    NSEnumerator        *enumerator;
+    id                   object;
+ 
+    enumerator = [self objectEnumerator];
+ 
+    while( (object = [enumerator nextObject]) )
+    {
+        [dict setObject:object forKey:[object valueForKey:key]];
+    }
+ 
+    retval = [[NSDictionary alloc] initWithDictionary:dict];
+    RELEASE(dict);
+    
+    return AUTORELEASE(retval);
+ }

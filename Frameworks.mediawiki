@@ -13,4 +13,4 @@
 == Bundles ==
 [[Backend]] - obligatory bundle for GNUstep backed graphics system
 
-[[Camaeleon]] - theme bundle
+[[Camaelon]] - theme bundle

@@ -1,5 +1,8 @@
 Stefan Urbanek, please modify what ever you see fit, even delete this page.
 
+Installation process is as simple as "pkg-inst GNUstep-1.0" across supported plaform.
+But in oder to get there, following need to be done. 
+
 GNUstep package creation automation project/process.
 
 * What: This is a project to digitilize the process of creating GNUstep environment for a perticular OS platform to install/remove GNUstep easily thus encourge the deployment of GNUstep in corporate environment. And the pacakge creation process can be reproduced easliy by others with commands.

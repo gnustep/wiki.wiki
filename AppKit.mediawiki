@@ -21,7 +21,8 @@ The GNUstep GUI Library is divided into a front and back-end. The front-end cont
 
 
 == Classes ==
-* [[NSView]]
+* [[NSDocument]]
 * [[NSTableView]] 
+* [[NSView]]
 
 [[Category:Frameworks]]

@@ -165,7 +165,7 @@ total 542
   need such kind of service. T.J. Yang is just one of happy customer of TWW Inc.
 
 == Examples ==
-Following are quick examples for GNUsteppers. It is not an HellowWorld type of example.
+Following are quick examples for GNUsteppers. It is not a HellowWorld type of easy example. The package source still need to be refined 
 
 === Software Build: gnustep-core-1.0.sb in a XML file ===
 * This sb file can reproduce the build process with following command

@@ -1,5 +1,5 @@
 === Overview ===
-Have you ever take a look of current computing environments on Earth from outerspace ? Seeing so many Operating Systems got created in the name of innovation(although it is true in most cases),  End users end up with lots of incompatible operating systems,programming languages and applications to deal with. Each OS vendor/supporter will make their OS as different as possible and label it as features. In some cases, they will spend exra efforts to make sure other OS users can't use their features.  All of these actions create high maintence cost. We need a solution to deal with these diversions to avoid the chaos. 
+Have you ever take a look of current computing environments on Earth from outerspace ? Seeing so many Operating Systems got created in the name of inovation(it is true in most cases). End users end up with lots of incompatible operating systems,programming languages and applications to deal with. Each OS vendor/supporter will make their OS as different as possible and label it as features. In some cases, they will spend exra efforts to make sure other OS users can't use their features.  All of these actions create high maintence cost. We need a solution to deal with these diversions to avoid the chaos. 
 
 The Java environment is a good example aim to do same "things" across different incompatible paltforms. GNUstep is another example aim to provide unified and consistent programming environment for applicaiton developers. 
 
@@ -8,18 +8,15 @@ Given GNUstep's cross-platform declaration on application development activities
 
 In this project we like to use GNUstep application as an example to demostrate the benifits of using CPAM. There are currently different package sources to create GNUstep package for different OS paltforms. We will demostrate using one package source to create native package for different OS. and also using same tool to maintain GNUstep package.
 
-=== What is are these acronm(?) CPAD, CPAM,PMS and HPMS  ? ===
+=== What is CPAM, CPAD and HPMS  ? ===
 
+CPAM: Cross-platform Application Management.
+CPAD: Cross-platform Application Developement.
+HPMS: Hyper Package Management System.
+PMS: Package Management system.
 This is a project to automate the process of creating GNUstep environment for a perticular OS platform.
 
-* CPAD: Cross-platform Application Developement.
-* CPAM: Cross-platform Application Management.
-* PMS: Package Management system.
-* HPMS: Hyper Package Management System.
-
 === Why doing it ===
-
-The computing world we live with is a reflection of real world we live in. We have different kind of human races, countrie, speaking languages exists today. In computing world we have different kind of CPU, TBA.
 
 * Lots of time is spent by experienced GNUsteppers to assist new GNUsteppers with compiling the source, and this waste will continue to occur unless we resolve certain issues.
 * Time can be better spent on GNUstep developement, and not on the compling and packaging process.
@@ -29,16 +26,22 @@ The computing world we live with is a reflection of real world we live in. We ha
 
 === How ===
 === When ===
+With 10 years of effort on the fundation works other steppers has done, we hope we can do better by standing on  top of their sholders.
 
 === Who ===
 
-==== TWW Inc. http://www.thewrittenword.com ====
+==== Technology Provider: TWW Inc. http://www.thewrittenword.com ====
+
 This project is using CPAM tools created by TWW Inc.The commpany created TWW tool sets to help cross-platform open-source package creation and deployment. Currently GNUstep is not avaible in the list of their supported packages. The good thing is that we have a chance to invite steppers create the package sources together. All source of their supported packages are avaiable at ftp://support.thewrittenword.com.  Those package sources need to be compiled with vendor compiler. gcc compiler is used only on RedHat plaform. 
 
 ==== Motorola Inc. http://www.motorola.com  ====
 
 They have a simliar CPAM homegrown solution to deal with supporting open-source across OS platform. That tool was dropped in favor of TWW's GPL opensourced tool sets. Currently TWW HPMS tool is used in certain part of the company.
 
+==== Project Teammember ====
+ T.J. Yang: tj_yang at hotmail dot com.
+
+ Put your name and contact information here if you are serious on this project.
 === Plan ===
 
 * Introduce CPAM(Cross-Platform Application Management) tool implemented by TWW Inc. to GNUstep CPAD community

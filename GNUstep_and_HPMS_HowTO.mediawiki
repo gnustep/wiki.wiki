@@ -29,7 +29,7 @@ With 10 years of effort on the fundation works other steppers has done, we hope 
 
 ==== TWW Inc. http://www.thewrittenword.com ====
 The commpany created TWW tool sets to help cross-platform opensource package creation and deployment.
-==== Motorola Inc. ====
+==== Motorola Inc. http://www.motoroal.com  ====
 They have a simliar CPAM homegrown solution to deal with supporting opensource across OS platform. That tool was dropped in favor of TWW's GPL opensourced tool sets.
 
 === Plan ===

@@ -173,7 +173,7 @@ total 542
   need such kind of service. T.J. Yang is just one of happy customer of TWW Inc.
 
 == Examples ==
-=== gnustep-core-1.0 ==
+=== gnustep-core-1.0 software build process in a XML file===
 <pre>
 [root] cat gnustep-core-1.10.sb
 <?xml version="1.0"?>

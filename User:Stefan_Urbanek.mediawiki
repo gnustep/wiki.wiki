@@ -1,0 +1,5 @@
+'''Home:''' [http://stefan.agentfarms.net stefan.agentfarms.net]
+
+'''E-mail:''' stefan at agentfarms dot net.
+
+'''Random GNUstep stuff:''' [http://stefan.agentfarms.net/Download/GNUstep/]

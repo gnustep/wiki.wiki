@@ -126,7 +126,7 @@ It can be great if all presenations (or at least pre-final versions) are availab
 
 == Survey ==
 
-See [Fosdem 2005 Survey].
+See [[Survey]].
 
 == Marketing CD ==
 

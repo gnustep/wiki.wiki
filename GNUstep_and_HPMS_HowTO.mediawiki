@@ -122,8 +122,14 @@ We can divide software packagement into three general steps.
 ** auto installation upon package dependence.
 
 === TWW HPMS introduction ===
-TWW Inc. design their tool to match the software engineering processes. 
-For above three main processes, TWW tool has sbutils,pbutils and pkgutils to map those activities.
+TWW Inc. has three tools to match the package management processes. 
+
+* Softeware build
+** sbutils
+* Package build
+** pbutils
+* Package Management
+** pkgutils
 
 === Notes about TWW Inc. ===
 

@@ -35,6 +35,14 @@ It is language independent - it uses languages as separate bundles. It can be ex
 
 See: [[Scripting language bundle]]
 
+== References ==
+
+* [[Scripting language bundle|Language bundle]] - how to add a new language
+* [[Scripting support]] - how to make your product scriptable
+* [[Scripting of frameworks]] - how to make your framework or bundle scriptable
+
+* [[:Category:Scripting]] - everything about scripting in GNUstep
+
 == Future ==
 
 See: [[Scripting ideas]]

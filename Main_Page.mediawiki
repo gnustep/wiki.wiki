@@ -11,6 +11,8 @@
 
 [[Architecture]]
 
+[[FAQ]]
+
 == Users ==
 [[GNUstep_Installation_Process|GNUstep Installation Process]]
 

@@ -85,6 +85,9 @@ TWW Inc. design their tool to match the software creation processes. These proce
 
 * Package build process is much straight forward
 ** call up local PMS to pack the files under installation directory.
+** specify the configuration script
+** specify init script
+
 * Package Management Process
 ** install 
 ** remove

@@ -33,29 +33,26 @@ StepTalk Shell can do TAB completion of variable names, class names and selector
 
 === Getting Help ===
 
-Get a class of an object:
-
- 'aString' class
-
-List methods that an object can respond to (superclass methods are not included):
-
- 'aString' methodNames
-
-List class methods:
-
- NSString methodNames
-
-List instace methods:
-
- NSString instanceMethodNames
-
-Find a selector:
-
- Runtime selectorsContainingString: 'init'
-
-Find implementors:
-
- Runtime implementorsOfSelector: #compare:
+{| border=1
+|+
+| Get a class of an object
+| 'aString' class
+|+
+| List methods that an object can respond to <br>(superclass methods are not included)
+| 'aString' methodNames
+|+
+| List class methods
+| NSString methodNames
+|+
+| List instace methods
+| NSString instanceMethodNames
+|+
+| Find a selector
+| Runtime selectorsContainingString: 'init'
+|+
+| Find implementors
+| Runtime implementorsOfSelector: #compare:
+|}
 
 === AppKit ===
 

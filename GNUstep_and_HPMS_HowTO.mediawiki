@@ -102,7 +102,7 @@ TWW Inc. design their tool to match the software engineering processes. Software
 ** source unpack
 ** source patch
 ** source configure
-** source build to generate executable binary
+** source build to generate binary and documentation
 ** binary test
 ** binary install
 ** binary uninstall
@@ -110,7 +110,7 @@ TWW Inc. design their tool to match the software engineering processes. Software
 * Package build (PB) process is much straight forward
 ** prepare the configuration script
 ** prepare init script to start/stop application service 
-** call up local PMS to pack the files under installation directory.
+** call up local PMS to pack the binary,documentation and scripts into local PMS format.
 
 * Package Management (PKGUTIL) Process
 ** install 

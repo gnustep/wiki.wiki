@@ -1,0 +1,1 @@
+Can example be provided about "production environment in serveral organization" ? this will clear the doubt of people on GNUstep stability.

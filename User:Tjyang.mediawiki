@@ -1,0 +1,14 @@
+
+'''E-mail:''' tj_yang at hotmail dot com.
+
+'''IRC:''' server irc.freenode.net, channel #gnustep, nick tjyang
+
+'''IRC:''' server irc.freenode.net, channel #nslu2-linux, nick tjyang
+
+'''IRC:''' server irc.freenode.net, channel #moin, nick tjyang
+
+
+
+== Quick links to my wiki stuff ==
+
+* [[GNUstep_and_HPMS_HowTO]]

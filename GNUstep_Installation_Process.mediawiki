@@ -31,7 +31,7 @@ Plan
 * More details TBA once I get familiar with mediawiki.
 
 * Following lines can be deleted later. 
-  I just want to make above out of nohere text not treated as spam.
+  In this paragrah, I just want to make sure above out of nowhere text not treated as spam.
   My name is T.J. Yang(tj_yang at hotmail dot com), 
   I have been working as a system administator and I am interested 
   to bring the CPAM experience to work on this project. I promised myslef to digitalize the 

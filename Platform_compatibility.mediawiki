@@ -42,6 +42,8 @@ In general, it's easier to install dependency packages from pkgsrc rather than d
 
 '''Prerequisites'''
 
+It is assumed that you've got a basic X-windows configuration sorted out if you are intending to use the GNUstep GUI. Right now the WindowMaker window manager is recommended.
+
 To get the dependency packages installed, cd to your pkgsrc tree and cd to the right package directories, on my system:
 
   cd /usr/pkgsrc
@@ -59,6 +61,7 @@ This command will download source code and even dependencies on dependencies and
 The dependency packages are:
 
 * devel/gmake
+* wm/windowmaker
 * graphics/jpeg
 * graphics/png
 * graphics/tiff

@@ -7,9 +7,7 @@
 
 [http://www.gnustep.org GNUstep home page]
 
-[[Contact]] - mailing lists, IRC channel
-
-[[Project development]]
+[[Project development|Contact and Project development]]
 
 [[Architecture]]
 

@@ -14,6 +14,33 @@ Contains:
 * [https://savannah.gnu.org/news/?group=gnustep News]  ''(not used)''
 * Tasks ''(not used)''
 
+== Mailing Lists ==
+
+* [http://mail.gnu.org/mailman/listinfo/discuss-gnustep discuss-gnustep@gnu.org] 
+;: For all discussions and questions. We also would like to hear about ideas for the applications for the GNUstep environment and related issues.
+
+* [http://mail.gnu.org/mailman/listinfo/info-gnustep info-gnustep@gnu.org]
+;: For info and announcements related to GNUstep libraries and applications.
+
+* [http://mail.gnu.org/mailman/listinfo/help-gnustep help-gnustep@gnu.org]
+;: For help with GNUstep libraries and applications. This list is rarely read, so it is better to use discuss-gnustep.
+
+* [http://mail.gnu.org/mailman/listinfo/bug-gnustep bug-gnustep@gnu.org]
+;: A mailing list for submitting bug reports and patches.
+
+* [http://mail.gnu.org/mailman/listinfo/apps-gnustep apps-gnustep@gnu.org]
+;: For discussion related specifically to GNUstep applications.
+
+* [http://mail.gnu.org/mailman/listinfo/gnustep-dev GNUstep developers list]
+;: This mailing list has been established to keep the noise low when it comes to core topics and generally boring discussion about technical aspects of GNUstep.
+
+* [http://d2dc.net/cgi-bin/mailman/listinfo/desktop Desktop]
+;:Discussion for a GNUstep-based desktop project
+
+* DGS developers list 
+;: This mailing list has been established to keep the noise low when it comes to DGS topics. To subscribe you have to contact The GNUstep Maintainers directly.
+ [[mailto:gnustep-maintainers@gnu.org]]
+
 == IRC Channel ==
 
 You can talk to some (not all use IRC) GNUstep developers on IRC:

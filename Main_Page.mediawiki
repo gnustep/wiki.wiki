@@ -12,6 +12,9 @@
 
 [[Frameworks]]
 
+== HowTos ==
+=== GNUStep on Win32 ===
+=== GNUStep on Solaris ===
 == [[Glossary]] ==
 
 == About Wiki ==

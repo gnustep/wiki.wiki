@@ -2,11 +2,13 @@
 
 Anyway, here is small list of what has to be done. Refine the list, prioritize and build the roadmap. Perhaps some checklist would help...
 
-== GNUstep 1.0 ==
+== Version 1.0 ==
 
 ''What needs to be done for GNUstep 1.0? Can someone provide a check-list?''
 
-== TODO ==
+== Version 1.1 ==
+
+== Unsorted TODO ==
 
 * ease installation process (see [[GNUstep Installation Process]])
 ** what are potential platforms?

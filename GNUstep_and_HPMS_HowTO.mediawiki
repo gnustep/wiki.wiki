@@ -44,7 +44,7 @@ They have a simliar CPAM homegrown solution to deal with supporting open-source 
 ==== Team member ====
  T.J. Yang: tj_yang at hotmail dot com.
 
- Put your name and contact information here if you are serious on this project.
+ Put your name and contact information here if you are serious about this project.
 
 === Plan ===
 

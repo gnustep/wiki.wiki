@@ -77,10 +77,7 @@ sbutils
 pbutils
 pkgutils
 
-=== Notes from TJ Yang ===
-  In this paragrah, I just want to make sure above out of nowhere text not treated as spam.
-  My name is T.J. Yang(tj_yang at hotmail dot com), 
-  
+=== Notes about TWW Inc. ===
 
   All the TWW tools and sources of their supported packages are GPL open-source compliant. 
   They are freely avaiable(ftp://support.thewrittenword.com) but support labor and binary packages are not.

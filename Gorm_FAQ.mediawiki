@@ -1,11 +1,11 @@
-1) Should I modify the data.classes of file in the .gorm package?
+=== Should I modify the data.classes of file in the .gorm package? ===
 
     My advice is never to do this, ever.  Some have said that "they're plain text 
     and I should be able to change them".   My response to this rather weak rationale 
     is that if they are modified I cannot and will not guarantee that Gorm will be able 
     to read them or will function correctly if it does.
 
-2) Why does my application crash when I add additional attributes for encoding in encodeWithCoder: or initWithCoder: in my custom class?
+=== Why does my application crash when I add additional attributes for encoding in encodeWithCoder: or initWithCoder: in my custom class? ===
 
     If you've selected the custom class by clicking on an existing object and then 
     selecting a subclass in the Custom Class Inspector in Gorm's inspector panel, 
@@ -26,7 +26,7 @@
     would like to be able to add your classes to Gorm so that they don't 
     need to be replaced by templates, or proxy objects.
 
-3) Why does Gorm give me a warning when I have bundles specified in GSAppKitUserBundles?
+=== Why does Gorm give me a warning when I have bundles specified in GSAppKitUserBundles? ===
 
     Some bundles may use poseAs: to affect change in the existing behavior
     of some GNUstep classes.  The poseAs: method causes an issue which may
@@ -34,7 +34,7 @@
     was replaced.   This makes the resulting .gorm file unusable when 
     another user who is not using the same bundle attempts to load it.
 
-4) How can I avoid loading GSAppKitUserBundles in Gorm?
+=== How can I avoid loading GSAppKitUserBundles in Gorm? ===
 
 '''You need to write to Gorm's defaults like this:'''
 
@@ -44,7 +44,7 @@
 
         defaults delete Gorm GSAppKitUserBundles 
 
-5) How can I change the font for a widget?
+=== How can I change the font for a widget? ===
 
     This is a simple two step process.  Select the window the widget is
     in and then select the widget itself, then bring up the font panel 
@@ -56,7 +56,7 @@
     have a font directly set.
 
 
-6) Does Gorm use "fake" objects in the Gorm gui when building the model?
+=== Does Gorm use "fake" objects in the Gorm gui when building the model? ===
 
     No, it doesn't.  While it's true that Gorm proxies some of the custom 
     objects for the user in various ways described above in #2, Gorm uses 
@@ -68,7 +68,7 @@
     selected button are enabled by the button editor.   Normally, the button
     would simply have been pressed.
 
-7) Does Gorm itself encode/decode the objects in the .gorm file?
+=== Does Gorm itself encode/decode the objects in the .gorm file? ===
 
     Yes and no.  Gorm relies heavily on the use of NSArchiver and NSUnarchiver.
     These two classes are absolutely vital to Gorm's operation.  They facilitate

@@ -48,42 +48,43 @@ the IRC channel #gnu-kbsd on irc.gnu.org
 ''To be provided.''
 
 ==== NetBSD ====
-Building GNUstep from source is fairly straight-forward for NetBSD 1.6 and 2.0: it is suggested however to upgrade to 2.0 if possible. NetBSD/i386 has no known problems right now, however there are reports of crashout problems for gdomap on NetBSD/sparc which may be related to ffi/ffcall issues.
+Installing GNUstep from pkgsrc is really straight-forward for NetBSD if you're using a recent pkgsrc distribution. NetBSD/i386 has no known problems right now, however there are reports of crashout problems for gdomap on NetBSD/sparc which may be related to ffi/ffcall issues.
 
-In general, it's easier to install dependency packages from pkgsrc rather than downloading the sources and tweaking them to build and install.
+'''Build instructions'''
 
-'''Prerequisites'''
-
-It is assumed that you've got a basic X-windows configuration sorted out if you are intending to use the GNUstep GUI. Right now the WindowMaker window manager is recommended.
-
-To get the dependency packages installed, cd to your pkgsrc tree and cd to the right package directories, on my system:
+To install GNUstep, you need to cd to your pkgsrc tree and then cd to the right package directory, on my system:
 
   cd /usr/pkgsrc
 
 then go to the package you wish to install, for example:
 
-  cd devel/gmake
+  cd meta-pkgs/gnustep
 
 and issue the command:
 
   make install
 
-This command will download source code and even dependencies on dependencies and compile and install them. Move back to the pkgsrc directory and do this again until all the packages are installed.
+This command will download source code and whatever dependencies and compile and install them. The version of the meta-packages I used (released with NetBSD 2.0 and called gnustep-1.10.0nb2) installs the following GNUstep components as parts of the meta-package:
 
-The dependency packages are:
+* gnustep-make-1.10.0
+* gnustep-base-1.10.1
+* gnustep-ssl-1.10.1
+* gnustep-gui-0.9.4
+* gnustep-back-0.9.4
+* gnustep-examples-1.0.0
+* ImageViewer-0.6.3
+* Pantomime-1.1.2
+* Addresses-0.4.6
+* GNUMail-1.1.2
+* Gorm-0.8.0
+* ProjectCenter-0.4.0
+* GWLib-0.6.5
+* Renaissance-0.8.0
+* gworkspace-0.6.5
 
-* devel/gmake
-* wm/windowmaker
-* graphics/jpeg
-* graphics/png
-* graphics/tiff
-* devel/ffcall OR devel/libffi
-* textproc/libxml2
-* devel/pth (only for NetBSD 1.6)
+A number of dependency packages are also installed.
 
-'''Build instructions'''
-
-''To be provided.''
+This may be overkill - if you don't need all the applications etc, you can install the packages individually.
 
 ==== OpenBSD ====
 ''To be provided.''

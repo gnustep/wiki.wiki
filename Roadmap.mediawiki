@@ -37,6 +37,6 @@ Base is almost entirely complete, excepting some Number formatting capabilities 
 ** what does not work?
 
 * Include distcc as part of the GNUstep developement environment, somewhat akin to XCode's distributed compilation.
-** Put distcc in LiveCD for intel, then we can have a GNUstep compilation farm easily.
+** Put [http://www.distcc.org] distcc in LiveCD for intel, then we can have a GNUstep compilation farm easily.
 
 [[Category:Project procedures]]

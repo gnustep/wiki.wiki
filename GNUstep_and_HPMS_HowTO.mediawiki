@@ -52,7 +52,13 @@ They have a simliar CPAM homegrown solution to deal with supporting open-source 
 === Integrate GNUstep developement process with TWW CPAM ===
 === Current TWW HPMS supported Systems ===
 === Porting TWW HPMS to other OS ===
-   
+
+Like perl or python, TWW HPMS is like a duct tape to gule differen PMS together. 
+
+sbutils
+pbutils
+pkgutils
+
 === Notes from TJ Yang ===
   In this paragrah, I just want to make sure above out of nowhere text not treated as spam.
   My name is T.J. Yang(tj_yang at hotmail dot com), 

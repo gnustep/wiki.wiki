@@ -65,7 +65,7 @@ Instead of explaining what blocks enclosed by [ ... ]  are, try following exampl
 
  ( 1 = 1 ) ifTrue: [ Transcript showLine: 'Yes']
  ( 2 < 1 ) ifFalse: [ Transcript showLine: 'No']
- ( 1 >= 4 ) ifTrue: [ Transcript showLine: 'Yes'] ifFalse: [[ Transcript showLine: 'No']
+ ( 1 >= 4 ) ifTrue: [ Transcript showLine: 'Yes'] ifFalse: [ Transcript showLine: 'No']
 
 === Cycles ===
 

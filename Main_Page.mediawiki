@@ -34,6 +34,9 @@ apt-get install x-window-system-core wmaker gnustep gnustep-devel gnustep-games
 to get GNUstep, X11 and Window Maker installed.
 
 === LiveCD for Intel ===
+
+Find the instructions to install and the CD itself here http://livecd.gnustep.org/
+
 === RedHat Linux ===
 === FreeBSD === 
 === SGI IRIX ===

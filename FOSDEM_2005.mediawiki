@@ -95,13 +95,13 @@ Here is the proposed timing:
 ! duration
 ! starting time
 ! who
-|+
+|-
 | presentation of GNUstep || 30 min ||  15:00 - 15:30
-|+
+|-
 | talk about Étoilé       ||  30 min ||    15:30 - 16:00 || Quentin Mathe and Nicolas Roard
-|+
+|-
 | presentation of OpenGroupware || 30 min ||    16:00 - 16:30 ||      Helge Hess
-|+
+|-
 | talk about SOPE         ||  30 min ||    16:30 - 17:00 ||  Marcus Muller
 |}
 

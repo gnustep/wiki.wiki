@@ -39,13 +39,87 @@ a. a class pointer
 
 b. information about all observers of the object and what sort of notifications they want to get.
 
+ @interface GSObservedProxy
+ {
+     id       target;
+     Class    targetClass;
+     NSArray *observerInfo;
+ }
+ @end
+
+ @interface GSObserverInfo
+ {
+     id       observer;
+     NSArray *keys;     /* Observed keys */
+ }
+ @end
+
+
 2. You need to create a lock protected NSMapTable which will contain pointers to observed objects as keys, and instances of the KVN class as values.
 
-When you start observing an object, you create an instance of the GSKVN class  usaing NSAllocateObject(),
-and store it in the map table.
+When you start observing an object, you create an instance of the GSKVN class  using NSAllocateObject(), and store it in the map table.
 
 Within the GSKVN instance, you store the class of the object being observed.
 You change the isa variable of the object being observed to be a pointer to the GSKVN class.
+
+''Pseudo-code:''
+
+ @implementation GSObservedProxy
+ + (GSObservedProxy *)proxyForObject:(id)anObject
+ {
+     GSObservedProxy *proxy;
+ 
+     /* get a proxy if exists. FIXME: this should be thread safe */
+     proxy = [observedProxies objectForKey:anObject];
+ 
+     if(!proxy)
+     {
+         proxy = [[GSObservedProxy alloc] initWithTarget:anObject];
+         anObject->isa = [GSObservedProxy class];
+ 
+         [observedProxies addObject:proxy forKey:anObject];
+     }
+ }
+ - initWithTarget:(id)anObject
+ {
+     target = anObject;
+     targetClass = [anObject class];
+     return self;
+ }
+ - addObserver:(id)anObserver
+    forKeyPath:(NSString *)keyPath 
+       options:(unsigned int)options
+       context:(void *)context
+ {
+     /* FIXME: add implementation here */
+ }
+ - (void)removeObserver:(NSObject *)anObserver forKeyPath:(NSString *)keyPath
+ {
+      remove observer from observers
+      if([observers count] == 0)
+      {
+          /* last observer was removed, we should put the target to its original state */
+          target->isa = originalClass;
+          [observedProxies removeObject:self];
+
+          /* FIXME: somehow release and dealloc self */
+      }
+ }
+ @end
+
+ @implementation NSObject(GSKeyValueObserving)
+ - addObserver:(id)anObserver
+    forKeyPath:(NSString *)keyPath 
+       options:(unsigned int)options
+       context:(void *)context
+ {
+     GSObservedProxy *proxy;
+ 
+     /* get proxy for self */
+     proxy = [GSObservedProxy proxyForObject:self];
+     [proxy addObserver:anObserver forKeyPath:keyPath options:options context:context];
+ }
+ @end
 
 Now, when a message is sent to the original object, it actually gets sent to the GSKVN class.
 This class doesn't implement the method, but it does implement things like -respondsToSelector:, -methodForSelector: -methodSignatureForSelector: and forwardInvocation:

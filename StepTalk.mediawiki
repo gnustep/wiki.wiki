@@ -26,6 +26,6 @@ Classes:
 
 ----
 
-See also: [http://www.smalltalk.org/ Smalltalk.org]
+See also: [[Scripting]], [http://www.smalltalk.org/ Smalltalk.org]
 
 [[Category:Scripting]] [[Category:Frameworks]]

@@ -74,7 +74,7 @@ and type:
  make
  make install
 
-Alternatively, a zip containing a ffcall-1.9 is availabe here: ftp://ftp.gnustep.org/pub/gnustep/binaries/windows/mingw-libs/ffcall-1.9-gnustep.zip
+Alternatively, a zip containing a precompiled copy of ffcall-1.9 is availabe here: ftp://ftp.gnustep.org/pub/gnustep/binaries/windows/mingw-libs/ffcall-1.9-gnustep.zip
 
 Unzip it into $GNUSTEP_SYSTEM_ROOT/Library.
 

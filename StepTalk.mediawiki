@@ -21,6 +21,18 @@ The default scripting language in StepTalk is [[Smalltalk]]. This is because Sma
 * '''Distributed Object Finder''' - This finder will try to look for a registered named object. It is possible to specify list of possible hosts where the object may reside and to specify a program that will provide the object if it cannot be found. 
 * '''Application Finder''' - Looks for a locally installed application and tries to connect to it. If the application is not running, it will try to launch it.
 
+== Download ==
+
+* [ftp://ftp.gnustep.org/pub/gnustep/libs/ Source]
+* [http://packages.debian.org/cgi-bin/search_packages.pl?keywords=steptalk&searchon=sourcenames&version=all&release=all&exact=1 Debian packages]
+
+* [http://savannah.gnu.org/cgi-bin/viewcvs/gnustep/gnustep/dev-libs/StepTalk/ Browse CVS]
+
+Get it by CVS:
+
+ export CVS_RSH="ssh"
+ cvs -z3 -d:ext:anoncvs@savannah.gnu.org:/cvsroot/gnustep co StepTalk
+
 == The Framework ==
 
 Classes:

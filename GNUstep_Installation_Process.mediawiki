@@ -1,4 +1,4 @@
-Stefan Urbanek, please what ever you see fit, even delete this page.
+Stefan Urbanek, please modify what ever you see fit, even delete this page.
 
 GNUstep package creation automation project/process.
 

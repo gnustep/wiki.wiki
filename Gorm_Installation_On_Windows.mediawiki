@@ -2,7 +2,7 @@
 
 1) Install mingw as described here:
 
-[[Installation On Windows]]
+[[Installation on Windows]]
 
 2) Go to the Gorm directory under gnustep/dev-apps/Gorm
 

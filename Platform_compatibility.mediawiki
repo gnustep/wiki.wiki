@@ -106,6 +106,9 @@ Current version is 0.9.4.2
 Find the instructions to install and the CD itself [http://livecd.gnustep.org/ here]
 
 ==== Linksys NSLU2 ====
+
+* First thing need to happen is to gnerate a gcc cross compiler with objc enabled.
+ Current nslu2 supported gcc only has c and c++ enabled when building the crosstool-native package.
 * check out unslung source using follow command.
 
 cvs -z3 -d:pserver:anonymous@cvs.sourceforge.net:/cvsroot/nslu co unslung
@@ -116,10 +119,8 @@ perl -pi -e 's!^GCC_LANGUAGES=.*!GCC_LANGUAGES="c,c++,objc"!' toolchain/crosstoo
 perl -pi -e 's!^GCC_LANGUAGES=.*!GCC_LANGUAGES="c,c++,objc"!' sources/crosstool-native/nslu2-native335.sh
 
 
-* First thing need to happen is to gnerate a gcc cross compiler with objc enabled.
- Current nslu2 supported gcc only has c and c++ enabled when building the crosstool-native package.
 
-** Compiler cross-compiler for arm cpu using gcc compiler on linux machine.
+** Compile cross-compiler for arm cpu using gcc compiler on debian 3.1 linux.
 
  <pre>
 tjyang@debian:~/unslung$ pwd

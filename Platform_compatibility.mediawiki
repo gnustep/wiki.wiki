@@ -7,7 +7,7 @@ Following are procedures for installing GNUstep on different Operating Systems.<
 === AIX ===
 ''To be provided.''
 
-
+----
 
 === BSD ===
 
@@ -95,17 +95,17 @@ The dependency packages are:
 ==== PicoBSD ====
 [http://people.freebsd.org/~picobsd/picobsd.html PicoBSD] is a one floppy version of FreeBSD 3.0-current.
 
-
+----
 
 === HP/UX  ===
 ''To be provided.''
 
-
+----
 
 === Irix ===
 ''To be provided.''
 
-
+----
 
 === Linux ===
 
@@ -162,7 +162,7 @@ This repository contains packages made in unstable, so it's possible that the de
 ==== SuSE ====
 ''To be provided.''
 
-
+----
 
 === Solaris ===
 http://www.linuks.mine.nu/gnustep/solaris is one package sources to create solaris packages for GNUstep.
@@ -173,7 +173,7 @@ http://www.linuks.mine.nu/gnustep/solaris is one package sources to create solar
 ==== Sparc ====
 ''To be provided.''
 
-
+----
 
 === Windows ===
 
@@ -186,7 +186,7 @@ http://www.linuks.mine.nu/gnustep/solaris is one package sources to create solar
 ==== SFU ====
 Microsfot's Service For Unix.
 
-
+----
 
 === Others ===
 

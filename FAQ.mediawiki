@@ -1,5 +1,6 @@
 * [http://www.gnustep.org/resources/documentation/User/GNUstep/userfaq_toc.html User FAQ]
 * [http://www.gnustep.org/resources/documentation/User/GNUstep/faq_toc.html Developer FAQ]
+* GNUstepIsNotWindowMaker
 
 
 Here are few FAQ from the old wiki :

@@ -12,6 +12,12 @@
 
 [[Frameworks]]
 
+[[GNUStep Architecture ]]
+
+[[GNUStep Software Dependence ]]
+
+[[GNUStep package sources ]]
+
 == HowTos ==
 Following are procedures for installing GNUStep on different OS.
 

@@ -34,6 +34,8 @@ StepTalk Shell can do TAB completion of variable names, class names and selector
 === Getting Help ===
 
 {| border=1
+! Problem
+! Example
 |+
 | Get a class of an object
 | 'aString' class

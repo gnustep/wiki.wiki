@@ -1,0 +1,3 @@
+[[User:Arobert|Arobert]] writes: ''There are many parts of GUI that are not finished, though they do not come up as often in applications as the parts that are finished.  They are marked in the code by "//FIXME" usually.  One example is handling of scrollbars of multiple widths.  OpenStep provides for both two fixed scrollbar widths (normal and small) and a variable-width option.  Neither are supported in GUI (but are not used that often).''
+
+Is that a "show stopper" for the 1.0 release? [[User:Stefan Urbanek|Stefan Urbanek]] 09:18, 23 Feb 2005 (CET)

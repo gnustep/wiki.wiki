@@ -58,7 +58,8 @@ gcc mainline currently doesn't support ObjC++ although it is already in the work
 
 * don't use WebKit (currently)
 
-
+gcc mainline also does not support altivec, this is an apple specific extentsion, that means:
+* don't use altivec features or the vecLib.framework (a collection of functions for vector manipulation).
 
 == Stumbling Blocks ==
 

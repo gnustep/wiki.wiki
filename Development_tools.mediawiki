@@ -14,6 +14,7 @@ Please see the following wiki sections to learn tips on how to effectively utili
 
 * [[Gorm Manual]]
 * [[Gorm FAQ]]
+* [[Gorm Installation On Windows]]
 
 Also see the following external links:
 
@@ -22,7 +23,6 @@ Also see the following external links:
 * '''[http://packages.debian.org/cgi-bin/search_packages.pl?keywords=gorm&searchon=names&version=all&exact=1&release=all  Debian Offical Release]'''
 
 * '''[http://www.freshports.org/devel/gorm FreeBSD Ports]'''
-
 
 == Project Center ==
 ''' [http://www.gnustep.org/experience/ProjectCenter.html Project Center] '''

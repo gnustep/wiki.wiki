@@ -28,25 +28,25 @@ The following is a list of people of GNUstep fame (in alphabetical order) who ha
 ! Name
 ! Presence
 ! Special comments
-|+ 
+|- 
 | Marcus Müller || yes
-|+
+|-
 | Helge Hess ||  yes
-|+ 
+|- 
 | Bjoern Stierand ||  yes
-|+
+|-
 | Quentin Mathé || yes ||  I will come to the Saturday dinner
-|+
+|-
 | Nicolas Roard || yes ||  I will be happy to go to the saturday dinner too :)
-|+
+|-
 | Gerold Rupprecht || yes || I will be happy to sponsor dinner again Saturday evening
-|+
+|-
 | Wim Oudshoorn ||  yes ||
-|+
+|-
 | Fabien Vallon ||  yes 
-|+
+|-
 | Chris Vetter ||  yes || I'll be back err there (job permitting)
-|+
+|-
 | Lars S.-Helldorf ||  yes ||   looking forward to the dinner
 |}
 

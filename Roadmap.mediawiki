@@ -13,7 +13,7 @@ Anyway, here is small list of what has to be done. Refine the list, prioritize a
 ** how should be the binary package installed? where? what should be configurable during installation?
 ** how to cope with more than one GNUstep environments installed?
 
-* make GUI work on MS windows (see [[GNUstep Portability]])
+* make GUI work on MS windows (see [[Portability]])
 ** what is broken?
 ** what needs to be done?
 ** who is working on it?

@@ -12,6 +12,7 @@ After creating the interface, objects can be linked using mouse operations. Also
 
 Please see the following wiki sections to learn tips on how to effectively utilize Gorm:
 
+* [[Gorm Manual]]
 * [[Gorm FAQ]]
 
 Also see the following external links:

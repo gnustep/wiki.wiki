@@ -81,12 +81,36 @@ So you can easily work around this by providing your own or replace your include
  #endif
 
 
+=== Porting the .nib files ===
+
+First get [http://freshmeat.net/projects/nib2gmodel/ nib2gmodel], follow the included instructions to build and install it.  Once that's done you're ready to begin:
+
+* Run the nib2gmodel program on your nib like so:
+
+   nib2gmodel mygui.nib mygui.gmodel
+
+This should create the .gmodel as a plist.   I recommend that you convert the gmodel to a "normal" plist instead of an XML plist.  You can do that by doing this on OS X:
+
+   pl < mygui.gmodel -output mygui.ser
+   pl > mygui.gmodel -input mygui.ser
+   rm mygui.ser
+
+* Now you can either use the gmodel as it is, or you can convert it to a .gorm file.
+
+==== Gmodel to .gorm conversion ====
+
+NOTE: Conversion from gmodel to .gorm is experimental and will probably remain so for a while.   It currently works in the majority of cases, but there are still improvements which need to be made.
+
+Conversion to a .gorm file is relatively straightforward:
+
+* Start Gorm.app.
+* Choose Gorm->Document->Open and find the gmodel you wish to load.
+* Gorm will prompt you to either define the superclass for classes it doesn't know about or to parse the headers. 
+
+After you've defined all of the unknown classes, Gorm should complete the conversion.  Once this is done you should save the result to make sure you don't loose your work.
 
 ''' ''FIXME: add following:'' '''
-* how to port interface (.nib) files using [http://freshmeat.net/projects/nib2gmodel/ nib2gmodel]
 * how to convert xCode project to GNUstep project (creating a GNUstep [http://www.gnustep.it/nicola/Tutorials/WritingMakefiles/index.html Makefile] or [[ProjectCenter]])
-
-
 
 == Notes ==
 

@@ -100,4 +100,7 @@ For above three main processes, TWW tool has sbutils,pbutils and pkgutils to map
 === Notes about TWW Inc. ===
 
   All the TWW tools and sources of their supported packages are GPL open-source compliant. 
-  They are freely avaiable(ftp://support.thewrittenword.com) but support labor and binary packages are not.
+  They are freely avaiable at their ftp site ftp://support.thewrittenword.com. 
+  But theired support labor and binary packages require purchases. We are glad TWW Inc. find a way
+  to do open-source works and still can make a living out of it. Please support TWW Inc. if your workplace 
+  need such kind of service. T.J. Yang is just one of happy customer of TWW Inc.

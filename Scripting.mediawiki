@@ -19,23 +19,15 @@ Following sections describes StepTalk scripting capabilites.
 
 How would you like to do that? Interactively, in a batch, from an application, from automaticaly generated script or from a database? There are many ways how you can do the scripting.
 
-==== Shell ====
+'''Shell''' - a handy tool for interactive scripting with GNUstep objects. StepTalk offers a tool named ''stshell ([[StepTalk tools]])''. 
 
-Shell is a handy tool for interactive scripting with GNUstep objects. StepTalk offers a tool named '''stshell ([[StepTalk tools]])'''. 
-
-==== Stand-alone script execution ====
-
-The tool '''stexec ([[StepTalk tools]])''' allows you to execute scripts stored in files. Just use:
+'''Stand-alone script execution''' - The tool '''stexec ([[StepTalk tools]])''' allows you to execute scripts stored in files. Just use:
 
  > stexec myscript.st
 
-==== From an application ====
+'''Applications''' can have built-in scripting capabilities. To access them, just find the ''Scripting'' menu item, which opens standard application scripting panel with all application related scripts. For more information, read the [[Application scripting]].
 
-Applications can have built-in scripting capabilities. To access them, just find the ''Scripting'' menu ite, which opens standard application scripting panel with all application related scripts. For more information, read the [[Application scripting]].
-
-==== From anything else ====
-
-Any tool can create a scripting interface for users, where users can do customisation of the tool's behaviour. If you are interested in adding scripting extension to your tool, follow: [[Scripting support]].
+'''Any tool''' can create a scripting interface for users, where users can do customisation of the tool's behaviour. If you are interested in adding scripting extension to your tool, follow: [[Scripting support]].
 
 == Languages ==
 

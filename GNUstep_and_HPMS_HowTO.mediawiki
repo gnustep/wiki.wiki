@@ -108,9 +108,9 @@ TWW Inc. design their tool to match the software engineering processes. Software
 ** binary uninstall
 
 * Package build (PB) process is much straight forward
+** prepare the configuration script
+** prepare init script to start/stop application service 
 ** call up local PMS to pack the files under installation directory.
-** specify the configuration script
-** specify init script
 
 * Package Management (PKGUTIL) Process
 ** install 

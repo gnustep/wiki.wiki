@@ -28,7 +28,7 @@ You should be able to point it at the project directory you wish to convert and 
 
 You can also run the tops scripts on a Mac simply by saying:
 
-   tops -verbose -scriptfile {location} {filestoconvert}
+   tops -verbose -scriptfile {scriptfilename} {filestoconvert}
 
 All of the files are converted in place.  You must run all of the tops scripts in the ConversionScripts directory against the application code.  It is considerably simply to use the existing applications.  Unfortunately these scripts do not exist on Mac OS X, otherwise porting the Conversion application might be useful.
 

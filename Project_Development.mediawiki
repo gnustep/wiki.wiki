@@ -38,8 +38,8 @@ Contains:
 ;:Discussion for a GNUstep-based desktop project
 
 * DGS developers list 
-;: This mailing list has been established to keep the noise low when it comes to DGS topics. To subscribe you have to contact The GNUstep Maintainers directly.
- [[mailto:gnustep-maintainers@gnu.org]]
+;: This mailing list has been established to keep the noise low when it comes to DGS topics. To subscribe you have to contact The GNUstep Maintainers directly 
+[[mailto:gnustep-maintainers@gnu.org]]
 
 == IRC Channel ==
 
@@ -51,7 +51,7 @@ You can talk to some (not all use IRC) GNUstep developers on IRC:
 
 Configure your IRC client and join the channel:
 
- /join #GNUstep
+/join #GNUstep
 
 Examples of IRC clients you can use: [http://www.xchat.org/ xchat] (UNICES and Windows), [http://gaim.sourceforge.net gaim] (UNICES and Windows), [http://www.mirc.com/ mirc] (Windows) or [http://www.aeruder.net/talksoup/ TalkSoup] on GNUstep's [http://livecd.gnustep.org/ LiveCD for Intel].
 

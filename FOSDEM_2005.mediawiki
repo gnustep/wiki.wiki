@@ -4,7 +4,7 @@
 
 A GNUstep developer meeting will be held in Bruxelles (Belgium), during [http://www.fosdem.org/2005/index/ Fosdem 2005] on 26-27 February 2005. Fosdem is the annual Free and Open source Software Developers' European Meeting, and provides a natural framework for GNUstep developers to meet.
 
-GNUstep and [http://www.opengroupware.org/images/headline_logo2.gif] (http://www.opengroupware.org/)  will share a booth and a dev room.
+GNUstep and [[Image:OpenGroupwareLogo.gif]] (http://www.opengroupware.org/)  will share a booth and a dev room.
 
 == Why you want to be there ==
 

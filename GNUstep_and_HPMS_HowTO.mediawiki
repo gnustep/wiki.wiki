@@ -72,7 +72,7 @@ They have a simliar CPAM homegrown solution to deal with supporting open-source 
 === Porting TWW HPMS to other OS ===
 
 === TWW HPMS tool introduction  ===
-TWW Inc. design their tool to match the software creation processes. These process are software build, package build, and package managemet.These processes TBA.
+TWW Inc. design their tool to match the software engineering processes. Software engineering process include desgin and implement software to produce source codes. The source codes will then need to be built,packaged and be managed.
 
 * Software build process(SB) and SB can be devided into following process
 ** source unpack

@@ -30,7 +30,7 @@ Plan
    
 * More details TBA once I get familiar with mediawiki.
 
-* Following lines can be deleted later. 
+* Following paragrah can be deleted later. 
   In this paragrah, I just want to make sure above out of nowhere text not treated as spam.
   My name is T.J. Yang(tj_yang at hotmail dot com), 
   I have been working as a system administator and I am interested 

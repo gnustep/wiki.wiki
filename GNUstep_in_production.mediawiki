@@ -1,3 +1,5 @@
+''Note: Please leave a short note about how is the company related to GNUstep.''
+
 == Corporations & Companies actively developing for GNUstep ==
 
 * [http://www.orange-concept.com/ Orange Concept]<br>is working mainly on [http://www.gnustepweb.org GNUstepWeb] and gdl2 for it's eCommerce engine: [http://www.eCommStep.com eCommStep]
@@ -6,6 +8,6 @@
 
 == Companies which use and support GNUstep ==
 
-* [http://www.cyberdvdfilms.com Microcom<br>use [http://www.eCommStep.com eCommStep], an eCommerce engine based on [http://www.gnustep.org GNUstep], [http://www.gnustepweb.org GNUstepWeb] and gdl2 to run its shop [http://www.cyberdvdfilms.com CyberDVDFilms] since may 2003.
+* [http://www.cyberdvdfilms.com CyberDVDFilms]<br>[http://www.eCommStep.com eCommStep], an eCommerce engine based on [http://www.gnustep.org GNUstep], [http://www.gnustepweb.org GNUstepWeb] and gdl2 to run its shop  since may 2003.
 * Orillion
 * [http://www.theinternetco.net/ The Internet Company]

@@ -20,6 +20,8 @@
 
 == Development ==
 
+'''[[Development Subprojects]]'''
+
 [[Architecture]]
 
 [[Applications]]
@@ -31,8 +33,6 @@
 [[Installation process]]
 
 [[Portability]]
-
-[[Development Subprojects]]
 
 == [[Glossary]] ==
 

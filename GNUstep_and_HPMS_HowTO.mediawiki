@@ -74,7 +74,7 @@ They have a simliar CPAM homegrown solution to deal with supporting open-source 
 === TWW HPMS tool introduction  ===
 TWW Inc. design their tool to match the software creation processes. These process are software build, package build, and package managemet.These processes TBA.
 
-* Software build process(SB), and SB can be devided into following process
+* Software build process(SB) and SB can be devided into following process
 ** source unpack
 ** source patch
 ** source configure
@@ -83,12 +83,12 @@ TWW Inc. design their tool to match the software creation processes. These proce
 ** binary install
 ** binary uninstall
 
-* Package build process is much straight forward
+* Package build (PB)process is much straight forward
 ** call up local PMS to pack the files under installation directory.
 ** specify the configuration script
 ** specify init script
 
-* Package Management Process
+* Package Management (PKGUTIL) Process
 ** install 
 ** remove
 ** upgrade

@@ -449,7 +449,7 @@ Each object in the .gorm file has a name assigned to it by the application.  Thi
 
 '''Connections Array''' -  This array is used to form the connections after the .gorm file is loaded.  The method [... establishConnection] is never called on either NSNibControlConnector or NSNibOutletConnector objects while in Gorm.   This prevents the connections from having any effect while they are being edited in Gorm itself.   Once they are loaded, the establishConnection method is called and the connections are made.
 
-=== Custom Class Encoding =====
+=== Custom Class Encoding ===
 
 Custom objects are an interesting challenge in Gorm.  By definition, custom classes are not known to Gorm, unless they are in a palette (covered elsewhere).   For classes which are not in a palette instances of these classes in Gorm are encoding in one of three ways:
 

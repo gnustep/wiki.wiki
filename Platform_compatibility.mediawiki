@@ -124,12 +124,9 @@ int main(void)
 {
    printf("Hello World\n");
 }
-[tjyang@dual bin]$ gcc hellow.m -lobjc -o hellow
+[tjyang@dual bin]$ ./gcc hellow.m -lobjc -o hellow
 [tjyang@dual bin]$ file hellow
-hellow: ELF 32-bit LSB executable, Intel 80386, version 1 (SYSV), for GNU/Linux
-2.2.5, dynamically linked (uses shared libs), not stripped
-[tjyang@dual bin]$ ./hellow
-Hello World
+hellow: ELF 32-bit MSB executable, ARM, version 1 (ARM), for GNU/Linux 2.4.3, dynamically linked (uses shared libs), not stripped
 [tjyang@dual bin]$ uname -a
 Linux dual 2.4.21-9.ELsmp #1 SMP Thu Jan 8 17:08:56 EST 2004 i686 i686 i386 GNU/Linux
 [tjyang@dual bin]$

@@ -100,8 +100,6 @@ cvs -z3 -d:pserver:anonymous@cvs.sourceforge.net:/cvsroot/nslu co unslung
 [tjyang@dual toolchain]$ cd crosstool/
 [tjyang@dual crosstool]$ grep objc *
 nslu2-cross335.sh:GCC_LANGUAGES="c,c++,objc"
-[tjyang@dual crosstool]$ grep objc nslu2-cross335.sh
-GCC_LANGUAGES="c,c++,objc"
 [tjyang@dual crosstool]$ pwd
 /home/tjyang/slug/unslung/toolchain/crosstool
 [tjyang@dual crosstool]$

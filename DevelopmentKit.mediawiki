@@ -10,6 +10,8 @@ Project Page: https://savannah.nongnu.org/projects/develkit/
 
 [http://savannah.nongnu.org/cgi-bin/viewcvs/develkit/ Browse CVS Tree]
 
+Author: [[user:Stefan Urbanek|Stefan Urbanek]]
+
 == Tools ==
 
 === dkautogen ===

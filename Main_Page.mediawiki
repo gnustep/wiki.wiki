@@ -31,8 +31,6 @@
 
 [[HOWTO |  Platform Compatibility HowTO]]
 
-[[ Asian Language support HowTO]]
-
 [[ GNUstep and HPMS HowTO ]]
 
 == [[Glossary]] ==

@@ -865,7 +865,7 @@ pb -1 gnustep-core-1.10.pb
 
 Note: HPUX portion of instruction is most like not correct.
 <pre>
-[aty010-adm:ilad2140] cat  gnustep-core-1.10.pb
+[root] cat  gnustep-core-1.10.pb
 <?xml version="1.0"?>
 <packages>
   <package name="gnustep-core" version="1.10" revision="1">
@@ -979,6 +979,48 @@ GNUstep is a cross-platform, object-oriented framework for desktop application d
     </package-manager>
   </package>
 </packages>
-[aty010-adm:ilad2140]
+[root]
+
+</pre>
+=== Makefile entry to automate the sb,pb and package upload to package depot ==
+<pre>
+#############################################################################
+gnustep-core-1.10:  \
+ /opt/TWWfsw/gnustep-core-1.10  /opt/dist/cd/GNUstp1au gnustep-core-1.10-gen-pkg-inst gnustep-core-1.10-upload
+
+#############################################################################
+/opt/TWWfsw/gnustep-core-1.10: /opt/TWWfsw/ffcall19 \
+/opt/TWWfsw/GNUstep/System/Library/Makefiles \
+/opt/TWWfsw/GNUstep/System/Library/Libraries/Resources/gnustep-base/Languages \
+/opt/TWWfsw/GNUstep/System/Library/KeyBindings \
+/opt/TWWfsw/GNUstep/System/Library/Documentation/man
+
+/opt/TWWfsw/ffcall19:
+        ${SB} -m ffcall ${SRCDIR}/gnustep-core-1.10/gnustep-core-1.10.sb
+        ${SB} -m ffcall -i ${SRCDIR}/gnustep-core-1.10/gnustep-core-1.10.sb
+/opt/TWWfsw/GNUstep/System/Library/Makefiles:
+        ${SB} -m gnustep-make ${SRCDIR}/gnustep-core-1.10/gnustep-core-1.10.sb
+        ${SB} -m gnustep-make -i ${SRCDIR}/gnustep-core-1.10/gnustep-core-1.10.sb
+/opt/TWWfsw/GNUstep/System/Library/Libraries/Resources/gnustep-base/Languages:
+        ${SB} -m gnustep-base ${SRCDIR}/gnustep-core-1.10/gnustep-core-1.10.sb
+        ${SB} -m gnustep-base -i ${SRCDIR}/gnustep-core-1.10/gnustep-core-1.10.sb
+/opt/TWWfsw/GNUstep/System/Library/KeyBindings:
+        ${SB} -m gnustep-gui ${SRCDIR}/gnustep-core-1.10/gnustep-core-1.10.sb
+        ${SB} -m gnustep-gui -i  ${SRCDIR}/gnustep-core-1.10/gnustep-core-1.10.sb
+/opt/TWWfsw/GNUstep/System/Library/Documentation/man:
+        ${SB} -m gnustep-back ${SRCDIR}/gnustep-core-1.10/gnustep-core-1.10.sb
+        ${SB} -m gnustep-back -i ${SRCDIR}/gnustep-core-1.10/gnustep-core-1.10.sb
+/opt/dist/cd/GNUstp1au:
+        ${PB}  -1 ${SRCDIR}/gnustep-core-1.10/gnustep-core-1.10.pb
+gnustep-core-1.10-gen-pkg-inst:
+        ${GPD}  ${SRCDIR}/gnustep-core-1.10/gnustep-core-1.10.pb >> /opt/dist/cd/pkg-db.xml
+        (cd /opt/dist/cd;zip  data.zip  GNUstp1a* ;${M5S}  data.zip |awk '{print $$1}' > data.zip.md5)
+        (cd /opt/dist/cd;zip -r  gnustep-core-1.10.pkgadd.pkg-inst pkg-db.xml data.zip data.zip.md5; ${M5S}  gnustep-core-1.10.pkgadd.pkg-inst  |awk '{print $$1}' > gnustep-core-1.10.pkgadd.pkg-inst.md5)
+        cd /opt/dist/cd;rm -f pkg-db.xml data.zip data.zip.md5
+gnustep-core-1.10-upload:
+        cd /opt/dist/cd;${RSYNC} -azpv gnustep-core-1.10.pkgadd.pkg-inst gnustep-core-1.10.pkgadd.pkg-inst.md5 root@gnustep.org:${DEST}/${ARCHI}
+        cd /opt/dist/cd;rm -f /opt/dist/cd/pkg-db.xml gnustep-core-1.10.pkgadd.pkg-inst gnustep-core-1.10.pkgadd.pkg-inst.md5
+gnustep-core-1.10-clean:
+        rm -rf /opt/TWWfsw/GNUstep /opt/dist/cd/GNUstp1a*
 
 </pre>

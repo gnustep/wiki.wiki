@@ -1,8 +1,8 @@
 GNUstep package creation automation project/process.
 
-What: This is a project to digitilize the process of creating GNUstep environment for a perticular OS platform to install/remove GNUstep easily thus encourge the deployment of GNUstep in corporate environment. And the pacakge creation process can be reproduced easliy by others with commands.
+* What: This is a project to digitilize the process of creating GNUstep environment for a perticular OS platform to install/remove GNUstep easily thus encourge the deployment of GNUstep in corporate environment. And the pacakge creation process can be reproduced easliy by others with commands.
 
-Why: There are lots of time spent from experienced GNUsteppers to new GNUsteppers. Time should be spent on the GNUstep developement not on compling and packaging process.
+* Why: There are lots of time spent from experienced GNUsteppers to new GNUsteppers. Time should be spent on the GNUstep developement not on compling and packaging process.
 
 Plan
 

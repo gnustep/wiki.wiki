@@ -1,6 +1,6 @@
 More abou development tools: http://www.gnustep.org/experience/DeveloperTools.html
 
-''' [http://www.gnustep.org/experience/Gorm.html Gorm] '''
+== Gorm ==
 
 Gorm stands for "Graphical Object Relationship Modeller" and is GNUstep's easy-to-use interface designer. 
 
@@ -10,11 +10,19 @@ Gorm allows developers to quickly create and edit graphical application interfac
 
 After creating the interface, objects can be linked using mouse operations. Also Gorm features interactive testing of interfaces.
 
-Please see the following sections to learn tips on how to effectively utilize Gorm:
+Please see the following wiki sections to learn tips on how to effectively utilize Gorm:
 
-[[Gorm FAQ]]
+* [[Gorm FAQ]]
 
+Also see the following external links:
 
+* ''' [http://www.gnustep.org/experience/Gorm.html Official Gorm page] '''
+
+* '''[http://packages.debian.org/cgi-bin/search_packages.pl?keywords=gorm&searchon=names&version=all&exact=1&release=all  Debian Offical Release]'''
+
+* '''[http://www.freshports.org/devel/gorm FreeBSD Ports]'''
+
+== Project Center ==
 ''' [http://www.gnustep.org/experience/ProjectCenter.html Project Center] '''
 
 ProjectCenter is GNUstep's integrated developement environment (IDE). It is based in part on NeXT's original Project Builder. It assists you in starting new projects and lets you manage your project files using a intuitive and well ordered graphical user interface.

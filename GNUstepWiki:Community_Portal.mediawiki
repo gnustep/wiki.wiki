@@ -15,6 +15,9 @@
 * [[Presentations]]
 * [[News]]
 
+Notes:
+* [[GNUstep as product]]
+
 == Events ==
 
 * [[FOSDEM 2005]]

@@ -4,13 +4,14 @@
 
 [http://www.gnustep.org GNUstep home page]
 
+[[Contact]] - mailing lists, IRC channel
+
 == Development ==
 
 [[Applications]]
 
 [[Frameworks]]
 
-[[Contact]] - mailing lists, IRC channel
 
 == [[Glossary]] ==
 

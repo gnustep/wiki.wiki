@@ -72,3 +72,5 @@ Now when you have opened a conversation in an environment you can run the script
 To change a language of script conversation, just use:
 
   [conversation setLanguage:@"ObjectiveC"]
+
+[[Category:Scripting]]

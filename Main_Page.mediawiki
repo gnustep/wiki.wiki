@@ -13,7 +13,7 @@
 
 [[FAQ]]
 
-[[Applications News ]]
+[[Application News ]]
 
 == Users ==
 [[GNUstep_Installation_Process|GNUstep Installation Process]]

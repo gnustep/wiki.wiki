@@ -101,3 +101,5 @@ Example info dictionary:
          ObjectiveCRuntime
      );
  }
+
+[[Category:Scripting]]

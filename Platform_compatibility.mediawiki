@@ -73,7 +73,7 @@ Here is an answer from gnustep irc channel:
 ==== SuSE ====
 
 === Solaris ===
-Here is the packge sources to create solaris packages http://www.linuks.mine.nu/gnustep/solaris
+http://www.linuks.mine.nu/gnustep/solaris is one package sources to create solaris packages for GNUstep.
 ==== Intel ====
 ==== Sparc ====
 

@@ -66,3 +66,9 @@ Example:
             Description = "Some description in french";
         }
     }
+
+----
+
+See also: [[StepTalk]]
+
+[[Category:Scripting]]

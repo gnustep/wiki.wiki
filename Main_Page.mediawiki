@@ -34,8 +34,6 @@
 
 [[Development Subprojects]]
 
-[[HOWTO |  Platform Compatibility HowTO]]
-
 [[ GNUstep and HPMS HowTO ]]
 
 == [[Glossary]] ==

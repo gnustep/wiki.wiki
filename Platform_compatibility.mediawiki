@@ -39,6 +39,11 @@ References:
 [http://www.freebsd.org/cgi/ports.cgi?query=gnustep&stype=all FreeBSD GNUstep ports], 
 [http://www.freshports.org/search.php?query=gnustep&search=go&num=10&stype=name&method=match&deleted=excludedeleted&start=1&casesensitivity=caseinsensitive Freshports GNUstep]
 
+==== Kernel of FreeBSD with GNU userland ====
+It was reported that this runs GNUstep as well. For more details see the topic of
+the IRC channel #gnu-kbsd on irc.gnu.org
+
+
 ==== Mac OS X ====
 ''To be provided.''
 
@@ -85,6 +90,11 @@ The dependency packages are:
 
 ==== PicoBSD ====
 [http://people.freebsd.org/~picobsd/picobsd.html PicoBSD] is a one floppy version of [[Platform_compatibility#FreeBSD|FreeBSD]] 3.0-current.
+
+----
+
+=== GNU/Hurd ===
+GNUstep also runs on GNU/Hurd on the GNUMach kernel.
 
 ----
 

@@ -1,0 +1,37 @@
+= List of news sites =
+
+When publishing on a news site, author of an article has to pick "the right language". That is, he has to speak to target audience, use references to things that the audience already knows, target needs of audience etc. Therefore for each news site there should be slightly different article with same message in it.
+
+If you add a site to this list, please shortly specify the audience of the site, so others know how to write articles there.
+
+== News sites with audience that might be interested in GNUstep ==
+
+* [Slashdot|http://slashdot.org]
+* [Freshmeat|http://freshmeat.net] - for release announcements
+* [MacSlash|http://www.macslash.org] - Why not? They should know that their applications can be ported to other environments as well.
+* [LWN|http://www.lwn.net] - Linux Weekly News
+* [OSNews|http://www.osnews.com] - It has GNUstep news regularly. It reports news about OS and other interesting things.
+* [Advogato|http://www.advogato.org]
+* [DameonNews|http://www.daemonnews.org] - BSD's gone global
+* [Kuro5hin|http://www.kuro5hin.org/] - Kuro5hin
+* [LinuxToday|http://linuxtoday.com/] - Linux Today
+* [RootPrompt|http://rootprompt.org/] - Root Prompt
+* [OSX|http://www.4osx.com/] - OS X
+* [OSXFAQ|http://www.osxfaq.com/] - OS X FAQ
+* [MacMiner|http://www.macminer.com/]
+* [MacDevCenter|http://www.macdevcenter.com/mac/]
+* [UserInstinct|http://www.userinstinct.com/aboutus]
+
+== Language-specific News sites (general computer news) ==
+
+* French [Da Linux French Page|http://linuxfr.org]
+* German [Symlink|http://www.symlink.ch]
+* German [ProLinux|http://www.prolinux.de]
+* German [MacTechNews|http://www.mactechnews.de/]
+* German [MacNews.de|http://www.macnews.de/]
+* German [OnlinePC|http://www.onlinepc.ch] redaktion@onlinepc.ch
+* Japanese [Slashdot|http://slashdot.jp/]
+
+== Radio or TV media ==
+
+* LugRadio [LugRadio|http://lugradio.org/contact.php]

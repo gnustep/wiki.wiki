@@ -10,6 +10,12 @@ To make a tool or an application scriptable you need to prepare:
 
 For applications, there are two possibilities, to make them scriptable. One is custom, that means, that you have to create scripting mechanisms by yourself. The other is automatic, where the developer only needs to add few lines of code and several menu items to his application.
 
+In brief, to add scripting you have to do:
+
+# set-up and provide a scripting context/environment ([[STContect]] or [[STEnvironment]])
+# prepare a conversation with the environment ([[STConversation]])
+# use the conversation to execute a script in a scripting language
+
 === Objects to be used for scripting ===
 
 What do you offer to users? What should users customise? What should users talk to? As scripting deals with objects, you need to think about the objects you would like to make available to the user.

@@ -149,7 +149,7 @@ Linux dual 2.4.21-9.ELsmp #1 SMP Thu Jan 8 17:08:56 EST 2004 i686 i686 i386 GNU/
 [tjyang@dual bin]$
 
 </pre>
-** Second step is to use this cross-compiler which generate binaries code for armb cpu to compile a native compiler. This complier can only be run on native machine nslu2 not on Inteln linux.
+** Second step is to use this cross-compiler which generate binaries code for armb cpu to compile a native compiler. This complier can only be run on native machine nslu2 not on Intel linux.
 <pre>
 [tjyang@dual unslung]$ make crosstool-native;make crosstool-native-ipk
 [tjyang@dual unslung]$ ls -lrt builds/*.ipk

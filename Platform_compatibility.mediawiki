@@ -166,13 +166,15 @@ This repository contains packages made in unstable, so it's possible that the de
 ----
 
 === Solaris ===
-http://www.linuks.mine.nu/gnustep/solaris is one package sources to create solaris packages for GNUstep.
+
 
 ==== Intel ====
 ''To be provided.''
 
 ==== Sparc ====
-''To be provided.''
+
+* http://www.linuks.mine.nu/gnustep/solaris is one of package sources to create solaris packages for GNUstep.
+* GNUstep-core-1.0, please see http://en.wikibooks.org/wiki/CPAM_with_TWW#GNUstep_and_TWW_HPMS. look for the gnustep-core-1.0.sb and gnustep-core-1.0.pb file for building and packaging information.
 
 ----
 

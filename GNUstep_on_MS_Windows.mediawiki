@@ -1,0 +1,5 @@
+[http://www.gnustep.org/resources/documentation/User/GNUstep/README.MinGW MinGW]
+
+== Random notes == 
+
+* http://lists.gnu.org/archive/html/discuss-gnustep/2005-01/msg00332.html

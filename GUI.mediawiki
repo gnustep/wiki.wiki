@@ -2,6 +2,7 @@ GUI Framework si this and that ...
 
 == Classes ==
 
-[[NSView]]
+* [[NSView]]
+* [[NSTableView]]
 
 [[Category:Frameworks]]

@@ -1,6 +1,15 @@
 This checklist details each step which needs to be taken in order to prepare a new version of apps and libs in the GNUstep repository for release.
 
-Special thanks to Larry Coleman, who sent me an e-mail asking what the release criteria was, so he could do his first release of RIGS (he's the new maintainer). He gave me the final impetus to type up this document which I'd been intending to do for a long time.
+''Special thanks to Larry Coleman, who sent me an e-mail asking what the release criteria was, so he could do his first release of RIGS (he's the new maintainer). He gave me the final impetus to type up this document which I'd been intending to do for a long time.''
+
+== Quick procedure ==
+
+# Make sure it compiles against the latest ''releases'' of GNUstep-core, not just CVS
+# Avoid version inconsistency - use single place for storing the version number and get it from there.
+# Make the tarball with version number in the name ''ProjectName-1.0.0.tar.gz''
+# Send an e-mail to '''both''': info-gnustep@gnu.org and gnustep-announce@gnu.org, optionaly you can send it to the gnustep-discuss@gnu.org
+
+== Detailed procedure ==
 
 1) '''Make sure it compiles against the latest ''RELEASES'' of GNUstep-core''', not just CVS...this is a common problem and it's simply embarassing. If it does not, delay the release until the next GNUstep release that includes the fixes you need. If it is critical that you release a new version, you can always appeal to the release manager for a new release via the gnustep-dev@gnu.org mailing list. You can build a separate $PREFIX/GNUstep-Release dir or something which you can then execute the GNUstep.sh file from this tree, which will make it use those release libs without trouncing on your current (perhaps CVS) GNUstep build.
 

@@ -486,7 +486,7 @@ case "${SB_SYSTYPE}" in
 . ${INSTALL_PREFIX}/System/Library/Makefiles/GNUstep.sh
 export  LD_LIBRARY_PATH=/opt/TWWfsw/gcc332r/lib:$LD_LIBRARY_PATH
 gmake clean
-# Turn verbose support in GNUstep's makefile system.
+#Turn verbose support in GNUstep's makefile system.
 #gmake messages=yes
 gmake
  ;;
@@ -878,7 +878,7 @@ to generate a native package for a local PMS.
 
 pb -1 gnustep-core-1.10.pb
 
-Note: HPUX portion of instruction is most like not correct.
+Note: HPUX portion of instruction is most likely not correct.
 <pre>
 [root] cat  gnustep-core-1.10.pb
 <?xml version="1.0"?>

@@ -5,5 +5,5 @@
 
 == Events ==
 
-[[FOSDEM 2005]]
-[[FOSDEM 2004]]
+* [[FOSDEM 2005]]
+* [[FOSDEM 2004]]

@@ -1,7 +1,1 @@
-Base is ...
-
-== Classes ==
-
-[[NSArray]]
-
-[[Category:Frameworks]]
+#REDIRECT [[Foundation]]

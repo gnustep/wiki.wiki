@@ -66,7 +66,7 @@ Here is an answer from gnustep irc channel:
  <fsmunoz> done
 </pre>
 ==== RedHat ====
-===== Advance Server 3.0 ====
+===== Advance Server 3.0 =====
 ===== FC 3 =====
 
 ==== Slackware ====

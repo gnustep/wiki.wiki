@@ -102,7 +102,7 @@ TWW Inc. design their tool to match the software engineering processes. Software
 ** source unpack
 ** source patch
 ** source configure
-** source build
+** source build to generate executable binary
 ** binary test
 ** binary install
 ** binary uninstall

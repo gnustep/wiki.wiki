@@ -4,6 +4,22 @@ It provides functionality that aims to implement the `AppKit' portion of the [[O
 
 The GNUstep GUI Library is divided into a front and back-end. The front-end contains the majority of implementation, but leaves out the low-level drawing and event code. Different back-ends will make GNUstep available on various platforms. The default GNU back-end currently runs on top of the X Window System and uses only Xlib calls for graphics. Another backend uses a Display Postscript Server for graphics. Much work will be saved by this clean separation between front and back-end, because it allows different platforms to share the large amount of front-end code. Documentation for how the individual backends work is coverered in a separate document.
 
+== Features ==
+
+* user interface elements (table views, browsers, matrices, scroll views)
+* graphics (WYSIWYG, postscript-like graphics, bezier paths, image handling with multiple representations, graphical contextes)
+* [[Colors|color management]] (calibrated vs. device colors; CMYK, RGB, HSB, gray and named color representations; alpha transparency)
+* [[Text]] system features: rich text format, text attachements, layout manager, typesetter, rules, paragraph styles, font management, [[Spell checking|spell checking]]
+* [[Document architecture|document management]]
+* [[Printing|printing features]]: print operations, print panel and page layout
+* help manager
+* [[Pasteboard|pasteboard]] (aka clip board) services
+* [[Spell checking|spell checker]]
+* [[Workspace|workspace]] bindings for applications
+* [[Drag and drop]] operations
+* [[Application services|services]] sharing among applications
+
+
 == Classes ==
 * [[NSView]]
 * [[NSTableView]] 

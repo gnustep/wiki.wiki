@@ -17,23 +17,27 @@ GNUstep by its nature IS some kind of environment, as it is not bunch of librari
 
 '''GNUstep''': ''GNUstep is a cross-platform, object oriented environment composed of frameworks, tools, and servers (daemons). It is very similar to the Cocoa frameworks from Apple, and tries to maintain compatibility with Cocoa wherever it is desired and possible. The frameworks provide classes for containers, distributed objects, object archiving, file management, text system, font management, image composition, WYSIWYG PostScript graphics, and more.''
 
-{|
+{| border=1
 ! Product/Package
 ! Description
 ! Contents
 |+
-| GNUstep Development Environment
-| Collection of core applications for worskpace management, object relationship modelling, source code editing, terminal emulation and set of core development frameworks (Foundation and Application Kits) 
-| GNUstep Core, Gorm, ProjectCenter, EasyDiff, Terminal.app, example services, GWorskpace [1]
+| '''Runtime Environment'''
+| Core that forms an environment in which GNUstep applications, tools and servers can be run.
+| GNUstep Core, Workspace application, Terminal application, example services
 |+
-| GNUstep - Production Frameworks [2] 
+| '''Development Environment'''
+| Collection of core applications for worskpace management, object relationship modelling, source code editing, terminal emulation and set of core development frameworks (Foundation and Application Kits) 
+| Components from the Runtime Environment + Gorm, ProjectCenter, EasyDiff
+|+
+| '''Framework Collection''' [2] 
 | Object oriented solutions for web application development, database (Oracle, MySQL, Postgresql,...) connectivity and object abstraction, language independent scripting
 | GSWeb, GDL2, StepTalk
 |}
 
 [1] No user applications are included, as it is an development environment.
-[2] feel free to replace the word Production with something better''.
 
+[2] feel free to replace the word Production with something better''.
 
 == Distribution and installation ==
 

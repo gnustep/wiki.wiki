@@ -894,12 +894,7 @@ GNUstep is a cross-platform, object-oriented framework for desktop application d
 
       <version>1.10</version>
       <revision>1</revision>
-<!--
-      <files>
-      <file>/var/adm/atria</file>
-      <file>/sbin/init.d/atria</file>
-      </files>
--->
+
       <subpkg type="conf">
       </subpkg>
       <subpkg type="runtime">
@@ -918,24 +913,7 @@ GNUstep is a cross-platform, object-oriented framework for desktop application d
       <pkgname-base>GNUstp1a</pkgname-base>
       <version>1.10</version>
       <revision>1</revision>
-<!--
-      <files>
-      <file>/var/adm/atria</file>
-      <file>/etc/init.d/atria</file>
-      </files>
 
-      <init name="/etc/init.d/TWWgnustep50"
-        path="pkg/init-sol"/>
-      <init link-src="/etc/rc2.d/S79TWWgnustep50"
-        link-dest="/etc/init.d/TWWgnustep50"/>
-      <init link-src="/etc/rc1.d/K19TWWgnustep50"
-        link-dest="/etc/init.d/TWWgnustep50"/>
-      <init link-src="/etc/rc0.d/K19TWWgnustep50"
-        link-dest="/etc/init.d/TWWgnustep50"/>
-
-      <config>/etc/init.d/TWWgnustep50</config>
-
--->
 
       <subpkg type="runtime">
 <!--
@@ -995,6 +973,7 @@ GNUstep is a cross-platform, object-oriented framework for desktop application d
 [root]
 
 </pre>
+
 === Makefile entry to automate the sb,pb and package upload to package depot ===
 <pre>
 #############################################################################

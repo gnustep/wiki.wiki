@@ -1,0 +1,65 @@
+This is an index of prefixes used by different GNUstep-related libraries and frameworks.
+
+== Using a prefix ==
+
+All symbols exported by the framework should have the prefix. This includes class names, protocol names, global variables, functions, and defines. Deviate from this only if it's '''strictly''' necessary.
+
+== Picking a prefix ==
+
+Prefixes should be all uppercase and at least two characters. Avoid conflicts with prefixes that are already listed here. Since there is a finite number of two character prefixes, you should only use a two character prefix if you're really going to make good use of it.
+
+== Adding to the list ==
+
+Feel free to add to this list.
+
+To avoid trouble, don't "register" too late (ie. just before releasing after spending a bunch of time developing; someone might have grabbed the prefix before you), or too early (don't want a bunch of prefixes tied up by vaporware).
+
+Unless the project is obvious (like GNUstep itself), include a contact for the prefix, or a link that provides contact information.
+
+If you "register" your prefix below, '''please''' stay in alphabetical order.
+
+== The List ==
+
+=== GNUstep Core ===
+* NS, GS : GNUstep core/
+
+=== A ===
+* AF : [http://www.agentfarms.net/ AgentFarms]
+
+=== C ===
+* CB : [http://camelbones.sourceforge.net/ CamelBones]
+* CF : [http://developer.apple.com/ Core Foundation]
+* CS : [http://home.gna.org/garma/ Garma]
+* CW : [http://www.collaboration-world.com/ Collaboration World]
+
+=== D ===
+* DK : [http://savannah.nongnu.org/projects/develkit DevelopmentKit]
+* DNS : DNSServiceDiscovery on [http://developer.apple.com/documentation/Networking/Conceptual/dns_discovery_api/ OS X] and for [http://www.knuddel.org/Projects/Kits/Tryst/ Tryst]
+
+=== F ===
+* FOO, FOOM : [http://foo.sourceforge.net/ FOO sound synthesis project]
+
+=== I ===
+* IWM : [http://interfacewm.sourceforge.net/ InterfaceWM]
+
+=== K ===
+* KA : [http://www.knuddel.org/Projects/Kits/KoAppKit/ KoAppKit]
+* KB : [http://www.knuddel.org/Projects/Kits/KoBase/ KoBase]
+* KC : [http://www.knuddel.org/Projects/Kits/KoCrypt/ KoCrypt]
+* KF : [http://www.knuddel.org/Projects/Kits/KoFoundation/ KoFoundation]
+* KN : [http://www.knuddel.org/Projects/Kits/KoNet/ KoNet]
+
+=== M ===
+* Misc, MISC : [http://www.misckit.com/ MiscKit]
+
+=== N ===
+* NK : [http://neurokit.sourceforge.net/ NeuroKit]
+
+=== O ===
+* OBJC : [http://gcc.gnu.org/ Objective-C runtime] (really objc_)
+
+=== R ===
+* RK : [http://home.gna.org/garma/maliwan/ Maliwan]
+
+=== S ===
+* ST : [[StepTalk]]

@@ -35,12 +35,14 @@ If you add a site to this list, please shortly specify the audience of the site,
 * South Africa [http://www.tectonic.co.za/mag/]
 * Australia [http://www.linuxworld.com.au]
 * Italian [http://www.linux.it]
-* ? [http://www.linuxfacile.org]
+* Italian [http://www.linuxfacile.org]
 * Sweden [http://www.linux.se]
 * Russian [http://www.linux.org.ru]
 * Poland [http://www.linux.pl]
 * Poland [http://www.linuxnews.pl]
 * Norwegian [http://www.linux.no]
+* Turkish [http://www.linux.org.tr]
+* TUrkish [http://www.fazlamesai.net]
 
 == Radio or TV media ==
 

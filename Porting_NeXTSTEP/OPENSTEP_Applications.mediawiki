@@ -1,0 +1,37 @@
+= Applications that have been ported from NeXTSTEP or OPENSTEP to GNUstep =
+
+Cenon
+
+TimeMon
+
+TextEdit
+
+= Applications that are being ported =
+
+RailML
+
+LatinByrd
+
+Chess
+
+= Applications that we don't have the sources for =
+
+Lighthouse Design 
+
+- Concurrence
+
+- EquationBuilder
+
+- Diagram
+
+- WetPaint
+
+- ParaSheet
+
+- Tables
+
+- Quantrix
+
+- TaskMaster
+
+- VarioBuilder

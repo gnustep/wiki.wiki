@@ -54,3 +54,27 @@
     you can select the font in the panel and hit "Set".   For some 
     objects, the font panel isn't effective because those objects can't 
     have a font directly set.
+
+
+6) Does Gorm use "fake" objects in the Gorm gui when building the model?
+
+    No, it doesn't.  While it's true that Gorm proxies some of the custom 
+    objects for the user in various ways described above in #2, Gorm uses 
+    actual instances of most objects to do it's work.   Gorm utilizes special
+    classes called Editors.  These editors wrap the actual instance and make 
+    it possible for Gorm to modify aspects of those objects.   For instance,
+    a button in a Gorm model is selected (i.e. knobs appear around it) when 
+    the user selects it.   The knobs and the ability to change things about the
+    selected button are enabled by the button editor.   Normally, the button
+    would simply have been pressed.
+
+7) Does Gorm itself encode/decode the objects in the .gorm file?
+
+    Yes and no.  Gorm relies heavily on the use of NSArchiver and NSUnarchiver.
+    These two classes are absolutely vital to Gorm's operation.  They facilitate
+    the use of proxy objects described above which is essential to Gorm's function.
+    All of the code for actually saving the objects in the model resides in AppKit.
+    The method initWithCoder: and encodeWithCoder: (the NSCoding protocol) are
+    implemented on every object in both gui and base which are capable of being
+    encoded.   Gorm utilizes these methods and the above mentioned techniques to
+    do it's job.

@@ -149,7 +149,25 @@ Linux dual 2.4.21-9.ELsmp #1 SMP Thu Jan 8 17:08:56 EST 2004 i686 i686 i386 GNU/
 
 login into your nslu2, cd to where the ipk packages is.
 run following commands.
-
+bash-2.05b# for i in *.ipk; do ipkg -force-overwrite  install $i; done
+Installing crosstool-native-arch-bin (0.28-rc37-3) to root...
+ipkg: Cannot link from ./opt/armeb/armv5b-softfloat-linux/bin/g++ to './opt/armeb/armv5b-softfloat-linux/bin/c++': No such file or directory
+Configuring crosstool-native-arch-bin
+Installing crosstool-native-arch-inc (0.28-rc37-3) to root...
+Configuring crosstool-native-arch-inc
+Installing crosstool-native-arch-lib (0.28-rc37-3) to root...
+ipkg: Cannot link from ./opt/armeb/armv5b-softfloat-linux/lib/libgcc_s.so.1.dir/libgcc_s.so.1 to './opt/armeb/armv5b-softfloat-linux/lib/libgcc_s.so.1': No such file or directory
+ipkg: Cannot link from ./opt/armeb/armv5b-softfloat-linux/lib/libstdc++.so.5.0.7.dir/libstdc++.so.5.0.7 to './opt/armeb/armv5b-softfloat-linux/lib/libstdc++.so.5.0.7': No such file or directory
+Configuring crosstool-native-arch-lib
+Installing crosstool-native-bin (0.28-rc37-3) to root...
+Configuring crosstool-native-bin
+Installing crosstool-native-inc (0.28-rc37-3) to root...
+Configuring crosstool-native-inc
+Installing crosstool-native-lib (0.28-rc37-3) to root...
+Configuring crosstool-native-lib
+Installing crosstool-native (0.28-rc37-3) to root...
+Configuring crosstool-native
+bash-2.05b# for i in *.ipk; do ipkg -force-overwrite  install $i; done
 </pre>
 ** try to compile helloword.m objective-C file and run the helloworld binary on nslu2.
 <pre>

@@ -1,0 +1,9 @@
+'''Home''':
+
+'''E-mail''': cbv at gmx dot net
+
+'''IRC''': server irc.gnustep.org, channel #GNUstep, nick cbv
+
+== About ==
+ I currently work as an IT-security consultant at a major German international airport.<br />
+ Though I'm not a programmer by trade, my main interest is in providing frameworks for cryptography, networking (BSD sockets).

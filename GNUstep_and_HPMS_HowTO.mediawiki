@@ -11,7 +11,7 @@ In this project we like to use GNUstep application as an example to demostrate t
 ==== Project Overview slides ====
  TBA.
 
-=== What is CPAM, CPAD and HPMS  ? ===
+==== What is CPAM, CPAD and HPMS  ? ====
 
 CPAM: Cross-platform Application Management.
 CPAD: Cross-platform Application Developement.
@@ -19,7 +19,7 @@ HPMS: Hyper Package Management System.
 PMS: Package Management system.
 This is a project to automate the process of creating GNUstep environment for a perticular OS platform.
 
-=== Why doing it ===
+==== Why doing it ====
 
 * Lots of time is spent by experienced GNUsteppers to assist new GNUsteppers with compiling the source, and this waste will continue to occur unless we resolve certain issues.
 * Time can be better spent on GNUstep developement, and not on the compling and packaging process.

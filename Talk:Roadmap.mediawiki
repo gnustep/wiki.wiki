@@ -40,3 +40,11 @@ The only distribution provided by the project itself should be the source distri
 
 For this to work, the Startup system will need to be enhanced to build a more complete environment. It'll need to check to see what is available and what the OS is (for FS layout) and do appropriate things from there.
 Maybe it needs to get information from a simple configuration file which a user can edit to specify what they want?
+
+== Comments on clarifications ==
+
+'''GNUstep RTE''' - Well, i think, that there should be some kind of 'launcher' application too. Some very simple app that can list and launch installed GNUstep applications. Something that can be described as ''computer-human interface to the gnustep environment''
+
+'''Packagers''' - I agree, that packaging should be matter of host operating system. However! GNUstep shuold have mechanisms and/or tools for managing GNUstep 'packages' such as applications and frameworks. The packages belong to the GNUstep Env., not to the host operating system, therefore installing an application can be compared to adding a new macro to the MS Word. Yes, it is very extreme analogy, however GNUstep is stand-alone guest environment interacting with its surroundings. Applications, frameworks and bundles are in fact 'modules' or 'plug-ins' of one environment.
+
+--[[User:Stefan Urbanek|Stefan Urbanek]] 15:13, 14 Mar 2005 (CET)

@@ -46,7 +46,7 @@ Please try to stay '''alphabetically''' ...
 
 === Development ===
 * [[DevelopmentKit]] - computer aided development
-* [http://homepage.mac.com/gandreas/ IDEKit] - Framework for programmer editors
+* [http://homepage.mac.com/gandreas/ IDEKit] - Framework for programmer editors (I have stated to port it to GNUstep, to know more you can contact me [[user:Qmathe | Quentin Mathé]])
 * [[KoKit]] : A framework '''collection''', that extends the functionality of GNUstep's [[Foundation]] and [[AppKit]].
 ** [http://www.knuddel.org/Projects/Kits/KoBase/ KoBase] - A low-lewel framework. It's main purpose is to provide simple to use debugging aids.
 ** [http://www.knuddel.org/Projects/Kits/KoFoundation/ KoFoundation] - Extension to [[Foundation]] framework.

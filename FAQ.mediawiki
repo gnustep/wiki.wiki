@@ -1,3 +1,8 @@
+[http://www.gnustep.org/resources/documentation/User/GNUstep/userfaq_toc.html User FAQ]
+[http://www.gnustep.org/resources/documentation/User/GNUstep/faq_toc.html Developer FAQ]
+
+Here are few FAQ from the old wiki :
+
 <MrBIOS-TS> WELCOME TO GNUSTEP! Don't ever ask these questions. Before you ask them, here are the answers!
 </tongue-in-cheek>
 

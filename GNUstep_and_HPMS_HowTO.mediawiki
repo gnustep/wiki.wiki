@@ -1031,7 +1031,7 @@ gnustep-core-1.10-gen-pkg-inst:
         (cd /opt/dist/cd;zip -r  gnustep-core-1.10.pkgadd.pkg-inst pkg-db.xml data.zip data.zip.md5; ${M5S}  gnustep-core-1.10.pkgadd.pkg-inst  |awk '{print $$1}' > gnustep-core-1.10.pkgadd.pkg-inst.md5)
         cd /opt/dist/cd;rm -f pkg-db.xml data.zip data.zip.md5
 gnustep-core-1.10-upload:
-        cd /opt/dist/cd;${RSYNC} -azpv gnustep-core-1.10.pkgadd.pkg-inst gnustep-core-1.10.pkgadd.pkg-inst.md5 root@gnustep.org:${DEST}/${ARCHI}
+        cd /opt/dist/cd;${RSYNC} -azpv gnustep-core-1.10.pkgadd.pkg-inst gnustep-core-1.10.pkgadd.pkg-inst.md5 root@gnustep.example.com:${DEST}/${ARCHI}
         cd /opt/dist/cd;rm -f /opt/dist/cd/pkg-db.xml gnustep-core-1.10.pkgadd.pkg-inst gnustep-core-1.10.pkgadd.pkg-inst.md5
 gnustep-core-1.10-clean:
         rm -rf /opt/TWWfsw/GNUstep /opt/dist/cd/GNUstp1a*

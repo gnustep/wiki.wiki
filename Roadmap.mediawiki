@@ -2,7 +2,7 @@
 
 Anyway, here is small list of what has to be done. Refine the list, prioritize and build the roadmap. Perhaps some checklist would help...
 
-== Version 1.0 ==
+== Version 1.0 (proposal) ==
 
 The GNUstep 1.0 is a meta-package that wraps together several frameworks, tools and applications together. There are two packages. One package serves as a runtime environment for users who would like to run GNUstep applications and tools. The other serves for developers.
 

@@ -49,6 +49,9 @@ If you "register" your prefix below, '''please''' stay in alphabetical order.
 * KF : [http://www.knuddel.org/Projects/Kits/KoFoundation/ KoFoundation]
 * KN : [http://www.knuddel.org/Projects/Kits/KoNet/ KoNet]
 
+=== L ===
+* LC: Lucene Port
+
 === M ===
 * Misc, MISC : [http://www.misckit.com/ MiscKit]
 

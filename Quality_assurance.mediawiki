@@ -22,4 +22,4 @@ Idea of a primitive test script for compilability:
  cd core
  ./build-all $test_directory/GNUstep-test-root &> test-log.txt
 
-[[Category:Procedures]]
+[[Category:Project procedures]]

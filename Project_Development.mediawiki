@@ -16,7 +16,7 @@ Contains:
 
 == IRC Channel ==
 
-Server: irc.freenode.net
+Server: irc.gnustep.org
 
 Channel: #gnustep
 

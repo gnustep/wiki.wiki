@@ -26,6 +26,13 @@ Following are procedures for installing GNUStep on different OS.
 === Sun Solaris Intel ===
 === HPUX 11.11 ===
 === Debian  ===
+
+Since Debian "Sarge" you can just say
+
+apt-get install x-window-system-core wmaker gnustep gnustep-devel gnustep-games
+
+to get GNUstep, X11 and Window Maker installed.
+
 === LiveCD for Intel ===
 === RedHat Linux ===
 === FreeBSD === 

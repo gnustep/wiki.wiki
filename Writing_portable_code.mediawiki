@@ -42,6 +42,9 @@ If your app is fairly small, you shouldn't be in for a great shock, but if your 
 
 === Porting from OPENSTEP (NS*) to GNUstep ===
 
+See the section on Porting from Cocoa.  Basically, porting from OPENSTEP is the same with the exception of the "Don'ts" (as those are not available on OpenStep) and the "Stubling Blocks" sections.
+
+Unless otherwise noted here, follow the instructions there.
 
 === Porting from GNUstep to Cocoa ===
 

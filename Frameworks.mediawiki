@@ -10,7 +10,7 @@
 
 [[StepTalk]] - Scripting framework
 
-[[GSWeb]] - Web Objects framework
+[[GNUstepWeb]] - WebObjects 4.x compatible framework that provides an MVC approach to building web applications and which integrates tightly with [[GDL2]] to provide easy access to database objects.
 
 == Other frameworks ==
 ''(not official parts of GNUstep project)''

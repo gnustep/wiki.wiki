@@ -1,6 +1,7 @@
 == Development ==
 
 * [[Roadmap]]
+* [[Quality assurance]]
 
 == Marketing ==
 

@@ -112,6 +112,29 @@ Thread model: posix
 gcc version 3.3.5
 [tjyang@dual unslung]$
    </pre> 
+* Testing objc on host linux machine.
+<pre>
+[tjyang@dual bin]$ pwd
+/home/tjyang/slug/unslung/toolchain/armv5b-softfloat-linux/gcc-3.3.5-glibc-2.2.5/armv5b-softfloat-linux/bin
+[tjyang@dual bin]$
+[tjyang@dual bin]$ cat hellow.m
+#include <stdio.h>
+
+int main(void)
+{
+   printf("Hello World\n");
+}
+[tjyang@dual bin]$ gcc hellow.m -lobjc -o hellow
+[tjyang@dual bin]$ file hellow
+hellow: ELF 32-bit LSB executable, Intel 80386, version 1 (SYSV), for GNU/Linux
+2.2.5, dynamically linked (uses shared libs), not stripped
+[tjyang@dual bin]$ ./hellow
+Hello World
+[tjyang@dual bin]$ uname -a
+Linux dual 2.4.21-9.ELsmp #1 SMP Thu Jan 8 17:08:56 EST 2004 i686 i686 i386 GNU/Linux
+[tjyang@dual bin]$
+
+</pre>
 * Second step is to use this cross compiler to compile a native compiler for armv5b cpu.
 
 References: http://lists.gnu.org/archive/html/discuss-gnustep/2005-02/msg00124.html

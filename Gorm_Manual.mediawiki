@@ -381,10 +381,13 @@ Now, you should see the palette in the set of palettes in the palette window.  S
 === Non Graphical Objects In A Palette ===
 You may recall the creation of a method called "-(void) finishInstantiate" in the previous section.  This section will make full use of that method.  Re-open the palette you created before, but this time add an image view to the window.   Then add to the image view, the icon you want to represent the non-graphical object.   Here you'll need to add an ivar to the MyPalette class in both Gorm and in your source code called, imageView.  Once you've done this make the connection between the image view and it's ivar.
 
-Assuming that the class is called "NonUIObject", in finish instantiate, you'll need to add the following line of code:
+Assuming that the class is called "NonUIObject", in finishInstantiate, you'll need to add the following line of code:
 
-  id obj = [NonUIObject new];
-  [self associateObject: obj type: IBObjectPboardType with: imageView];
+    -(void) finishInstantiate
+    {
+      id obj = [NonUIObject new];
+      [self associateObject: obj type: IBObjectPboardType with: imageView];
+    }
 
 This code has the effect of associating the non-ui object with the ui object you just added to represent it.  When you drag and drop the element which prepresents the object to something, it will copy the object, not the ui element, to the destination.
 

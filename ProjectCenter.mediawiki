@@ -1,0 +1,1 @@
+ProjectCenter is a clone of the ProjectBuilder application under OPENSTEP4.2/Mach.  It's main function is to manage the files which comprise the application, and manage any and all associated resources.   (This is a stub page, if you have more detail to add, please do so.)

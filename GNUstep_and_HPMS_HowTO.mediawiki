@@ -81,6 +81,9 @@ They have a simliar CPAM homegrown solution to deal with supporting open-source 
 
 === Integrate GNUstep developement process with TWW CPAM ===
 === Current TWW HPMS supported Systems ===
+
+please see http://www.thewrittenword.com/evaluate/ for current supported OS platforms.
+
 === Porting TWW HPMS to other OS ===
 You can help porting TWW tool to other OS, Currently following are being worked on alone. Helps are appreciated.
 

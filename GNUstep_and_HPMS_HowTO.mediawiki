@@ -41,10 +41,11 @@ This project is using CPAM tools created by TWW Inc.The commpany created TWW too
 
 They have a simliar CPAM homegrown solution to deal with supporting open-source across OS platform. That tool was dropped in favor of TWW's GPL opensourced tool sets. Currently TWW HPMS tool is used in certain part of the company.
 
-==== Project Teammember ====
+==== Team member ====
  T.J. Yang: tj_yang at hotmail dot com.
 
  Put your name and contact information here if you are serious on this project.
+
 === Plan ===
 
 * Introduce CPAM(Cross-Platform Application Management) tool implemented by TWW Inc. to GNUstep CPAD community

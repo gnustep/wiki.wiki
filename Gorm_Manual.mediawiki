@@ -1,4 +1,4 @@
-=== Guide to the Gorm application ===
+== Guide to the Gorm application ==
 
 Authors:
     Gregory John Casamento <greg_casamento@yahoo.com>
@@ -33,7 +33,7 @@ English.
 *  Pierre-Yves Rivaille <gnustep@rivaille.net> Is also a major contributor to the Gorm application.
 
 
-=== Overview ===
+== Overview ==
 
 Gorm is an application for creating the user interface (and possibly entire
 applications) for a GNUstep application.  Initially a close clone of the old
@@ -60,7 +60,7 @@ This manual assumes a working knowledge of Objective-C and C.  These are
 necessary prerequisites to understanding some of the technical details and 
 examples given here.
 
-==== Major features ====
+=== Major features ===
 
 *  Drag-and-drop creation of GUI elements from palettes.
 *  Run-time loading of additional palettes that may be written using an API
@@ -75,7 +75,7 @@ very similar to that of Apple/NeXTs interface Builder palette API.
 
 This manual is ment to cover basic operation of the Gorm application.  It is not meant to be a complete tutorial on GNUstep programming. 
 
-=== Usage ===
+== Usage ==
 
 Here is a description of the menu structure and what each menu does -
 
@@ -137,46 +137,6 @@ You use this if you want to use Gorm to edit an exisiting document.
 
 *  Quit: Quits the application.
 
-=== Implementation ===
-
-==== Notes on implementation ====
-
-The IB documentation on how object selection is managed and how editors and
-inspectors are used is unclear ... so I've gone my own way.
-
-1. When a document is loaded, the document object creates an editor attached
-to each top-level object in the user interface (NSMenu and NSWindow objects).
-
-These editors must be aware of their edited objects being clicked upon, and
-clicking on one of these should cause the corresponding editor to become the
-active editor.
-
-The active editor is responsible for handling selection of the edited object
-(and any objects below it in the object hierarchy).  Upon change of selection,
-the editor is responsible for sending an IBSelectionChangedNotification with
-the selection owner (normally the editor itsself) as the notification owner.
-
-The main application watches for these notifications in order to keep track
-of who has the selection.
-
-==== Connections ====
-
-The connection API is the same as that for IB, but with the extension that the
-document object must implement [-windowAndRect:forObject:] to return the
-window in which the object is being displayed, and the rectangle enclosing
-the object (in window base coordinates).
-
-This information is needed by Gorm so that it can mark the connection.
-
-The editors mananging the drag-and-drop operation for a connection must call:
-
-    [NSApp -displayConnectionBetween:and:]
-
-to tell Gorm to update its display.  This method sets the values currently returned by:
-
-    [NSApp -connectSource] and 
-    [NSApp -connectDestination]
-
 === Preferences ===
 
 The preferences panel contains a number of useful customizable options which can be used to modify the behavior of Gorm.
@@ -194,37 +154,28 @@ Controls whether the palettes window shows when Gorm is started.
 *  BackupFile:
 Determines if the old .gorm is moved to .gorm~ when the modified version is saved.
 
-=== Basic Concepts ===
+
+== Basic Concepts ==
 
 This chapter will explain some of the basic things you need to understand before starting work on a new application.
 
-==== Getting Started ====
+First you need to understand a few basic concepts. Gorm's main window includes a few standard entries which must be explained before we can proceed. The basic objects are abstract and they are being concretised on the runtime. They are:
 
-First you need to understand a few basic concepts.   Gorm's main window includes a few standard entries which must be explained before we can proceed.
+* an owner of the object model or the user interface - NSOwner
+* firs responder - an object or a view that will receive actions as first - NSFirst
+* a font manager representation - NSFont
 
-They are:
+'''NSOwner''' is the class which "owns" the interface.  This is, by default, [[NSApplication]], but it can be any class you like.   You can change it by selecting NSOwner in the document window and going to the "Custom Class" inspector in the inspectors window.  From there, you should see all of the classes which the NSOwner can assume.   We'll discuss more about this later when we go over how to create a new application
 
-*  NSOwner
+'''NSFirst''' is your interface to the responder chain.  NSFirst is representative of the current "first responder" in the application.  When you want a message, such as a changeFont: message, to go to the current first responder from, say, a menu, you connect the menu item to the NSFirst object in the document window.  By doing this, it means that whichever object has first responder status at that time in the application will become the reciever of the "changeFont:" message. 
 
-*  NSFirst
+'''NSFont''' represents the NSFontManager object for the application.  This object is a shared singleton.   This means that, for any given app, there should be only one instance of the object.   This object is generally added to the document window when another objec, such as a Font menu item, is added to the interface, which, in turn, requires that this object be added to the document.
 
-*  NSFont
-
-===== What is NSOwner? =====
-
-NSOwner is the class which "owns" the interface.  This is, by default, NSApplication, but it can be any class you like.   You can change it by selecting NSOwner in the document window and going to the "Custom Class" inspector in the inspectors window.  From there, you should see all of the classes which the NSOwner can assume.   We'll discuss more about this later when we go over how to create a new application
-
-===== What is NSFirst? =====
-
-NSFirst is your interface to the responder chain.  NSFirst is representative of the current "first responder" in the application.  When you want a message, such as a changeFont: message, to go to the current first responder from, say, a menu, you connect the menu item to the NSFirst object in the document window.  By doing this, it means that whichever object has first responder status at that time in the application will become the reciever of the "changeFont:" message. 
-
-====== Responders ======
+=== Responder and responder chain ===
 
 A responder is any subclass of NSResponder.  This includes NSWindow, NSView and all of the NSControl subclasses.
 
-====== The Responder Chain ======
-
-The responder chain is a sequence of objects which are called to determine where a message sent to the first responder will go.   A message invoked on the first responder will be invoked on the first object in the responder chain which responds to that message.
+The '''responder chain''' is a sequence of objects which are called to determine where a message sent to the first responder will go.   A message invoked on the first responder will be invoked on the first object in the responder chain which responds to that message.
 
 The object which this message will be called on is determined in the method [NSApplication targetForAction:].  The call sequence is as follows, it will only proceed to the next step in each case if the current step fails to respond to the message which was invoked:
 
@@ -239,10 +190,6 @@ The object which this message will be called on is determined in the method [NSA
 *  and finally, it tries the NSApplication delegate.
 
 If all of the options in this list are exhausted, it then gives up and returns nil for the object which is to respond.
-
-===== What is NSFont? =====
-
-NSFont represents the NSFontManager object for the application.  This object is a shared singleton.   This means that, for any given app, there should be only one instance of the object.   This object is generally added to the document window when another objec, such as a Font menu item, is added to the interface, which, in turn, requires that this object be added to the document.
 
 ==== The awakeFromNib method ====
 
@@ -499,3 +446,42 @@ My advice is never to do this, ever.  Some have said that "they're plain text an
 If you've selected the custom class by clicking on an existing object and then selecting a subclass in the Custom Class Inspector in Gorm's inspector panel, then when the .gorm file is saved, Gorm must use what is called a template to take the place of the class so that when the .gorm is unarchived in the running application, the template can become the custom subclass you specified.  Gorm has no way of knowing about the additional attributes of your subclass, so when it's archived the template depends on the encodeWithCoder: of the existing class.  Also, when AppKit loads the .gorm file, the initWithCoder: on the subclass is called to allow the user to do any actions, except for additional encoding, which need to be done at that time.  This is particularly true when non-keyed coding is used, since, with keyed coding, it's possible to skip keys that are not present.  The application may not crash if keyed coding is used, but Gorm would still not know about the additional attributes and would not be able to persist them anyway.
 
 Please see information in previous chapters regarding palettes, if you would like to be able to add your classes to Gorm so that they don't need to be replaced by templates, or proxy objects.
+
+== Implementation details ==
+
+This chapter describes some details about implementation of various features of Gorm. You should read it if you are a developer that would like to add custom objects, inspectors or would like to do other Gorm development.
+
+The IB documentation on how object selection is managed and how editors and
+inspectors are used is unclear ... so the author of Gorm gone his own way.
+
+When a document is loaded, the document object creates an editor attached
+to each top-level object in the user interface (NSMenu and NSWindow objects).
+These editors must be aware of their edited objects being clicked upon, and
+clicking on one of these should cause the corresponding editor to become the
+active editor.
+
+The ''active editor'' is responsible for handling selection of the edited object
+(and any objects below it in the object hierarchy).  Upon change of selection,
+the editor is responsible for sending an IBSelectionChangedNotification with
+the selection owner (normally the editor itsself) as the notification owner.
+
+The main application watches for these notifications in order to keep track
+of who has the selection.
+
+=== Connections ===
+
+The connection API is the same as that for [[Interface Builder|IB]], but with the extension that the
+document object must implement [-windowAndRect:forObject:] to return the
+window in which the object is being displayed, and the rectangle enclosing
+the object (in window base coordinates).
+
+This information is needed by Gorm so that it can mark the connection.
+
+The editors mananging the drag-and-drop operation for a connection must call:
+
+    [NSApp -displayConnectionBetween:and:]
+
+to tell Gorm to update its display.  This method sets the values currently returned by:
+
+    [NSApp -connectSource] and 
+    [NSApp -connectDestination]

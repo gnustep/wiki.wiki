@@ -71,8 +71,8 @@ Instead of explaining what blocks enclosed by [ ... ]  are, try following exampl
 
 Cycles are created using blocks:
 
- 1 to: 10 do: [[ :i | Transcript showLine: (i description) ]
- 0 to: 100 step: 10 do: [[ :i | Transcript showLine: (i description) ]
+ 1 to: 10 do: [ :i | Transcript showLine: (i description) ]
+ 0 to: 100 step: 10 do: [ :i | Transcript showLine: (i description) ]
 
 Other possibilities are:
 
@@ -81,7 +81,7 @@ Other possibilities are:
 
 like:
 
- a := 0 . [[ a < 10 ] whileTrue: [[ a := a + 1 . Transcript showLine: (a description) ]
+ a := 0 . [ a < 10 ] whileTrue: [ a := a + 1 . Transcript showLine: (a description) ]
 
 === Array iteration ===
 

@@ -1,27 +1,3 @@
-'''Note''': Anyone know how to convert [http://www.gnustep.org/resources/documentation/User/GNUstep/gnustep-howto_toc.html Platform Compatibility HowTO]source into wiki language, so we can work on others' effort?
-
-Following are procedures for installing GNUstep on different Operating Systems.<br>
-
-
-=== AIX ===
-
-=== BSD ===
-==== Darwin ====
-===== Intel =====
-===== PowerPC =====
-==== FreeBSD ==== 
-
-
-==== NetBSD ====
-==== OpenBSD ====
-
-
-==== Slackware ====
-==== SuSE ====
-
-=== Solaris ===
-==== Intel ====
-==== Sparc ====
 
 === Overview ===
 Given GNUstep's cross-platform declaration on application development activities, so should the application mangement activies cross-platform united.

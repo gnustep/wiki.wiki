@@ -9,8 +9,6 @@
 
 [[Contact]] - mailing lists, IRC channel
 
-[[Roadmap]]
-
 [[Project development]]
 
 [[Architecture]]

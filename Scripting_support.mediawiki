@@ -1,5 +1,7 @@
 == Introduction ==
 
+''Note: if something is not clear, add questions under the discussion tab or ask [[user:Stefan Urbanek|the author]] directly.''
+
 To make a tool or an application scriptable you need to prepare:
 
 * objects for scripting

@@ -15,6 +15,9 @@ Plan
     depot formats. 
 
 3. Write tutorial on learning TWW CPAM.
+   I am willing to help/assist a few person to get familliar with TWW tools
+   if they promise me to write up what they learned in a tutorial article.
+   As you can see I am really not good on documenation work.
 
 4. Integrate GNUstep developement process with TWW CPAM.
 

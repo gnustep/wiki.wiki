@@ -4,6 +4,8 @@
 * [[GNUstep release procedure]]
 * [[Quality assurance]]
 
+* [[Ideas]]
+
 == Marketing ==
 
 * [[Marketing CD]]

@@ -37,7 +37,7 @@ In order to better describe the cross-platform package management activities, fo
 TBA.
 
 ==== Why doing it ====
-A software compiling process is very complex and need to be exact on what other software you need to compiled with and how you configure the compilation flags to the compiler.
+A software compiling process is very complex and need to be exact on what other software you need to compile with and how you configure the compilation flags to the compiler. This complex words can actually be digitalize into a script and be repeatable by easy commands without waiting for the guru give you a hint. 
 
 * Lots of time is spent by experienced GNUsteppers to assist new GNUsteppers with compiling the source, and this waste will continue to occur unless we resolve certain issues.
 * Time can be better spent on GNUstep developement, and not on the compling and packaging process.

@@ -10,7 +10,7 @@ Here are few FAQ from the old wiki :
 :'''Q.''' Why don't you just have Gorm output Renaissance files?<br/>
 :'''A.''' Philosophical and architectural incompatibilities.
 
-:'''Q.''' Is there a way to install GNUStep on MacOS-X? Perhaps some howto?<br/>
+:'''Q.''' Is there a way to install GNUstep on Mac OS X? Perhaps some howto?<br/>
 :'''Q.''' Is there any way to use gnustep-make and gnustep-base without using openapp/opentool?<br/>
-:'''Q.''' Can GNUStep help with porting applications from MacOS-X? Is there any HOWTO on that? See for example Tamsys http://sourceforge.net/projects/tamsys. How difficult it should be to port it to Linux+GNUStep?<br/>
+:'''Q.''' Can GNUstep help with porting applications from MacOS-X? Is there any HOWTO on that? See for example Tamsys http://sourceforge.net/projects/tamsys. How difficult it should be to port it to Linux and GNUstep?<br/>
 :'''A.''' Somehow relevant may be discussion on http://groups.google.com/groups?th=f8a07de1a707dbeb. Is there anything more?

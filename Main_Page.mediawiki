@@ -41,9 +41,9 @@ CPAD: Cross-Plaform Application Development, a solution to enable software appli
 
 CPAM: Cross-Platform Application Management, a solution to enable easy and consistent application management. TWW's HPMS is one of the solutions.
 
-PMS: Package Management System.
+PMS: Package Management System. Examples: RPM,MSI,dpkg,inst,lpp,portage,installsield,HP SD-UX ...
 
-HPMS: Hyper Package Management System. A PMS above different PMS.
+HPMS: Hyper Package Management System. A PMS above different PMSs and shield package developer from local PMS to be able to  consistently create and maintain software packages.
 
 == About Wiki ==
 

@@ -1,6 +1,6 @@
 Stefan Urbanek, please modify whatever you see fit, even delete this page.
 
-GNUstep installation process should be and could be as simple as "pkg-inst GNUstep-1.0" across GNUstep supported OS plaforms. Given GNUstep's cross-platform declaration on application development activities, so should the application mangement activies cross-platform consistentlt. But in oder to get there, following need to be done. 
+GNUstep installation process should be and could be as simple as "pkg-inst GNUstep-1.0" across GNUstep supported OS plaforms. Given GNUstep's cross-platform declaration on application development activities, so should the application mangement activies cross-platform united. But in oder to get there, following need to be done. 
 
 GNUstep package creation automation project.
 

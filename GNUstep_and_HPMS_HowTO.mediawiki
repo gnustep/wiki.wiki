@@ -1,14 +1,13 @@
-
 === Overview ===
 Given GNUstep's cross-platform declaration on application development activities, so should the application mangement activies cross-platform united.
 
 GNUstep installation process should be and could be as simple as "pkg-inst GNUstep-1.0" across GNUstep supported OS plaforms. But in oder to get there, following need to be done. 
 
 GNUstep package creation automation project.
-=== What is CPAM  ===
+=== What is CPAM  ?===
  This is a project to automate the process of creating GNUstep environment for a perticular OS platform. 
 
-=== Why doingit ===
+=== Why doing it ===
 ** Lots of time is spent by experienced GNUsteppers to assist new GNUsteppers with compiling the source, and this waste will continue to occur unless we resolve certain issues.
 ** Time can be better spent on GNUstep developement, and not on the compling and packaging process.
 ** Easy installation and removal of GNUstep encourges the deployment of GNUstep in corporate environments.
@@ -28,7 +27,8 @@ GNUstep package creation automation project.
 ** I am willing to help/assist a few persons to get familliar with TWW tools if they promise to write up what they learned in a tutorial article. As you can see I am really not good on documenation work.
 
 === Integrate GNUstep developement process with TWW CPAM ===
-
+=== Current TWW HPMS supported Systems ===
+=== Porting TWW HPMS to other OS ===
    
 === Notes from TJ Yang ===
   In this paragrah, I just want to make sure above out of nowhere text not treated as spam.

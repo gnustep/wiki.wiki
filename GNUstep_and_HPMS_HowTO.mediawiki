@@ -95,8 +95,10 @@ They have a simliar CPAM homegrown solution to deal with supporting open-source 
 
 ==== FreeBSD ====
 
-=== TWW HPMS tool introduction  ===
-TWW Inc. design their tool to match the software engineering processes. Software engineering process include desgin and implement software to produce source codes. The source codes will then need to be built,packaged and be managed.
+=== Package Management Processes  ===
+
+Software engineering process include desgin and implement software via software developers to generate source codes. The source codes will then need to be built,packaged and be managed. 
+We can divide software packagement into three steps.
 
 * Software build process(SB) and SB can be devided into following processes on a build machine
 ** source unpack
@@ -119,6 +121,8 @@ TWW Inc. design their tool to match the software engineering processes. Software
 ** auto installation upon package dependence.
 ** installation from application depot.
 
+=== TWW HPMS introduction ===
+TWW Inc. design their tool to match the software engineering processes. 
 For above three main processes, TWW tool has sbutils,pbutils and pkgutils to map those activities.
 
 === Notes about TWW Inc. ===

@@ -63,8 +63,7 @@ They have a simliar CPAM homegrown solution to deal with supporting open-source 
   I have been working as a system administator and I am interested 
   to bring the CPAM experience to work on this project. I promised myslef to digitalize the 
   compiling process when "Adam Fedor" kindly answered my emails regarding to the compiling issues
-  I econcuntered.
- 
+  I econcuntered. 
   Please email me if you have comment/questions. 
   For detail about TWW, please see http://www.thewrittenword.com.
   I have used CPAM tool at work to bring cross-platform open-source software support 

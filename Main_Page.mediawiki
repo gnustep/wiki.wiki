@@ -38,10 +38,6 @@
 
 [[Scripting]]
 
-[[Writing portable code]]
-
-[[Porting NeXTSTEP/OPENSTEP Applications]]
-
 == [[Glossary]] ==
 
 == About Wiki ==

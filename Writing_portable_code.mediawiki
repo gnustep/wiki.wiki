@@ -1,14 +1,64 @@
-GNUstep opens up some fairly interesting opportunities to target a number of platforms with the same source code, for example porting MacOS X Cocoa applications to Linux, the BSDs, other Unices and (ultimately) Windows without significant re-engineering effort or degraded end-user functionality. 
+GNUstep opens up some fairly interesting opportunities to target a number of platforms with the same source code, for example porting Mac OS X Cocoa applications to Linux, the BSDs, other Unices and (ultimately) Windows without significant re-engineering effort or degraded end-user functionality. 
 
 Some portability gotchas are listed below (please update when you run into a new one!):
 
-== MacOS X to GNUstep ==
+== Porting Applications ==
 
-OS-X developers should try and avoid CoreFoundation as this will complicate your dependency situation on non-Mac hosts, even if that part of CoreFoundation has actually been ported.
+=== Porting from GNUstep to Cocoa ===
+
+tbd.
+
+=== Porting from Cocoa to GNUstep ===
+
+Porting from Cocoa to GNUstep has different aspects.
+
+First there is the compatibility of the basic Foundation Kit and Application Kit. We support a lot of classes, but not all of them and the same is true for specific methods, Specifically newly introduced classes and methods may still be missing as GNUstep started out aiming at OpenStep compatibility.
+
+Second you have all the additional frameworks and libraries programmers on Mac OS X take for granted, for some of them free replacements exists, for most they are still missing.
+
+Mac OS X developers should try and avoid CoreFoundation as this will complicate your dependency situation on non-Mac hosts, even if that part of CoreFoundation has actually been ported.
 
 GNUstep Base and the FoundationKit offer many parts of the CoreFoundation functionality in a natural Objective-C manner.
 
-When you need to distinguish between Cocoa and GNUstep, you may use the following
+
+
+==== The porting itself ====
+
+short overview:
+* write a makefile 
+* convert your NIB files to gmodel
+* provide an Info.plist.
+
+detailed instructions:
+# you need to write a new GNUstep make file for the project (very easy, still there is currently no automatic way to do so) 
+# you need to convert the NIB files to GNUstep format. At some point in time GORM will be able to read NIB files, but currently you need to use the gmodel intermediate format for this and for this the above mentioned tools are used.
+
+==== Don'ts ====
+
+Don't use anything we do not provide:
+
+* don't use CoreFoundation
+* don't use KeyChain
+* don't use Carbon
+* don't use Quartz
+* don't use QuickTime
+
+gcc mainline currently doesn't support ObjC++ although it is already in the works somewhat (expected for gcc 4.1). that means:
+
+* don't use WebKit (currently)
+
+== Stumbling Blocks ==
+
+* Apple's Cocoa.h
+
+it is there to enable pre-compiled headers and speed up compile time thusly. Anyway, it contains just two lines:
+
+ #import <Foundation/Foundation.h>
+ #import <AppKit/AppKit.h>
+
+So you can easily work around this by providing your own or replace your include of <Cocoa/Cocoa.h> with just the above, which will also work on OS-X.
+
+* When you need to distinguish between Cocoa and GNUstep, you may use the following
 
  #ifdef GNUSTEP
      ''/* GNUstep code goes here ... */''
@@ -16,10 +66,6 @@ When you need to distinguish between Cocoa and GNUstep, you may use the followin
      ''/* OS-X Cocoa native code goes here ... */''
  #endif
 
-Replace your include of <Cocoa/Cocoa.h> with the following, which will also work on OS-X:
-
- #import <Foundation/Foundation.h>
- #import <AppKit/AppKit.h>
 
 
 ''' ''FIXME: add following:'' '''

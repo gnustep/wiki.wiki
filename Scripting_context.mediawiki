@@ -1,6 +1,6 @@
 == Objects in Scripting Environments ==
 
-In most scripting environments, including Common or application environment there are available following objects:
+In most scripting environments in [[StepTalk]], including Common or application environment there are available following objects:
 
 * '''Environment''' - current scripting environment
 * '''Transcript''' - shared transcript
@@ -30,3 +30,6 @@ You can get standard GNUstep objects:
 |+
 | Distributed notification center || [[NSDistributedNotificationCenter]] defaultCenter
 |}
+
+
+[[Category:Scripting]]

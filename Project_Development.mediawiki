@@ -16,10 +16,25 @@ Contains:
 
 == IRC Channel ==
 
-Server: irc.gnustep.org
+You can talk to some (not all use IRC) GNUstep developers on IRC:
 
-Channel: #gnustep
+'''Server''': ''irc.gnustep.org'' or ''irc.gnu.org'' or ''irc.debian.org''
+<br>
+'''Channel''': #gnustep
 
-(see [[Contact]])
+Configure your IRC client and join the channel:
+
+ /join #GNUstep
+
+Examples of IRC clients you can use: [http://www.xchat.org/ xchat] (UNICES and Windows), [http://gaim.sourceforge.net gaim] (UNICES and Windows), [http://www.mirc.com/ mirc] (Windows) or [http://www.aeruder.net/talksoup/ TalkSoup] on GNUstep's [http://livecd.gnustep.org/ LiveCD for Intel].
+
+== News Groups ==
+
+http://www.gmane.org carries the GNUstep mailinglists by NNTP
+
+
+
+
+
 
 [[Category:Project procedures]]

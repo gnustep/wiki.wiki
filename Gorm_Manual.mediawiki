@@ -378,7 +378,7 @@ After the palette is built you're ready to load it into Gorm.  Go to the prefere
 
 Now, you should see the palette in the set of palettes in the palette window.  Simply scroll over to it and select it's icon.   When you do this, you should see the view that you set up using the custom view displayed as an actual instance.  Note that we used one of the techniques listed above, it is possible to use any of the three for any object you add to your palette.     You can now drag the view from the palette to a new window. 
 
-=== Non Graphical Objects In A Palette ===
+=== Non-Graphical Objects In A Palette ===
 You may recall the creation of a method called "-(void) finishInstantiate" in the previous section.  This section will make full use of that method.  Re-open the palette you created before, but this time add an image view to the window.   Then add to the image view, the icon you want to represent the non-graphical object.   Here you'll need to add an ivar to the MyPalette class in both Gorm and in your source code called, imageView.  Once you've done this make the connection between the image view and it's ivar.
 
 Assuming that the class is called "NonUIObject", in finishInstantiate, you'll need to add the following line of code:

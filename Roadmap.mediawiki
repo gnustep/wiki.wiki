@@ -4,11 +4,25 @@ Anyway, here is small list of what has to be done. Refine the list, prioritize a
 
 == Version 1.0 ==
 
-''What needs to be done for GNUstep 1.0? Can someone provide a check-list? In the checklist, please provide a severity of the task, whether it is a blocker or if we can live without that.''
+The GNUstep 1.0 is a meta-package that wraps together several frameworks, tools and applications together. There are two packages. One package serves as a runtime environment for users who would like to run GNUstep applications and tools. The other serves for developers.
 
-There are many parts of GUI that are not finished, though they do not come up as often in applications as the parts that are finished.  They are marked in the code by "//FIXME" usually.  One example is handling of scrollbars of multiple widths.  OpenStep provides for both two fixed scrollbar widths (normal and small) and a variable-width option.  Neither are supported in GUI (but are not used that often).
+=== GNUstep 1.0 - runtime ===
 
-Base is almost entirely complete, excepting some Number formatting capabilities and maybe a couple of other things listed in the bug tracker.
+* make 1.10.0
+* base 1.10.1
+* GUI 0.9.4
+* back 0.9.4
+
+* Camaelon x.x.x (?)
+* GWorkspace x.x.x (?)
+* Terminal.app x.x.x (?)
+
+=== GNUstep 1.0 - development environment ===
+
+* ''packages from the runtime environment''
+* Gorm 0.9.0
+* ProjectCenter 0.4.2
+* EasyDiff x.x.x
 
 == Version 1.1 ==
 

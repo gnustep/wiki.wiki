@@ -73,11 +73,17 @@ Download ffcall from the GNUstep website, and type:
 
 Download the following packages:
 
+[http://sourceforge.net/project/showfiles.php?group_id=23617&package_id=73290 Download libintl]
+
  libintl-0.11.5-2.bin.zip
  libintl-0.11.5-2.lib.zip
 
+[http://sourceforge.net/project/showfiles.php?group_id=23617&package_id=17090 Download libiconv]
+
  libiconv-1.8.1-bin.zip 
  libiconv-1.8.1-lib.zip 
+
+[http://sourceforge.net/project/showfiles.php?group_id=23617&package_id=16861 Download zlib]
 
  zlib-1.2.2-bin.zip
  zlib-1.2.2-lib.zip

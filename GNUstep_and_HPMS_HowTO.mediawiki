@@ -26,7 +26,6 @@ This is a project to automate the process of creating GNUstep environment for a 
 
 === How ===
 === When ===
-With 10 years of effort on the fundation works other steppers has done, we hope we can do better by standing on  top of their sholders.
 
 === Who ===
 

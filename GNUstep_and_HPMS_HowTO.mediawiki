@@ -12,8 +12,12 @@ GNUstep installation process should be and could be as simple as "pkg-inst GNUst
 
 Parden the dust, TBA.
 
-=== What is CPAM, CPAD and HPMS  ?===
+=== What is CPAM, CPAD and HPMS  ? ===
 
+CPAM: Cross-platform Application Management.
+CPAD: Cross-platform Application Developement.
+HPMS: Hyper Package Management System.
+PMS: Package Management system.
 This is a project to automate the process of creating GNUstep environment for a perticular OS platform.
 
 === Why doing it ===

@@ -1,0 +1,29 @@
+{| border="1" cellpadding="2"
+! Date         !! Application and Link  !!  Version
+|-
+|26 Dec 2002   ||   [http://sourceforge.net/projects/interfacewm InterfaceWM]    ||   0.2.1
+|-
+|30 Dec 2002   ||   [http://www.gnustep.it/enrico/gworkspace GWorkspace.app]    ||   0.4.5
+|-
+|26 Dec 2002   ||   [http://www.gnustep.us/modules.php?op=modload&amp;name=News&amp;file=article&amp;sid=63&amp;mode=thread&amp;order=0&amp;thold=0 GNUstep Renaissance]    ||   Initial release
+|-
+|25 Dec 2002   ||   [http://steptalk.host.sk/ StepTalk], [http://steptalk.host.sk/download.html Download]    ||   0.6.2
+|-
+|07 Dec 2002   ||   [http://linuks.mine.nu/andy/talksoup TalkSoup]    ||   0.05
+|-
+|06 Dec 2002   ||   [ftp://ftp.gnustep.org/pub/gnustep/dev-apps Gorm]    ||   0.2.0
+|-
+|22 Nov 2002   ||   [http://www.gnustep.org/resources/documentation/gnustep-gui-ANNOUNCE GNUstep-gui] and [http://www.gnustep.org/resources/documentation/gnustep-back-ANNOUNCE GNUstep-back]    ||   0.8.3 (unstable)
+|-
+|20 Nov 2002   ||   [http://www.gnustep.org/resources/documentation/gnustep-base-ANNOUNCE GNUstep-base] and [http://www.gnustep.org/resources/documentation/gnustep-make-ANNOUNCE GNUstep-make]    ||   1.5.1 (unstable)
+|-
+|18 Nov 2002   ||   [http://gsburn.sourceforge.net/ GSburn.app] has been released    ||   0.2.2
+|-
+|17 Nov 2002   ||   [http://andyruder.tripod.com/netclasses netclasses]    ||   0.991
+|-
+|11 Nov 2002   ||   [http://gnustep-apps.org/fabien/Toyviewer_Port ToyViewer-Port]    ||   0.3
+|-
+|14 Oct 2002   ||   [ftp://ftp.gnustep.org/pub/gnustep/dev-apps Gorm] snapshot release. Please test this!    ||   0.1.9
+|-
+|14 Oct 2002   ||   [http://www.gnustep.org/resources/documentation/gnustep-gui-ANNOUNCE gui], [http://www.gnustep.org/resources/documentation/gnustep-back-ANNOUNCE back]    ||   0.8.2 (unstable)
+|}

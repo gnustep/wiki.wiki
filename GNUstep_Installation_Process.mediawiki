@@ -33,12 +33,17 @@ Plan
 * Following lines can be deleted later. 
   I just want to make above out of nohere text not treated as spam.
   My name is T.J. Yang(tj_yang at hotmail dot com), 
-  I have been working as a system administator and I am intrested 
-  to bring the work experience to work on this task. 
+  I have been working as a system administator and I am interested 
+  to bring the CPAM experience to work on this project. I promised myslef to digitalize the 
+  compiling process when "Adam Fedor" was kindly answer my emails regarding to the compiling issues
+  econcuntered.
+ 
   Please email me if you have comment/questions. 
   
-  For detail about TWW, please see http://www.thewrittenword.com, 
+  For detail about TWW, please see http://www.thewrittenword.com.
+
   I have used their CPAM at work to bring cross-platform open-source software support 
-  nightmare under control. 
+  nightmare under control. TWW CPAM tool is battle field tested ;)
+
   All the TWW tools and sources of their supported packages are GPL open-source 
   free of charge but not their support labor.

@@ -50,6 +50,8 @@ the IRC channel #gnu-kbsd on irc.gnu.org
 ==== NetBSD ====
 Installing GNUstep from pkgsrc is really straight-forward for NetBSD if you're using a recent pkgsrc distribution. NetBSD/i386 has no known problems right now, however there are reports of crashout problems for gdomap on NetBSD/sparc which may be related to ffi/ffcall issues.
 
+In terms of pre-requisites, ensure you've got a working X11 environment on your system and preferrably are using WindowMaker as your window manager. 
+
 '''Build instructions'''
 
 To install GNUstep, you need to cd to your pkgsrc tree and then cd to the right package directory, on my system:

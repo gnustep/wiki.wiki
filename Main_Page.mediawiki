@@ -1,1 +1,3 @@
-[http://meta.wikimedia.org/wiki/MediaWiki_development WikiDoc]
+[http://meta.wikimedia.org/wiki/MediaWiki_development Wiki Dev Doc]
+[http://meta.wikimedia.org/wiki/MediaWiki_User%27s_Guide User'sGuide]
+[http://wikipedia.sourceforge.net WikiPedia]

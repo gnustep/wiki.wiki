@@ -34,8 +34,6 @@
 
 [[Development Subprojects]]
 
-[[ GNUstep and HPMS HowTO ]]
-
 == [[Glossary]] ==
 
 == About Wiki ==

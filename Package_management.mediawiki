@@ -34,4 +34,4 @@ Multi-platform packages make sense for some application providers, especially if
 
 == Proposed solutions ==
 
-[[GNUstep and HPMS HowTO]]
+http://en.wikibooks.org/wiki/CPAM_with_TWW

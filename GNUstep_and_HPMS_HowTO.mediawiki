@@ -173,7 +173,7 @@ total 542
   need such kind of service. T.J. Yang is just one of happy customer of TWW Inc.
 
 == Examples ==
-=== gnustep-core-1.0 software build process in a XML file===
+=== Software Build: gnustep-core-1.0.sb in a XML file ===
 This sb file can reproduce the build process with following command
 
 sb gnustep-core-1.10.sb;sb -i gnustep-core-1.10.sb
@@ -854,5 +854,131 @@ Gnustep core packges
   </program>
 </programs>
 [root]
+
+</pre>
+
+=== Package build: gnustep-core-1.0.pb in a XML file===
+This pb file can reproduce the package build process with following command
+to generate a native package for a local PMS.
+
+pb -1 gnustep-core-1.10.pb
+
+Note: HPUX portion of instruction is most like not correct.
+<pre>
+[aty010-adm:ilad2140] cat  gnustep-core-1.10.pb
+<?xml version="1.0"?>
+<packages>
+  <package name="gnustep-core" version="1.10" revision="1">
+    <package-manager name="depot">
+      <title>GNUstep</title>
+      <vendor>GNU Free Software Foundation.</vendor>
+      <description >
+GNUstep is a cross-platform, object-oriented framework for desktop application development.
+      </description>
+      <install-name>GNUstep</install-name>
+
+      <pkgname-base>TWccase</pkgname-base>
+
+      <version>1.10</version>
+      <revision>1</revision>
+<!--
+      <files>
+      <file>/var/adm/atria</file>
+      <file>/sbin/init.d/atria</file>
+      </files>
+-->
+      <subpkg type="conf">
+      </subpkg>
+      <subpkg type="runtime">
+      </subpkg>
+    </package-manager>
+
+    <package-manager name="pkgadd">
+      <category>System Environment/Daemons</category>
+      <title>GNUstep</title>
+      <vendor>GNU Free Software Foundation.</vendor>
+      <description >
+GNUstep is a cross-platform, object-oriented framework for desktop application development.
+      </description>
+
+      <install-name>GNUstep</install-name>
+      <pkgname-base>GNUstp1a</pkgname-base>
+      <version>1.10</version>
+      <revision>1</revision>
+<!--
+      <files>
+      <file>/var/adm/atria</file>
+      <file>/etc/init.d/atria</file>
+      </files>
+
+      <init name="/etc/init.d/TWWgnustep50"
+        path="pkg/init-sol"/>
+      <init link-src="/etc/rc2.d/S79TWWgnustep50"
+        link-dest="/etc/init.d/TWWgnustep50"/>
+      <init link-src="/etc/rc1.d/K19TWWgnustep50"
+        link-dest="/etc/init.d/TWWgnustep50"/>
+      <init link-src="/etc/rc0.d/K19TWWgnustep50"
+        link-dest="/etc/init.d/TWWgnustep50"/>
+
+      <config>/etc/init.d/TWWgnustep50</config>
+
+-->
+
+      <subpkg type="runtime">
+<!--
+        <postinstall path="pkg/postinstall-sol"/>
+        <preremove   path="pkg/preremove-sol"/>
+        <preinstall  path="pkg/preinstall-sol"/>
+        <postremove  path="pkg/postremove-sol"/>
+-->
+      </subpkg>
+
+
+      <changelog>
+        <change date="2004 Sept 28" revision="1"
+        author="T.J. Yang" email="tj_yang@hotmail.com">
+          <item><para> GNUstep core  1.10 for Solaris </para></item>
+        </change>
+      </changelog>
+    </package-manager>
+
+    <package-manager name="rpm4">
+      <category>System Environment/Daemons</category>
+      <title>ClearCase 1.10</title>
+      <vendor>GNU Free Software Foundation.</vendor>
+
+      <description >
+GNUstep is a cross-platform, object-oriented framework for desktop application development.
+      </description>
+
+      <install-name>GNUstep</install-name>
+
+      <pkgname-base>TWgnustep</pkgname-base>
+
+      <version>1.10</version>
+      <revision>1</revision>
+
+      <subpkg type="conf">
+      </subpkg>
+      <subpkg type="runtime">
+        <postinstall path="pkg/postinstall-linux"/>
+        <preremove   path="pkg/preremove-linux"/>
+<!--
+        <preinstall  path="pkg/preinstall-sol"/>
+        <postremove  path="pkg/postremove-sol"/>
+-->
+      </subpkg>
+
+
+<!--
+      <files>
+      <file>/var/adm/atria</file>
+      <file>/etc/rc.d/init.d/gnustep</file>
+      </files>
+-->
+    </package-manager>
+  </package>
+</packages>
+[aty010-adm:ilad2140]
 
 </pre>

@@ -12,6 +12,7 @@ In this project we like to use GNUstep application as an example to demostrate t
  TBA.
 
 ==== What is CPAM, CPAD and HPMS  ? ====
+In order to better describe the cross-platform package management, following terms are defined.
 
 * CPAM: Cross-platform Application Management.
 

@@ -28,11 +28,11 @@
 
 [[Frameworks]]
 
-[[Dependencies]]
-
 [[Installation process]]
 
 [[Portability]]
+
+[[Scripting]]
 
 == [[Glossary]] ==
 

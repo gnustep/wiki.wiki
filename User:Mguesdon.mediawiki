@@ -1,0 +1,9 @@
+== Manuel Guesdon ==
+
+
+'''Home''': [http://www.orange-concept.com Orange Concept]
+
+'''Email''': mguesdon [at] orange-concept.com
+
+
+'''GNUstep Stuff''': [http://www.gnustepweb.org GNUstepWeb] and gdl2

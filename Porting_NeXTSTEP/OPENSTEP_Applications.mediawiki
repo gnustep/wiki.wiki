@@ -1,4 +1,4 @@
-= Applications already ported
+= Applications already ported =
 
 == Cenon ==
 
@@ -6,7 +6,7 @@
 
 == TimeMon ==
 
-= Applications that are being ported =
+= Applications currently being ported =
 
 == Chess ==
 

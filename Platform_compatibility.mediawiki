@@ -76,6 +76,8 @@ Here is an answer from gnustep irc channel:
 === Windows ===
 ==== Cygwin ====
 ==== MingW ====
+=== SFU ===
+Microsfot's Server For Unix.
 
 === Others ===
 ==== LiveCD for Intel ====

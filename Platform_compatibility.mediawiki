@@ -92,7 +92,7 @@ Find the instructions to install and the CD itself [http://livecd.gnustep.org/ h
 ==== Linksys NSLU2 ====
 * First thing need to happen is to gnerate a gcc cross compiler with objc enabled. Current nslu2 supported gcc only has c and c++ enabled when building the crosstool-native package.
 
-* We got the first step done ;)
+** We got the first step done ;)
 
  <pre>
 [tjyang@dual slug]$ cat checkout.sh
@@ -112,7 +112,7 @@ Thread model: posix
 gcc version 3.3.5
 [tjyang@dual unslung]$
    </pre> 
-* A simple test of objc on host linux machine.
+** A simple test of objc on host linux machine.
 <pre>
 [tjyang@dual bin]$ pwd
 /home/tjyang/slug/unslung/toolchain/armv5b-softfloat-linux/gcc-3.3.5-glibc-2.2.5/armv5b-softfloat-linux/bin
@@ -132,6 +132,7 @@ Linux dual 2.4.21-9.ELsmp #1 SMP Thu Jan 8 17:08:56 EST 2004 i686 i686 i386 GNU/
 [tjyang@dual bin]$
 
 </pre>
-* Second step is to use this cross compiler to compile a native compiler for armv5b cpu.
+** Second step is to use this cross compiler to compile a native compiler for armv5b cpu.
+* Using Objective-C enalbed gcc to compile gnustep-core,gnustep-* software.
 
 References: http://lists.gnu.org/archive/html/discuss-gnustep/2005-02/msg00124.html

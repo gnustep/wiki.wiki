@@ -2,6 +2,12 @@
 
 For mailing lists see: http://www.gnustep.org/information/gethelp.html
 
+== News Groups ==
+
+http://www.gmane.org carries the GNUstep mailinglists by NNTP
+
+== E-Mail ==
+
 == IRC ==
 
 You can talk to some (not all use IRC) GNUstep developers on IRC:

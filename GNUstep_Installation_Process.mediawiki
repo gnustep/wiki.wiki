@@ -1,3 +1,5 @@
+Stefan Urbanek, please what ever you see fit, even delete this page.
+
 GNUstep package creation automation project/process.
 
 * What: This is a project to digitilize the process of creating GNUstep environment for a perticular OS platform to install/remove GNUstep easily thus encourge the deployment of GNUstep in corporate environment. And the pacakge creation process can be reproduced easliy by others with commands.

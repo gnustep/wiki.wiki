@@ -21,7 +21,7 @@ Following are procedures for installing GNUstep on different Operating Systems.<
 ''To be provided.''
 
 ==== DragonFly ====
-[http://www.dragonflybsd.org/main/ DragonFly] is an operating system and environment designed to be the logical continuation of the FreeBSD-4.x OS series.
+[http://www.dragonflybsd.org/main/ DragonFly] is an operating system and environment designed to be the logical continuation of the [[Platform_compatibility#FreeBSD|FreeBSD]]-4.x OS series.
 
 ==== FreeBSD ==== 
 You can install GNUstep via ''/usr/ports/devel/gnustep''. However, not all required dependancies are installed.
@@ -93,7 +93,7 @@ The dependency packages are:
 ''To be provided.''
 
 ==== PicoBSD ====
-[http://people.freebsd.org/~picobsd/picobsd.html PicoBSD] is a one floppy version of FreeBSD 3.0-current.
+[http://people.freebsd.org/~picobsd/picobsd.html PicoBSD] is a one floppy version of [[Platform_compatibility#FreeBSD|FreeBSD]] 3.0-current.
 
 ----
 

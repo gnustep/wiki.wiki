@@ -51,10 +51,10 @@
     by hitting Command-t (or by choosing the menu item).  By doing this 
     you're making the window the main window and by selecting the widget, 
     you're telling the editor for that object to accept changes.   Then 
-    you can select the font in the panel and hit "Set".   For some 
-    objects, the font panel isn't effective because those objects can't 
-    have a font directly set.
-
+    you can select the font in the panel and hit "Set".  Remember to set 
+    the pop up button to "As Selected Above".   For some objects, the 
+    font panel isn't effective because those objects can't have a font directly 
+    set.
 
 === Does Gorm use "fake" objects in the Gorm gui when building the model? ===
 

@@ -35,6 +35,33 @@ References:
 [http://www.freshports.org/search.php?query=gnustep&search=go&num=10&stype=name&method=match&deleted=excludedeleted&start=1&casesensitivity=caseinsensitive Freshports GNUstep]
 ==== Mac OS X ====
 ==== NetBSD ====
+
+Building GNUstep from source is fairly straight-forward for NetBSD 1.6 and 2.0: it is suggested however to upgrade to 2.0 if possible. NetBSD/i386 has no known problems right now, however there are reports of crashout problems for gdomap on NetBSD/sparc which may be related to ffi/ffcall issues.
+
+In general, it's easier to install dependency packages from pkgsrc rather than downloading the sources and tweaking them to build and install.
+
+'''Prerequisites'''
+
+To get the dependency packages installed, cd to your pkgsrc tree and cd to the right package directories and issue the command 
+
+  make install
+
+in each one, this will even download dependencies on dependencies and install them.
+
+The dependency packages follow:
+
+* devel/gmake
+* graphics/jpeg
+* graphics/png
+* graphics/tiff
+* devel/ffcall OR devel/libffi
+* textproc/libxml2
+* devel/pth (only for NetBSD 1.6)
+
+'''Build instructions'''
+
+''To be provided.''
+
 ==== OpenBSD ====
 
 === HP/UX  ===

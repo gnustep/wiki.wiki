@@ -14,4 +14,4 @@ Configure your IRC client and join the channel:
 
  /join #GNUstep
 
-Examples of IRC clients you can use: [http://www.xchat.org/ xchat] (Linux and Windows), [http://gaim.sourceforge.net gaim] (Linux and Windows), [http://www.mirc.com/ mirc] (Windows) or [http://www.aeruder.net/talksoup/ TalkSoup] in GNUstep LiveCD for Intel.
+Examples of IRC clients you can use: [http://www.xchat.org/ xchat] (UNICES and Windows), [http://gaim.sourceforge.net gaim] (UNICES and Windows), [http://www.mirc.com/ mirc] (Windows) or [http://www.aeruder.net/talksoup/ TalkSoup] on GNUstep's [http://livecd.gnustep.org/ LiveCD for Intel].

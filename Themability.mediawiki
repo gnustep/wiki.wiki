@@ -24,6 +24,8 @@ What needs to be (roughly) written before any implementation:
 # list of controls and their drawing methods: ...
 # map of what methods should use what UI shapes: ...
 
+After this list is completed, then implementation of themability support can be started. This list can also provide base for future ''GNUstep Themability'' documentation.
+
 == Random Notes == 
 * Then GUI should not use drawing by using bezier paths nor DPS operators, it
 should use ONLY functions from the "theme class". With this, complete

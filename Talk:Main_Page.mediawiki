@@ -1,3 +1,5 @@
 Can example be provided about "production environment in serveral organization" ? this will clear the doubt of people on GNUstep stability.
 
 added ([[User:Stefan Urbanek|Stefan Urbanek]] 10:08, 17 Feb 2005 (CET))
+
+Thank you ([[User:TJ Yang ]])

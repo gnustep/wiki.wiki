@@ -195,11 +195,13 @@ If all of the options in this list are exhausted, it then gives up and returns n
 
 This method is called on any custom object which is unarchived from a nib/gorm file.   This method is called on all objects after the entire archive has been loaded into memory and all connections have been made.   Given all of this, you should not make any assumptions at all about which objects have been called and which have not.  You should not release any objects in this method.
 
-=== Creating an Application ===
+== Creating an Application Interface ==
 
-If you have ProjectCenter, you need to open it and create an "Application" project.   Create it with the name "FirstApp".   From there you can open the MainMenu.gorm by clicking on interfaces and selecting MainMenu.gorm.   If Gorm.app is properly installed, you Gorm should start up.
+Gorm provides you with prebuilt interface template for an application. Note that to create whole application you would need to use the [[ProjectCenter]] or other development tools. 
 
-If you don't have ProjectCenter, you can create the Gorm file by hand.    First you need to start Gorm.  You can either do this by doing: 
+If you have ProjectCenter create an "Application" project. Create it with the name "FirstApp". From there you can open the MainMenu.gorm by clicking on interfaces and selecting MainMenu.gorm. If Gorm.app is properly installed, you Gorm should start up.
+
+If you don't have ProjectCenter, you can create the Gorm file by hand. First you need to start Gorm.  You can either do this by doing: 
 
     gopen Gorm.app
 

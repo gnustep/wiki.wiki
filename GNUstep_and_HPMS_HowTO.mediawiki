@@ -95,9 +95,7 @@ TWW Inc. design their tool to match the software creation processes. These proce
 ** auto installation upon package dependence.
 ** installation from application depot.
 
-sbutils
-pbutils
-pkgutils
+For above three main processes, TWW tool has sbutils,pbutils and pkgutils to map those activities.
 
 === Notes about TWW Inc. ===
 

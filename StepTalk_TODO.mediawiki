@@ -67,3 +67,5 @@ is already used by Apple
 * Fill implementation of STScriptObject, STMethod and related STEngine methods
 * Remove empty directories (Source, Modules/StepTalk)
 * Replace STMethod languageName with map table of method class->engine class
+
+* integrate with Gorm - use Script objects, make a palette for Gorm with script objects

@@ -19,6 +19,10 @@
 [[GNUstep Installation Package Creation Sources ]]
 
 == HowTos ==
+References: 
+1. http://www.gnustep.org/resources/documentation/User/GNUstep/gnustep-howto_toc.html
+Note, Anyone know how to convert R.1 source into wiki language ?
+
 Following are procedures for installing GNUstep on different OS.
 
 === Sun Solaris Sparc ===

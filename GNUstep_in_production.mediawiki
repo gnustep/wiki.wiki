@@ -6,6 +6,7 @@
 
 == Companies which use and support GNUstep ==
 
-* [http://www.cyberdvdfilms.com Microcom/CyberDVDFilms]
+* [http://www.cyberdvdfilms.com Microcom<br>
+use [http://www.eCommStep.com eCommStep], an eCommerce engine based on [http://www.gnustep.org GNUstep], [http://www.gnustepweb.org GNUstepWeb] and gdl2 to run its shop [http://www.cyberdvdfilms.com CyberDVDFilms] since may 2003.
 * Orillion
 * [http://www.theinternetco.net/ The Internet Company]

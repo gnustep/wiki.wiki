@@ -8,6 +8,8 @@ Plan
 
 1. Introduce CPAM(Cross-Platform Application Management) tool implemented by TWW Inc. to GNUstep CPAD community.
 
+    Cross-Platform is easier said then done becuase each platform's features are barriers for others.
+
 2. Release GNUstep package source implemented by TWW CPAM. 
 
     I will release a working package source for others to try and review. 

@@ -18,22 +18,33 @@ Chess
 
 Lighthouse Design 
 
+- OpenWrite
+http://www.levenez.com/NeXTSTEP/OpenWrite.gif
+
 - Concurrence
+http://www.levenez.com/NeXTSTEP/Concurrence.gif
+http://www.levenez.com/NeXTSTEP/Concurrence2.gif
 
 - EquationBuilder
+http://www.levenez.com/NeXTSTEP/EquationBuilder.gif
 
 - Diagram
+http://www.levenez.com/NeXTSTEP/Diagram.gif
 
 - WetPaint
 http://www.levenez.com/NeXTSTEP/WetPaint.gif
 
 - ParaSheet
+http://www.levenez.com/NeXTSTEP/ParaSheet.gif
 
 - Tables
+http://www.levenez.com/NeXTSTEP/Tables.gif
 
 - Quantrix
+http://www.levenez.com/NeXTSTEP/Quantrix.gif
 
 - TaskMaster
+http://www.levenez.com/NeXTSTEP/TaskMaster.gif
 
 - VarioBuilder
 http://www.levenez.com/NeXTSTEP/VarioBuilder.gif

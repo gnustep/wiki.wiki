@@ -44,3 +44,5 @@ The scripting environment process/server is something like a gateway from an use
 == What to do ==
 
 What is required to implement it? Implementation of distant conversation and stpetalk server process. It will require small changes in the [[STEnvironment]] and addition of contexts. Engines should use contexts instead of an environment, so we can have a one Transcript per conversation, for example. Moreover, conversation should not return an object by default - different handling of script result should be implemented. I have already few random notes and code pieces, so if you are interested, please contact [[user:Stefan Urbanek|the author]].
+
+[[Category:Scripting]]

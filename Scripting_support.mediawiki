@@ -108,18 +108,18 @@ Funally, make scripting available to the user:
 
     #import "STScriptingSupport.h"
     ...
-        if([[NSApp isScriptingSupported])
+        if([NSApp isScriptingSupported])
         {
-            [[menu addItemWithTitle: @"Scripting"
-	                    action: NULL
+            [menu addItemWithTitle: @"Scripting"
+                            action: NULL
                      keyEquivalent: @""];
  
-            [[menu setSubmenu: [[NSApp scriptingMenu]
-                     forItem: [[menu itemWithTitle:@"Scripting"]];
+            [menu setSubmenu: [NSApp scriptingMenu]
+                     forItem: [menu itemWithTitle:@"Scripting"]];
         }
     ...
 
-''Note: what is needed to do that with [[Gorm]]in a simple way?''
+''FIXME: what is needed to do that with [[Gorm]] in a simple way?''
 
 === The scripts ===
 

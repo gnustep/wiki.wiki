@@ -6,3 +6,5 @@ OpenStep consists of three parts:
 * and [[Display Postscript]], an interface for drawing to the screen using the PostScript graphics language.
 
 The OpenStep specification is available in a couple of different formats from [http://www.gnustep.org/resources/resources.html].
+
+Commercial successor of the OpenStep is Apple's [[Cocoa]].

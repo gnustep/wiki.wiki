@@ -66,7 +66,9 @@ gnustep-make should have detected your custom libobjc.
 
 == Install ffcall ==
 
-Download ffcall from the GNUstep website, and type:
+Download ffcall from the GNUstep website,
+or from here: ftp://ftp.santafe.edu/pub/gnu/ffcall-1.10.tar.gz,
+and type:
 
  ./configure --prefix=$GNUSTEP_SYSTEM_ROOT
  make

@@ -1,6 +1,7 @@
 == Development ==
 
 * [[Roadmap]]
+* [[GNUstep release procedure]]
 * [[Quality assurance]]
 
 == Marketing ==

@@ -1,12 +1,14 @@
 = Applications already ported =
 
 == Cenon ==
+http://www.cenon.info/
 
 == TextEdit ==
+http://www.nongnu.org/backbone/apps.html
 
 == TimeMon ==
-
-
+http://www.doubleu.com/TimeMon.html
+http://www.nongnu.org/gap/
 
 = Applications currently being ported =
 
@@ -15,7 +17,7 @@
 == LatinByrd ==
 
 == RailML Editor ==
-
+http://www.ivt.baug.ethz.ch/oev/opentrack_e.html#Screenshots
 
 
 = Closed-Source Applications =

@@ -16,7 +16,7 @@
 
 [[GNUstep Software Dependence ]]
 
-[[GNUstep Software Package Creation Sources ]]
+[[GNUstep Installation Package Creation Sources ]]
 
 == HowTos ==
 Following are procedures for installing GNUstep on different OS.

@@ -39,10 +39,8 @@ Plan
   I econcuntered.
  
   Please email me if you have comment/questions. 
-  
   For detail about TWW, please see http://www.thewrittenword.com.
-
-  I have used their CPAM at work to bring cross-platform open-source software support 
+  I have used CPAM tool at work to bring cross-platform open-source software support 
   nightmare under control. TWW CPAM tool is battle field tested ;)
 
   All the TWW tools and sources of their supported packages are GPL open-source compliant. 

@@ -2,13 +2,13 @@
 
 == Corporations & Companies actively developing for GNUstep ==
 
-* [http://www.orange-concept.com/ Orange Concept]<br>is working mainly on [http://www.gnustepweb.org GNUstepWeb] and gdl2 for it's eCommerce engine: [http://www.eCommStep.com eCommStep]
+* [http://www.orange-concept.com/ Orange Concept] is working mainly on [http://www.gnustepweb.org GNUstepWeb] and [[GDL|GDL2]] for it's eCommerce engine: [http://www.eCommStep.com eCommStep]
 * [http://www.brainstorm.co.uk/ Brainstorm Computer Solutions]
 * [http://www.turbocat.de/ Turbocat's Development]
 
 == Companies which use and support GNUstep ==
 
 * [http://www.cyberdvdfilms.com Microcom]<br>uses [http://www.eCommStep.com eCommStep], an eCommerce engine based on [http://www.gnustep.org GNUstep], [http://www.gnustepweb.org GNUstepWeb] and gdl2 to run its shop since may 2003.
-* [http://www.seat-1.com seat-1 Software GmbH ], business software for small to medium-sized production, trading and service companies. The software product IntarS is powered by GNUstepWeb on GNU based operating systems.
+* [http://www.seat-1.com seat-1 Software GmbH ], business software for small to medium-sized production, trading and service companies. The software product IntarS is powered by [[GNUstepWeb]] on GNU based operating systems.
 * Orillion
 * [http://www.theinternetco.net/ The Internet Company]

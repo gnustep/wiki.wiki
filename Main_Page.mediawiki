@@ -27,7 +27,7 @@
 
 [[Portability]]
 
-[[HOWTO]]
+[[HOWTO |  Platform Compatibility HowTO]]
 
 == [[Glossary]] ==
 

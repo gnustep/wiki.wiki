@@ -201,6 +201,24 @@ bash-2.05b# ./helloworld
 ./helloworld: error while loading shared libraries: libobjc.so.1: cannot open shared object file: No such file or directory
 bash-2.05b#
 
+libobjc.so.1 is in /opt/armeb/armv5b-softfloat-linux/lib, this path need to be in LD_LIBRARY_PATH.
+
+
+bash-2.05b# ./helloworld
+Hello World
+bash-2.05b# uname -a
+Linux LKG7BFA96 2.4.22-xfs #1 Sat Jan 1 21:34:54 HST 2005 armv5b unknown unknown GNU/Linux
+bash-2.05b# date
+Thu Feb 17 11:35:19 CST 2005
+bash-2.05b# cat compile.sh
+/opt/armeb/armv5b-softfloat-linux/bin/gcc  helloworld.m -o helloworld -lobjc
+bash-2.05b# cat /etc/profile
+PATH=/opt/bin:/share/hdd/data/public/nslu2/tjyang/unslung/staging/bin:${PATH}
+TERM=xterm
+export LD_LIBRARY_PATH=/opt/lib:/lib:/opt/armeb/armv5b-softfloat-linux/lib
+export PATH TERM
+bash-2.05b#
+
 </pre>
 ** Of course more strong testing is needed. please add instructon below if you know how to run objective-c's testsuite in crosstool.
 

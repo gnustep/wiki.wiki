@@ -19,14 +19,6 @@ Please try to stay '''alphabetically''' ...
 
 === Graphics ===
 
-* [http://home.gna.org/gsimageapps/ CameraKit] : a simple wrapper to [http://gphoto.org/proj/libgphoto2/ libgphoto]
-
-* [http://home.gna.org/gsimageapps/ DiagramKit] : DiagramKit is a framework for manipulating, linking, drawing diagrams.
-
-* [http://home.gna.org/gsimageapps/ PDFKit] :  PDFKit is a framework that supports rendering of PDF content in GNUstep applications.
-
-* [http://home.gna.org/gsimageapps/ SlideShowKit] : a small kit to include slideshow in your application
-
 === Networking ===
 * [[GNUstepWeb]] - WebObjects 4.x compatible framework that provides an MVC approach to building web applications and which integrates tightly with [[GDL2]] to provide easy access to database objects.
 

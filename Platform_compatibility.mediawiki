@@ -1,54 +1,88 @@
+'''Note''': Anyone know how to convert Reference 1 source into wiki language, so we can work on others' effort?
+
+Following are procedures for installing GNUstep on different Operating Systems.<br>
 References: 
-1. http://www.gnustep.org/resources/documentation/User/GNUstep/gnustep-howto_toc.html
+[http://www.gnustep.org/resources/documentation/User/GNUstep/gnustep-howto_toc.html Platform Compatibility HowTO]
 
-Note, Anyone know how to convert Reference 1 source into wiki language ? 
-So we can work on others' effort.
+=== AIX ===
 
-Following are procedures for installing GNUstep on different OS.
+=== BSD ===
+==== Darwin ====
+===== Intel =====
+===== PowerPC =====
+==== FreeBSD ==== 
+You can install GNUstep via ''/usr/ports/devel/gnustep''. However, not all required dependancies are installed.
 
-=== Sun Solaris Sparc ===
+If you install the following in advance, you should be fine:
+* wmaker
+* libxml2
+* libxslt
+* libgmp4
+* libart_lgpl2
+* libaudiofile
+* ffcall
+* glitz
+You may also want to install ''/usr/ports/net/mDNSResponder''.
 
-=== Sun Solaris Intel ===
-=== HPUX 11.11 ===
+'''Note''':
+There is a bug in libkvm that '''requires''' a mounted ''/proc''. Until this bug is fixed, make sure you have an entry for ''/proc'' in your ''/etc/fstab'':
+
+<pre>
+ proc                    /proc           procfs  rw              0       0
+</pre>
+
+References:
+[http://www.freebsd.org/cgi/ports.cgi?query=gnustep&stype=all FreeBSD GNUstep ports], 
+[http://www.freshports.org/search.php?query=gnustep&search=go&num=10&stype=name&method=match&deleted=excludedeleted&start=1&casesensitivity=caseinsensitive Freshports GNUstep]
+==== Mac OS X ====
+==== NetBSD ====
+==== OpenBSD ====
+
+=== HP/UX  ===
 We should stay away from HPUX-10.20, it is not supported by HP anymore.
 
-=== Debian  ===
+=== Irix ===
 
+=== Linux ===
+==== Debian ====
+Since Debian "Sarge" you can just say
 
-* Since Debian "Sarge" you can just say
-
-apt-get install x-window-system-core wmaker gnustep gnustep-devel gnustep-games
+ apt-get install x-window-system-core wmaker gnustep gnustep-devel gnustep-games
 
 to get GNUstep, X11 and Window Maker installed.
 
-* But what happen if you have stable (3.0) release ?
-Here is an answer from gnustep irc channel.
-<nowiki>
-<fsmunoz> change every occurence of "stable" for "testing"
-<fsmunoz> remove the security.debian.org line
-<fsmunoz> do apt-get update
-<fsmunoz> apt-get dist-upgrade
-<fsmunoz> repeat  this last one until nothing gets installed or removed.
-<fsmunoz> the, replace "testing" with "unstable"
-<fsmunoz> then, apt-get update
-<fsmunoz> apt-get dist-upgrade
-<fsmunoz> repeat, repeat.
-<fsmunoz> done
-</nowiki>
+But what happen if you have stable (3.0) release ?
 
-=== LiveCD for Intel ===
+Here is an answer from gnustep irc channel:
+<pre>
+ <fsmunoz> change every occurence of "stable" for "testing"
+ <fsmunoz> remove the security.debian.org line
+ <fsmunoz> do apt-get update
+ <fsmunoz> apt-get dist-upgrade
+ <fsmunoz> repeat  this last one until nothing gets installed or removed.
+ <fsmunoz> the, replace "testing" with "unstable"
+ <fsmunoz> then, apt-get update
+ <fsmunoz> apt-get dist-upgrade
+ <fsmunoz> repeat, repeat.
+ <fsmunoz> done
+</pre>
+==== RedHat ====
+==== Slackware ====
+==== SuSE ====
 
+=== Solaris ===
+==== Intel ====
+==== Sparc ====
+
+=== Windows ===
+==== Cygwin ====
+==== MingW ====
+
+=== Others ===
+==== LiveCD for Intel ====
 Current version is 0.9.4.2
 
-Find the instructions to install and the CD itself here http://livecd.gnustep.org/
+Find the instructions to install and the CD itself [http://livecd.gnustep.org/ here]
 
-Wish list for next version:
-
-=== RedHat Linux ===
-=== FreeBSD === 
-=== SGI IRIX ===
-=== IBM AIX ===
-=== Microsoft Windows ===
-=== Linksys nslu2 ===
-
+==== Linksys NSLU2 ====
 References: http://lists.gnu.org/archive/html/discuss-gnustep/2005-02/msg00124.html

@@ -42,6 +42,11 @@ Classes:
 * [[STScriptManager]]
 * [[STScriptObject]]
 
+
+== TODO ==
+
+For more information about what should be done in StepTalk see [[StepTalk TODO]].
+
 == Projects using StepTalk ==
 
 [http://www.moltalk.org/ MolTalk] - a computational environment for doing Structural Bioinformatics. It interprets PDB formatted files and creates an object representation of the structure-chain-residue-atom hierarchy. Through the use of MolTalk, the PDB suddenly becomes an object-oriented database. 

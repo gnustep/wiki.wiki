@@ -66,7 +66,7 @@ Please try to stay '''alphabetically''' ...
 === Networking ===
 * [http://www.knuddel.org/Projects/Kits/KoNet/ KoNet] - A collection of classes that deal with '''BSD socket''' programming. It is part of KoKit.
 * [http://netclasses.aeruder.net/ netclasses] - A GNUstep '''socket library'''.
-* [Pantomime] - '''JavaMail 1.2''' clone written in Objective-C.
+* [http://www.collaboration-world.com/cgi-bin/project/index.cgi?pid=3 Pantomime] : The Pantomime framework supports the major mail protocols: POP3, IMAP, and SMTP.
 * [http://www.opengroupware.org/ SKYRIX Core] - Provides a java.io like stream and socket library, a full IMAP4 implementation, a prototypical POP3 and SMTP processors and an Objective-C wrapper for LDAP directory services.
 * [http://www.gnustep.org/ SMBKit] - SAMBA library wrapper
 * [http://www.knuddel.org/Projects/Kits/Tryst/ Tryst] - Rendezvous_TM for GNUstep

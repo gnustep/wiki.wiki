@@ -169,9 +169,11 @@ Installing crosstool-native (0.28-rc37-3) to root...
 Configuring crosstool-native
 bash-2.05b# for i in *.ipk; do ipkg -force-overwrite  install $i; done
 </pre>
-** try to compile helloword.m objective-C file and run the helloworld binary on nslu2.
+** try to compile helloworld.m objective-C file and run the helloworld binary on nslu2.
 <pre>
 </pre>
+** Of course more strong testing is needed. please add instructon below if you know how to run objective-c's testsuite in crosstool.
+
 * Using Objective-C enalbed gcc to compile gnustep-core,gnustep-* software.
 
 References: http://lists.gnu.org/archive/html/discuss-gnustep/2005-02/msg00124.html

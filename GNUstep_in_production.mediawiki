@@ -9,5 +9,6 @@
 == Companies which use and support GNUstep ==
 
 * [http://www.cyberdvdfilms.com CyberDVDFilms]<br>[http://www.eCommStep.com eCommStep], an eCommerce engine based on [http://www.gnustep.org GNUstep], [http://www.gnustepweb.org GNUstepWeb] and gdl2 to run its shop  since may 2003.
+* [http://www.seat-1.com seat-1 Software GmbH ], business software for small to medium-sized production, trading and service companies
 * Orillion
 * [http://www.theinternetco.net/ The Internet Company]

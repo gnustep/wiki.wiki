@@ -29,7 +29,6 @@
 
 [[HOWTO |  Platform Compatibility HowTO]]
 
-
 [[ Asian Language support HowTO]]
 
 == [[Glossary]] ==

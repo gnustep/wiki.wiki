@@ -1,12 +1,10 @@
-= Applications that have been ported from NeXTSTEP or OPENSTEP to GNUstep =
+= Applications already ported
 
 == Cenon ==
 
 == TextEdit ==
 
 == TimeMon ==
-
-
 
 = Applications that are being ported =
 

@@ -32,9 +32,11 @@ Examples of IRC clients you can use: [http://www.xchat.org/ xchat] (UNICES and W
 
 http://www.gmane.org carries the GNUstep mailinglists by NNTP
 
-
-
-
+* comp.lang.objective-c* : The Objective-C language and environment.
+* gnu.gnustep.announce* : Info and announcements (Moderated)
+* gnu.gnustep.bug* : Bug reports for gnustep.
+* gnu.gnustep.discuss* : Discussion of gnustep.
+* gnu.gnustep.help* : Requests for help with gnustep.
 
 
 [[Category:Project procedures]]

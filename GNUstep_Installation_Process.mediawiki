@@ -25,4 +25,5 @@ My name is T.J. Yang, I have been working as a system administator for the past 
 
    For detail about TWW, please see http://www.thewrittenword.com, 
    I have used their CPAM to bring  open-source  software under control. 
-   The TWW tools are GPL open-source free of charge but not their support labor.
+   The TWW tools and sources of their supported packages are GPL open-source 
+   free of charge but not their support labor.

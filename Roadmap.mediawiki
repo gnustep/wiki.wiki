@@ -27,4 +27,4 @@ Anyway, here is small list of what has to be done. Refine the list, prioritize a
 ** what does not work?
 
 * Include distcc as part of GNUstep's developement like XCode's.
-** This task should be easy for a experience steppers.
+** Put distcc in LiveCD for intel, then we can have a GNUstep compilation farm easily.

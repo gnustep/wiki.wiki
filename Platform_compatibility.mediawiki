@@ -26,23 +26,14 @@ Following are procedures for installing GNUstep on different Operating Systems.<
 ==== FreeBSD ==== 
 You can install GNUstep via ''/usr/ports/devel/gnustep''. However, not all required dependancies are installed.
 
-If you install the following in advance, you should be fine:
-* wmaker
-* libxml2
-* libxslt
-* libgmp4
-* libart_lgpl2
-* libaudiofile
-* ffcall
-* glitz
+If you install the following in advance, you should be fine: ''wmaker, libxml2, libxslt, libgmp4, libart_lgpl2, libaudiofile, ffcall, glitz''
+
 You may also want to install ''/usr/ports/net/mDNSResponder''.
 
 '''Note''':
 There is a bug in libkvm that '''requires''' a mounted ''/proc''. Until this bug is fixed, make sure you have an entry for ''/proc'' in your ''/etc/fstab'':
 
-<pre>
  proc                    /proc           procfs  rw              0       0
-</pre>
 
 References:
 [http://www.freebsd.org/cgi/ports.cgi?query=gnustep&stype=all FreeBSD GNUstep ports], 

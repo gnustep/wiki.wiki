@@ -2,6 +2,8 @@
 
 '''E-mail:''' stefan at agentfarms dot net.
 
+'''IRC:''' server irc.freenode.net, channel #gnustep, nick Stiivi
+
 '''Random GNUstep stuff:''' [http://stefan.agentfarms.net/Download/GNUstep/]
 
 == Quick links to my wiki stuff ==

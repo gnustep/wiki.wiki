@@ -1,7 +1,7 @@
 References: 
 1. http://www.gnustep.org/resources/documentation/User/GNUstep/gnustep-howto_toc.html
 
-Note, Anyone know how to convert R.1 source into wiki language ? 
+Note, Anyone know how to convert Reference 1 source into wiki language ? 
 So we can work on others' effort.
 
 Following are procedures for installing GNUstep on different OS.

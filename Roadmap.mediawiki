@@ -25,3 +25,6 @@ Anyway, here is small list of what has to be done. Refine the list, prioritize a
 * what is the objective of GNUstep core 1.0?
 ** what is missing?
 ** what does not work?
+
+* Include distcc as part of GNUstep's developement like XCode's.
+** This task should be easy for a experience steppers.

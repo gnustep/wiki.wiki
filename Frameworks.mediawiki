@@ -38,7 +38,7 @@ Please try to stay '''alphabetically''' ...
 
 === PIM ===
 
-* [http://sope.opengroupware.org/en/sope_ical/index.html SOPE iCalendar] :  The SOPE iCal package (sope-ical) contains a SaxObjC driver for processing iCalendar files using libical (iCalSaxDriver) and a library which contains model classes for iCalendar/vCard objects.
+* [http://sope.opengroupware.org/en/sope_ical/index.html Ssope-ical] :  The SOPE iCal package (sope-ical) contains a SaxObjC driver for processing iCalendar files using libical (iCalSaxDriver) and a library which contains model classes for iCalendar/vCard objects.
 
 * [http://giesler.biz/bjoern/en/sw_addr.html Addresses] :  Addresses is a framework that allows access to the addresses database in a way that is sourcecode-compatible with Apple's AddressBook.framework. It also contains a view framework to facilitate the construction of applications that use the contact database.
 

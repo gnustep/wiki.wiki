@@ -384,13 +384,11 @@ You may recall the creation of a method called "-(void) finishInstantiate" in th
 Assuming that the class is called "NonUIObject", in finish instantiate, you'll need to add the following line of code:
 
   id obj = [NonUIObject new];
-  [self associateObject: obj
-	type: IBObjectPboardType
-	with: imageView];
+  [self associateObject: obj type: IBObjectPboardType with: imageView];
 
 This code has the effect of associating the non-ui object with the ui object you just added to represent it.  When you drag and drop the element which prepresents the object to something, it will copy the object, not the ui element, to the destination.
 
-Congratulations, you now know how Palettes work. 
+Congratulations, you now know how Palettes work.
 
 == Frequently Asked Questions ==
 

@@ -1,6 +1,6 @@
 More abou development tools: http://www.gnustep.org/experience/DeveloperTools.html
 
-== Gorm ==
+== Gorm - Graphical Object Relationship Modeller ==
 
 Gorm stands for "Graphical Object Relationship Modeller" and is GNUstep's easy-to-use interface designer. 
 

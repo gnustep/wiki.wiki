@@ -24,7 +24,7 @@
 
 '''[[Development Subprojects]]'''
 
-[[Architecture]]
+[[Development tools]]
 
 [[Applications]]
 

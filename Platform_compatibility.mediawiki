@@ -23,6 +23,8 @@ Following are procedures for installing GNUstep on different Operating Systems.<
 ==== DragonFly ====
 [http://www.dragonflybsd.org/main/ DragonFly] is an operating system and environment designed to be the logical continuation of the [[Platform_compatibility#FreeBSD|FreeBSD]]-4.x OS series.
 
+I have mostly ported GNUstep to DragonFly, I just need to submit patches now for both GNUstep and DragonFly. To know more, you can contact me. ''[[user:Qmathe | Quentin Mathé]]''
+
 ==== FreeBSD ==== 
 You can install GNUstep via ''/usr/ports/devel/gnustep''. However, not all required dependancies are installed.
 

@@ -53,7 +53,7 @@ Download gnustep-objc, and compile it
 
 ''sheldon:'' Actually, recent versions of gcc (3.2+) have a working libobjc on Windows so this step probably isn't strictly necessary.
 
-== Reinstall GNUstep make (with ObjC this time ==
+== Reinstall GNUstep make (with ObjC this time) ==
 
 go in core/make and reconfigure/recompile again so that gnustep-objc is detected:
 

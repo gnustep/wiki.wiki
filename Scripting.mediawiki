@@ -10,7 +10,7 @@ There are situations, where you want to:
 
 Those are situations where you can do scripting. Well, what the scripting is? It can be thought as manipulating objects in a handy way without need of long development process. The GNUstep environment offers more possibilities for scripting:
 
-* [[StepTalk]] - official GNUstep, language independent, scripting framework
+* [[StepTalk]] - official GNUstep, language independent, scripting framework with [[Smalltalk]] as the default scripting language.
 * [[GNUstep Guile]] - GNUstep extension to make use of the [[GUILE]] scripting language.
 
 Following sections describes StepTalk scripting capabilites.

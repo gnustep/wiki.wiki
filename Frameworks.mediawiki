@@ -17,6 +17,8 @@
 
 [[DevelopmentKit]] - computer aided development
 
+[[http://musickit.sourceforge.net/ MusicKit]] - The MusicKit is an object-oriented software system for building music, sound, signal processing, and MIDI applications. It has been used in such diverse commercial applications as music sequencers, computer games, and document processors. Professors and students in academia have used the MusicKit in a host of areas, including music performance, scientific experiments, computer-aided instruction, and physical modeling.
+
 == Bundles ==
 [[Backend]] - obligatory bundle for GNUstep backed graphics system
 

@@ -2,6 +2,7 @@
 ! Date         !! Application and Link  !!  Version
 |-
 |23. Feb 2005   ||   [http://netclasses.aeruder.net/ netclasses]    ||   1.03
+|-
 |23. Feb 2005   ||   [ftp://ftp.gnustep.org/pub/gnustep/libs RIGS]    ||   0.2.2
 |}
 

@@ -82,8 +82,12 @@ They have a simliar CPAM homegrown solution to deal with supporting open-source 
 === Integrate GNUstep developement process with TWW CPAM ===
 === Current TWW HPMS supported Systems ===
 === Porting TWW HPMS to other OS ===
+You can help porting TWW tool to other OS, Currently following are being worked on alone. Helps are appreciated.
+
 ==== Linksys NSLU2 ====
+
 ==== Mac OS X ====
+
 ==== Microsoft Windows ====
 * Unix foundation software
 ** cygwin
@@ -91,6 +95,8 @@ They have a simliar CPAM homegrown solution to deal with supporting open-source 
 ** Wix at http://sourceforge.net/projects/wix
 
 ==== FreeBSD ====
+
+==== Debian ====
 
 === Package Management Process ===
 

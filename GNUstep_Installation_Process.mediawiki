@@ -11,7 +11,9 @@ Plan
    For detail about TWW, please see http://www.thewrittenword.com 
 
 2. Release GNUstep package source implemented by TWW CPAM. 
+
 3. Write tutorial on learning TWW CPAM.
+
 4. Integrate GNUstep developement process with TWW CPAM.
 
 TBA.

@@ -21,3 +21,5 @@ Idea of a primitive test script for compilability:
  cvs co core
  cd core
  ./build-all $test_directory/GNUstep-test-root &> test-log.txt
+
+[[Category:Procedures]]

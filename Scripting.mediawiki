@@ -41,7 +41,7 @@ Any tool can create a scripting interface for users, where users can do customis
 
 It is language independent - it uses languages as separate bundles. It can be extended by the "language bundles" providing other scripting languages. One experimental language bundle for Guile is included in the sources package. 
 
-See: [[Scripting language bundles]]
+See: [[Scripting language bundle]]
 
 == Future ==
 

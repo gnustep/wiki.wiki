@@ -112,13 +112,13 @@ Here is the proposed timing:
 ! duration
 ! starting time 
 ! who
-|+
+|-
 | presentation of Image apps ||  15 min || 14:45 - 15:00 ||  Fabien Vallon
-|+
+|-
 | GNUstep installer and deployment on Windows ||  30 min ||    15:00 - 15:30 ||   Wim |+ Oudshoorn
-|+
+|-
 | talk about using OpenGroupware.org Frameworks ||  30 min || 15:30 - 16:00 ||  Helge Hess
-|+
+|-
 | talk about GNUstep marketing ||  30 min ||    16:00 - 16:30
 |}
 

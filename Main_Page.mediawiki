@@ -14,11 +14,13 @@
 
 [[Frameworks]]
 
-[[GNUstep Architecture ]]
+[[GNUstep Architecture]]
 
-[[GNUstep Software Dependence ]]
+[[GNUstep Dependencies]]
 
-[[GNUstep Installation Package Creation Sources ]]
+[[GNUstep Installation Process]]
+
+[[GNUstep Portability]]
 
 [[HOWTO]]
 

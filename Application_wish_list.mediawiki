@@ -40,6 +40,8 @@ Something like [MrProject|http://mrproject.codefactory.se/screenshots.php]. It h
 * Create DMG packages
 * Useful for OSX source packages
 
+''Note:'' The DMG format is Apple proprietary and undocumented. Basically, DMG support is only available under OSX and its unlikely to change.
+
 == Blender ==
 
 Blender has recently (since October 2002) gone GPL. Consisting of porting the Blender GUI/WM abstract library GHOST, using NSOpenGLContext, or a CoreGraphics implementation one day. Objective-C++ might be needed for implementing GHOST, but probably can be worked around easily enough. There is an OSX port, probably using CoreGraphics.

@@ -1,0 +1,12 @@
+== What is Window Maker ==
+Window Maker is an X11 window manager originally designed to provide integration support for the GNUstep  Desktop Environment. In every way possible, it reproduces the elegant look and feel of the NEXTSTEP~[[tm]] user interface. It is fast, feature rich, easy to configure, and easy to use. It is also free software, with contributions being made by programmers from around the world.
+
+Window Maker includes compatibility options which allow it to work with other popular desktop environments, namely GNOME and KDE, and comes with a powerful GUI configuration editor, called WPrefs, which removes the need to edit text-based config files by hand.
+
+== Links ==
+
+* [http://www.windowmaker.org/ Window Maker Official Homepage]
+* [http://www.linuxfocus.org/English/January2000/article128.shtml Window Maker, the spirit of NeXTStep]( Linux Focus )
+* Official Debian packages : [http://packages.debian.org/cgi-bin/search_packages.pl?keywords=wmaker&searchon=sourcenames&version=all&exact=1 wmaker]
+* FreeBSD Ports : [http://www.freshports.org/x11-wm/windowmaker windowmaker]
+* NetBSD : [ftp://ftp.netbsd.org/pub/NetBSD/packages/pkgsrc/wm/windowmaker/README.html windowmaker]

@@ -1,11 +1,10 @@
-
-GNUstep package creation automation project/process.
+# GNUstep package creation automation project/process.
 
 * What: This is a project to digitilize the process of creating GNUstep environment for a perticular OS platform to install/remove GNUstep easily thus encourge the deployment of GNUstep in corporate environment. And the pacakge creation process can be reproduced easliy by others with commands.
 
 * Why: There are lots of time spent from experienced GNUsteppers to new GNUsteppers. Time should be spent on the GNUstep developement not on compling and packaging process.
 
-Plan
+# Plan
 
 * Introduce CPAM(Cross-Platform Application Management) tool implemented by TWW Inc. to GNUstep CPAD community
 ** Cross-Platform is easier said then done becuase each platform's features are barriers for others.
@@ -19,17 +18,6 @@ Plan
 
 * Integrate GNUstep developement process with TWW CPAM.
 
-
-# what are potential platforms?
-## A. any platform that TWW tools(sbuilts,pbuitls and pkgutils) can run on.
-# what are their possibilities of installation?
-
-# how can installation be combined for several platforms (one installation package for more linux distros, for example)
-##A. 
-# how to distribute binary packages?
-# what should be in the binary package?
-# how should be the binary package installed? where? what should be configurable during installation?
-# how to cope with more than one GNUstep environments installed?
    
 * More details TBA once I get familiar with mediawiki.
 

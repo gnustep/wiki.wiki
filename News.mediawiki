@@ -42,7 +42,7 @@ If you add a site to this list, please shortly specify the audience of the site,
 * Poland [http://www.linuxnews.pl]
 * Norwegian [http://www.linux.no]
 * Turkish [http://www.linux.org.tr]
-* TUrkish [http://www.fazlamesai.net]
+* Turkish [http://www.fazlamesai.net]
 
 == Radio or TV media ==
 

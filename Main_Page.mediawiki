@@ -12,6 +12,7 @@
 
 [[Frameworks]]
 
+[[Howtos]]
 
 == [[Glossary]] ==
 

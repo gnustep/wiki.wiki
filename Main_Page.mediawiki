@@ -1,3 +1,21 @@
+'''GNUstep''' is a cross-platform, object-oriented set of frameworks for desktop application development. The set of frameworks enables developers to rapidly build sophisticated software by employing a large library of reusable software components. GNUstep is already used in production environments at several organizations.
+
+== About GNUstep ==
+
+[http://www.gnustep.org GNUstep home page]
+
+== Development ==
+
+[[Applications]]
+
+[[Frameworks]]
+
+[[Contact]] - mailing lists, IRC channel
+
+== [[Glossary]] ==
+
+== About Wiki ==
+
 [http://meta.wikimedia.org/wiki/MediaWiki_development Wiki Dev Doc]
 
 [http://meta.wikimedia.org/wiki/MediaWiki_User%27s_Guide User'sGuide]

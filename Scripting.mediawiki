@@ -1,1 +1,23 @@
-text from old wiki should be moved here ...
+GNUstep offers following possibilities for scripting:
+
+* [[StepTalk]] - official GNUstep scripting framework
+* [[GNUstep Guile]] - GNUstep extension to make use of the GUILE scripting language.
+
+== For Users ==
+
+* [[Scripting introduction]]
+* [[Objects in scripting environments]]
+* [[StepTalk shell]]
+* [[Scripts]]
+* [[Using scripting capabilities of bundles]]
+
+
+== For Developers ==
+
+* [[Script objects]]
+* [[Adding scripting support]] to a Tool or an Application - how to execute scripts from an application
+* [[Scripting in applications]] - how to create an application automatically scriptable
+* [[Scripts for applications and tools]]
+* [[Advertising scripting capabilities]] in Bundles - how to say, what can be used in a bundle for scripting
+* [[Scripting language bundles]] - how to create a language bundle
+* [[Scripting ideas]] - notes for the future of StepTalk (optional TODO list)

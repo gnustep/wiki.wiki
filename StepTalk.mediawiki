@@ -1,8 +1,8 @@
-StepTalk is the official GNUstep scripting framework. StepTalk is more than a scripting framework with an illusion of single objective environment between objects of scriptable servers or applications. StepTalk, when combined with the dynamism that the Objective-C language provides, goes way beyond mere scripting. It is language independent - it uses languages as separate bundles. 
+StepTalk is the official GNUstep [[Scripting|scripting]] framework. In fact, StepTalk is more than a scripting framework with an illusion of single objective environment between objects of scriptable servers or applications. StepTalk, when combined with the dynamism that the Objective-C language provides, goes way beyond mere scripting. It is language independent - it uses [[Scripting language bundle|languages as separate bundles]]. 
 
 == Introduction ==
 
-The StepTalk features a framework, set of tools, [[Scripting language bundle|language bundles]], modules and object finders.
+The StepTalk features a framework, set of tools, [[Scripting language bundle|language bundle]], modules and object finders.
 
 '''The framework''' provides an application interface for developers to make their products scriptable.
 

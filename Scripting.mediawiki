@@ -13,7 +13,7 @@ Those are situations where you can do scripting. Well, what the scripting is? It
 * [[StepTalk]] - official GNUstep, language independent, scripting framework with [[Smalltalk]] as the default scripting language.
 * [[GNUstep Guile]] - GNUstep extension to make use of the [[GUILE]] scripting language.
 
-Following sections describes StepTalk scripting capabilites.
+Following sections describes StepTalk scripting capabilites. For more information, you can also consult articles in the [[:Category:Scripting|scripting category]].
 
 == Ways of scripting ==
 

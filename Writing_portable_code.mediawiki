@@ -51,9 +51,9 @@ Unless otherwise noted here, follow the instructions there.
 
 === Porting from GNUstep to Cocoa ===
 
-tbd.
+This should be an easy transition since GNUstep implements most of Cocoa, except for the very Apple specific classes such as the scripting extensions.
 
-
+Since Gorm does not yet save .nib files, you will need to create the interfaces using IB.   Also there is a gorm reading/parsing framework for Cocoa in the works as well, so please stay tuned.
 
 === Porting from Cocoa to GNUstep ===
 

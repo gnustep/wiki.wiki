@@ -55,6 +55,21 @@ This should be an easy transition since GNUstep implements most of Cocoa, except
 
 Since Gorm does not yet save .nib files, you will need to create the interfaces using IB.   Also there is a gorm reading/parsing framework for Cocoa in the works as well, so please stay tuned.
 
+Will will need to:
+
+* Make a Project Builder project for your app or
+* an Xcode project for your app
+
+Do the following:
+
+1) Open Xcode.
+2) Choose Application (if your project is an application)
+3) Enter the name and location you wish the Project to reside at
+4) Copy your files from your GNUstep application into the new project
+5) Using the "Add Existing Files" option to add these file to your project.
+
+You should preserve your original directory structure if you want to distribute one package for both GNUstep and Cocoa.
+
 === Porting from Cocoa to GNUstep ===
 
 Porting from Cocoa to GNUstep has different aspects.

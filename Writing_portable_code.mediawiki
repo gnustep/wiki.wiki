@@ -6,8 +6,11 @@ Some portability gotchas are listed below (please update when you run into a new
 
 You can generally convert NIB bundles from NeXTSTEP and OPENSTEP to
 GNUstep using the nib2gmodel tool. 
+
 * nib2gmodel Something.nib Something.gmodel
 * Open the gmodel file in Gorm on GNUstep and save it as gorm
+
+The nib2gmodel step must be done on either an OPENSTEP or Cocoa platform.
 
 === Porting from NeXTSTEP (NX*) to GNUstep ===
 

@@ -14,17 +14,17 @@ __Frontend for different platform to www.granddictionnaire.com__
 
 Seems to be a popular request :).
 
-* Could [Camino|http://www.mozilla.org/projects/camino/] (formerly known as Chimera) be the one (after backporting)?
-* [Apple's Safari|http://www.apple.com/safari/] web browser uses KHTML and KJS software from the KDE open source project, updated and re-released [here|http://developer.apple.com/darwin/projects/webcore/index.html], but needs Objective-C++ support in GCC.
+* Could [http://www.mozilla.org/projects/camino/ Camino] (formerly known as Chimera) be the one (after backporting)?
+* [http://www.apple.com/safari/ Apple's Safari] web browser uses KHTML and KJS software from the KDE open source project, updated and re-released [http://developer.apple.com/darwin/projects/webcore/index.html here], but needs Objective-C++ support in GCC.
 -- Hasan --
 
-* I could port [OrchidWeb|http://ibn.com/~hdiwan/orchidWeb.html] to GNUStep. I'd just need enough examples on developing the views from code to {do it.
+* I could port [http://ibn.com/~hdiwan/orchidWeb.html OrchidWeb] to GNUStep. I'd just need enough examples on developing the views from code to {do it.
 Apparently, camino is written in Objective-C++, which GCC can't compile (although Apple is supposed to have contibuted the patch). Until gcc can compile mixed obj-c and c++, it can't be ported. There is a thread about this at [http://linuxfr.org/2003/03/10/11647.html] (it's in french).
-* This seems very close... Stefan has began porting [Webcore to GNUstep|http://mac.wms-network.de/gnustep/WebCore/blog/]. Still some way to go, but a great breaktrough. This seems to be the most probable answer to the web browser request.
+* This seems very close... Stefan has began porting [http://mac.wms-network.de/gnustep/WebCore/blog/ Webcore to GNUstep]. Still some way to go, but a great breaktrough. This seems to be the most probable answer to the web browser request.
 
 == Project Management app ==
 
-Something like [MrProject|http://mrproject.codefactory.se/screenshots.php]. It has to be simple, not overbloated as MS Project.
+Something like [http://mrproject.codefactory.se/screenshots.php MrProject]. It has to be simple, not overbloated as MS Project.
 
 == Google.app ==
 
@@ -46,7 +46,7 @@ Something like [MrProject|http://mrproject.codefactory.se/screenshots.php]. It h
 
 Blender has recently (since October 2002) gone GPL. Consisting of porting the Blender GUI/WM abstract library GHOST, using NSOpenGLContext, or a CoreGraphics implementation one day. Objective-C++ might be needed for implementing GHOST, but probably can be worked around easily enough. There is an OSX port, probably using CoreGraphics.
 
-[Blender Foundation Homepage|http://www.blender.org]
+[http://www.blender.org/ Blender Foundation Homepage]
 
 Most of Blender is written in C++ doesn't seem to use CoreGraphics but Apple's GL.
 
@@ -83,7 +83,7 @@ This editor which is to guarantee me world domination includes a split view wher
 
 Ink is not that editor. :)
 
-http://www.softpanorama.org/Editors/index.shtml  seems to give a good overview of editors
+[http://www.softpanorama.org/Editors/index.shtml Softpanorama] seems to give a good overview of editors
 
 ''We have to distinguish between a text editor as programming tool (CodeEditor.app) and a text editor as a word processor (WordProcessor.app?). '' They are two different approaches to text editing and text processing.
 
@@ -91,7 +91,7 @@ Source code editing view and associated inspector panels and preferences should 
 
 WordProcessor.app sould be an application that extends NSText system. (With easy-to-use paragraph style editing)
 
-How about interfacing with Scintilla ? ( http://www.scintilla.org )
+How about interfacing with [http://www.scintilla.org Scintilla]?
 -- Hasan --
 
 
@@ -107,11 +107,11 @@ No, nothing like LyX or TeX. I have in mind a ''visual'' page layout editing too
 
 I think a heavy-weight drawing package w/ page layout features would be a better solution here (this is the workflow I'm using on my NeXT Cube now), then it could be tied into an XML-based workflow in a fashion like to Apple's new Keynote, perhaps in a fashion like to Pages-by-Pages. To describe my workflow a bit---I now use Altsys Virtuoso on my NeXT Cube w/ Omega (Unicode-aware TeX variant) for most of my page layout. IME, if a document gets too large to manage w/ Altsys Virtuoso, it might as well go into TeX... Not that I'd mind seeing a replacement for PasteUp.app, I just think that a drawing program is more immediately important / useful.
 
-For simple DTP utility, I'd dearly love to see a re-creation of TouchType.app, see http://members.aol.com/willadams/gnustep/apps/type/touchtype.html
+For simple DTP utility, I'd dearly love to see a re-creation of [http://members.aol.com/willadams/gnustep/apps/type/touchtype.html TouchType.app]
 
  - William
 
-Maybe you should take a look at [TeXmacs | http://www.texmacs.org]. Looks promising and is in great need of a GNUstep frontend.
+Maybe you should take a look at [http://www.texmacs.org/ TeXmacs]. Looks promising and is in great need of a GNUstep frontend.
 
  - david.
 

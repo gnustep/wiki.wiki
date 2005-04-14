@@ -8,7 +8,7 @@ __Frontend for different platform to www.granddictionnaire.com__
 
 -------------------------------
 
-== Keyboard switcher application + charmap ==
+== Keyboard switcher application ==
 
 == Web browser ==
 

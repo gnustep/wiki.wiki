@@ -8,7 +8,7 @@ Internationalisation (or localisation) touches:
 
 Input method standards:
 
-* XIM
+* XIM [http://ftp.xfree86.org/pub/XFree86/4.5.0/doc/xim.txt Old documentation on XIM]
 * IIIMF
 * UIM
 * kinput2

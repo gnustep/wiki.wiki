@@ -4,7 +4,7 @@ Internationalisation (or localisation) touches:
 * Aids - writing aids and processing mechanisms with and without user interaction
 * Localisation of user interface
 
-== Related informations ==
+== Related information ==
 
 Input method standards and implementations:
 

@@ -52,5 +52,6 @@ If you are experienced in this field, please help.
 * what aids are available? how they are backed? (for example, what spellchecking backend is used and how
 **The spellchecker uses libaspell for its backend
 **aspell has dictionaries for at least these languages - af, br, ca, cs, cy, da, de, el, en, eo, es, fo, fr, ga, he, hr, is, it, nl, no, pl, pt, ro, ru, sk, sl, sv, uk (list taken from gentoo portage)
+**some languages are [http://aspell.sourceforge.net/man-html/Unsupported.html unsupported] by aspell.
 **In the case where the currently selected NSLanguage doesn't have a dictionary available, an error dialog will show, telling you that the dictionary isn't available. It won't allow you to spell check with another dictionary until you manually open the spell check panel, and select a different dictionary. I mention this becuase its easy to get the impression that the spellchecker is broken if your NSLanguage is for example set to Thai.
 **Continuous spellchecking isn't implemented

@@ -12,6 +12,7 @@ Input method standards and implementations:
 * Internet/Intranet Input Method Framework (IIIMF) is a new input management system from the same people who brought you XIM ([http://www.openi18n.org/modules.php?op=modload&name=Sections&file=index&req=viewarticle&artid=30&page=1 project information])
 * UIM is an embeddable C library providing input methods ([http://www.freedesktop.org/Software/uim project page])
 * kinput2 is a Japanese input server for XIM ([http://www.nec.co.jp/canna/ homepage])
+* [http://www.gnu.org/software/emacs GNU Emacs] has long had extensive input support in its [http://savannah.gnu.org/cgi-bin/viewcvs/emacs/emacs/leim/ LEIM] library.  (See info docs within emacs if you have it on your system.)  On the pro side it's GPL'd already and more complete than other implementations; on the con side it's mostly in elisp and also may be built around an odd encoding ("Emacs-MULE"), except possibly in the unicode-2 branch.
 
 Output:
 

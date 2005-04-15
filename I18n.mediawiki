@@ -1,3 +1,9 @@
+Internationalisation (or localisation) touches:
+* '''Input''' - how a user writes a text
+* '''Presentation''' (or output) - how a text is presented to the user
+* Aids - writing aids and processing mechanisms with and without user interaction
+* Localisation of user interface
+
 == Related informations ==
 
 Input method standards:
@@ -29,7 +35,17 @@ Input:
 * NSTextInput protocol
 * NSInputManager
 
+Aid:
+
+* Spell-checking NSSpellChecker
+
 == Status ==
 
 I'm trying to form a gnustep-i18n team and list all relevant subjects.
 If you are experienced in this field, please help.
+
+== FIXME ==
+
+* what input method(s) GNUstep currently uses and for what backend? How?
+* what output method(s) is used? How? Why?
+* what aids are available? how they are backed? (for example, what spellchecking backend is used and how?)

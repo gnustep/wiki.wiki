@@ -47,5 +47,10 @@ If you are experienced in this field, please help.
 == FIXME ==
 
 * what input method(s) GNUstep currently uses and for what backend? How?
+
+Correct me if I were wrong. Currently we use XIM that only available in back-x11.
+Many input systems, eg. IIIMF, kinput2 have their own XIM bridges. Do we have
+those pop-up helpers with XIM yet?
+
 * what output method(s) is used? How? Why?
-* what aids are available? how they are backed? (for example, what spellchecking backend is used and how?)
+* what aids are available? how they are backed? (for example, what spellchecking backend is used and how

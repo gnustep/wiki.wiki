@@ -54,3 +54,5 @@ those pop-up helpers with XIM yet?
 
 * what output method(s) is used? How? Why?
 * what aids are available? how they are backed? (for example, what spellchecking backend is used and how
+
+The spellchecker uses libaspell for its backend

@@ -6,12 +6,12 @@ Internationalisation (or localisation) touches:
 
 == Related informations ==
 
-Input method standards:
+Input method standards and implementations:
 
-* XIM [http://ftp.xfree86.org/pub/XFree86/4.5.0/doc/xim.txt Old documentation on XIM]
-* IIIMF
-* UIM
-* kinput2
+* X11 Input Method (XIM) system([http://ftp.xfree86.org/pub/XFree86/4.5.0/doc/xim.txt old documentation])
+* Internet/Intranet Input Method Framework (IIIMF) is a new input management system from the same people who brought you XIM ([http://www.openi18n.org/modules.php?op=modload&name=Sections&file=index&req=viewarticle&artid=30&page=1 project information])
+* UIM is an embeddable C library providing input methods and is widely ported [http://uim.freedesktop.org/wiki/ UIM wiki]
+* kinput2 is a Japanese input server for XIM [http://www.nec.co.jp/canna/ homepage]
 
 Output:
 

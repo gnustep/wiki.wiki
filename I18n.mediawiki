@@ -1,0 +1,35 @@
+== Related informations ==
+
+Input method standards:
+
+* XIM
+* IIIMF
+* UIM
+* kinput2
+
+Output:
+
+* vertical text layout
+* bidi text layout
+* opentype support
+* [http://www.w3.org/TR/css3-text/ CSS3 Text Module]
+
+== Requirements ==
+
+Output:
+
+* NSTextView
+* Typesetters
+* Opentype supports
+* Word hyphenation
+* Word segmentation
+
+Input:
+
+* NSTextInput protocol
+* NSInputManager
+
+== Status ==
+
+I'm trying to form a gnustep-i18n team and list all relevant subjects.
+If you are experienced in this field, please help.

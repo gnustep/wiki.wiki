@@ -59,7 +59,8 @@ If you are experienced in this field, please help.
 
 == Comments ==
 *http://www.freedesktop.org/Software/uim is obsolte. See http://uim.freedesktop.org/wiki/
-*[http://wmuim.sourceforge.jp/ wmuim]is a dockapp which is instead of uim-helper-toolbar-gtk
+*[http://wmuim.sourceforge.jp/ wmuim]is a dockapp and can be instead of uim-helper-toolbar-gtk
+*[http://www.digital-genes.com/~yatsu/macuim/ MacUIM] is written in Cocoa.
 *[http://scim-im.org/ SCIM] (Smart Common Input Method) is a one of major input methods.
 
-Both uim and scim have more  Japanese engines than kinput2 and iiimf.
+Both UIM and SCIM support more  Japanese engines (e.g. Anthy, PRIME...)than kinput2 and iiimf.

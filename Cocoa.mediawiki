@@ -2,4 +2,4 @@ From the [http://developer.apple.com/cocoa/ Apple] site: '''Cocoa''' is an objec
 
 More info can be found at http://developer.apple.com/cocoa/
 
-Predcessor to the Cocoa is [[OpenStep]].
+Predcessor to Cocoa is [[OpenStep]].

@@ -1,53 +1,24 @@
-{| style="border:1px solid black; background-color:lavender; padding:10pt;"
-|+
-| '''GNUstep''' is a [[Portability|cross-platform]], object-oriented set of [[Frameworks|frameworks]] for desktop application [[Development tools|development]]. The set of frameworks, based on [[OpenStep]] (now [[Cocoa]]), enables developers to rapidly build sophisticated software by employing a large library of reusable software components. GNUstep is already used [[GNUstep in production|in production]] environments at several organizations.
-|}
-
-== About GNUstep ==
-
-[http://www.gnustep.org GNUstep home page]
-
-[[Project development|Contact and Project development]]
-
-[[Architecture]]
-
-[[FAQ]]
-
-[[Application News ]]
-
-== Users ==
-[[GNUstep_Installation_Process|GNUstep Installation Process]]
-
-[[Internationalisation]]
-
-[[GNUstep environments]]
-
-[[Wish list]]
-
-== Developers ==
-
-[[Development Subprojects]] ([[Themability]], [[Portability]], [[Package management]], [[I18n]], ...)
-
-[[Development tools]]
-
-[[Applications]]
-
-[[Frameworks]]
-
-[[Installation process]]
-
-[[Scripting]]
-
-== [[Glossary]] ==
-
-== About Wiki ==
-
-[http://www.possibility.com/epowiki/Wiki.jsp?page=HowToOrganizeWiki How To Organize Wiki]
-
-[http://meta.wikimedia.org/wiki/MediaWiki_development Wiki Dev Doc]
-
-[http://meta.wikimedia.org/wiki/MediaWiki_User%27s_Guide User'sGuide]
-
-[http://meta.wikimedia.org/wiki/MediaWiki_FAQ FAQ]
-
-[http://wikipedia.sourceforge.net WikiPedia]
+Hello! I found information intresting for me. Thank you.
+<a href="http://buyphenterminecheap.myplace.com"> phentermine, buy phentermine </a>
+<a href="http://cheap_phentermine_buy.tiki.com"> phentermine, cheap phentermine </a>
+<a href="http://cheap-phentermine-drug.win.com"> phentermine, phentermine online </a>
+<a href="http://cheap-phentermine-online.italy.com"> phentermine, order phentermine </a>
+<a href="http://phentermine-2.atspace.com"> phentermine, buy cheap phentermine </a>
+<a href="http://phentermine.novels.com"> phentermine </a>
+<a href="http://phentermine_online.outdoors.com"> phentermine online </a>
+<a href="http://phentermine-adipex.outdoors.com"> phentermine adipex </a>
+<a href="http://phentermine-buy.venus.com"> phentermine buy </a>
+<a href="http://phentermine-buy-online.outdoors.com"> phentermine buy online</a>
+<a href="http://phentermine-buy-phentermine.can.com"> phentermine buy phentermine </a>
+<a href="http://phentermine-online-phent.spain.com"> phentermine online phent </a>
+<a href="http://phentermine-online-phentermine.atspace.com"> phentermine online phentermine </a>
+<a href="http://auto-loan.myplace.com"> auto loan </a>
+<a href="http://cash-advance.venus.com"> cash advance </a>
+<a href="http://cash-advance-loan.holidays.com"> cash advance loan </a>
+<a href="http://college-loan.atspace.com"> college loan  </a>
+<a href="http://home-equity-loan.ourplace.com"> home equity loan  </a>
+<a href="http://home-loan.can.com"> home loan  </a>
+<a href="http://loan.spain.com"> loan </a>
+<a href="http://payday-loan.outdoors.com"> payday loan  </a> 
+<a href="http://personal-loan.pebbles.com"> personal loan  </a>
+<a href="http://student-loan.tiki.com"> student loan  </a>

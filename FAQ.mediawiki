@@ -14,3 +14,6 @@ Here are few FAQ from the old wiki :
 :'''Q.''' Is there any way to use gnustep-make and gnustep-base without using openapp/opentool?<br/>
 :'''Q.''' Can GNUstep help with porting applications from MacOS-X? Is there any HOWTO on that? See for example Tamsys http://sourceforge.net/projects/tamsys. How difficult it should be to port it to Linux and GNUstep?<br/>
 :'''A.''' Somehow relevant may be discussion on http://groups.google.com/groups?th=f8a07de1a707dbeb. Is there anything more?
+
+:'''Q.''' Can I deploy my GNUstep application without requiring people to install GNUstep?
+:'''A.''' No.

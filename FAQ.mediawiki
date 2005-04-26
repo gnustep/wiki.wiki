@@ -16,4 +16,4 @@ Here are few FAQ from the old wiki :
 :'''A.''' Somehow relevant may be discussion on http://groups.google.com/groups?th=f8a07de1a707dbeb. Is there anything more?
 
 :'''Q.''' Can I deploy my GNUstep application without requiring people to install GNUstep?
-:'''A.''' No.
+:'''A.''' No. Compare it to running Java applications without people requiring to install Java runtime environment.

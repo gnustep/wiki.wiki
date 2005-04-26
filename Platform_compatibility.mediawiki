@@ -11,7 +11,7 @@ Following are procedures for installing GNUstep on different Operating Systems.<
 
 === BSD ===
 
-==== Darwin ====
+==== Darwin-based Systems ====
 ''To be provided.''
 
 ===== Intel =====
@@ -20,12 +20,14 @@ Following are procedures for installing GNUstep on different Operating Systems.<
 ===== PowerPC =====
 ''To be provided.''
 
-==== DragonFly ====
+==== FreeBSD-based Systems ==== 
+
+===== DragonFly =====
 [http://www.dragonflybsd.org/main/ DragonFly] is an operating system and environment designed to be the logical continuation of the [[Platform_compatibility#FreeBSD|FreeBSD]]-4.x OS series.
 
 I have mostly ported GNUstep to DragonFly, I just need to submit patches now for both GNUstep and DragonFly. To know more, you can contact me. ''[[user:Qmathe | Quentin Mathé]]''
 
-==== FreeBSD ==== 
+===== FreeBSD =====
 You can install GNUstep via ''/usr/ports/devel/gnustep''. However, not all required dependancies are installed.
 
 If you install the following in advance, you should be fine: ''wmaker, libxml2, libxslt, libgmp4, libart_lgpl2, libaudiofile, ffcall, glitz''
@@ -41,10 +43,15 @@ References:
 [http://www.freebsd.org/cgi/ports.cgi?query=gnustep&stype=all FreeBSD GNUstep ports], 
 [http://www.freshports.org/search.php?query=gnustep&search=go&num=10&stype=name&method=match&deleted=excludedeleted&start=1&casesensitivity=caseinsensitive Freshports GNUstep]
 
-==== Kernel of FreeBSD with GNU userland ====
+===== Kernel of FreeBSD with GNU userland =====
 It was reported that this runs GNUstep as well. For more details see the topic of
 the IRC channel #gnu-kbsd on irc.gnu.org
 
+===== PicoBSD =====
+[http://people.freebsd.org/~picobsd/picobsd.html PicoBSD] is a one floppy version of [[Platform_compatibility#FreeBSD|FreeBSD]] 3.0-current.
+
+===== PC-BSD =====
+[http://www.pcbsd.org/ PC-BSD] has as its goals to be an easy to install and use desktop OS, which is built on the [[Platform_compatibility#FreeBSD|FreeBSD]] operating system.
 
 ==== Mac OS X ====
 ''To be provided.''
@@ -92,9 +99,6 @@ This may be overkill - if you don't need all the applications etc, you can insta
 
 ==== OpenBSD ====
 ''To be provided.''
-
-==== PicoBSD ====
-[http://people.freebsd.org/~picobsd/picobsd.html PicoBSD] is a one floppy version of [[Platform_compatibility#FreeBSD|FreeBSD]] 3.0-current.
 
 ----
 

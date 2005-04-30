@@ -1,2 +1,2 @@
-Is this GraphViz support on this  mediawiki ready yet ?
-We can  describe the GNUstep Architecture using GraphViz.
+Is GraphViz support on this mediawiki ready yet ?
+We can describe the GNUstep Architecture using GraphViz.

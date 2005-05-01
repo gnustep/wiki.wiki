@@ -1,0 +1,10 @@
+'''E-mail''': mailto:yavor@doganov.org
+
+'''Jabber ID''': doganov@jabber.minus273.org
+
+'''Blog''': http://www.livejournal.com/~yavorescu (mostly in Bulgarian)
+
+== About Yavor Doganov ==
+GNUstep Bulgarian Translation Project
+
+[http://fsa-bg.org/ Free Software Association - Bulgaria]

@@ -25,6 +25,8 @@
 
 [[Wish list]]
 
+[[Artworks]]
+
 == Developers ==
 
 [[Development Subprojects]] ([[Themability]], [[Portability]], [[Package management]], [[I18n]], ...)

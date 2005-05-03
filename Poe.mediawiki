@@ -21,8 +21,8 @@ Rob Burns [[User:Rburns]]
 
 == Links ==
 
-'''Homepage:''' http://www.eskimo.com/~pburns/Poe
+[http://www.eskimo.com/~pburns/Poe Homepage]
 
-'''Mailing list:'''
+Mailing list
 
-'''Debian package(s):''' http://packages.debian.org/poe.app
+[http://packages.debian.org/poe.app Debian package(s)]

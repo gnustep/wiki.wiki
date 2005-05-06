@@ -13,3 +13,8 @@ Internationalisation is a word most often used to describe the process of modify
 Even though my personally-preferred spelling in English is the Commonwealth variant, the most wide-spread spelling for Internationalization and Localization are the American-style 'z' spellings. Let's make it easier for people to find what they are looking for in search engines. When a user is trying to find out how to localise their script input and national language preferences, what terms are they going to search for? The link and page should be somehow connected to that.
 
 ([[User:Comrade]])
+
+== A question concerning non-ASCII input in GNUstep applications ==
+
+Hello folks!
+I tried to use GNUstep applications for my day-to-day tasks but I couldn't make them accept any text input except ASCII characters. When I switch to Russian, all applications refuse input. Is this the right way they should work now? As I know, there isn't any problems with Russian input in the original OpenStep environment. I use XKB and ru_RU.KOI8-R locale. Maybe it's necessary to use ru_RU.UTF8 or you know any other workarounds? All non-GNUstep applications work perfectly.

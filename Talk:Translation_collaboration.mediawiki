@@ -1,0 +1,3 @@
+'''Apllication links''' - We have one that links to an internal wiki page. and one that links to the developers site. The good thing about the internal link is that it keeps the translation table all lined up and easy to maintain. The bad thing is that by duplicating information, it makes more work. The external links fix the duplicate information problem, but makes the table column unaligned and difficult to edit. I lean in favor of the external links. Does anyone have any better ideas? maybe leave the appname at the beginning of the row, but move the link to the end?
+
+--[[User:Rburns|Rburns]] 13:28, 10 May 2005 (CEST)

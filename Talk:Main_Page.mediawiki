@@ -21,4 +21,5 @@ I tried to use GNUstep applications for my day-to-day tasks but I couldn't make 
 
 likely the important thing is to set the GNUSTEP_STRING_ENCODING environment variable to NSKOI8RStringEncoding. There is an [[http://www.gnustep.org/resources/documentation/User/Gui/LanguageSetup.html Asian language support]] page on the gnustep website, that also contains information that could be useful for other languages.
 
+--[[User:Serge RU|Serge RU]] 04:48, 11 May 2005 (CEST)
 Thank you, it works :) I also had to make some font assignments not covered in "Asian language support" document (Preferences.app let me find out about them and fix menu font, etc.), but the direction was right.

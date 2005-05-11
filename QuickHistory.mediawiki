@@ -5,14 +5,15 @@ acceptance of their object tech, tried licensing it to IBM and others
 as NextStep (while keeping their OS still, with the same capitalization
 NeXTStep). Later they renamed the OS NeXTSTEP, but still the object
 technology that they still hoped to license to other vendors was called
-NextStep. About this time, some people wanted to port a program from
-NeXT to, I believe, Solaris, writing a lib called libobjcX which developed into GNUstep.
+NextStep.
 
 Through this time frame, NeXT developed a primeval Foundation Kit, and
 the Enterprise Objects Framework (EOF) to replace their aging Database
 Kit (dbkit). Sun was really interested in EOF, and through this
 interest NeXT (now NeXT Software) managed to get them interested in an
 updated version of their tech.
+
+GNUstep began when Paul Kunz and others at [http://www.slac.stanford.edu/ SLAC] wanted to port http://www.slac.stanford.edu/grp/ek/hippodraw/ HippoDraw] from NeXTSTEP to another platform. Instead of rewriting HippoDraw from scratch and reusing only the application design, they decided to rewrite the NeXTSTEP object layer which the application depended on. This was the first version of ''libobjcX''. It enabled them to port HippoDraw to Unix systems running the X Window System without changing a single line of their application source. After the OpenStep specification was released to the public in 1994, they decided to write a new ''objcX'' which would adhere to the new APIs. The software would become known as "GNUstep".
 
 Together in October 1994, NeXT Software and Sun Microsystems published
 the OpenStep specification, which was co-designed but at this point not

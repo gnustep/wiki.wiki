@@ -13,7 +13,7 @@ Towards that end, it doesn't have a static 'form' style interface. Instead, it h
 
 == Author ==
 
-[[User: RBurns|Rob Burns]]
+[[User: Rburns|Rob Burns]]
 
 == License ==
 

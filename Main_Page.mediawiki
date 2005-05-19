@@ -12,7 +12,7 @@
 
 [[Architecture]]
 
-[[FAQ]]
+[[FAQ]] faq faq faq
 
 [[Application News ]]
 

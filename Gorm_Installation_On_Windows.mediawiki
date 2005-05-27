@@ -22,9 +22,9 @@
   
 4) CVS versions of Gorm have install-windows.sh which contains the commands listed above.
 
-=== For Gorm versions after 0.9.5 (CVS) ===
+=== For Gorm versions after 0.9.5 (CVS) or release 0.9.10 ===
 
-As of version 0.9.5 of Gorm, the build requires no special consideration.  The above page is obsolete for these versions of Gorm.   Simply doing a "make install" from the command line in the MinGW shell on Windows in the Gorm directory should install Gorm correctly.
+As of version 0.9.10 of Gorm, the build requires no special consideration.  The above page is obsolete for these versions of Gorm.   Simply doing a "make install" from the command line in the MinGW shell on Windows in the Gorm directory should install Gorm correctly.
 
 === Why is the build process different on Windows? ===
 

@@ -1,0 +1,1 @@
+Good point, except that if you use GCC you can compile java into an executable that does not require installation of the jvm.

@@ -13,7 +13,7 @@ Here are few FAQ from the old wiki :
 :'''Q.''' Is there a way to install GNUstep on Mac OS X? Perhaps some howto?<br/>
 :'''Q.''' Is there any way to use gnustep-make and gnustep-base without using openapp/opentool?<br/>
 :'''Q.''' Can GNUstep help with porting applications from MacOS-X? Is there any HOWTO on that? See for example Tamsys http://sourceforge.net/projects/tamsys. How difficult it should be to port it to Linux and GNUstep?<br/>
-:'''A.''' Somehow relevant may be discussion on http://groups.google.com/groups?th=f8a07de1a707dbeb. Is there anything more?
+:'''A.''' Somehow relevant may be discussion on http://groups.google.com/groups?th=f8a07de1a707dbeb. Unfortunately this link is broken now. Dredge around in the google discussion group, I guess. I couldn't find anything helpful.
 
 :'''Q.''' Can I deploy my GNUstep application without requiring people to install GNUstep?
 :'''A.''' No. Compare it to running Java applications without people requiring to install Java runtime environment.

@@ -243,25 +243,24 @@ gcc version 3.3.5
 [tjyang@dual unslung]$
    </pre> 
 ** A simple test of objc on host linux machine.
-<pre>
-[tjyang@dual bin]$ pwd
-/home/tjyang/slug/unslung/toolchain/armv5b-softfloat-linux/gcc-3.3.5-glibc-2.2.5/armv5b-softfloat-linux/bin
-[tjyang@dual bin]$
-[tjyang@dual bin]$ cat helloworld.m
-#include <stdio.h>
-
-int main(void)
-{
-   printf("Hello World\n");
-}
-[tjyang@dual bin]$ ./gcc helloworld.m -lobjc -o helloworld
-[tjyang@dual bin]$ file helloworld
-hellow: ELF 32-bit MSB executable, ARM, version 1 (ARM), for GNU/Linux 2.4.3, dynamically linked (uses shared libs), not stripped
-[tjyang@dual bin]$ uname -a
-Linux dual 2.4.21-9.ELsmp #1 SMP Thu Jan 8 17:08:56 EST 2004 i686 i686 i386 GNU/Linux
-[tjyang@dual bin]$
-
-</pre>
+  <pre>
+  [tjyang@dual bin]$ pwd
+  /home/tjyang/slug/unslung/toolchain/armv5b-softfloat-linux/gcc-3.3.5-glibc-2.2.5/armv5b-softfloat-linux/bin
+  [tjyang@dual bin]$
+  [tjyang@dual bin]$ cat helloworld.m
+  #include <stdio.h>
+  
+  int main(void)
+  {
+     printf("Hello World\n");
+  }
+  [tjyang@dual bin]$ ./gcc helloworld.m -lobjc -o helloworld
+  [tjyang@dual bin]$ file helloworld
+  hellow: ELF 32-bit MSB executable, ARM, version 1 (ARM), for GNU/Linux 2.4.3, dynamically linked (uses shared libs), not stripped
+  [tjyang@dual bin]$ uname -a
+  Linux dual 2.4.21-9.ELsmp #1 SMP Thu Jan 8 17:08:56 EST 2004 i686 i686 i386 GNU/Linux
+  [tjyang@dual bin]$
+  </pre>
 ** Second step is to use this cross-compiler which generate binaries code for armb cpu to compile a native compiler. This complier can only be run on native machine nslu2 not on Intel linux.
 <pre>
 [tjyang@dual unslung]$ make crosstool-native;make crosstool-native-ipk

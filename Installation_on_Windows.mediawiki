@@ -113,7 +113,7 @@ go in gnustep-base, and type
  make
  make install
 
-== Install addditional GUI libs ==
+== Install additional GUI libs ==
 
 for the gui, download and install the following packages:
 

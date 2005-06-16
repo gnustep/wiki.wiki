@@ -241,4 +241,4 @@ I want;but I heard it is so hard to implementation. :-(
 
 == iTunes/Rhythmbox clone ==
 
-It would be nice to see a music player with real music management like Rhythmbox or iTunes.
+It would be nice to see a music or video player with real music/media management like [http://www.gnome.org/projects/rhythmbox/ Rhythmbox] or [http://www.apple.com/itunes/ iTunes]. iTunes has started to support management of movies and videoclips, so maybe media management is the way to go?

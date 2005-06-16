@@ -238,3 +238,7 @@ A screenshot of Vertex Librarian, a similar program for NeXTSTEP: http://www.lev
 == nib2gmodel/nib2gorm without OPENSTEP/MacOSX ==
 
 I want;but I heard it is so hard to implementation. :-(
+
+== iTunes/Rhythmbox clone ==
+
+It would be nice to see a music player with real music management like Rhythmbox or iTunes.

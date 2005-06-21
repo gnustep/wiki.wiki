@@ -4,6 +4,7 @@ Contact: [[User:Stefan Urbanek|Stefan Urbanek]]
 
 == 1.0 release ==
 
+* implement STActor (reuse code from STScriptObject and make the class obsolete)
 * implement NSRect object - see STStruct object
 * implement distant conversations
 * create stenvironment tool

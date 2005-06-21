@@ -1,7 +1,9 @@
 {| border="1" cellpadding="2"
 ! Date         !! Application and Link  !!  Version
 |-
-| 8, Jun 2005   ||   [http://www.eskimo.com/~pburns/Dictionaries Jishyo]   ||   0.1
+| 21. Jun 2005  ||   [ftp://ftp.gnustep.org/pub/gnustep/libs/StepTalk-0.9.0.tar.gz StepTalk]   ||   0.9.0
+|-
+| 8. Jun 2005   ||   [http://www.eskimo.com/~pburns/Dictionaries Jishyo]   ||   0.1
 |-
 | 8. Mar 2005   ||   [http://freshmeat.net/projects/emacs Emacs]    ||   8.0-rc1
 |-

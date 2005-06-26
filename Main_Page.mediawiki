@@ -41,6 +41,8 @@
 
 [[Scripting]]
 
+[[Snippets]]
+
 == [[Glossary]] ==
 
 == About Wiki ==

@@ -14,4 +14,30 @@ method.
 
 4. Then you are free to examinate the conditions...
 
---[[User:Andras|Andras]] 13:17, 26 Jun 2005 (CEST)
+== Limiting text input length in ''NSTextField'' ==
+(based on Alexander Malmberg's snippet)
+
+1. Subclass NSTextField
+
+2. In your subclass adopt the
+         - (BOOL) textView: (NSTextView*) textView
+         shouldChangeTextInRange: (NSRange) range
+         replacementString: (NSString*) replacementString
+method.
+
+3. Create an instance variable setting method:
+          - (void) setMaxLength: (int) ml
+          {
+             maxLength = ml;
+          } 
+
+4. Then fill your method 2. with this:
+          int newLength;
+          /* The exact change isn't known. Disallow the change to be safe. */
+           if (range.location == NSNotFound)
+                return NO;
+           newLength=[[textView textStorage] length]+[replacementString length]-r.length;
+           if (newLength>maxLength)
+                return YES; //allowing
+           else
+                return NO; // not allowing

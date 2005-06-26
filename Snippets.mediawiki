@@ -36,7 +36,7 @@ method.
           /* The exact change isn't known. Disallow the change to be safe. */
            if (range.location == NSNotFound)
                 return NO;
-           newLength=[[textView textStorage] length]+[replacementString length]-r.length;
+           newLength=[[textView textStorage] length]+[replacementString length]-range.length;
            if (newLength>maxLength)
                 return YES; //allowing
            else

@@ -10,7 +10,7 @@
 method.
 
 3. In this method you can access to the ''replacementString'' as ''char'' with the following line:
-         char c = *([replacementString cString) + 0];  
+         char c = *([replacementString cString] + 0);  
 
 4. Then you are free to examinate the conditions...
 

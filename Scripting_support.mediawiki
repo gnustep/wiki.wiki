@@ -74,7 +74,7 @@ Now when you have opened a conversation in an environment you can run the script
  NS_ENDHANDLER
 
 
-''Note: the result handling will change in future StepTalk releases. The result will be no more returned by the direct execution message, byt you will need to request the result separately. There are several reasons for that, including better handling of remote scripting environments (long distance conversations).''
+''Note: the result handling will change in future StepTalk releases. The result will be no longer be returned by the direct execution message, but instead will need to be requested separately. There are several reasons for this change, including better handling of remote scripting environments (long distance conversations).''
 
 To change a language of script conversation, just use:
 

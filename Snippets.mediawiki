@@ -1,37 +1,37 @@
 == Testing ''chars'' entered by users in ''NSTextField'' ==
-(just for the case if someone else has the same problem)
+When the contents of a NSTextField are changed by the user, it is possible to check whether or not to accept the changes.
 
 1. Subclass NSTextField
 
-2. In your subclass adopt the
+2. In your subclass implement the
          - (BOOL) textView: (NSTextView*) textView
          shouldChangeTextInRange: (NSRange) range
          replacementString: (NSString*) replacementString
 method.
 
-3. In this method you can access to the ''replacementString'' as ''char'' with the following line:
+3. Within this method you can access to the ''replacementString'' as an NSString, or as ''char'' with the following line:
          char c = *([replacementString cString] + 0);  
 
-4. Then you are free to examinate the conditions...
+4. You should return YES or NO depending on whether you accept the replacement string.
 
 == Limiting text input length in ''NSTextField'' ==
 (based on Alexander Malmberg's snippet)
 
 1. Subclass NSTextField
 
-2. In your subclass adopt the
+2. In your subclass implement the
          - (BOOL) textView: (NSTextView*) textView
          shouldChangeTextInRange: (NSRange) range
          replacementString: (NSString*) replacementString
 method.
 
-3. Create an instance variable setting method:
+3. Also create an instance variable setting method:
           - (void) setMaxLength: (int) ml
           {
              maxLength = ml;
           } 
 
-4. Then fill your method 2. with this:
+4. Then fill your implementation of textView:shouldChangeTextInRange:replacementString: with the following code:
           int newLength;
           /* The exact change isn't known. Disallow the change to be safe. */
            if (range.location == NSNotFound)

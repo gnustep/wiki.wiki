@@ -1,6 +1,8 @@
 {| border="1" cellpadding="2"
 ! Date         !! Application and Link  !!  Version
 |-
+| 1. Jul 2005  ||   [ftp://ftp.gnustep.org/pub/gnustep/libs/StepTalk-0.9.1.tar.gz StepTalk]   ||   0.9.1
+|-
 | 29. Jun 2005  ||   [http://freshmeat.net/projects/price PRICE]    ||   0.7.0
 |-
 | 28. Jun 2005  ||   [http://download.gna.org/gsimageapps/Preview-0.8.5.tar.gz Preview]   ||   0.8.5

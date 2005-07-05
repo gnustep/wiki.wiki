@@ -41,7 +41,7 @@
 
 [[Scripting]]
 
-[[Snippets]]
+[[Programming topics]] and [[Snippets]]
 
 == [[Glossary]] ==
 

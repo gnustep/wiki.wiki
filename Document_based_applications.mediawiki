@@ -1,0 +1,3 @@
+Document based applications use NSDocument and NSDocumentController in their implementation. 
+
+[[NSDocument]]

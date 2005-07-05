@@ -1,0 +1,3 @@
+== Document based application design ==
+
+[[Document based applications]]

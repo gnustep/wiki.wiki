@@ -5,3 +5,5 @@
 [[Package management]]
 
 [[I18n|Internationalisation]]
+
+[[Document based applications]]

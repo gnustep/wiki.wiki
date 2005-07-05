@@ -1,4 +1,4 @@
-NSDocument is ...
+NSDocument is an AppKit class used to implement document-based applications. It is subclassed so that instances represent specific "document" types.
 
 == Code chunks ==
 

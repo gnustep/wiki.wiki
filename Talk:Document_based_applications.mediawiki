@@ -1,0 +1,1 @@
+For these kinds of programming topics, I'd suggest more explanation about how the application looks like, and perhaps some real-world code, more than just snippets (snippets are good for small things, but not big ideas like this where there are some gotchas). -Comrade

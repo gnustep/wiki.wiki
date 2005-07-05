@@ -34,25 +34,20 @@ The Makefile
 
 For this type of application, no special makefile is needed: it just has to be a normal application. Project Builder should be able to spit out the required makefile and Gorm files that are needed for a generic application. Otherwise use the following as a template:
 
-<nowiki>
-GNUmakefile:
 
-include $(GNUSTEP_MAKEFILES)/common.make
+ GNUmakefile:
 
-APP_NAME = DocumentApp
+ include $(GNUSTEP_MAKEFILES)/common.make<br><br>
+ APP_NAME = DocumentApp<br>
+ DocumentApp_OBJC_FILES =<br>
+  MyDocument.m <br>
+  main.m<br><br>
+ DocumentApp_RESOURCES = \ <br>
+  Resources/Info-gnustep.plist \<br>
+  Resources/DocumentApp.gorm \<br>
+  Resources/MyDocument.gorm<br><br>
+ -include GNUmakefile.preamble<br>
+ include $(GNUSTEP_MAKEFILES)/application.make<br>
+ -include GNUmakefile.postamble<br>
 
-DocumentApp_OBJC_FILES = \
-  MyDocument.m \
-  main.m
-
-DocumentApp_RESOURCES = \
-  Resources/Info-gnustep.plist \
-  Resources/DocumentApp.gorm \
-  Resources/MyDocument.gorm
-
--include GNUmakefile.preamble
-include $(GNUSTEP_MAKEFILES)/application.make
--include GNUmakefile.postamble
-
-</nowiki>
 For more information as to customising this file, as well as setting up compiler options for third party libraries and includes, see the GNUstep makefile manual.

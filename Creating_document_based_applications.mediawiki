@@ -1,7 +1,8 @@
 Note: this is a work in progress. Please bear with me as I add further information. 
 --[[User:Quineska|ChrisArmstrong]] 08:33, 5 Jul 2005 (CEST)
 
-Introduction
+
+== Introduction ==
 
 OpenStep can provide your application a document-based model. It helps to simplify the process of creating such applications. GNUstep is compatible with this paridgm as well; this document aims to provide an overview of what is required in the creation and design of such an application.
 
@@ -9,17 +10,17 @@ It is assumed you are familiar with GNUstep, and have some understanding as how 
 
 Importantly, such applications have certain components that are required, and should be considered as part of their design. At a programmatic level, classes that will be used as part of the AppKit are:
 
-NSDocument
+==== NSDocument ====
 
 This class is central to the OpenStep document based model. Such an application declares a new instance of a subclass of NSDocument for each “document” that is opened. It will be necessary to subclass NSDocument to implement this.
 
 Each instance of your NSDocument subclass may have one or more windows associated with it. These are used as an interface for loading and saving a representation of your document type. Each window will have an “NSWindowController” instance associated with it, where NSDocument maintains a list of these.
 
-NSDocumentController
+==== NSDocumentController ====
 
 This class acts a controller. It maintains a list of documents (instances of your NSDocument subclass) and is responsible for loading and instantiating new documents. It is usually not necessary to implement a subclass of this, but often it may be useful to implement special functionality (especially related to open documents as a whole).
 
-NSWindowController
+==== NSWindowController ====
 
 As mentioned above, NSWindowController instances are individually associated with one NSWindow instance, in such a way that a document maintains a list of window controllers that are reponsible for rendering the views associated with a document.
 
@@ -27,15 +28,16 @@ You will most likely not have to subclass NSWindowController. Instead, you assoc
 
 For example, a text based application that is used for the editing of plain text files, may subclass NSDocument with a TextDocument class. Each instance of this class would have an NSWindowController instance associated with it, which in turn manages a window instance that is instantiated from a nib file. The NSDocumentController instance, as managed and instatiated by GNUstep, would be responsible for loading and saving documents in your application. It even prompts the user to save their documents when they try to quit the application.
 
-Components
+== Components ==
 
 In building your application you will need to create a number of components. From scratch, the following should be a rough guide to getting it working.
-The Makefile
+
+=== The Makefile ===
 
 For this type of application, no special makefile is needed: it just has to be a normal application. Project Builder should be able to spit out the required makefile and Gorm files that are needed for a generic application. Otherwise use the following as a template:
 
 
- GNUmakefile:
+'''GNUmakefile'''
 
  include $(GNUSTEP_MAKEFILES)/common.make<br><br>
  APP_NAME = DocumentApp<br>
@@ -51,3 +53,34 @@ For this type of application, no special makefile is needed: it just has to be a
  -include GNUmakefile.postamble<br>
 
 For more information as to customising this file, as well as setting up compiler options for third party libraries and includes, see the GNUstep makefile manual.
+
+=== The application dictionary - Info-gnustep.plist ===
+
+For those that have edited this file in their project before, it is a dictionary with various values entered. For our purposes, we need an array within the main dictionary, called "NSTypes". This is a array of unnamed dictionaries, with one dictionary for each type. 
+
+An entire example of this file, for a "theoretical" TextEdit application (please note that such an application does exist as an example application, but I have constructed a much simpler version, used only for plain text files).
+
+'''Info-gnustep.plist'''
+ {
+     ApplicationDescription = "A simple text editor for GNUstep.";
+     ApplicationName = TextEdit;
+     ApplicationRelease = 0.10;
+     Authors = ( "Christopher Armstrong <quineska@gamebox.net" );
+     Copyright = "Copyright (C) 2005 Christopher Armstrong";
+     CopyrightDescription = "Released under GPL.";
+     FullVersionID = 0.10;
+     NSExecutable = TextEdit;
+     NSMainNibFile = TextEdit.gorm;
+     NSPrincipalClass = NSApplication;
+     NSRole = Application;
+     NSTypes = (
+         {
+                 NSDocumentClass = "TextDocument";
+                 NSName = "GSTextDocumentType";
+                 NSHumanReadableName = "Text Document";
+                 NSUnixExtensions = ( "txt", "" );
+                 NSDOSExtensions = ( "txt" );
+                 NSRole = Editor;
+         }
+     );
+ }

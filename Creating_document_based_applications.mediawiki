@@ -114,3 +114,5 @@ The application one should just be a menu (though it could be more if necessary)
 * Add any appropriate menus such as "Info" and "Format" which may be relevant to your application.
 
 ==== Document Interface File ====
+
+[[Category:Development]]

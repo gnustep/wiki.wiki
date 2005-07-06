@@ -69,6 +69,7 @@ Taking a look at the single dictionary entry in the NSTypes array, the following
 * '''NSRole:''' A string, either "Viewer" or "Editor", depending on how your document operates on this file type.
 * '''NSIcon:''' A icon name associated with this document type. TODO: Investigate how this works.
 
+
 '''Info-gnustep.plist'''
  {
      ApplicationDescription = "A simple text editor for GNUstep.";
@@ -93,3 +94,6 @@ Taking a look at the single dictionary entry in the NSTypes array, the following
          }
      );
  }
+
+
+For more information on property list files, consult [[Property Lists]] TODO: construct

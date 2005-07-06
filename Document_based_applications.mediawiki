@@ -3,3 +3,5 @@ Document based applications use NSDocument and NSDocumentController in their imp
 [[NSDocument]]
 
 [[Creating document based applications]]
+
+[[Category:Development]]

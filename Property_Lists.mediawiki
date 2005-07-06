@@ -27,7 +27,7 @@ An array is a list of values, each of the same type (often arrays or dictionarie
 
 ( Value1, Value2, Value3, Value4 )
 
-Each value is seperated by commas. By the technical definition of an array, each value is of the same type (but I belive GNUstep permits different types).
+Each value is seperated by commas. By the technical definition of an array, each value is of the same type (but I believe GNUstep permits different types).
 
 == Programming ==
 

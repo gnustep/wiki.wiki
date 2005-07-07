@@ -1,6 +1,5 @@
-Note: this is a work in progress. Please bear with me as I add further information. 
---[[User:Quineska|ChrisArmstrong]] 08:33, 5 Jul 2005 (CEST)
-
+Note: First version; subject to further revisions and changes.
+--[[User:Quineska|ChrisArmstrong]] 07:09, 7 Jul 2005 (CEST)
 
 == Introduction ==
 
@@ -54,7 +53,7 @@ For this type of application, no special makefile is needed: it just has to be a
 
 For more information as to customising this file, as well as setting up compiler options for third party libraries and includes, see the GNUstep makefile manual.
 
-=== The application dictionary - Info-gnustep.plist ===
+===The application dictionary===
 
 For those that have edited this file in their project before, it is a dictionary with various values entered. For our purposes, we need an array within the main dictionary, called "NSTypes". This is a array of unnamed dictionaries, with one dictionary for each type. 
 
@@ -75,7 +74,7 @@ Taking a look at the single dictionary entry in the NSTypes array, the following
      ApplicationDescription = "A simple text editor for GNUstep.";
      ApplicationName = TextEdit;
      ApplicationRelease = 0.10;
-     Authors = ( "Christopher Armstrong <quineska@gamebox.net" );
+     Authors = ( "Christopher Armstrong" );
      Copyright = "Copyright (C) 2005 Christopher Armstrong";
      CopyrightDescription = "Released under GPL.";
      FullVersionID = 0.10;
@@ -98,7 +97,7 @@ Taking a look at the single dictionary entry in the NSTypes array, the following
 
 For more information on property list files, consult [[Property Lists]].
 
-=== Interface file ===
+=== Interface files ===
 
 Two interface files are needed: one for your main application, and another that will be instantiated with each instance of your document subclass. These both should be listed as resources in your makefile, (as shown the GNUmakefile example above). It may be helpful to name the document nib file after your class.
 
@@ -113,7 +112,7 @@ The application one should just be a menu (though it could be more if necessary)
 * Drag a Document menu from the palette onto your main menu. This already has the proper linkage for each relevant message for a document setup to be directed to NSFirst. In the case of generic messages (such as openDocument:, not associated with any document instance), these are forwarded to the shared instance of NSDocumentController (see it's reference documentation). When a document is active, more specific messages (such as close: or saveDocument:) are forwarded to the relevant document instance of your NSDocument subclass.
 * Add any appropriate menus such as "Info" and "Format" which may be relevant to your application.
 
-==== Document Interface File ====
+==== Document Interface File(s) ====
 
 The document interface file is (generically) a window containing the view(s) required for the implementation of one instance of your document type. For example, in the case of a TextDocument type, a window instance with a NSTextView drawn on it is used for each open window. This nib file is instantiated every time a person creates a new document (the newDocument: message goes to NSDocumentController) or opens an existing document (openDocument:).
 
@@ -135,6 +134,8 @@ When creating your subclass, you may have chosen to have Gorm create the class f
  #define TEXTDOCUMENT_H <br>
  #include <AppKit/AppKit.h> <br>
  @class NSDocument; <br>
+ /* The document type string, as specified in the property list [[#The_application_dictionary|NSTypes array]] */ <br>
+ NSString * GSTextDocumentType = "GSTextDocumentType";
  @interface TextDocument : NSDocument
  {
  @protected
@@ -194,8 +195,51 @@ If a more sophisticated save implementation is needed, consult the documentation
 
 ==== windowNibName ====
 
-This method must be overriden to return the name of your nib file. More complex implementations will use other methods to load the interface files. TODO: information on what methods need to be overriden.
+This method must be overriden to return the a string of the name of your nib file (without the file extention). More complex implementations will use other methods to load the interface files. TODO: information on what methods need to be overriden.
+
+==== windowControllerDidLoadNib: ====
+
+Use this method to add code that should be run as soon as ''windowController'' has been initialised. Your document may have many window controllers; each window controller taking possession of one window.
+
+In the TextEdit example, this method is used to copy the fileContents object ivar to the text view. It otherwise initialises the document window. 
+
+Also note that you can override windowControllerWillLoadNib: to perform pre-nib loading initialisation.
+
+==== makeWindowControllers ====
+
+This is an optional method override, which must be used if you have multiple window controllers per document. It is responsible for creating each window controller from it's nib and then adding it to the document. Use the addWindowController: method.
+
+==== Other considerations ====
+
+* You need a way to notify NSDocument that your document has changed, so that NSDocumentController can enable the menu item to allow saving. This is done by a call to the updateChangeCount: method. For example, the TextDocument class adds itself as a delegate to the textView, for any notification of changes. It then calls updateChangeCount: in the delegate's method.
+
+* You may also wish to add a close: method (not the close method already in NSDocument, see below) to respond to the menu item permitting your document to close. This could perform cleanup operations before a call to [super close] is called e.g.
+
+ - (void) close:(id)sender /* Note this is not the method found in NSDocument (they differ by a parameter) */
+ {
+     [self close];
+ }
 
 
+
+=== NSDocumentController ===
+
+This class can optionally be subclassed, to implement some specific functionality. For example, programs handling multiple document types may override newDocument: to create a window so that the user can select which document type to create.
+
+You should use separate implementation files and add the .m file to GNUmakefile.
+
+=== NSWindowController ===
+
+This class can also be optionally subclassed, to implement functionality specific to a window controller for a document type. You may need to override makeWindowControllers: in the NSDocument subclass in order to make sure your specific window controller is instantiated.
+
+You should use separate implemenatino files and add the .m file to GNUmakefile.
+
+== Optional Additions ==
+
+=== Custom NSDocumentController and NSWindowController implementations ===
+
+See [[#NSWindowController|NSWindowController]] and [[#NSDocumentController|NSDocumentController]].
+
+----
 
 [[Category:Development]]

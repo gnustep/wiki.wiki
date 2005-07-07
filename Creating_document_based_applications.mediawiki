@@ -106,7 +106,7 @@ Two interface files are needed: one for your main application, and another that 
 
 The application one should just be a menu (though it could be more if necessary). When constructing it, take the following into account:
 
-* Use a standard Gorm template for an application.
+* Use a standard Gorm template for an Application.
 * Delete the window instance in the "Objects" pane (unless you need a main window, in which case I don't know how to operate).
 * Set NSOwner's class to "NSDocumentController" (this is the custom class option of NSOwner in the property inspector). This ensures openDocument, newDocument, etc. messages, as sent to NSFirst, get picked up by NSDocumentController. Do not instantiate it (I believe you can't anyway).
 * If you intend to subclass NSDocumentController, subclass it in the Classes pane. To make sure that this class is instantiated and used, make sure you instantiate it in Gorm or in your main.m file, and set NSOwner to be your subclass.

@@ -177,7 +177,7 @@ If this is not suffice, or if your program can open the data in a more efficient
 
 ==== windowNibName ====
 
-This method must be overriden to return the name of your nib files. More complex implementations will use other methods to load the interface files. TODO: information on what methods need to be overriden.
+This method must be overriden to return the name of your nib file. More complex implementations will use other methods to load the interface files. TODO: information on what methods need to be overriden.
 
 
 

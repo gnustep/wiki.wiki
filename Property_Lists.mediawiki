@@ -25,9 +25,16 @@ As can be seen, each key-value pair is seperated by a semi-colon. Within the pai
 
 An array is a list of values, each of the same type (often arrays or dictionaries). Programmatically, it uses NSArray/NSMutableArray. It takes a syntax similar to the following:
 
-( Value1, Value2, Value3, Value4 )
+ ( Value1, Value2, Value3, Value4 )<br>
+ or<br>
+ (
+    Value1,
+    Value2,
+    Value3,
+    Value4
+ )
 
-Each value is seperated by commas. By the technical definition of an array, each value is of the same type (but I believe GNUstep permits different types).
+Each value is seperated by commas. By the technical definition of an array, each value is of the same type (but I believe GNUstep permits different types TODO: check this).
 
 == Programming ==
 

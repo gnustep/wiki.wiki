@@ -37,9 +37,9 @@ Each value is seperated by commas. By the technical definition of an array, each
 
 == Programming ==
 
-GNUstep permits such property list files (denoted with a .plist extenstion) to be loaded and subsequently used in your applications or tools. NSDictionary and NSArray are used as representations of the above in the Foundation library (gnustep-base). Check the base API documentation for more information on working with these types programmatically.
+GNUstep permits such property list files (normally having a .plist extension) to be loaded and subsequently used in your applications or tools. FoundationKit - in our case gnustep-base - classes NSDictionary and NSArray are used as representations of the property list data structures. Check the base API documentation for more information on working with these types programmatically.
 
-Also, NSString can be used to turn property lists in string form to an equivalent programmatic tree. Again, see the API documentation for NSString (particularly propertyList method).
+NSString can be used to turn property lists in string form - either read from a file or constructed programmatically - to an equivalent data structure in memory. Again, see the API documentation for NSString (particularly the propertyList method).
 
 == Other tips ==
 

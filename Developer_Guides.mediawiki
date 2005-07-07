@@ -12,4 +12,4 @@ Some familar examples might be a word processor where the user may have multiple
 
 == Using property lists ==
 
-A regular issue that programmers face is storing structured configuration information, and reading it back. GNUstep has a standard mechanism that can be used for this task, amongst others: [[Property lists]].
+A regular issue that programmers face is storing structured configuration information, and reading it back. GNUstep has a standard mechanism that can be used for this task, amongst others: [[Property Lists]].

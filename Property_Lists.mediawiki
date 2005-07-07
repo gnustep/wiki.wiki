@@ -2,9 +2,9 @@ NOTE: this document is still a work in progress. No responsibility is accepted f
 
 == Introduction ==
 
-Property lists are used throughout GNUstep to store defaults, program settings, application meta information, etc. MacOS X uses XML based property lists, but GNUstep uses another property list implementation also (TODO: history of this style of property list). Support for XML property lists is still wanting on some platforms; this situation should improve in the future.
+Property lists are used throughout GNUstep to store defaults, program settings, application meta information, and so on. MacOS X has begun to use XML based property lists, but GNUstep uses the classic property list format.(TODO: history of this style of property list). Support in GNUstep for XML property lists is still limited on some platforms; this situation should improve in the future as libxml platform build issues are resolved within GNUstep.
 
-They are composed of a "tree of arrays and dictionary's, which may be embedded inside each other for several layers. TODO: limits of embedding array/dictionaries inside each other.
+A property list is a logical tree of arrays, dictionaries, strings and numbers. The arrays and dictionaries may contain other arrays and dictionaries as data elements, and structures may become quite rich and expressive when representing complex data relationships. TODO: limits of embedding array/dictionaries inside each other.
 
 == Dictionary ==
 

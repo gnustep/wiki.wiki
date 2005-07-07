@@ -158,6 +158,9 @@ The methods, loadDataRepresent:ofType: and dataRepresentationOfType: are used by
 For example, in terms of the TextEdit example:
  - (BOOL) loadDataRepresentation:(NSData*) representation ofType:(NSString*)type
  {
+    /*Check type information */
+    if ([representation equalTo:GSTextDocumentType]==NO)
+        return NO;
     /* Clean out our old representation if it still exists */
     if (fileContents) RELEASE(fileContents); <br>
     /* Allocate room for the new data, and try to initialise a string with it. */
@@ -174,6 +177,20 @@ For example, in terms of the TextEdit example:
  }
 
 If this is not suffice, or if your program can open the data in a more efficient manner, it may be worth looking into overriding -initWithContentsOfFile:ofType: and -initWithContentsOfURL:ofType: (see the GUI manual for more details).
+
+dataRepresentationOfType: is used to save the data. Your method is expected to return an instance of NSData that contains what should be saved to a file, for the type specified. Again, the ''type'' variable should be checked to ensure that you can write data of that type. Return nil if the file cannot be saved as that type.
+
+For example:
+
+ - (NSData*) dataRepresentationOfType:(NSString*)type
+ {
+     if ([type equalTo:GSTextDocumentType]==NO)
+         return nil; <br>
+     NSData stringData =  [[textView string] dataUsingEncoding:NSASCIIStringEncoding];  
+     return stringData; 
+ }
+
+If a more sophisticated save implementation is needed, consult the documentation for information on the writeTo methods.
 
 ==== windowNibName ====
 

@@ -33,7 +33,7 @@ In building your application you will need to create a number of special files. 
 
 === The Makefile ===
 
-For this type of application, no special makefile is needed: it just has to be a normal application. Project Builder should be able to spit out the required makefile and Gorm files that are needed for a generic application. Otherwise use the following as a template:
+For this type of application, no special makefile is needed: it just has to be a normal application. Project Builder should be able to spit out the required makefile and Gorm files that are needed for a generic application. I believe it is also capable of providing support for document-based applications. Otherwise use the following as a template:
 
 
 '''GNUmakefile'''

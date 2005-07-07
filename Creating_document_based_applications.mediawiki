@@ -28,9 +28,9 @@ You will most likely not have to subclass NSWindowController. Instead, you assoc
 
 For example, a text based application that is used for the editing of plain text files, may subclass NSDocument with a TextDocument class. Each instance of this class would have an NSWindowController instance associated with it, which in turn manages a window instance that is instantiated from a nib file. The NSDocumentController instance, as managed and instatiated by GNUstep, would be responsible for loading and saving documents in your application. It even prompts the user to save their documents when they try to quit the application.
 
-== Components ==
+== File Components ==
 
-In building your application you will need to create a number of components. From scratch, the following should be a rough guide to getting it working.
+In building your application you will need to create a number of special files. From scratch, the following should be a rough guide to getting it working. These include the Makefile, your application's property list and the interface files.
 
 === The Makefile ===
 
@@ -122,6 +122,63 @@ You will need to:
 * '''Set NSOwner:''' Set your subclass as NSOwner's Custom class (done using the Property inspector). DO NOT INSTANTIATE IT.
 
 Another thing that you may want to consider is custom outlets. If you place certain views or controls on your window (including the window itself), you may want to refer to them directly in yout code, e.g. the NSTextView in our TextEdit example is accessed directly, so that we can save it's contents to a file. To enable this, we add outlets to our class (see [[Gorm_Manual#Custom_classes|custom classes]]). We then connected NSOwner to the appropriate controls/views, and selected the outlets in the Connections property inspector (see [[Gorm_Manual#Editing_the_interface|editing the interface]]).
+
+== Code ==
+
+Various things need to be done at a code level, to ensure that your NSDocument subclass is properly instantiated. This section aims to tell you what is necessary.
+
+=== NSDocument subclass ===
+
+When creating your subclass, you may have chosen to have Gorm create the class files. If not, you should create two files for your subclass: a header (.h) file and an implementation file (.m). The header file should take the following layout (we're using the TextEdit example again):
+
+ #ifndef TEXTDOCUMENT_H
+ #define TEXTDOCUMENT_H <br>
+ #include <AppKit/AppKit.h> <br>
+ @class NSDocument; <br>
+ @interface TextDocument : NSDocument
+ {
+ @protected
+     /* Outlets we added in our Gorm nib file */
+     id * textView;
+ }
+ /* Basic methods used for loading and saving document data (respectively). */
+ - (BOOL) loadDataRepresentation:(NSData*)representation ofType:(NSString*)type;
+ - (NSData*) dataRepresentationOfType: (NSString*)type; <br>
+ /* Information and events handling of GUI related changes */
+ - (NSString*) windowNibName;
+ - (void) windowControllerDidLoadNib:(NSWindowController*)windowController; <br>
+ @end<br>
+
+Firstly, take note that we inherit from NSDocument. As a result, we need to override some methods for a basic (but working) implementation. 
+
+==== loadDataRepresentation:ofType: and dataRepresentationOfType: ====
+
+The methods, loadDataRepresent:ofType: and dataRepresentationOfType: are used by NSDocumentController to load and save our files. The first method is called when the user trys to open a document (NSDocumentController gets the file name and copies it's data using an open panel). The method is passed the raw data in this file, as well as a string representing its type. It is important to note that this type string is the same one used in your property list. It is used by NSDocumentController to tell you what type it thinks you should open the data with. If this is not possible, or if there is an error trying to parse the data, your method returns FALSE/NO. Otherwise, you should store a local, meaningful representation of the data, which you can insert into your document window a little later (and return YES).
+
+For example, in terms of the TextEdit example:
+ - (BOOL) loadDataRepresentation:(NSData*) representation ofType:(NSString*)type
+ {
+    /* Clean out our old representation if it still exists */
+    if (fileContents) RELEASE(fileContents); <br>
+    /* Allocate room for the new data, and try to initialise a string with it. */
+    self->fileContents = [NSString alloc];
+    fileContents = [fileContents initWithBytes: [representation bytes]
+                         length: [representation length]
+                       encoding: NSASCIIStringEncoding]; <br>
+    /* If this can't be done, return NO */
+    if (!fileContents)
+        return NO; <br>
+    /* Otherwise, set our TextView to the string data. */
+    [self->textView setString: fileContents];
+    return YES;
+ }
+
+If this is not suffice, or if your program can open the data in a more efficient manner, it may be worth looking into overriding -initWithContentsOfFile:ofType: and -initWithContentsOfURL:ofType: (see the GUI manual for more details).
+
+==== windowNibName ====
+
+This method must be overriden to return the name of your nib files. More complex implementations will use other methods to load the interface files. TODO: information on what methods need to be overriden.
+
 
 
 [[Category:Development]]

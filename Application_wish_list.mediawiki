@@ -169,7 +169,7 @@ check http://freshmeat.net/projects/fireapp/
 
 == DatabaseModeller.app ==
 
-Like EOModeller.app
+See [DBModeler], currently a work in progress.
 
 == Database management ==
 

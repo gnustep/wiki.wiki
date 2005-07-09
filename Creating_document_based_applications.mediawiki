@@ -106,21 +106,21 @@ Two interface files are needed: one for your main application, and another that 
 The application one should just be a menu (though it could be more if necessary). When constructing it, take the following into account:
 
 * Use a standard Gorm template for an Application.
-* Delete the window instance in the "Objects" pane (unless you need a main window, in which case I don't know how to operate).
-* Set NSOwner's class to "NSDocumentController" (this is the custom class option of NSOwner in the property inspector). This ensures openDocument, newDocument, etc. messages, as sent to NSFirst, get picked up by NSDocumentController. Do not instantiate it (I believe you can't anyway).
+* Delete the window instance in the "Objects" pane (unless you need a main window, which is beyond the scope of this document).
+* Set NSOwner's class to "NSDocumentController". This is the custom class option of NSOwner in the property inspector. This ensures that the openDocument:, newDocument: messages, as sent to NSFirst, get picked up by NSDocumentController. Do not instantiate it (I believe you can't anyway).
 * If you intend to subclass NSDocumentController, subclass it in the Classes pane. To make sure that this class is instantiated and used, make sure you instantiate it in Gorm or in your main.m file, and set NSOwner to be your subclass.
-* Drag a Document menu from the palette onto your main menu. This already has the proper linkage for each relevant message for a document setup to be directed to NSFirst. In the case of generic messages (such as openDocument:, not associated with any document instance), these are forwarded to the shared instance of NSDocumentController (see it's reference documentation). When a document is active, more specific messages (such as close: or saveDocument:) are forwarded to the relevant document instance of your NSDocument subclass.
+* Drag a Document menu from the palette onto your main menu. This already has the proper outlet and action linkage for each relevant message to be directed to NSFirst. Generic messages (such as openDocument:, not associated with any document instance) are forwarded to the shared instance of NSDocumentController (see it's reference documentation). When a document is active, more specific messages (such as close: or saveDocument:) are forwarded to the relevant document instance of your NSDocument subclass.
 * Add any appropriate menus such as "Info" and "Format" which may be relevant to your application.
 
 ==== Document Interface File(s) ====
 
-The document interface file is (generically) a window containing the view(s) required for the implementation of one instance of your document type. For example, in the case of a TextDocument type, a window instance with a NSTextView drawn on it is used for each open window. This nib file is instantiated every time a person creates a new document (the newDocument: message goes to NSDocumentController) or opens an existing document (openDocument:).
+The document interface file is a window containing the view(s) required for the implementation of one instance of your document type. For example, in the case of a TextDocument type, a window instance with a NSTextView drawn on it is used for each document window. This interface file is instantiated every time a person creates a new document (the newDocument: message goes to NSDocumentController) or opens an existing document (openDocument:).
 
 You will need to:
-* '''Subclass NSDocument''' with your document type in Gorm (this is done in a couple of ways, see [[Gorm_Manual#Custom_classes|custom classes]]).
-* '''Set NSOwner:''' Set your subclass as NSOwner's Custom class (done using the Property inspector). DO NOT INSTANTIATE IT.
+* '''Subclass NSDocument''' with your document type in Gorm. This is done in a couple of ways, see [[Gorm_Manual#Custom_classes|custom classes]].
+* '''Set NSOwner:''' Set your subclass as NSOwner's Custom class using the Property Inspector). DO NOT INSTANTIATE IT.
 
-Another thing that you may want to consider is custom outlets. If you place certain views or controls on your window (including the window itself), you may want to refer to them directly in yout code, e.g. the NSTextView in our TextEdit example is accessed directly, so that we can save it's contents to a file. To enable this, we add outlets to our class (see [[Gorm_Manual#Custom_classes|custom classes]]). We then connected NSOwner to the appropriate controls/views, and selected the outlets in the Connections property inspector (see [[Gorm_Manual#Editing_the_interface|editing the interface]]).
+Another thing that you may want to consider is custom outlets. If you place certain views or controls on your window (including the window itself), you may want to refer to them directly in your code, e.g. the NSTextView in our TextEdit example is accessed directly, so that we can save it's contents to a file. To enable this, we add outlets to our class (see [[Gorm_Manual#Custom_classes|custom classes]]). We then connect NSOwner to the appropriate controls/views, and select the outlets in the Connections Property Inspector (see [[Gorm_Manual#Editing_the_interface|editing the interface]]).
 
 == Code ==
 
@@ -154,7 +154,7 @@ Firstly, take note that we inherit from NSDocument. As a result, we need to over
 
 ==== loadDataRepresentation:ofType: and dataRepresentationOfType: ====
 
-The methods, loadDataRepresent:ofType: and dataRepresentationOfType: are used by NSDocumentController to load and save our files. The first method is called when the user trys to open a document (NSDocumentController gets the file name and copies it's data using an open panel). The method is passed the raw data in this file, as well as a string representing its type. It is important to note that this type string is the same one used in your property list. It is used by NSDocumentController to tell you what type it thinks you should open the data with. If this is not possible, or if there is an error trying to parse the data, your method returns FALSE/NO. Otherwise, you should store a local, meaningful representation of the data, which you can insert into your document window a little later (and return YES).
+The methods, loadDataRepresent:ofType: and dataRepresentationOfType: are used by NSDocumentController to load and save our files. The first method is called when the user trys to open a document (NSDocumentController gets the file name and copies it's data using an open panel). The method is passed the raw data in this file, as well as a string representing its type. It is important to note that this type string is the same one used in your property list. It is used by NSDocumentController to tell you what type it thinks you should open the data with. If this is not possible, or if there is an error trying to parse the data, your method returns FALSE/NO. Otherwise, you should store a local, meaningful representation of the data, which you can insert into your document window a little later (and return TRUE/YES).
 
 For example, in terms of the TextEdit example:
  - (BOOL) loadDataRepresentation:(NSData*) representation ofType:(NSString*)type
@@ -177,7 +177,7 @@ For example, in terms of the TextEdit example:
     return YES;
  }
 
-If this is not suffice, or if your program can open the data in a more efficient manner, it may be worth looking into overriding -initWithContentsOfFile:ofType: and -initWithContentsOfURL:ofType: (see the GUI manual for more details).
+If this is not sufficient, or if your program can open the data in a more efficient manner, it may be worth looking into overriding -initWithContentsOfFile:ofType: and -initWithContentsOfURL:ofType:. Again, see the GUI manual for more details.
 
 dataRepresentationOfType: is used to save the data. Your method is expected to return an instance of NSData that contains what should be saved to a file, for the type specified. Again, the ''type'' variable should be checked to ensure that you can write data of that type. Return nil if the file cannot be saved as that type.
 
@@ -191,36 +191,34 @@ For example:
      return stringData; 
  }
 
-If a more sophisticated save implementation is needed, consult the documentation for information on the writeTo methods.
+If a more sophisticated save implementation is needed, consult the documentation for information on the writeTo* methods.
 
 ==== windowNibName ====
 
-This method must be overriden to return the a string of the name of your nib file (without the file extention). More complex implementations will use other methods to load the interface files. TODO: information on what methods need to be overriden.
+This method must be overriden to return the a string of the name of your nib file (without the file extension). More complex implementations will use other methods to load the interface files. TODO: information on what methods need to be overriden.
 
 ==== windowControllerDidLoadNib: ====
 
 Use this method to add code that should be run as soon as ''windowController'' has been initialised. Your document may have many window controllers; each window controller taking possession of one window.
 
-In the TextEdit example, this method is used to copy the fileContents object ivar to the text view. It otherwise initialises the document window. 
+In the TextEdit example, this method is used to copy the ''fileContents'' variable to the text view. It otherwise initialises the document window. 
 
-Also note that you can override windowControllerWillLoadNib: to perform pre-nib loading initialisation.
+Also note that you can override windowControllerWillLoadNib: to perform pre-interface loading initialisation.
 
 ==== makeWindowControllers ====
 
-This is an optional method override, which must be used if you have multiple window controllers per document. It is responsible for creating each window controller from it's nib and then adding it to the document. Use the addWindowController: method.
+This is an optional method override, which must be used if you have multiple window controllers per document. It is responsible for creating each window controller from it's interface file and then adding it to the document. Use the addWindowController: method.
 
 ==== Other considerations ====
 
 * You need a way to notify NSDocument that your document has changed, so that NSDocumentController can enable the menu item to allow saving. This is done by a call to the updateChangeCount: method. For example, the TextDocument class adds itself as a delegate to the textView, for any notification of changes. It then calls updateChangeCount: in the delegate's method.
 
-* You may also wish to add a close: method (not the close method already in NSDocument, see below) to respond to the menu item permitting your document to close. This could perform cleanup operations before a call to [super close] is called e.g.
+* You may also wish to add a close: method (not the close method already in NSDocument, see below) to respond to the menu item permitting your document to close. This could perform cleanup operations before a call to [self close] is made e.g.
 
  - (void) close:(id)sender /* Note this is not the method found in NSDocument (they differ by a parameter) */
  {
      [self close];
  }
-
-
 
 === NSDocumentController ===
 
@@ -232,7 +230,7 @@ You should use separate implementation files and add the .m file to GNUmakefile.
 
 This class can also be optionally subclassed, to implement functionality specific to a window controller for a document type. You may need to override makeWindowControllers: in the NSDocument subclass in order to make sure your specific window controller is instantiated.
 
-You should use separate implemenatino files and add the .m file to GNUmakefile.
+You should use separate implemenation files and add the .m file to GNUmakefile.
 
 == Optional Additions ==
 

@@ -169,7 +169,7 @@ check http://freshmeat.net/projects/fireapp/
 
 == DatabaseModeller.app ==
 
-See [DBModeler], currently a work in progress.
+See [[DBModeler]], currently a work in progress.
 
 == Database management ==
 

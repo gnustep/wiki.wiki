@@ -1,0 +1,17 @@
+== About DBModeler.app ==
+
+DBModeler.app is based loosely on EOModeller.app and is used to create EOModels - definitions of mappings between the tables, columns and rows of a relational database to objects within a GNUstep program that uses GDL2 (GNUstep's EOF implementation). 
+
+Existing EOModels may be opened and modified, new ones may be created manually, or even "reverse-engineered" from an existing database if DBModeler is able to connect to an existing database.
+
+The resulting EOModels can be used to allow simple database connectivity in GNUstep applications, tools, or within GNUstep Web applications without significant additional coding effort.
+
+== Current status ==
+
+GDL2 contains DBModeler.app in CVS. It is currently functional for basic EOModel creation, and new features are still being added. 
+
+[[Image:DBModeler-snapshot.png|Snapshot of DBModeler.app in operation]]
+
+== Known issues ==
+
+* probably a few ;-)

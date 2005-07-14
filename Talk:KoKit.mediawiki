@@ -1,1 +1,3 @@
-Were can I find KoKit?
+> Were can I find KoKit?
+
+Right now you can't. For one, I moved a while ago and I'm looking for some webspace (I do have one, but it's too small to hold all the stuff for downloading) and second I'm currently re-writing the whole stuff.

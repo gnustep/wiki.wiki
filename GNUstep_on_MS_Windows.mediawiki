@@ -1,5 +1,7 @@
 [[Installation_on_Windows|installation on Windows draft]]
 
+[[Deployment on Windows]]
+
 [http://www.gnustep.org/resources/documentation/User/GNUstep/README.MinGW GNUstep MinGW Readme]
 
 == Random notes == 

@@ -21,6 +21,8 @@ Documentation authors:
 
 == Overview ==
 
+[[Image:GormFull.png|right|thumbnail|Gorm 0.10.2 running on [[GNUstep]] (on [[Linux]]) showing the main windows and the inspector.]]
+
 Gorm is an application for creating the user interface (and possibly entire
 applications) for a GNUstep application.  Initially a close clone of the old
 NeXTstep 3.3 Interface Builder application, I expect that Gorm will mutate
@@ -55,7 +57,6 @@ This manual is ment to cover basic operation of the Gorm application.  More abou
 *  Interactive test mode for interfaces/object-networks under development.
 *  Saving data in a format loadable by GNUstep applications.
 *  Run-time loading of additional palettes that may be written using an API
-
 
 == First contact ==
 

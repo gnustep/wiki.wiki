@@ -66,6 +66,8 @@ To launch the Gorm application, select it in the workspace's file viewer or from
 
 === Menu ===
 
+[[Image:GormMenu.png|right|thumbnail|Gorm's menu in detail.]]
+
 Here is a description of the menu structure and what each menu does -
 
 *  Info: The info menu produces a submenu ...

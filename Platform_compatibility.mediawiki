@@ -30,9 +30,9 @@ I have mostly ported GNUstep to DragonFly, I just need to submit patches now for
 ===== FreeBSD =====
 You can install GNUstep via ''/usr/ports/devel/gnustep''. However, not all required dependancies are installed.
 
-If you install the following in advance, you should be fine: ''wmaker, libxml2, libxslt, libgmp4, libart_lgpl2, libaudiofile, ffcall, glitz''
+If you install the following in advance, you should be fine: ''[http://www.freshports.org/x11-wm/windowmaker/ wmaker], [http://www.freshports.org/textproc/libxml2/ libxml2], [http://www.freshports.org/textproc/libxslt/ libxslt], [http://www.freshports.org/math/libgmp4/ libgmp4], [http://www.freshports.org/graphics/libart_lgpl2/ libart_lgpl2], [http://www.freshports.org/audio/libaudiofile/ libaudiofile], [http://www.freshports.org/devel/ffcall ffcall], [http://www.freshports.org/graphics/glitz/ glitz]''
 
-You may also want to install ''/usr/ports/net/mDNSResponder''.
+You may also want to install ''[http://www.freshports.org/net/mDNSResponder/ mDNSResponder]''.
 
 '''Note''':
 There is a bug in libkvm that '''requires''' a mounted ''/proc''. Until this bug is fixed, make sure you have an entry for ''/proc'' in your ''/etc/fstab'':

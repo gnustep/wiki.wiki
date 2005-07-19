@@ -26,7 +26,7 @@
     would like to be able to add your classes to Gorm so that they don't 
     need to be replaced by templates, or proxy objects.
 
-=== Why does Gorm give me a warning when I have bundles specified in GSAppKitUserBundles? ===
+=== Why should I be careful when using Gorm with GSAppKitUserBundles? ===
 
     Some bundles may use poseAs: to affect change in the existing behavior
     of some GNUstep classes.  The poseAs: method causes an issue which may

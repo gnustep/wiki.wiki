@@ -1,6 +1,10 @@
 {| border="1" cellpadding="2"
 ! Date         !! Application and Link  !!  Version
 |-
+| 20. Jul 2005  ||   [http://download.gna.org/gsimageapps/PopplerKit/PopplerKit-20050720.tar.gz PopplerKit]   ||   20050720
+|-
+| 20. Jul 2005  ||   [http://download.gna.org/gsimageapps/Vindaloo/Vindaloo-0.2.tar.gz Vindaloo]   ||   0.2
+|-
 | 1. Jul 2005  ||   [ftp://ftp.gnustep.org/pub/gnustep/libs/StepTalk-0.9.1.tar.gz StepTalk]   ||   0.9.1
 |-
 | 29. Jun 2005  ||   [http://freshmeat.net/projects/price PRICE]    ||   0.7.0

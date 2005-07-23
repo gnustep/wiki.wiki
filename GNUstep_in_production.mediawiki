@@ -6,9 +6,10 @@
 * [http://www.brainstorm.co.uk/ Brainstorm Computer Solutions]
 * [http://www.turbocat.de/ Turbocat's Development]
 
-== Companies which use and support GNUstep ==
+== Companies which use and/or support GNUstep ==
 
 * [http://www.cyberdvdfilms.com Microcom]<br>uses [http://www.eCommStep.com eCommStep], an eCommerce engine based on [http://www.gnustep.org GNUstep], [http://www.gnustepweb.org GNUstepWeb] and gdl2 to run its shop since may 2003.
 * [http://www.seat-1.com seat-1 Software GmbH ], business software for small to medium-sized production, trading and service companies. The software product IntarS is powered by [[GNUstepWeb]] on GNU based operating systems.
 * Orillion
 * [http://www.theinternetco.net/ The Internet Company]
+* [http://www.ivt.baug.ethz.ch/oev/RailMLEditor_d.html Institut für Verkehrsplanung und Transportsysteme]

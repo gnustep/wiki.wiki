@@ -127,7 +127,7 @@ Also, for a programming text editor, scintilla is great. One thing to consider i
 
 Bitmap drawing app.
 
-Think Photoshop, not Gimp
+Think Photoshop, not [http://www.gimp.org/ The Gimp].
 
 In fact, forget that. Something new.
 
@@ -139,7 +139,7 @@ When opening an image file eg by clicking on it or running image-core thefile.jp
 
 Or whatever. Just an idea. But makes development path cool. Could also have a vector plugin, or whatever.
 
-Maybe we should wait, when (if?) gimp gets 'gegl'ed ([http://gegl.org]).
+Maybe we should wait, when (if?) Gimp gets '[http://gegl.org/ gegl]'ed.
 then having a decent photoshop like app would be as simple as writing a gui for the gegl foundation.
 + gives us a nice featureset + plugins!
 

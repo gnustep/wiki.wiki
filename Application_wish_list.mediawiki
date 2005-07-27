@@ -201,7 +201,7 @@ On NeXTSTEP there was an application (service?) called [TickleServices|http://ww
 
 == Printer.app ==
 
-An application/framework for managing printers, printer properties and print queues. (CUPS frontend?)
+An application/framework for managing printers, printer properties and print queues. (CUPS frontend?) (NOTE: To an extent, GNUstep already has CUPS support, and has number of builtin classes and panels for managing printers and printer settings. They may just need to be extended a little for different uses and environments.)
 
 == DivX/XViD/DVD/VCD Player ==
 

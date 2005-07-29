@@ -207,7 +207,7 @@ Also note that you can override windowControllerWillLoadNib: to perform pre-inte
 
 ==== makeWindowControllers ====
 
-This is an optional method override, which must be used if you have multiple window controllers per document. It is responsible for creating each window controller from it's interface file and then adding it to the document. Use the addWindowController: method.
+This is an optional method to override, which must be used if you have multiple window controllers per document. It is responsible for creating each window controller from it's interface file and then adding it to the document. Use the addWindowController: method.
 
 ==== Other considerations ====
 

@@ -1,6 +1,8 @@
 {| border="1" cellpadding="2"
 ! Date         !! Application and Link  !!  Version
 |-
+| 31. Jul 2005  ||   [http://www.linuks.mine.nu/volumecontrol/ VolumeControl]   ||   0.5
+|-
 | 20. Jul 2005  ||   [http://download.gna.org/gsimageapps/PopplerKit/PopplerKit-20050720.tar.gz PopplerKit]   ||   20050720
 |-
 | 20. Jul 2005  ||   [http://download.gna.org/gsimageapps/Vindaloo/Vindaloo-0.2.tar.gz Vindaloo]   ||   0.2

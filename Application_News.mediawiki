@@ -1,6 +1,8 @@
 {| border="1" cellpadding="2"
 ! Date         !! Application and Link  !!  Version
 |-
+| 7. Aug 2005   ||   Tryst (currently no webspace, mail to cbv at gmx dot net)    ||   107pre1
+|-
 | 7. Aug 2005   ||   [http://openspace.adlerka.sk/ OpenSpace Manager]    ||   0.1.3
 |-
 | 6. Aug 2005   ||   [http://freshmeat.net/projects/gorm Gorm]    ||   0.11
@@ -37,4 +39,6 @@
 |}
 
 == Older News ==
-[[Application_News_2004|2004]], [[Application_News_2003|2003]], [[Application_News_2002|2002]]
+[[Application_News_2004|2004]],
+[[Application_News_2003|2003]],
+[[Application_News_2002|2002]]

@@ -1,6 +1,8 @@
 {| border="1" cellpadding="2"
 ! Date         !! Application and Link  !!  Version
 |-
+| 6. Aug 2005   ||   [http://freshmeat.net/projects/gorm Gorm]    ||   0.11
+|-
 |  1. Aug 2005  ||   [http://www.linuks.mine.nu/stepbill/ StepBill]   ||   2.4
 |-
 | 31. Jul 2005  ||   [http://www.linuks.mine.nu/volumecontrol/ VolumeControl]   ||   0.5

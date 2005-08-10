@@ -2,6 +2,8 @@ StepTalk is the official GNUstep [[Scripting|scripting]] framework. In fact, Ste
 
 Author: [[User:Stefan Urbanek|Stefan Urbanek]]
 
+(Not-only) StepTalk blog: [http://steptalk.blogspot.com/]
+
 == Introduction ==
 
 The Goal of StepTalk is to provide an environment for gluing applications together - one uses StepTalk to make apps cooperate on a single user defined task. Other major goals are:

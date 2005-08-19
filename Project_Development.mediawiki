@@ -16,6 +16,9 @@ Contains:
 
 == Mailing Lists ==
 
+You can sign up with the following mailing lists to ask questions and get answers. Recently GNUstep Mailing Lists are being archived into a searchable [http://www.nabble.com/GNUstep-f1880.html GNUstep Forum] by [http://www.nabble.com Nabble]. You can cross browse or search GNUstep discussions there. You can also post questions there which will get forwarded to the corresponding mailing list.
+
+
 * [http://mail.gnu.org/mailman/listinfo/discuss-gnustep discuss-gnustep@gnu.org] 
 ;: For all discussions and questions. We also would like to hear about ideas for the applications for the GNUstep environment and related issues.
 

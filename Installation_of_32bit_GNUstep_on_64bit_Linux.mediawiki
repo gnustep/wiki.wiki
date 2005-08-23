@@ -65,7 +65,7 @@ Here is my build script to build all of GNUstep in one shot, more or less. :)  I
     sh ./configure --enable-graphics=art --libdir=/usr/lib --x-libraries=/usr/X11R6/lib
     make debug=yes
     su -c '. /usr/GNUstep/System/Library/Makefiles/GNUstep.sh && make debug=yes install'
-
+    
     ## complete
     echo "Completed"
     date

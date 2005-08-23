@@ -17,92 +17,104 @@ are tools to help you creating them. One of them is
 
 A typical nfont folder - in this case System.nfont packaged by Jeff Teunissen (Deek) - looks like this:
 
- System.nfont/
- System.nfont/DejaVuSans-Oblique.ttf
- System.nfont/DejaVuSansCondensed-Oblique.ttf
- System.nfont/DejaVuSans-Bold.ttf
- System.nfont/DejaVuSansCondensed-BoldOblique.ttf
- System.nfont/DejaVuSansCondensed-Bold.ttf
- System.nfont/FontInfo.plist
- System.nfont/DejaVuSans.ttf
- System.nfont/DejaVuSansCondensed.ttf
- System.nfont/DejaVuSans-BoldOblique.ttf
+ Arial.nfont/
+ Arial.nfont/ariali.ttf
+ Arial.nfont/arial.ttf
+ Arial.nfont/arialbi.ttf
+ Arial.nfont/arialbd.ttf
+ Arial.nfont/FontInfo.plist
+ Arial.nfont/arialblk.ttf
 
 This is the FontInfo.plist file in that directory:
 
  {
+     Description = "Monotype Arial, WGL4 Character Set";
      Faces = (
  	{
  	    Files = (
- 		DejaVuSans.ttf
+ 		arial.ttf
  	    );
- 	    Name = Book;
- 	    PostScriptName = DejaVuSans;
- 	    Weight = 5;
+ 	    LocalizedNames = {
+ 		Basque = Arrunta;
+ 		Catalan = Normal;
+ 		Danish = normal;
+ 		Dutch = Standaard;
+ 		English = Regular;
+ 		Finnish = Normaali;
+ 		French = Normal;
+ 		Germany = Standard;
+ 		Hungarian = "Norm\u00e1l";
+ 		Italian = Normale;
+ 		Norwegian = Normal;
+ 		Polish = Normalne;
+ 		Portuguese = Normal;
+ 		Slovak = "Norm\u00e1lne";
+ 		Slovene = Navadno;
+ 		Spanish = Normal;
+ 		Swedish = Normal;
+ 		Turkish = Normal;
+ 	    };
+ 	    Name = Regular;
+ 	    PostScriptName = ArialMT;
+ //	    RenderHints_hack = 0x0002;
  	    Traits = 0;
+ 	    Weight = 5;
  	},
  	{
  	    Files = (
- 		"DejaVuSans-Oblique.ttf"
+ 		ariali.ttf
  	    );
- 	    Name = "Book Oblique";
- 	    PostScriptName = "DejaVuSans-Oblique";
- 	    Weight = 5;
+ 	    LocalizedNames = {
+ 		English = Italic;
+ 	    };
+ 	    Name = Italic;
+ 	    PostScriptName = "Arial-ItalicMT";
+ //	    RenderHints_hack = 0x0002;
  	    Traits = 1;
- 	},
- 	{
- 	    Files = (
- 		DejaVuSansCondensed.ttf
- 	    );
- 	    Name = "Book Condensed";
- 	    PostScriptName = DejaVuSansCondensed;
  	    Weight = 5;
- 	    Traits = 16;
  	},
  	{
  	    Files = (
- 		"DejaVuSansCondensed-Oblique.ttf"
+ 		arialbd.ttf
  	    );
- 	    Name = "Book Condensed Oblique";
- 	    PostScriptName = "DejaVuSansCondensed-Oblique";
- 	    Weight = 5;
- 	    Traits = 17;
- 	},
- 	{
- 	    Files = (
- 		"DejaVuSans-Bold.ttf"
- 	    );
+ 	    LocalizedNames = {
+ 		English = Bold;
+ 	    };
  	    Name = Bold;
- 	    PostScriptName = "DejaVuSans-Bold";
- 	    Weight = 9;
+ 	    PostScriptName = "Arial-BoldMT";
+ //	    RenderHints_hack = 0x0002;
  	    Traits = 2;
+ 	    Weight = 9;
  	},
  	{
  	    Files = (
- 		"DejaVuSans-BoldOblique.ttf"
+ 		arialbi.ttf
  	    );
- 	    Name = "Bold Oblique";
- 	    PostScriptName = "DejaVuSans-BoldOblique";
- 	    Weight = 9;
+ 	    LocalizedNames = {
+ 		English = "Bold Italic";
+ 	    };
+ 	    Name = "Bold Italic";
+ 	    PostScriptName = "Arial-BoldItalicMT";
+ //	    RenderHints_hack = 0x0002;
  	    Traits = 3;
+ 	    Weight = 9;
  	},
  	{
  	    Files = (
- 		"DejaVuSansCondensed-Bold.ttf"
+ 		arialblk.ttf
  	    );
- 	    Name = "Bold Condensed";
- 	    PostScriptName = "DejaVuSansCondensed-Bold";
- 	    Weight = 9;
- 	    Traits = 18;
- 	},
- 	{
- 	    Files = (
- 		"DejaVuSansCondensed-BoldOblique.ttf"
- 	    );
- 	    Name = "Bold Condensed Oblique";
- 	    PostScriptName = "DejaVuSansCondensed-BoldOblique";
- 	    Weight = 9;
- 	    Traits = 19;
+ 	    LocalizedNames = {
+ 		English = Black;
+ 	    };
+ 	    Name = Black;
+ 	    PostScriptName = "Arial-Black";
+ //	    RenderHints_hack = 0x0002;
+ 	    Traits = 2;
+ 	    Weight = 12;
  	}
      );
+     FontCopyright = "Typeface \u00a9 The Monotype Corporation plc.\nData \u00a9 The Monotype Corporation plc/Type Solutions Inc. 1990-1992.\nAll Rights Reserved";
+     Foundry = "Monotype Typography";
+     Packager = "Jeff Teunissen <deek@d2dc.net>";
+     Version = 2.82;
  }

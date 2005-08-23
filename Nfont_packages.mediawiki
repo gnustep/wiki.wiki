@@ -22,7 +22,6 @@ A typical nfont folder - in this case System.nfont packaged by Jeff Teunissen (D
  System.nfont/DejaVuSans-Oblique.ttf
  System.nfont/DejaVuSansCondensed-Oblique.ttf
  System.nfont/DejaVuSans-Bold.ttf
- System.nfont/fonts.cache-1
  System.nfont/DejaVuSansCondensed-BoldOblique.ttf
  System.nfont/DejaVuSansCondensed-Bold.ttf
  System.nfont/FontInfo.plist

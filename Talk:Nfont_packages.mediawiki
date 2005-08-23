@@ -1,5 +1,1 @@
-In the rendering hints section:
 
-There's a third ('3') rendering hint, but at the moment, we can't find
-out what it does. It'd be cool if someone read the source one time and
-fixed that. :-) --[[User:Guenther|Guenther]] 13:26, 23 Aug 2005 (CEST)

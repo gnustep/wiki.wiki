@@ -133,3 +133,10 @@ displays.
        antialiasing switch           |                  |
                              hinting type           hinting type
                       on antialiased displays    on non-antialiased displays
+
+
+The rendering hint types are as follows:
+
+* '0' - unhinted, use only the font geometry
+* '1' - use FreeType's auto-hinter
+* '2' - use instructions in the font, if present

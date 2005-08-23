@@ -22,7 +22,7 @@ The distribution that I have is SuSE9.3.  SuSE keeps it's 64bit versions of libr
 
 I simply source this script prior to the build. Additionally, when running configure you might want to add the following parameters:
 
-./configure --libdir=/usr/lib --x-libraries=/usr/X11R6/lib
+    ./configure --libdir=/usr/lib --x-libraries=/usr/X11R6/lib
 
 If your machine puts the 64bit libraries into lib and 32bit binaries into lib32, you should modify the above accordingly.
 

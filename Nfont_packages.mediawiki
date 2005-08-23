@@ -1,6 +1,6 @@
 ==Nfonts packages==
 
-The [[Arts]] backend manages fonts using so-called nfonts.
+The [[Arts backend]] manages fonts using so-called nfonts.
 
 Nfonts are hand-crafted directories with a plist file and
 the font files, where the backend can find additional

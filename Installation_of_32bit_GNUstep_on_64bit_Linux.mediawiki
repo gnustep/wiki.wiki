@@ -6,8 +6,8 @@ Recently, I got a new machine.  My old machine was fried by a power surge, in sp
 
 The distribution that I have is SuSE9.3.  SuSE keeps it's 64bit versions of libraries in /usr/lib64, /usr/local/lib64 etc.  The 32bit versions go into the regular lib directories.   SuSE gives both 32bit and 64bit development versions of some libraries, but not for others.  Your mileage may vary.  There are two ways to get around this:
 
-1) find and build each package as a 32bit library (more on this later)
-2) find the rpms for each library as a i586 or i386 library and install it under /usr/local using the --relocate
+* find and build each package as a 32bit library (more on this later)
+* find the rpms for each library as a i586 or i386 library and install it under /usr/local using the --relocate
 
 ==Building 32bit binaries==
 

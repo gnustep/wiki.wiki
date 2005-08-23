@@ -7,7 +7,7 @@ the font files, where the backend can find additional
 information to the fonts.
 
 System-wide available Nfont directories are usually
-installed to $GNUSTEP_ROOT/System/Library/Fonts/.
+installed to $GNUSTEP_SYSTEM_ROOT/Library/Fonts/.
 
 Creating a nfont is mainly a trivial task, so there
 are tools to help you creating them. One of them is

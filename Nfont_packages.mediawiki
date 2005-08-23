@@ -1,6 +1,6 @@
 ==Nfonts packages==
 
-The [Arts] backend manages fonts using so-called nfonts.
+The [[Arts]] backend manages fonts using so-called nfonts.
 
 Nfonts are hand-crafted directories with a plist file and
 the font files, where the backend can find additional
@@ -12,7 +12,6 @@ installed to $GNUSTEP_SYSTEM_ROOT/Library/Fonts/.
 Creating a nfont is mainly a trivial task, so there
 are tools to help you creating them. One of them is
 [http://freshmeat.net/projects/mknfonts/ alexm's mknfonts package].
-
 
 ==Example==
 

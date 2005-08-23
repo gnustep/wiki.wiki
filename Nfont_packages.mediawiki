@@ -118,3 +118,18 @@ This is the FontInfo.plist file in that directory:
      Packager = "Jeff Teunissen <deek@d2dc.net>";
      Version = 2.82;
  }
+
+==Rendering Hints==
+
+There's a hack for encoding rendering hints into Nfonts packages. You provide them using
+the RenderHints_hack value. It's a 24-bit value (usually given in hexadecimal form), where
+the highest-order byte contains information on if we want to use antialiasing by default and the
+two following bytes contain hinting information for antialiased displays and non-antialiased
+displays.
+
+ <-- high-order bits                       low-order bits -->
+ [  0 0 0 0 0 0 0 D  |  0 0 0 0 0 0 A A  | 0 0 0 0 0 0 N N  ]
+                  |                 \ /                \ /
+       antialiasing switch           |                  |
+                             hinting type           hinting type
+                      on antialiased displays    on non-antialiased displays

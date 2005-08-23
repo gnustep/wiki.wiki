@@ -140,3 +140,4 @@ The rendering hint types are as follows:
 * '0' - unhinted, use only the font geometry
 * '1' - use FreeType's auto-hinter
 * '2' - use instructions in the font, if present
+* '3' - force automatic hinting

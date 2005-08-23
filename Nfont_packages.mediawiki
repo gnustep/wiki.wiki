@@ -141,3 +141,9 @@ The rendering hint types are as follows:
 * '1' - use FreeType's auto-hinter
 * '2' - use instructions in the font, if present
 * '3' - force automatic hinting
+
+===Rendering Hint example===
+
+Let's say we have a RenderHints-hack-value of 0x010203. This would then
+mean "use antialiasing, on antialiased displays use instructions in the
+font and on unantialiased displays force automatic hinting.

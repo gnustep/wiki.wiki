@@ -6,6 +6,7 @@ If you wish to install from source code, instructions are available from [http:/
 
 * latest instructions for [[Installation on Windows]]
 * latest instructions for [[Gorm Installation On Windows]]
+* latest instructions for [[Installation of 32bit GNUstep on 64bit Linux]]
 
 ==Using your native packaging system==
 

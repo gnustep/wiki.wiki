@@ -4,7 +4,8 @@ Recently, I got a new machine.  My old machine was fried by a power surge, in sp
 
 ==Differences between distros==
 
-The distribution that I have is SuSE9.3.  SuSE keeps it's 64bit versions of libraries in /usr/lib64, /usr/local/lib64 etc.  The 32bit versions go into the regular lib directories.   SuSE gives both 32bit and 64bit development versions of some libraries, but not for others.  Your mileage may vary.  There are two ways to get around this:
+The distribution that I have is SuSE9.3.  SuSE keeps it's 64bit versions of libraries in /usr/lib64, /usr/local/lib64 etc.  The 32bit versions go into the regular lib directories.   SuSE gives both 32bit and 64bit development versions of some libraries, but not for others.  
+Some of the supporting libraries for GNUstep aren't included as 32bit devel libs, so they must be provided.  Your mileage may vary.  There are two ways to get around this:
 
 * find and build each package as a 32bit library (more on this later)
 * find the rpms for each library as a i586 or i386 library and install it under /usr/local using the --relocate

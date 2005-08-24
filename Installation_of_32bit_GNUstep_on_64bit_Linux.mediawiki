@@ -31,6 +31,8 @@ If your machine puts the 64bit libraries into lib and 32bit binaries into lib32,
 
 As mentioned above some of the libraries have 32bit devel counterparts and some don't.  I'm not sure why it's done this way.  All you need to do to get around this is rpm -ivh --relocate=/usr=/usr/local <name of package>.  This allows you to have a i586/i386 package installed under /usr/local so that it will not interfere with the one installed in /usr/lib (or /usr/lib64).
 
+Please note that on some systems you might have to re-install the 64bit packages after you install the i586 or i386 packages in /usr/local.  Doing this prevents the rpm database from being inconsistent. Otherwise the system will not warn you about missing dependencies for any packages which depend on the libraries you install in this way.
+
 ==Building GNUstep==
 
 Here is my build script to build all of GNUstep in one shot, more or less. :)  I've modified it here to include all of the options which I used to build GNUstep as a 32bit.  See below:

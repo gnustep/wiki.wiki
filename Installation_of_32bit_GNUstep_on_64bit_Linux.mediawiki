@@ -2,6 +2,8 @@
 
 Recently, I got a new machine.  My old machine was fried by a power surge, in spite of being behind a UPS.  I decided to go all out and get a new machine w/ a P4 EM64T Processor with Hyperthreading 2GB of memory, etc.   Unfortunately, there are currently some problems with running GNUstep configured under 64bit.  While these problems are being worked on, it's helpful to be able to install a 32bit version of the GNUstep environment into your machine.  Here are some of my notes on how I did it.
 
+Proceed at your own risk. ;)
+
 ==Differences between distros==
 
 The distribution that I have is SuSE9.3.  SuSE keeps it's 64bit versions of libraries in /usr/lib64, /usr/local/lib64 etc.  The 32bit versions go into the regular lib directories.   SuSE gives both 32bit and 64bit development versions of some libraries, but not for others.  

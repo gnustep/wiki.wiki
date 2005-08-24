@@ -29,7 +29,7 @@ If your machine puts the 64bit libraries into lib and 32bit binaries into lib32,
 
 ==Using RPMs w/ relocate==
 
-As mentioned above some of the libraries have 32bit devel counterparts and some don't.  I'm not sure why it's done this way.  All you need to do to get around this is rpm -ivh --relocate=/usr=/usr/local <name of package>.  This allows you to have a i586/i386 package installed under /usr/local that will not interfere with the one installed in /usr/lib.
+As mentioned above some of the libraries have 32bit devel counterparts and some don't.  I'm not sure why it's done this way.  All you need to do to get around this is rpm -ivh --relocate=/usr=/usr/local <name of package>.  This allows you to have a i586/i386 package installed under /usr/local so that it will not interfere with the one installed in /usr/lib (or /usr/lib64).
 
 ==Building GNUstep==
 

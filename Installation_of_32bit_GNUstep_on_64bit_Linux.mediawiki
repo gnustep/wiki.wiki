@@ -47,27 +47,27 @@ Here is my build script to build all of GNUstep in one shot, more or less. :)  I
     ## install make
     cd ~/Development/gnustep/core/make
     make distclean
-    sh ./configure && make
+    sh ./configure  --build=i386-linux-gnu --libdir=/usr/lib && make
     su -c 'make install'
     
     ## install base
     cd ../base
     make distclean
-    sh ./configure --libdir=/usr/lib --x-libraries=/usr/X11R6/lib
+    sh ./configure  --build=i386-linux-gnu --libdir=/usr/lib --x-libraries=/usr/X11R6/lib
     make debug=yes
     su -c '. /usr/GNUstep/System/Library/Makefiles/GNUstep.sh && make debug=yes install'
     
     ## install gui
     cd ../gui
     make distclean
-    sh ./configure --disable-cups --libdir=/usr/lib --x-libraries=/usr/X11R6/lib
+    sh ./configure --disable-cups  --build=i386-linux-gnu --libdir=/usr/lib --x-libraries=/usr/X11R6/lib
     make debug=yes
     su -c '. /usr/GNUstep/System/Library/Makefiles/GNUstep.sh && make debug=yes install'
     
     ## install back
     cd ../back
     make distclean
-    sh ./configure --enable-graphics=art --libdir=/usr/lib --x-libraries=/usr/X11R6/lib
+    sh ./configure --enable-graphics=art  --build=i386-linux-gnu --libdir=/usr/lib --x-libraries=/usr/X11R6/lib
     make debug=yes
     su -c '. /usr/GNUstep/System/Library/Makefiles/GNUstep.sh && make debug=yes install'
     

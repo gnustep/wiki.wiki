@@ -14,7 +14,7 @@ Some of the supporting libraries for GNUstep aren't included as 32bit devel libs
 
 ==Building 32bit binaries==
 
-64bit distros of either linux or BSD are equipped, obviously, with a copy of gcc that can compile 64bit binaries.   These have an option which allows you to build 32bit binaries as well...  it's -m32.   When you build, it's possible to override certain settings in "configure" scripts by setting evironment variables.  The following script worked for me:
+64bit distros of either linux or BSD are equipped, obviously, with a copy of gcc that can compile 64bit binaries.   These have an option which allows you to build 32bit binaries as well...  it's -m32.   When you build, it's possible to override certain settings in "configure" scripts by setting evironment variables.  The following script, which called "32bit" and put in my ~/bin directory, worked for me:
 
     #!/bin/sh
     export CC="gcc -m32"

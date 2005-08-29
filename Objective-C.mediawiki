@@ -1,0 +1,7 @@
+Objective-C Language
+
+Some resources:
+# [http://www.objc.info Objective-C portal]
+# Apple Site: [http://developer.apple.com/documentation/Cocoa/Conceptual/ObjectiveC/ The Objective-C Programming Language]
+# [http://www.toodarkpark.org/computers/objc/ Object-Oriented Programming and the Objective-C Language]
+# [http://www.faqs.org/faqs/computer-lang/Objective-C/faq/ Objective-C FAQ]

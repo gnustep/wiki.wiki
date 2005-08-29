@@ -94,7 +94,7 @@ How to attract users:
 Where do we "hire" developers:
 * See the list below
 
-developers already know some kind of language, so we have to address them from their starting point. You want to be able to point e.g. a Java programmer to a document that targets the Java programmer to use Objective-C.
+developers already know some kind of language, so we have to address them from their starting point. You want to be able to point e.g. a Java programmer to a document that targets the Java programmer to use [[Objective-C]].
 
 Where do we find users:
 * See the list below

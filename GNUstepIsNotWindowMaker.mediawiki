@@ -7,12 +7,12 @@ Why is this confusion floating around? [[Window Maker]] is the most often-used N
 
 === What is GNUstep ? ===
 
-GNUstep is an advanced, cross-platform, object oriented environment composed of frameworks, tools and servers (daemons). It is very close to the [http://developer.apple.com/cocoa/ Cocoa] frameworks from [http://www.apple.com Apple] and tries to maintain compatibility with Cocoa wherever it is desired and possible. The roots of the GNUstep application interface are same as the roots of Cocoa: Ne XT and [[OpenStep]].
+[[GNUstep]] is an advanced, cross-platform, object oriented environment composed of frameworks, tools and servers (daemons). It is very close to the [http://developer.apple.com/cocoa/ Cocoa] frameworks from [http://www.apple.com Apple] and tries to maintain compatibility with Cocoa wherever it is desired and possible. The roots of the GNUstep application interface are same as the roots of Cocoa: Ne XT and [[OpenStep]].
 
 === Relation to [[Window Maker]] ===
 
 [[Window Maker]] is a window manager, not a workspace manager nor a file browser. It is nothing more.
-[[Window Maker]] and GNUstep share almost no libraries or functionality. [[Window Maker]] is written in C, and GNUstep is written in Objective-C.   [[Window Maker]] does make certain things easier for GNUstep, but it is not GNUstep itself, although it is a part of the project.
+[[Window Maker]] and GNUstep share almost no libraries or functionality. [[Window Maker]] is written in C, and GNUstep is written in [[Objective-C]].   [[Window Maker]] does make certain things easier for GNUstep, but it is not GNUstep itself, although it is a part of the project.
 
 === The Importance of this difference ===
 

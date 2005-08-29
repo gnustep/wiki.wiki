@@ -103,8 +103,8 @@ Where do we find users:
 How are we gonna approach developers?
 How are we gonna approach users?
 
-== Marketing Objective-C ==
-Working with a language that is not familiar to most programmers requires a lot of marketing. The first idea was to create a list that shows the highlights of the language then create documents that tell e.g. a Java programmer how to do things in Objective-C, and also for C programmes, C++ programmers etc. So an article per programming language.
+== Marketing [[Objective-C]] ==
+Working with a language that is not familiar to most programmers requires a lot of marketing. The first idea was to create a list that shows the highlights of the language then create documents that tell e.g. a Java programmer how to do things in [[Objective-C]], and also for C programmes, C++ programmers etc. So an article per programming language.
 
 == Other notes ==
 

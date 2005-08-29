@@ -3,11 +3,11 @@ Note: First version; subject to further revisions and changes.
 
 == Introduction ==
 
-OpenStep can provide your application a document-based model. It helps to simplify the process of creating such applications. GNUstep implements this as well; this document aims to provide an overview of what is required in the creation and design of such an application.
+[[OpenStep]] can provide your application a document-based model. It helps to simplify the process of creating such applications. [[GNUstep]] implements this as well; this document aims to provide an overview of what is required in the creation and design of such an application.
 
-It is assumed you are familiar with GNUstep, and have some understanding as how to create Gorm's interface files (often referred to as nib's), as well as some understanding of how they work.
+It is assumed you are familiar with GNUstep, and have some understanding as how to create [[Gorm]]'s interface files (often referred to as nib's), as well as some understanding of how they work.
 
-Importantly, such applications have certain components that are required, and should be considered as part of their design. When programming, classes that will be used as part of the AppKit are:
+Importantly, such applications have certain components that are required, and should be considered as part of their design. When programming, classes that will be used as part of the [[AppKit]] are:
 
 ==== NSDocument ====
 

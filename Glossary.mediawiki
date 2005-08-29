@@ -55,7 +55,7 @@
 * NeXTSTEP
 
 == O ==
-* Objective-C
+* [[Objective-C]]
 * [[OpenStep]] - API standard
 * [[OPENSTEP]] - operating system
 * Outlet - see FIXME

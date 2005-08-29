@@ -19,4 +19,4 @@ Here are few FAQ from the old wiki :
 :'''A.''' No. Compare it to running Java applications without people requiring to install Java runtime environment.
 
 :'''Q.''' How can I get more information on Objective-C ?
-:'''A.''' [Objective-C Here]
+:'''A.''' Here: [[Objective-C]]

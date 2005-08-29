@@ -42,7 +42,7 @@ re-loaded into Gorm for further editing, or can be loaded into a running
 GNUstep application in order to provide that application with a user
 interface or some subsystem.
 
-This manual assumes a working knowledge of Objective-C and C.  These are 
+This manual assumes a working knowledge of [[Objective-C]] and C.  These are 
 necessary prerequisites to understanding some of the technical details and 
 examples given here.
 

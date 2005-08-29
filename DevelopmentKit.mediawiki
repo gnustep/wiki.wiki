@@ -1,8 +1,8 @@
-Develompent Kit Framework is [[ObjectiveC]]/[[GNUstep]] framework for generating Objective C code based projects and sources from applications.
+Develompent Kit Framework is [[Objective-C]]/[[GNUstep]] framework for generating Objective C code based projects and sources from applications.
 
 Features:
 *  class compositing
-*  objective c source parsing and transforming into development objects (classes, methods, variables,...)
+*  [[Objective-C]] source parsing and transforming into development objects (classes, methods, variables,...)
 *  source file generation using templates
 *  project building
 
@@ -15,7 +15,7 @@ Author: [[user:Stefan Urbanek|Stefan Urbanek]]
 == Tools ==
 
 === dkautogen ===
-Autogenerate ObjectiveC Interface and Implementation methods
+Autogenerate [[Objective-C]] Interface and Implementation methods
 
 Usage:
  dkautogen file1.h file2.h ...

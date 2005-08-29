@@ -17,3 +17,6 @@ Here are few FAQ from the old wiki :
 
 :'''Q.''' Can I deploy my GNUstep application without requiring people to install GNUstep?
 :'''A.''' No. Compare it to running Java applications without people requiring to install Java runtime environment.
+
+:'''Q.''' How can I get more information on Objective-C ?
+:'''A.''' [Objective-C Here]

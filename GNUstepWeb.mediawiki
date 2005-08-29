@@ -1,6 +1,6 @@
 GNUstepWeb is a library which was designed to be compatible with WebObjects 4.x (developed by NeXT (now Apple) Inc.).
 
-This library is a logic extension of the GNUstep project. I hope it can help Objective-C, OpenStep and WebObject to become standards.
+This library is a logic extension of the GNUstep project. I hope it can help [[Objective-C]], OpenStep and WebObject to become standards.
 
 See: http://www.gnustepweb.org/
 

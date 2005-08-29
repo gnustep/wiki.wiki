@@ -1,6 +1,6 @@
 Smalltalk is pure object oriented language with environment. In the context of the GNUstep, the Smalltalk is a ''[[Scripting language bundle]]'' for the [[StepTalk]] scripting framework.
 
-Note that the language bundle offers Smalltalk language only, that sits on top of the Objective C object environment. Therefore, some classes and mechanisms known from Smalltalk are not (yet) available.
+Note that the language bundle offers Smalltalk language only, that sits on top of the [[Objective-C]] object environment. Therefore, some classes and mechanisms known from Smalltalk are not (yet) available.
 
 == The Language ==
 

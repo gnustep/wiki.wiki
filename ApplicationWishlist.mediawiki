@@ -1,1 +1,1 @@
-See [[Application_wish_list]] instead.
+#REDIRECT [[Application_wish_list]]

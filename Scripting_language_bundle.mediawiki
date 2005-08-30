@@ -53,4 +53,32 @@ If your language can execute scripts from files, you may specify the file type i
      STFileTypes = ( "mylang" );
  }
 
+== Proposed Changes ==
+
+ - (id)  executeCode:(NSString *)sourceCode
+       inEnvironment:(STEnvironment *)env
+
+is going to be renamed to
+
+ - (id)interpretScript:(NSString *)sourceCode
+             inContext:(STContext *)context
+
+=== STLanguageManager ===
+New class is going to be added: '''STLanguageManager'''
+
+ + defaultManager
+ - registerLanguage:engineClassName:info:
+ - registerLanguagesFromBundle:
+ - availableLanguages
+ - removeLanguage:
+ 
+ - createEngineForLanguage:
+ - engineClassForLanguage:
+ 
+ - infoForLanguage:
+ - bundleForLanguage:
+ - languageForFileType:
+
+Class STLanguage is going to be removed as well as language related methods from STEngine.
+
 [[Category:Scripting]]

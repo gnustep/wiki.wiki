@@ -39,11 +39,14 @@ Get it by CVS:
 
 Classes:
 
+* [[STActor]]
 * [[STContext]]
+* [[STConversation]]
+* [[STDistantConversation]]
 * [[STEnvironment]]
+* [[STLanguageManager]]
 * [[STScriptManager]]
 * [[STScriptObject]]
-
 
 == TODO ==
 

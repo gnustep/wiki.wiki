@@ -41,6 +41,7 @@
 
 == I ==
 * Instance Method - see [[Method]]
+* [[Interface]]
 * [[Instance variable]]
 * [[Invocation]]
 

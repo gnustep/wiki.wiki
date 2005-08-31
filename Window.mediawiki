@@ -1,0 +1,6 @@
+
+== Key Window ==
+
+The window in the active application that receives keyboard events and is the focus of user activity.
+
+If you're using Window Maker, the title bar of the key window is highlighted in black.

@@ -1,0 +1,3 @@
+A way to package a logically related set of [[class|classes]], [[protocol|protocols]] and functions together with localized strings, on-line documentation, and other pertinent files.
+
+GNUstep provides the [[Foundation]] framework and the [[AppKit|Application Kit]] framework. Frameworks are sometimes referred to as "kits."

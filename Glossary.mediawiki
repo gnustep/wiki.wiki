@@ -12,6 +12,7 @@
 == C ==
 * [[Category]]
 * [[Class]]
+* Class Method - see [[Method]]
 * [[Controller]]
 
 == D ==
@@ -22,6 +23,7 @@
 == E ==
 
 == F ==
+* Factory Method - see [[Method]]
 * First responder - see [[Responder]]
 * [[Foundation]]
 * [[Framework]]
@@ -35,6 +37,7 @@
 == H ==
 
 == I ==
+* Instance Method - see [[Method]]
 * [[Instance variable]]
 * [[Invocation]]
 

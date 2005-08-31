@@ -6,7 +6,7 @@ Author: [[User:Stefan Urbanek|Stefan Urbanek]]
 
 == Introduction ==
 
-The Goal of StepTalk is to provide an environment for gluing applications together - one uses StepTalk to make apps cooperate on a single user defined task. Other major goals are:
+The Goal of StepTalk is to provide an environment for gluing applications together and to provide a framework for communication between users and objects in the applications. Other major goals are:
 
 * simple and quick extensions of applications or tools
 * batch-processing of objects in applications or tools

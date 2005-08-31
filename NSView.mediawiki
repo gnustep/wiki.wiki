@@ -1,4 +1,4 @@
-NSView is ...
+NSView is an [AppKit] class. It's role as a superclass is to provide most of the core functionality and services that specific GUI classes (such as NSButton or NSMenuView) use to display/render and handle events.
 
 == Code chunks ==
 

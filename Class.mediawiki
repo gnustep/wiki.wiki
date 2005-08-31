@@ -1,0 +1,1 @@
+A class can be seen as a prototype for a particular kind of [[object]]. A class definition declares [[instance_variable|instance variables]] and defines [[method|methods]] for all members of the class. [[object|Objects]] that have the same types of [[instance_variable|instance variables]] and have access to the same [[method|methods]] belong to the same class.

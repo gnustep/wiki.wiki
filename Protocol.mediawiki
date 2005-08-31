@@ -1,3 +1,5 @@
+A protocol is a  declaration of a group of methods not associated with any particular class.
+
 == Formal Protocols ==
 
 Formal Protocols are used to define the [[Interface]] for a set of methods, but not the implementation or any data members.

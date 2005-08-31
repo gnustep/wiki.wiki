@@ -1,3 +1,3 @@
-An [[instance_variable|instance variable]] that points to another object.
+A special [[instance_variable|instance variable]] that points to another [[object]].
 
-Outlet instance variables are a way for an object to keep track of the other objects to which it may need to send messages.
+Outlet [[instance_variable|instance variables]] are a way for an [[object]] to keep track of the other objects to which it may need to send [[message|messages]].

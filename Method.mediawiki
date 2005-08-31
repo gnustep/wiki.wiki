@@ -1,0 +1,13 @@
+A method is a procedure that can be executed by an [[object]].
+
+== Class Method ==
+
+A method that can be used by the [[object|class object]] rather than by instances of the class.
+
+== Factory Method ==
+
+Same as class method.
+
+== Instance Method ==
+
+Any method that can be used by an instance of a class rather than by the [[object|class object]].

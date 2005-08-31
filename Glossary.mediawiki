@@ -51,6 +51,7 @@
 == M ==
 * Main window - see [[Window]]
 * [[Makefile]]
+* [[Method]]
 * [[MVC]]
 
 == N ==

@@ -60,7 +60,7 @@
 * [[Objective-C]]
 * [[OpenStep]] - API standard
 * [[OPENSTEP]] - operating system
-* Outlet - see FIXME
+* [[Outlet]] - see FIXME
 
 == P ==
 * [[Protocol]]

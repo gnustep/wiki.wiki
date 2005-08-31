@@ -1,6 +1,7 @@
 ''Please add mainly GNUstep related terms here.''
 
 == A ==
+* Anonymous Object - see [[Object]]
 * [[AppKit]]
 * [[Application]]
 
@@ -13,6 +14,7 @@
 * [[Category]]
 * [[Class]]
 * Class Method - see [[Method]]
+* Class Object - see [[Object]]
 * [[Controller]]
 
 == D ==
@@ -24,6 +26,7 @@
 
 == F ==
 * Factory Method - see [[Method]]
+* Factory Object - see [[Object]]
 * First responder - see [[Responder]]
 * [[Foundation]]
 * [[Framework]]
@@ -61,6 +64,7 @@
 * NeXTSTEP
 
 == O ==
+* [[Object]]
 * [[Objective-C]]
 * [[OpenStep]] - API standard
 * [[OPENSTEP]] - operating system
@@ -72,6 +76,7 @@
 == Q ==
 
 == R ==
+* Remote Object - see [[Object]]
 * [[Responder]]
 * Responder, first - see [[Responder]]
 * Responder chain - see [[Responder]]

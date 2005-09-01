@@ -1,11 +1,11 @@
 ''Please add mainly GNUstep related terms here.''
 
 == A ==
-* Action Message - see [[Message]]
-* Anonymous Object - see [[Object]]
+* [[Message#Action_Message|Action Message]]
+* [[Object#Anonymous_Object|Anonymous Object]]
 * [[AppKit]]
 * [[Application]]
-* Asynchronous Message - see [[Message]]
+* [[Message#Asynchronous_Message|Asynchronous Message]]
 
 == B ==
 * [[Back]]

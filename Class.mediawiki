@@ -10,4 +10,4 @@ Sometimes '''to subclass''' is used to describe the process of defining a subcla
 
 == Superclass ==
 
-A [[class]] that's one step above another [[class]] in the inheritance hierarchy -- the [[class]] through which a [[subclass]] inherits [[method|methods]] and [[instance_variable|instance variables]].
+A class that's one step above another class in the inheritance hierarchy -- the class through which a subclass inherits [[method|methods]] and [[instance_variable|instance variables]].

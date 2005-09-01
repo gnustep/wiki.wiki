@@ -16,6 +16,12 @@ As the receiver in a message expression, a class object is represented by the cl
 
 Same as a class object.
 
+== Instance Object ==
+
+An object that belongs to (aka ''is a member of'') a particular [[class]].
+
+Instances are created at run time according to the specification in the class definition (aka [[interface]]).
+
 == Remote Object ==
 
 An object in another application, one that's a potential receiver for a remote message.

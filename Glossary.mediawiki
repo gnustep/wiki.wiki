@@ -1,11 +1,11 @@
 ''Please add mainly GNUstep related terms here.''
 
 == A ==
-* [[Message#Action_Message|Action Message]]
-* [[Object#Anonymous_Object|Anonymous Object]]
-* [[AppKit]]
+* [[Message#Action_Message|Action Message]] - see [[Message]]
+* [[Object#Anonymous_Object|Anonymous Object]] - see [[Object]]
+* [[AppKit|Application Kit]]
 * [[Application]]
-* [[Message#Asynchronous_Message|Asynchronous Message]]
+* [[Message#Asynchronous_Message|Asynchronous Message]] - see [[Message]]
 
 == B ==
 * [[Back]]
@@ -15,8 +15,8 @@
 == C ==
 * [[Category]]
 * [[Class]]
-* Class Method - see [[Method]]
-* Class Object - see [[Object]]
+* [[Method#Class_Method|Class Method]] - see [[Method]]
+* [[Object#Class_Object|Class Object]] - see [[Object]]
 * [[Controller]]
 
 == D ==
@@ -25,12 +25,13 @@
 * [[Drag and Drop]]
 
 == E ==
-* Event Message - see [[Message]]
+* [[Message#Event_Message|Event Message]] - see [[Message]]
 
 == F ==
-* Factory Method - see [[Method]]
-* Factory Object - see [[Object]]
-* First responder - see [[Responder]]
+* [[Method#Factory_Method|Factory Method]] - see [[Method]]
+* [[Object#Factory_Object|Factory Object]] - see [[Object]]
+* [[Responder#First_Responder|First responder]] - see [[Responder]]
+* [[Protocol#Formal_Protocol|Formal Protocol]] - see [[Protocol]]
 * [[Foundation]]
 * [[Framework]]
 
@@ -43,7 +44,9 @@
 == H ==
 
 == I ==
-* Instance Method - see [[Method]]
+* [[Protocol#Informal_Protocol|Informal Protocol]] - see [[Protocol]]
+* [[Method#Instance_Method|Instance Method]] - see [[Method]]
+* [[Object#Instance_Object|Instance Object]] - see [[Object]]
 * [[Interface]]
 * [[Instance variable]]
 * [[Invocation]]
@@ -53,13 +56,13 @@
 == K ==
 * [[Key Value Coding]]
 * [[Key Value Observing]]
-* Key window - see [[Window]]
+* [[Window#Key_Window|Key window]] - see [[Window]]
 * KVC - see [[Key Value Coding]]
 
 == L ==
 
 == M ==
-* Main window - see [[Window]]
+* [[Window#Main_Window|Main window]] - see [[Window]]
 * [[Makefile]]
 * [[Message]]
 * [[Method]]
@@ -76,14 +79,14 @@
 * [[Outlet]]
 
 == P ==
-* [[Protocol]]
+* [[Protocol]], ~ formal, ~ informal
 
 == Q ==
 
 == R ==
-* Remote Message - see [[Message]]
-* Remote Object - see [[Object]]
-* [[Responder]]
+* [[Message#Remote_Message|Remote Message]] - see [[Message]]
+* [[Object#Remote_Object|Remote Object]] - see [[Object]]
+* [[Responder]], ~ chain, ~ first
 * Responder, first - see [[Responder]]
 * Responder chain - see [[Responder]]
 
@@ -91,9 +94,9 @@
 * [[Scripting]]
 * [[Service]]
 * [[Application Services|Services, application]]
-* [[Subclass]]
-* [[Superclass]]
-* Synchronous Message - see [[Message]]
+* [[Class#Subclass|Subclass]]
+* [[Class#Superclass|Superclass]]
+* [[Message#Synchronous_Message|Synchronous Message]] - see [[Message]]
 
 == T ==
 * [[Target-Action]]

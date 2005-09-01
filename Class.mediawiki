@@ -1,1 +1,13 @@
 A class can be seen as a prototype for a particular kind of [[object]]. A class definition declares [[instance_variable|instance variables]] and defines [[method|methods]] for all members of the class. [[object|Objects]] that have the same types of [[instance_variable|instance variables]] and have access to the same [[method|methods]] belong to the same class.
+
+== Subclass ==
+
+Any [[class]] that's one step below another [[class]] in the inheritance hierarchy.
+
+Occasionally the more general interpretation of '''subclass''' would be: any [[class]] that inherits from another [[class]].
+
+Sometimes '''to subclass''' is used to describe the process of defining a subclass of another [[class]].
+
+== Superclass ==
+
+A [[class]] that's one step above another [[class]] in the inheritance hierarchy -- the [[class]] through which a [[subclass]] inherits [[method|methods]] and [[instance_variable|instance variables]].

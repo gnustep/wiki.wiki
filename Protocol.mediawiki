@@ -1,6 +1,6 @@
 A protocol is a  declaration of a group of methods not associated with any particular class.
 
-== Formal Protocols ==
+== Formal Protocol ==
 
 Formal Protocols are used to define the [[Interface]] for a set of methods, but not the implementation or any data members.
 
@@ -16,7 +16,7 @@ Example:
     @end
 
 
-== Informal Protocols ==
+== Informal Protocol ==
 
 Informal Protocols are constructs that allow you to share a common [[Interface]] between two classes without them having to inherit from any specific object (the notable exception being NSObject).
 

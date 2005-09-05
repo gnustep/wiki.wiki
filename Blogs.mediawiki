@@ -1,4 +1,4 @@
-Here is the list of bolgs concerning GNUstep and blogs of GNUstep people:
+Here is the list of blogs concerning GNUstep and blogs of GNUstep people:
 
 {| {{prettytable}}
 ! Blog

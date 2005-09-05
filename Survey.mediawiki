@@ -1,6 +1,6 @@
 ''Each question should have a 'comment' field.''
 
-''For any multi-choice one can check more than one opetion''
+''For any multi-choice one can check more than one option''
 
 
 == General ==

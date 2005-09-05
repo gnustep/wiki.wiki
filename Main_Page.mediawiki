@@ -6,7 +6,9 @@
 
 == About GNUstep ==
 
-[http://www.gnustep.org GNUstep home page]
+'''[http://www.gnustep.org GNUstep home page]'''
+
+[[Blogs]] - Blogs concerning GNUtep
 
 [[Project development|Contact and Project development]]
 

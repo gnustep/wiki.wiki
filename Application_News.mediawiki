@@ -1,7 +1,7 @@
 {| border="1" cellpadding="2"
 ! Date         !! Application and Link  !!  Version
 |-
-| 4. Sep 2005   ||   [http://mediawiki.gnustep.org/index.php/KoKit#KoBase KoBase] (mail to cbv at gmx dot net) ||   0.3.0
+| 4. Sep 2005   ||   [[KoKit#KoBase|KoBase]] (mail to cbv at gmx dot net) ||   0.3.0
 |-
 | 4. Sep 2005   ||   [http://netclasses.aeruder.net/ netclasses]    ||   1.05
 |-

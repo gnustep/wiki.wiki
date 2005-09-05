@@ -1,6 +1,8 @@
 {| border="1" cellpadding="2"
 ! Date         !! Application and Link  !!  Version
 |-
+| 4. Sep 2005   ||   [http://netclasses.aeruder.net/ netclasses]    ||   1.05
+|-
 | 7. Aug 2005   ||   Tryst (currently no webspace, mail to cbv at gmx dot net)    ||   107pre1
 |-
 | 7. Aug 2005   ||   [http://openspace.adlerka.sk/ OpenSpace Manager]    ||   0.1.3

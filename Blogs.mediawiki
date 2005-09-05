@@ -10,7 +10,7 @@ Here is the list of blogs concerning GNUstep and blogs of GNUstep people:
 | Nicolas Roard (rIO)
 |+
 | [http://heronsperch.blogspot.com/ Heron's Perch]
-| Mostly Apple, GNUstep and stuff about my personally
+| Mostly Apple, GNUstep and stuff about me personally
 | Gregory Casamento (bheron)
 |+
 | [http://steptalk.blogspot.com/ StepTalk]

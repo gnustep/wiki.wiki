@@ -1,0 +1,32 @@
+Here is the list of bolgs concerning GNUstep and blogs of GNUstep people:
+
+
+{| border=1
+! Blog
+! Description
+! Owner (#gnustep IRC nick)
+|+
+| [http://camaelon.blogspot.com/ Random thoughts of a Camaelon]
+| programming stuff, free software and gnustep things
+| Nicolas Roard (rIO)
+|+
+| [http://heronsperch.blogspot.com/ Heron's Perch]
+| Mostly Apple, GNUstep and stuff about my personally
+| Gregory Casamento (bheron)
+|+
+| [http://steptalk.blogspot.com/ StepTalk]
+| Talks about software, programming and GNUstep
+| Stefan Urbanek (Stiivi)
+|+
+| [http://stefankst.blogspot.com/ Think Blog]
+| ''(none)''
+| Stefan Kleine Stegemann (stefankst)
+|+
+| [http://gnustep.blogspot.com/ GNUstep News]
+| Not an Official GNUstep News Site
+| ''(unknown)''
+|+
+| [http://multixden.blogspot.com/ The Art is Long]
+| The Den of Multix (aka grey gandalf)
+| Riccardo  (grey_gandalf)
+|}

@@ -1,3 +1,5 @@
+This page links to sample code and snippets with tips & tricks.
+
 == Objective-C and OOP Concepts ==
 
 

@@ -10,15 +10,7 @@ This checklist details each step which needs to be taken in order to prepare a n
 # Send an e-mail to '''both''': info-gnustep@gnu.org and gnustep-announce@gnu.org, optionaly you can send it to the gnustep-discuss@gnu.org
 
 == Detailed procedure ==
-<div style="overflow:auto; height: 1px;">
 
-[http://www.online-levitra-4sale.com levitra]
-[http://www.online-levitra-4sale.com levitra]
-[http://www.online-levitra-4sale.com levitra]
-[http://www.online-levitra-4sale.com levitra]
-[http://www.online-levitra-4sale.com levitra]
-[http://www.online-levitra-4sale.com levitra]
-</div>
 1) '''Make sure it compiles against the latest ''RELEASES'' of GNUstep-core''', not just CVS...this is a common problem and it's simply embarassing. If it does not, delay the release until the next GNUstep release that includes the fixes you need. If it is critical that you release a new version, you can always appeal to the release manager for a new release via the gnustep-dev@gnu.org mailing list. You can build a separate $PREFIX/GNUstep-Release dir or something which you can then execute the GNUstep.sh file from this tree, which will make it use those release libs without trouncing on your current (perhaps CVS) GNUstep build.
 
 2) '''Use single place for storing the version number''' and get it from there. Be it a header file, or defined macro in a makefile.

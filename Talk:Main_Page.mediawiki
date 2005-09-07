@@ -18,7 +18,7 @@ Even though my personally-preferred spelling in English is the Commonwealth vari
 
 Hello folks!
 I tried to use GNUstep applications for my day-to-day tasks but I couldn't make them accept any text input except ASCII characters. When I switch to Russian, all applications refuse input. Is this the right way they should work now? As I know, there isn't any problems with Russian input in the original OpenStep environment. I use XKB and ru_RU.KOI8-R locale. Maybe it's necessary to use ru_RU.UTF8 or you know any other workarounds? All non-GNUstep applications work perfectly.
-http://chevrolet.happyhost.org/
+
 likely the important thing is to set the GNUSTEP_STRING_ENCODING environment variable to NSKOI8RStringEncoding. There is an [[http://www.gnustep.org/resources/documentation/User/Gui/LanguageSetup.html Asian language support]] page on the gnustep website, that also contains information that could be useful for other languages.
 
 --[[User:Serge RU|Serge RU]] 04:48, 11 May 2005 (CEST)

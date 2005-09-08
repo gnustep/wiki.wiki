@@ -1,6 +1,8 @@
 {| border="1" cellpadding="2"
 ! Date         !! Application and Link  !!  Version
 |-
+| 8. Sep 2005   ||   [[KoKit#KoFoundation|KoFoundation]] (mail to cbv at gmx dot net) ||   0.2.9
+|-
 | 7. Sep 2005   ||   [http://www.sourceforge.net/projects/talksoup TalkSoup] || 1.0alpha
 |-
 | 4. Sep 2005   ||   [[KoKit#KoBase|KoBase]] (mail to cbv at gmx dot net) ||   0.3.0

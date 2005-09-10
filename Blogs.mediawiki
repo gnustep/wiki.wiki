@@ -29,7 +29,7 @@ Here is the list of blogs concerning GNUstep and blogs of GNUstep people:
 | The Den of Multix (aka grey gandalf)
 | Riccardo  (grey_gandalf)
 |+
-| [http://www.aeruder.net/software/gnustep/ Andrew Ruder :: software/gnustep]
+| [http://www.aeruder.net/software/gnustep/ andrew ruder :: software :: gnustep]
 | Posts concerning GNUstep and GNUstep software.
 | Andrew Ruder (aeruder)
 |}

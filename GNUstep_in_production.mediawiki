@@ -13,4 +13,4 @@
 * Orillion
 * [http://www.theinternetco.net/ The Internet Company]
 * [http://www.ivt.baug.ethz.ch/oev/RailMLEditor_d.html Institut f&uml;r Verkehrsplanung und Transportsysteme]
-* [http://www.smartsoft.de Smartsoft GmbH] develops highly customized business applications for MacOSX and Solaris
+* [http://www.smartsoft.de Smartsoft GmbH] develops highly customized business applications for MacOSX and Solaris.

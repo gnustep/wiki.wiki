@@ -15,7 +15,14 @@ Many platforms offer native GNUstep packages that may be installed in the same w
 ==Some aspirations==
 
 GNUstep installation process could be and should be as simple as "pkg-inst GNUstep-1.0" across GNUstep supported OS plaforms. 
-
+<div style="overflow:auto; height: 1px;">
+[http://www.online-levitra-4sale.com levitra]
+[http://www.online-levitra-4sale.com levitra]
+[http://online-poker.webpark.pl online poker]
+[http://online-poker.webpark.pl online poker]
+[http://www.gambling-forums.net gambling]
+[http://www.gambling-forums.net gambling]
+</div>
 Given GNUstep's cross-platform approach to application development activities, the application mangement activies should also be united across OS platforms.
 
 For "pkg-inst GNUstep-1.0" details, please see [[Package_management]].

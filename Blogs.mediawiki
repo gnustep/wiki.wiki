@@ -23,7 +23,7 @@ Here is the list of blogs concerning GNUstep and blogs of GNUstep people:
 |-
 | [http://gnustep.blogspot.com/ GNUstep News]
 | Not an Official GNUstep News Site
-| ''(unknown)''
+| Yen-Ju Chen (unknown)
 |-
 | [http://multixden.blogspot.com/ The Art is Long]
 | The Den of Multix (aka grey gandalf)

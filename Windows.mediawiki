@@ -1,0 +1,2 @@
+* [[Installation_on_Windows|Installation of GNUstep on Windows]]
+* [[Window|Glossary: Window]]

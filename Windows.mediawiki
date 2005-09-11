@@ -1,2 +1,6 @@
+''MS Windows''
 * [[Installation_on_Windows|Installation of GNUstep on Windows]]
+* [[Deployment_on_Windows|Deployment of GNUstep on Windows]]
+
+''Glossary''
 * [[Window|Glossary: Window]]

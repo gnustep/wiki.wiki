@@ -1,49 +1,51 @@
 {| border="1" cellpadding="2"
 ! Date         !! Application and Link  !!  Version
 |-
-| 8. Sep 2005   ||   [[KoKit#KoFoundation|KoFoundation]] (mail to cbv at gmx dot net) ||   0.2.9
+| 11. Sep 2005 || [http://www.vaisburd.net/PhotoClip PhotoClip] || 0.2.3
 |-
-| 7. Sep 2005   ||   [http://www.sourceforge.net/projects/talksoup TalkSoup] || 1.0alpha
+| 8. Sep 2005 || [[KoKit#KoFoundation|KoFoundation]] (mail to cbv at gmx dot net) || 0.2.9
 |-
-| 4. Sep 2005   ||   [[KoKit#KoBase|KoBase]] (mail to cbv at gmx dot net) ||   0.3.0
+| 7. Sep 2005 || [http://www.sourceforge.net/projects/talksoup TalkSoup] || 1.0alpha
 |-
-| 4. Sep 2005   ||   [http://netclasses.aeruder.net/ netclasses]    ||   1.05
+| 4. Sep 2005 || [[KoKit#KoBase|KoBase]] (mail to cbv at gmx dot net) || 0.3.0
 |-
-| 7. Aug 2005   ||   Tryst (currently no webspace, mail to cbv at gmx dot net)    ||   107pre1
+| 4. Sep 2005 || [http://netclasses.aeruder.net/ netclasses] || 1.05
 |-
-| 7. Aug 2005   ||   [http://openspace.adlerka.sk/ OpenSpace Manager]    ||   0.1.3
+| 7. Aug 2005 || Tryst (currently no webspace, mail to cbv at gmx dot net)    ||   107pre1
 |-
-| 6. Aug 2005   ||   [http://freshmeat.net/projects/gorm Gorm]    ||   0.11
+| 7. Aug 2005 || [http://openspace.adlerka.sk/ OpenSpace Manager] || 0.1.3
 |-
-|  1. Aug 2005  ||   [http://www.linuks.mine.nu/stepbill/ StepBill]   ||   2.4
+| 6. Aug 2005 || [http://freshmeat.net/projects/gorm Gorm] || 0.11
 |-
-| 31. Jul 2005  ||   [http://www.linuks.mine.nu/volumecontrol/ VolumeControl]   ||   0.5
+| 1. Aug 2005 || [http://www.linuks.mine.nu/stepbill/ StepBill] || 2.4
 |-
-| 20. Jul 2005  ||   [http://download.gna.org/gsimageapps/PopplerKit/PopplerKit-20050720.tar.gz PopplerKit]   ||   20050720
+| 31. Jul 2005 || [http://www.linuks.mine.nu/volumecontrol/ VolumeControl] || 0.5
 |-
-| 20. Jul 2005  ||   [http://download.gna.org/gsimageapps/Vindaloo/Vindaloo-0.2.tar.gz Vindaloo]   ||   0.2
+| 20. Jul 2005 || [http://download.gna.org/gsimageapps/PopplerKit/PopplerKit-20050720.tar.gz PopplerKit] || 20050720
 |-
-| 1. Jul 2005  ||   [ftp://ftp.gnustep.org/pub/gnustep/libs/StepTalk-0.9.1.tar.gz StepTalk]   ||   0.9.1
+| 20. Jul 2005 || [http://download.gna.org/gsimageapps/Vindaloo/Vindaloo-0.2.tar.gz Vindaloo]   || 0.2
 |-
-| 29. Jun 2005  ||   [http://freshmeat.net/projects/price PRICE]    ||   0.7.0
+| 1. Jul 2005 || [ftp://ftp.gnustep.org/pub/gnustep/libs/StepTalk-0.9.1.tar.gz StepTalk] || 0.9.1
 |-
-| 28. Jun 2005  ||   [http://download.gna.org/gsimageapps/Preview-0.8.5.tar.gz Preview]   ||   0.8.5
+| 29. Jun 2005 || [http://freshmeat.net/projects/price PRICE] || 0.7.0
 |-
-| 21. Jun 2005  ||   [ftp://ftp.gnustep.org/pub/gnustep/libs/StepTalk-0.9.0.tar.gz StepTalk]   ||   0.9.0
+| 28. Jun 2005 || [http://download.gna.org/gsimageapps/Preview-0.8.5.tar.gz Preview] || 0.8.5
 |-
-| 8. Jun 2005   ||   [http://www.eskimo.com/~pburns/Dictionaries Jishyo]   ||   0.1
+| 21. Jun 2005 ||   [ftp://ftp.gnustep.org/pub/gnustep/libs/StepTalk-0.9.0.tar.gz StepTalk] || 0.9.0
 |-
-| 8. Mar 2005   ||   [http://freshmeat.net/projects/emacs Emacs]    ||   8.0-rc1
+| 8. Jun 2005 || [http://www.eskimo.com/~pburns/Dictionaries Jishyo] || 0.1
 |-
-| 6. Mar 2005   ||   [http://www.gnustep.it/enrico/gworkspace/ GWorkspace]    ||   0.7.0
+| 8. Mar 2005 || [http://freshmeat.net/projects/emacs Emacs] || 8.0-rc1
 |-
-| 2. Mar 2005   ||   [http://freshmeat.net/projects/price PRICE]    ||   0.5
+| 6. Mar 2005 || [http://www.gnustep.it/enrico/gworkspace/ GWorkspace] || 0.7.0
 |-
-| 1. Mar 2005   ||   [http://freshmeat.net/projects/gorm Gorm]    ||   0.9.2
+| 2. Mar 2005 || [http://freshmeat.net/projects/price PRICE] || 0.5
 |-
-|23. Feb 2005   ||   [http://netclasses.aeruder.net/ netclasses]    ||   1.03
+| 1. Mar 2005 || [http://freshmeat.net/projects/gorm Gorm] || 0.9.2
 |-
-|23. Feb 2005   ||   [ftp://ftp.gnustep.org/pub/gnustep/libs RIGS]    ||   0.2.2
+|23. Feb 2005 || [http://netclasses.aeruder.net/ netclasses] || 1.03
+|-
+|23. Feb 2005 || [ftp://ftp.gnustep.org/pub/gnustep/libs RIGS] || 0.2.2
 |}
 
 == Older News ==

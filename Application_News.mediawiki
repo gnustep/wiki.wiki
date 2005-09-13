@@ -1,6 +1,8 @@
 {| border="1" cellpadding="2"
 ! Date         !! Application and Link  !!  Version
 |-
+| 13. Sep 2005 || Tryst (currently no webspace, mail to cbv at gmx dot net) || 107pre2
+|-
 | 11. Sep 2005 || [http://www.vaisburd.net/PhotoClip PhotoClip] || 0.2.3
 |-
 | 8. Sep 2005 || [[KoKit#KoFoundation|KoFoundation]] (mail to cbv at gmx dot net) || 0.2.9
@@ -11,7 +13,7 @@
 |-
 | 4. Sep 2005 || [http://netclasses.aeruder.net/ netclasses] || 1.05
 |-
-| 7. Aug 2005 || Tryst (currently no webspace, mail to cbv at gmx dot net)    ||   107pre1
+| 7. Aug 2005 || Tryst (currently no webspace, mail to cbv at gmx dot net) || 107pre1
 |-
 | 7. Aug 2005 || [http://openspace.adlerka.sk/ OpenSpace Manager] || 0.1.3
 |-
@@ -23,7 +25,7 @@
 |-
 | 20. Jul 2005 || [http://download.gna.org/gsimageapps/PopplerKit/PopplerKit-20050720.tar.gz PopplerKit] || 20050720
 |-
-| 20. Jul 2005 || [http://download.gna.org/gsimageapps/Vindaloo/Vindaloo-0.2.tar.gz Vindaloo]   || 0.2
+| 20. Jul 2005 || [http://download.gna.org/gsimageapps/Vindaloo/Vindaloo-0.2.tar.gz Vindaloo] || 0.2
 |-
 | 1. Jul 2005 || [ftp://ftp.gnustep.org/pub/gnustep/libs/StepTalk-0.9.1.tar.gz StepTalk] || 0.9.1
 |-
@@ -31,7 +33,7 @@
 |-
 | 28. Jun 2005 || [http://download.gna.org/gsimageapps/Preview-0.8.5.tar.gz Preview] || 0.8.5
 |-
-| 21. Jun 2005 ||   [ftp://ftp.gnustep.org/pub/gnustep/libs/StepTalk-0.9.0.tar.gz StepTalk] || 0.9.0
+| 21. Jun 2005 || [ftp://ftp.gnustep.org/pub/gnustep/libs/StepTalk-0.9.0.tar.gz StepTalk] || 0.9.0
 |-
 | 8. Jun 2005 || [http://www.eskimo.com/~pburns/Dictionaries Jishyo] || 0.1
 |-

@@ -7,7 +7,7 @@
 
 '''[http://www.gnustep.org GNUstep home page]'''
 
-[[Blogs]] - Blogs concerning GNUstep
+[[Blogs]] concerning GNUstep
 
 [[Project development|Contact and Project development]]
 

@@ -42,6 +42,7 @@
 * [[GDL2]]
 
 == H ==
+* [[HOM|High Order Messaging]]
 
 == I ==
 * [[Protocol#Informal_Protocol|Informal Protocol]] - see [[Protocol]]

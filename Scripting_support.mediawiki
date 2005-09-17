@@ -76,11 +76,12 @@ Now when you have opened a conversation in an environment you can run the script
 
 
  id        result;
- 
+
  NS_DURING
-     result = [conversation runScriptInString:string];
+    [conversation interpretScript:string];
+    result = [conversation result];
  NS_HANDLER
-     /* handle an exception */
+    /* handle an exception */
  NS_ENDHANDLER
 
 

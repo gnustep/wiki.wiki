@@ -60,7 +60,17 @@ One way to execute scripts is by using a 'conversation' objects. Conversations a
  
  conversation = [STConversation conversationWithEnvironment: environment language: @"Smalltalk"];
 
-To get names of all available languages use [STLanguage allLanguageNames] and to get the name of the default language use [STLanguage defaultLanguageName].
+To get names of all available languages:
+
+ STLanguageManager *languageManager;
+ NSArray *languages;
+ NSString *defaultLanguage; 
+ 
+ languageManager = [STLanguageManager defaultManager];
+ 
+ languages = [languageManager availableLanguages];
+ defaultLanguage = [languageManager defaultLanguage];
+
 
 Now when you have opened a conversation in an environment you can run the script string. It is better to guard the execution with an exception handler:
 

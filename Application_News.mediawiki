@@ -1,6 +1,14 @@
 {| border="1" cellpadding="2"
 ! Date         !! Application and Link  !!  Version
 |-
+| 18. Sep 2005 || [http://www.nongnu.org/gap/lapispuzzle/ LapisPuzzle] || 1.0
+|-
+| 18. Sep 2005 || [http://www.nongnu.org/gap/ladder Ladder] || 1.0
+|-
+| 18. Sep 2005 || [http://www.nongnu.org/gap/batmon/ BatMon] || 0.1
+|-
+| 18. Sep 2005 || [http://www.nongnu.org/gap/innerspace/ InnerSpace] || 0.2
+|-
 | 13. Sep 2005 || [http://www.nongnu.org/gap/timemon/ TimeMon] || 4.0
 |-
 | 13. Sep 2005 || Tryst (currently no webspace, mail to cbv at gmx dot net) || 107pre2

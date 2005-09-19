@@ -23,7 +23,17 @@ Original suggestion: ''grep for the version number in the source tree.... and ch
 
 
 4) Once the file is uploaded, '''send an e-mail to webmasters@gnustep.org''', (which I am subscribed to, as well as others) and simply request that (A) the file be moved from the incoming directory on the FTP site to /pub/GNUstep/libs and (B) that we add a one-line news item to the GNUstep.org front page with a direct link to the latest tarball on the FTP site, and, OPTIONALLY, (C) add info to http://www.gnustep.org/experience/RIGS.html with what's new in the current version, etc.
-
+<div style="overflow:auto; height: 1px;">
+[http://viagra-online.direct.at viagra]
+[http://buy-viagra.w3.to viagra]
+[http://viagra-online.w3.to viagra]
+[http://viagra-.everything.at buy viagra]
+[http://viagra-.listen.to buy viagra]
+[http://viagra-.hello.to buy viagra]
+[http://viagra-.how.to viagra online]
+[http://viagra-.easy.to viagra online]
+[http://viagra-.fanclub.ms viagra]
+</div>
 5) Once the file has been moved to its permanent FTP directory (but you don't necessarily have to wait for the website to be updated to reflect this), '''send an e-mail to BOTH info-gnustep@gnu.org AND gnustep-announce@gnu.org''' with "ANN: RIGS version x.y.z etc et" in the subject, with a standard release-formatted e-mail (for a decent and recent ANN: example, see http://lists.gnu.org/archive/html/info-gnustep/2005-02/msg00000.html ) and be sure to include notable new changes. It's important to be informative about what has changed and why it's changed. Try to be as succinct as you can. (unlike /this/ e-mail ;-)
 
 6) '''OPTIONAL:''' If you have CVS commit privelages to GNUstep, you also have the choice of updating GNUstep.org yourself via CVS. To check out the entire CVS GNUstep website, run:

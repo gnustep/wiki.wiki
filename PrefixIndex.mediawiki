@@ -34,7 +34,7 @@ If you "register" your prefix below, '''please''' stay in alphabetical order.
 
 === D ===
 * DK : [http://savannah.nongnu.org/projects/develkit DevelopmentKit]
-* DNS : DNSServiceDiscovery on [http://developer.apple.com/documentation/Networking/Conceptual/dns_discovery_api/ OS X] and for [http://www.knuddel.org/Projects/Kits/Tryst/ Tryst]
+* DNS : DNSServiceDiscovery on [http://developer.apple.com/documentation/Networking/Conceptual/dns_discovery_api/ OS X] and for [[KoKit#Tryst|Tryst]]
 
 === F ===
 * FOO, FOOM : [http://foo.sourceforge.net/ FOO sound synthesis project]
@@ -43,11 +43,11 @@ If you "register" your prefix below, '''please''' stay in alphabetical order.
 * IWM : [http://interfacewm.sourceforge.net/ InterfaceWM]
 
 === K ===
-* KA : [http://www.knuddel.org/Projects/Kits/KoAppKit/ KoAppKit]
-* KB : [http://www.knuddel.org/Projects/Kits/KoBase/ KoBase]
-* KC : [http://www.knuddel.org/Projects/Kits/KoCrypt/ KoCrypt]
-* KF : [http://www.knuddel.org/Projects/Kits/KoFoundation/ KoFoundation]
-* KN : [http://www.knuddel.org/Projects/Kits/KoNet/ KoNet]
+* KA : [[KoKit#KoAppKit|KoAppKit]]
+* KB : [[KoKit#KoBase|KoBase]]
+* KC : [[KoKit#KoCrypt|KoCrypt]]
+* KF : [[KoKit#KoFoundation|KoFoundation]]
+* KN : [[KoKit#KoNet|KoNet]]
 
 === L ===
 * LC: Lucene Port

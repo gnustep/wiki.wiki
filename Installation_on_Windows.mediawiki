@@ -20,27 +20,26 @@ Now your MSYS/MinGW system should be setup!  Go around and make sure you know ho
 
 == Download gnustep using cvs ==
 
-In windows, go to Start -> All Programs -> mingw -> MSYS ->Msys
-    MINGW32 window appears
+In windows, go to 
+ Start -> All Programs -> mingw -> MSYS ->Msys
+The MINGW32 window appears.
+
 Type the following:
  mkdir install
  cd install
  export CVS_RSH="ssh"
  cvs -z3 -d:ext:anoncvs@savanah.gnu.org:/cvsroot/gnustep co gnustep
-    The following message appears:
+
+The following message appears:
     The authenticity of host 'savanah.gnu.org (199.232.41.3)' can't be established.
     RSA key fingerprint is 80:5a:b0:0c:ec:93:66:29:49:7e:04:2b:fd:ba:2c:d5.
     Are you sure you want to continue connecting (yes/no)? 
-type the following:
+
+Type the following:
  yes
-    The latest and greatest gnustep library will download into your homde directory/installs/gnustep.
-    It took about 10 minutes with a cable modem connection.
 
-
-
-
-
-
+The latest and greatest gnustep library will download into your homde directory/installs/gnustep.
+It took about 10 minutes with a cable modem connection.
 
 == Install GNUstep make ==
 

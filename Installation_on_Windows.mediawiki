@@ -20,13 +20,34 @@ Now your MSYS/MinGW system should be setup!  Go around and make sure you know ho
 
 == Download gnustep using cvs ==
 
+In windows, go to Start -> All Programs -> mingw -> MSYS ->Msys
+    MINGW32 window appears
+Type the following:
+ mkdir install
+ cd install
+ export CVS_RSH="ssh"
+ cvs -z3 -d:ext:anoncvs@savanah.gnu.org:/cvsroot/gnustep co gnustep
+    The following message appears:
+    The authenticity of host 'savanah.gnu.org (199.232.41.3)' can't be established.
+    RSA key fingerprint is 80:5a:b0:0c:ec:93:66:29:49:7e:04:2b:fd:ba:2c:d5.
+    Are you sure you want to continue connecting (yes/no)? 
+type the following:
+ yes
+    The latest and greatest gnustep library will download into your homde directory/installs/gnustep.
+    It took about 10 minutes with a cable modem connection.
+
+
+
+
+
+
+
 == Install GNUstep make ==
 
-go in core/make and do
-
- ./configure --prefix=/C/xxx/GNUstep
- make
- make install
+cd gnustep/core/make
+./configure --prefix=/C/xxx/GNUstep
+make
+make install
 
 == Setup your GNUstep environment ==
 
@@ -52,14 +73,14 @@ First make sure to delete the old libobjc files
  find /C/xxx/GNUstep/ -iname "libobjc*" -exec rm -i {} \;
 
 Then cd to dev-libs/libobjc in your cvs checkout directory and install it. 
-
+ cd ~/install/gnustep/dev-libs/libobjc 
  make
  make install
 
 == Reinstall GNUstep make (with ObjC this time) ==
 
 go in core/make and reconfigure/recompile again so that gnustep-objc is detected:
-
+ cd ~/install/gnustep/core/make
  make distclean
  ./configure
  make 
@@ -69,11 +90,34 @@ gnustep-make should have detected your custom libobjc.
 
 == Install ffcall ==
 
-Download ffcall from the GNUstep website,
+Download ffcall from the GNUstep website into c:/xxx/msys/1.0/home/Nicola/install
 or from here: ftp://ftp.santafe.edu/pub/gnu/ffcall-1.10.tar.gz,
 and type:
 
+ cd ~/install
+ tar -zxvf ffcall-1.10.tar.gz
+ cd ffcall-1.10
  ./configure --prefix=$GNUSTEP_SYSTEM_ROOT
+    A windows prompt will appear stating that conftest.exe has encountered a problem and needs to close.
+
+Click the [Don't Send] button.
+
+    A second windows prompt will appear stating that conftest.exe has encountered a problem and needs to close.
+
+Click the [Don't Send] button.
+
+    A third windows prompt will appear stating that conftest.exe has encountered a problem and needs to close.
+
+Click the [Don't Send] button.
+    
+    After much output,  the following will be displayed:
+    
+    configure: creating ./config.status
+    config.status: creating Makefile
+    config.status: creating config.h
+
+Type the following:
+
  make
  make install
 
@@ -115,6 +159,7 @@ XML support not working yet, step omitted
 
 go in gnustep-base, and type 
 
+ cd ~/install/gnustep/core/base
  ./configure --disable-xml
  make
  make install
@@ -147,8 +192,8 @@ The process is always the same: download the zip file from the gnuwin32 website,
 
 == Install GNUstep gui ==
 
-go in the gui, and type:
-
+Type the following:
+  cd ~/install/gnustep/core/gui
   ./configure
   make
   make install

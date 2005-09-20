@@ -6,10 +6,16 @@ It currently consists of the following frameworks:
 
 * '''KoFoundation''' is an extension to GNUstep's [[Foundation]] framework. It adds additional containers, such as LIFO (stack) and FIFO (queue), a signal handler and more.
 
-* '''KoAppKit''' is an extension to GNUstep's [[AppKit]] framework. It contains a collection of useful extensions and widgets that make GUI development a bit easier.
+* '''KoAppKit''' is an extension to GNUstep's [[AppKit]] framework. It adds a collection of useful extensions and widgets that make GUI development a bit easier.
 
 * '''KoCrypt''' provides a collection of classes of cryptographic algorithms and categories for quick and easy access.
 
 * '''KoNet''' is a collection of classes that deal with BSD socket programming.
+
+
+----
+
+
+* '''Tryst''' is a ''proof of concept'' implementation of [http://www.apple.com/ Apple]'s [http://www.apple.com/macosx/features/bonjour/ Bonjour] (formerly known as Rendezvous) for GNUstep.<br/><br/>Bonjour allows you to register a network service, such as a printer or file server, so that it can be found by name or browsed for by service type and domain.<br/><br/>Using Tryst, applications can discover what services are available on the network, along with all necessary access information such as name, IP address, and port number for a given service. 
 
 [[Category:Frameworks]]

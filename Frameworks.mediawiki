@@ -2,9 +2,13 @@ Add your extension, framework, library or bundle below to one of the categories.
 
 Please try to stay '''alphabetically''' ...
 
+
+
 == Core frameworks ==
 * [[Base]] - Foundation kit
 * [[GUI]] - Application kit
+
+
 
 == Extension frameworks ==
 ''(official parts of GNUstep project)''
@@ -47,11 +51,11 @@ Please try to stay '''alphabetically''' ...
 * [[DevelopmentKit]] - computer aided development
 * [http://homepage.mac.com/gandreas/ IDEKit] - Framework for programmer editors (I have stated to port it to GNUstep, to know more you can contact me [[user:Qmathe | Quentin Mathé]])
 * [[KoKit]] : A framework '''collection''', that extends the functionality of GNUstep's [[Foundation]] and [[AppKit]].
-** [http://www.knuddel.org/Projects/Kits/KoBase/ KoBase] - A low-lewel framework. It's main purpose is to provide simple to use debugging aids.
-** [http://www.knuddel.org/Projects/Kits/KoFoundation/ KoFoundation] - Extension to [[Foundation]] framework.
-** [http://www.knuddel.org/Projects/Kits/KoAppKit/ KoAppKit] - Contains useful [[AppKit]] extensions and widgets.
-** [http://www.knuddel.org/Projects/Kits/KoCrypt/ KoCrypt] - A collection of classes of cryptographic algorithms and categories for quick and easy access.
-**[http://www.knuddel.org/Projects/Kits/KoNet/ KoNet] - A collection of classes that deal with BSD socket programming.
+** [[KoKit#KoBase|KoBase]] - A low-lewel framework providing simple to use debugging aids.
+** [[KoKit#KoFoundation|KoFoundation]] - Extension to [[Foundation]] framework.
+** [[KoKit#KoAppKit|KoAppKit]] - Contains useful [[AppKit]] extensions and widgets.
+** [[KoKit#KoCrypt|KoCrypt]] - Provides classes of cryptographic algorithms.
+** [[KoKit#KoNet|KoNet]] - A collection of classes that deal with BSD socket programming.
 * [http://www.people.virginia.edu/~yc2w/GNUstep/english/ PCRE Parser] - Perl-compatible '''regular expression''' library.
 * [http://www.opengroupware.org/ SKYRIX Core] -  Various Foundation extensions, classes for processing MIME entities
 
@@ -65,12 +69,12 @@ Please try to stay '''alphabetically''' ...
 * [http://home.gna.org/gsimageapps/ SlideShowKit] : a small kit to include slideshow in your application
 
 === Networking ===
-* [http://www.knuddel.org/Projects/Kits/KoNet/ KoNet] - A collection of classes that deal with '''BSD socket''' programming. It is part of [[KoKit]].
+* [[KoKit#KoNet|KoNet]] - A collection of classes that deal with '''BSD socket''' programming. It is part of [[KoKit]].
 * [http://netclasses.aeruder.net/ netclasses] - A GNUstep '''socket library'''.
 * [http://www.collaboration-world.com/cgi-bin/project/index.cgi?pid=3 Pantomime] : The Pantomime framework supports the major mail protocols: POP3, IMAP, and SMTP.
 * [http://www.opengroupware.org/ SKYRIX Core] - Provides a java.io like stream and socket library, a full IMAP4 implementation, a prototypical POP3 and SMTP processors and an Objective-C wrapper for LDAP directory services.
 * [http://www.gnustep.org/ SMBKit] - SAMBA library wrapper
-* [http://www.knuddel.org/Projects/Kits/Tryst/ Tryst] - Provides an implementation of [http://www.apple.com/macosx/features/bonjour/ Bonjour&trade; (formerly known as Rendezvous&trade;)] for GNUstep
+* [[KoKit#Tryst|Tryst]] - Provides an implementation of [http://www.apple.com/macosx/features/bonjour/ Bonjour&trade; (formerly known as Rendezvous&trade;)] for GNUstep
 * [http://mac.wms-network.de/gnustep/WebCore/blog/ WebKit] - The Web Kit provides a set of classes to display web content in windows, and implements browser features such as following links when clicked by the user, managing a back-forward list, and managing a history of pages recently visited"
 
 === PIM ===
@@ -83,7 +87,7 @@ Please try to stay '''alphabetically''' ...
 * [http://pyobjc.sourceforge.net/ Pyobjc] - GNUstep/Cocoa Python bridge
 
 === Security ===
-* [http://www.knuddel.org/Projects/Kits/KoCrypt/ KoCrypt] - A collection of classes of '''cryptographic algorithms'''. It is part of [[KoKit]].
+* [[KoKit#KoCrypt|KoCrypt]] - Provides classes of '''cryptographic algorithms'''. It is part of [[KoKit]].
 
 === Text Processing ===
 * [http://www.apax.net/swpets/objc_p1.html libobjcxerces] - XML (SAX, SAX2) and DOM handling in Objective-C using libXerces.

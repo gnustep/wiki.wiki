@@ -1,6 +1,8 @@
 {| border="1" cellpadding="2"
 ! Date         !! Application and Link  !!  Version
 |-
+| 20. Sep 2005 || [http://www.cenon.info/ Cenon] || 3.71
+|-
 | 18. Sep 2005 || [http://www.nongnu.org/gap/lapispuzzle/ LapisPuzzle] || 1.0
 |-
 | 18. Sep 2005 || [http://www.nongnu.org/gap/ladder Ladder] || 1.0
@@ -11,19 +13,19 @@
 |-
 | 13. Sep 2005 || [http://www.nongnu.org/gap/timemon/ TimeMon] || 4.0
 |-
-| 13. Sep 2005 || Tryst (currently no webspace, mail to cbv at gmx dot net) || 107pre2
+| 13. Sep 2005 || [[KoKit#Tryst|Tryst]] || 107pre2
 |-
 | 11. Sep 2005 || [http://www.vaisburd.net/PhotoClip PhotoClip] || 0.2.3
 |-
-| 8. Sep 2005 || [[KoKit#KoFoundation|KoFoundation]] (mail to cbv at gmx dot net) || 0.2.9
+| 8. Sep 2005 || [[KoKit#KoFoundation|KoFoundation]] || 0.2.9
 |-
 | 7. Sep 2005 || [http://www.sourceforge.net/projects/talksoup TalkSoup] || 1.0alpha
 |-
-| 4. Sep 2005 || [[KoKit#KoBase|KoBase]] (mail to cbv at gmx dot net) || 0.3.0
+| 4. Sep 2005 || [[KoKit#KoBase|KoBase]] || 0.3.0
 |-
 | 4. Sep 2005 || [http://netclasses.aeruder.net/ netclasses] || 1.05
 |-
-| 7. Aug 2005 || Tryst (currently no webspace, mail to cbv at gmx dot net) || 107pre1
+| 7. Aug 2005 || [[KoKit#Tryst|Tryst]] || 107pre1
 |-
 | 7. Aug 2005 || [http://openspace.adlerka.sk/ OpenSpace Manager] || 0.1.3
 |-

@@ -1,4 +1,7 @@
-Objective-C Language
+Objective-C consists of a set of object-oriented extensions to the C language, featuring things like dynamic binding and a powerful runtime system. That makes Objective-C a superset of C.
+
+Objective-C was created by [http://virtualschool.edu/cox/ Brad Cox].
+
 
 Some resources:
 # [http://www.objc.info Objective-C portal]

@@ -1,4 +1,4 @@
-Objective-C consists of a set of object-oriented extensions to the C language, featuring things like dynamic binding and a powerful runtime system. That makes Objective-C a superset of C.
+Objective-C consists of a set of object-oriented extensions to the C language, featuring things like dynamic binding and a powerful runtime system. That makes Objective-C a superset of C. It is the main  programming language used to program with GNUstep.
 
 Objective-C was created by [http://virtualschool.edu/cox/ Brad Cox].
 

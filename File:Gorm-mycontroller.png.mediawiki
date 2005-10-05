@@ -1,0 +1,1 @@
+Shows the MyController class in the outlineview.

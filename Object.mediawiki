@@ -24,4 +24,4 @@ Instances are created at run time according to the specification in the class de
 
 == Remote Object ==
 
-An object in another application, one that's a potential receiver for a [[message#remote message|remote message]].
+An object in another application, one that's a potential receiver for a [[Message#Remote_Message|remote message]].

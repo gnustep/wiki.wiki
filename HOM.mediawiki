@@ -18,9 +18,7 @@ With HOM you simply write
 
 instead.
 
-Simply put: the ''-do'' message tells myArray to call ''-doSomething'' on each of its objects.
-
-
+Simply put: the ''-do'' message tells myArray to call ''-someOtherMessage'' on each of its objects.
 
 == HOM related messages ==
 

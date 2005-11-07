@@ -1,6 +1,16 @@
 {| border="1" cellpadding="2"
 ! Date         !! Application and Link  !!  Version
 |-
+| 05. Nov 2005 || [http://www.nongnu.org/gap/nextgo/index.html NeXTGo] || 3.0
+|-
+| 05. Nov 2005 || [http://www.nongnu.org/gap/batmon/index.html BatMon] || 0.2
+|-
+| 05. Nov 2005 || [http://gap.nongnu.org/ftp/index.html FTP] || 0.1
+|-
+| 05. Nov 2005 || [http://emacs-app.sf.net/ Emacs.app] || 9.0-pre1
+|-
+| 30. Oct 2005 || [http://freshmeat.net/projects/gorm Gorm] || 1.0.0
+|-
 | 20. Sep 2005 || [http://www.cenon.info/ Cenon] || 3.71
 |-
 | 18. Sep 2005 || [http://www.nongnu.org/gap/lapispuzzle/ LapisPuzzle] || 1.0

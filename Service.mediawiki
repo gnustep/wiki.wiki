@@ -1,0 +1,1 @@
+Services are used to provide functionality from your [[application]] throughout the system. For example, GNUMail offers the service to send a selected text via mail.

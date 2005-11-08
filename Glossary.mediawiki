@@ -67,7 +67,7 @@
 * [[Makefile]]
 * [[Message]]
 * [[Method]]
-* [[MVC]]
+* [[MVC|Model View Controller (MVC)]]
 
 == N ==
 * NeXTSTEP

@@ -2,8 +2,9 @@
 
 The principal control loop for [[Application|applications]] that are driven by events.
 
-From the time it's launched until the moment it's terminated, an [[application]] gets one keyboard or mouse event after another from the Window Server and responds to them, waiting between events if the next event isn't ready. In the [[AppKit|Application Kit]], the [[NSApplication]] [[object]] runs the main event loop.
+From the time it's launched until the moment it's terminated, an [[application]] gets one keyboard or mouse event after another from the Window Server and responds to them, waiting between events if the next event isn't ready.
 
+In the [[AppKit|Application Kit]], the [[NSApplication]] [[object]] runs the main event loop.
 
 == Modal Event Loop ==
 

@@ -25,6 +25,7 @@
 * [[Drag and Drop]]
 
 == E ==
+* [[Event Loop]], ~main, ~modal
 * Event Message - see [[Message#Event_Message|Message]]
 
 == F ==
@@ -63,10 +64,12 @@
 == L ==
 
 == M ==
+* Main Event Loop - see [[Event_Loop#Main_Event_Loop|Event Loop]]
 * Main window - see [[Window#Main_Window|Window]]
 * [[Makefile]]
 * [[Message]], ~action, ~asynchronous, ~event, ~remote, ~synchronous
 * [[Method]], ~class, ~factory, ~instance
+* Modal Event Loop - see [[Event_Loop#Modal_Event_Loop|Event Loop]]
 * [[MVC|Model View Controller (MVC)]]
 
 == N ==

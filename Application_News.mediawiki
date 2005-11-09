@@ -1,6 +1,8 @@
 {| border="1" cellpadding="2"
 ! Date         !! Application and Link  !!  Version
 |-
+| 09. Nov 2005 || [http://www.eskimo.com/~pburns/Poe/ Poe] || 0.5.1
+|-
 | 05. Nov 2005 || [http://www.nongnu.org/gap/nextgo/index.html NeXTGo] || 3.0
 |-
 | 05. Nov 2005 || [http://www.nongnu.org/gap/batmon/index.html BatMon] || 0.2

@@ -13,3 +13,6 @@ This page links to sample code and snippets with tips & tricks.
 * [[NSTableView]]
 * [[NSTextField]]
 * [[NSView]]
+
+== Makefiles and compiler environment ==
+* [[Identifying the target platform]]

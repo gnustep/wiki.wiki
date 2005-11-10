@@ -1,5 +1,7 @@
 ''Please add mainly GNUstep related terms here.''
 
+{{compactTOC2}}
+
 == A ==
 * Action Message - see [[Message#Action_Message|Message]]
 * Anonymous Object - see [[Object#Anonymous_Object|Object]]

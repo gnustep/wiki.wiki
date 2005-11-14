@@ -19,6 +19,7 @@
 * [[Class]]
 * Class Method - see [[Method#Class_Method|Method]]
 * Class Object - see [[Object#Class_Object|Object]]
+* [[Class variable|Class Variable]]
 * [[Controller]]
 
 == D ==
@@ -51,7 +52,7 @@
 * Informal Protocol - see [[Protocol#Informal_Protocol|Protocol]]
 * Instance Method - see [[Method#Instance_Method|Method]]
 * Instance Object - see [[Object#Instance_Object|Object]]
-* [[Instance variable]]
+* [[Instance variable|Instance Variable]]
 * [[Interface]]
 * [[Invocation]]
 

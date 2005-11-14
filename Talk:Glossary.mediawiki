@@ -1,0 +1,2 @@
+There may be a call to mention both Instance and Class variables due to the fundamental different roles they play in class-instance style of object oriented programming. Additionally, they're implemented in fairly wildly different ways.
+<pre>-Peter</pre>

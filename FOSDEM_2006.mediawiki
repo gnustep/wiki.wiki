@@ -1,0 +1,86 @@
+'''GNUstep Developer Meeting at Fosdem 2006'''
+
+== The event ==
+
+A GNUstep developer meeting will be held in Bruxelles (Belgium), during [http://www.fosdem.org/2006 Fosdem 2006] on 25-26 February 2006. 
+Fosdem is the annual Free and Open source Software Developers' European Meeting, and provides a natural framework for GNUstep developers to meet.
+
+GNUstep and [[Image:OpenGroupwareLogo.gif]] (http://www.opengroupware.org/)  will share a booth and a dev room.
+
+== Why you want to be there ==
+
+You want to be there to meet the GNUstep developers in person.
+
+The first GNUstep developer meetings, held during Fosdem 2002, [http://www.gnustep.it/fosdem2003/ Fosdem 2003], [http://wiki.gnustep.org/index.php/fosdem%202004 Fosdem 2004] and  [http://wiki.gnustep.org/index.php/fosdem_2005 Fosdem 2005] have been a [http://www.gnustep.de/Features/fosdem2003.en.php3 success]. GNUstep developers, programmers, users, fans, and curious had an occasion to meet and talk in a very friendly and informal atmosphere.
+
+We hope to repeat this succesful experience during Fosdem 2006.
+
+The focus of the meeting is more on meeting each other, rather than on formal conferences, but we still plan to organize a small agenda of talks about interesting GNUstep topics, to be held by major developers and contributors. They can be a starting point for further discussions, or simply an occasion to learn more about specific GNUstep topics. Stay tuned on these pages for more info.
+
+We'd also like to invite a wider public to our talks and conferences, but that's not necessarily easy.
+
+== Who will attend the meeting ==
+
+One of the main reasons people attend the meeting is that you can meet, and talk directly to, other developers, whom you would otherwise meet only virtually (on mailing lists, emails, newsgroups, irc etc). We expect many lead developers and contributors to be present, so if you have never met them, you can't miss this occasion!
+
+The following is a list of people of GNUstep fame (in alphabetical order) who have confirmed (or denied) that they will be able to join us at the GNUstep meeting at Fosdem 2005:
+
+{| border=1
+! Name
+! Presence
+! Special comments
+|-
+| Helge Hess ||  yes
+|- 
+| Nicolas Roard || yes || 
+|}
+
+If you plan to join us at the meeting, please let us know here in the wiki. Knowing how many people will attend will help in organizing the event, and will encourage other people to join.
+
+== Topics ==
+
+Proposed Talks :
+
+{| border=1 
+! Name
+! Subject
+! Estimated length
+|+
+|}
+
+Note: if possible, we should get all the slides before the fosdem, and create a livecd along with copies of the slides, booklets, etc.
+
+Also, it would be very nice to videotape the presentations -- anybody has a video camera ?
+
+Here is the proposed timing:
+
+=== Saturday ===
+
+{| border=1
+! Subject
+! duration
+! starting time
+! who
+|}
+
+=== Sunday ===
+
+{| border=1
+! Subject
+! duration
+! starting time 
+! who
+|}
+
+== Survey ==
+
+See [[Survey]].
+
+== Marketing CD ==
+
+See [[Marketing CD]]
+
+== Contacts ==
+
+[[Nicola Pero]] and [[Nicolas Roard]] (nicolas at roard dot com),
+[[Helge Hess]] for OpenGroupware.org (hh at opengroupware dot org)

@@ -31,6 +31,8 @@ The following is a list of people of GNUstep fame (in alphabetical order) who ha
 ! Special comments
 |-
 | Helge Hess ||  yes
+|-
+|  Sašo Kiselkov || yes ||
 |- 
 | Nicolas Roard || yes || 
 |}

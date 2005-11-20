@@ -32,7 +32,11 @@ The following is a list of people of GNUstep fame (in alphabetical order) who ha
 |-
 | Helge Hess ||  yes || OpenGroupware.org
 |-
-|  Sašo Kiselkov || yes || CoreData, ProjectManager
+| Sašo Kiselkov || yes || CoreData, ProjectManager
+|-
+| Quentin Mathé || yes || Etoile
+|-
+| Marcus Müller || yes || SOPE
 |- 
 | Nicolas Roard || yes || Camaelon, Etoile
 |-
@@ -54,7 +58,7 @@ Here is the list of the currently proposed talks (talk time will probably be aro
 | OpenGroupware.org
 |
 |+
-| Marcus Mueller
+| Marcus Müller
 | The SOPE application server (WebObjects+)
 |
 |+
@@ -75,7 +79,7 @@ Here is the list of the currently proposed talks (talk time will probably be aro
 |
 |+
 | Nicolas Roard
-| Gorm, StepTalk palette, DBModeler
+| Gorm, ProjectCenter, StepTalk palette, DBModeler
 |
 |}
 

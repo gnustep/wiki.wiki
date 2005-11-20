@@ -126,6 +126,11 @@ Here is the proposed timing:
 ! starting time 
 ! who
 |-
+| GroupDAV Meeting
+| 45min
+| 12:00
+| Helge Hess
+|-
 | Windows Development with GNUstep
 | 45min
 | 13:00

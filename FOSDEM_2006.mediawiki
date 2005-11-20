@@ -43,13 +43,40 @@ If you plan to join us at the meeting, please let us know here in the wiki. Know
 
 == Topics ==
 
-Proposed Talks :
+Here is the list of the currently proposed talks (talk time will probably be around 30min/1h, depending on the number of talks we'll have)
 
 {| border=1 
 ! Name
 ! Subject
 ! Estimated length
 |+
+| Helge Hess
+| OpenGroupware.org
+|
+|+
+| Marcus Mueller
+| The SOPE application server (WebObjects+)
+|
+|+
+| Quentin Mathé, Nicolas Roard
+| Etoile Desktop
+| 
+|+
+| Sašo Kiselkov
+| CoreData
+|
+|+
+| Sašo Kiselkov
+| ProjectManager
+|
+|+
+| Nikolaus Schaller
+| mySTEP: GNUstep on the Zaurus PDA
+|
+|+
+| Nicolas Roard
+| Gorm, StepTalk palette, DBModeler
+|
 |}
 
 Note: if possible, we should get all the slides before the fosdem, and create a livecd along with copies of the slides, booklets, etc.

@@ -96,6 +96,21 @@ Here is the proposed timing:
 ! duration
 ! starting time
 ! who
+|-
+| GNUstep DevTools: GORM, StepTalk
+| 45min
+| 14:00
+| Nicolas Road
+|-
+| Web Applications with SOPE
+| 45min
+| 15:00
+| Marcus Mueller
+|-
+| GNUstep on the Zaurus PDA
+| 45min
+| 16:00
+| Nicolaus Schaller
 |}
 
 === Sunday ===

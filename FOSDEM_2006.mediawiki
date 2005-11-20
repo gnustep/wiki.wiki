@@ -120,6 +120,26 @@ Here is the proposed timing:
 ! duration
 ! starting time 
 ! who
+|-
+| Windows Development with GNUstep
+| 45min
+| 13:00
+| Richard Frith-Macdonald 
+|-
+| OpenGroupware.org Project and Applications
+| 45min
+| 14:00
+| Helge Hess
+|-
+| Etoile Desktop Environment
+| 45min
+| 15:00
+| Quentin Mathé
+|-
+| Project Manager IDE
+| 45min
+| 16:00
+| Sašo Kiselkov
 |}
 
 == Survey ==

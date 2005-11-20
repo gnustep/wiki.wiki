@@ -100,7 +100,7 @@ Here is the proposed timing:
 | GNUstep DevTools: GORM, StepTalk
 | 45min
 | 14:00
-| Nicolas Road
+| Nicolas Roard
 |-
 | Web Applications with SOPE
 | 45min

@@ -99,8 +99,13 @@ Here is the proposed timing:
 |-
 | GNUstep DevTools: GORM, StepTalk
 | 45min
-| 14:00
+| 13:00
 | Nicolas Roard
+|-
+| CoreData
+| 45min
+| 12:00
+| Sašo Kiselkov
 |-
 | Web Applications with SOPE
 | 45min

@@ -34,7 +34,7 @@ The following is a list of people of GNUstep fame (in alphabetical order) who ha
 |-
 | Helge Hess ||  yes || OpenGroupware.org
 |-
-| Fred Kiefer || GNUstep
+| Fred Kiefer || yes || GNUstep
 |-
 | Sašo Kiselkov || yes || CoreData, ProjectManager
 |-

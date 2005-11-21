@@ -61,31 +61,31 @@ Here is the list of the currently proposed talks (talk time will probably be aro
 ! Name
 ! Subject
 ! Estimated length
-|+
+|-
 | Helge Hess
 | OpenGroupware.org
 |
-|+
+|-
 | Marcus Müller
 | The SOPE application server (WebObjects+)
 |
-|+
+|-
 | Quentin Mathé, Nicolas Roard
 | Etoile Desktop
 | 
-|+
+|-
 | Sašo Kiselkov
 | CoreData
 |
-|+
+|-
 | Sašo Kiselkov
 | ProjectManager
 |
-|+
+|-
 | Nikolaus Schaller
 | mySTEP: GNUstep on the Zaurus PDA
 |
-|+
+|-
 | Nicolas Roard
 | Gorm, ProjectCenter, StepTalk palette, DBModeler
 |

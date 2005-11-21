@@ -89,6 +89,10 @@ Here is the list of the currently proposed talks (talk time will probably be aro
 | Nicolas Roard
 | Gorm, ProjectCenter, StepTalk palette, DBModeler
 |
+|-
+| Wim Oudshoorn
+| Our experience porting an OpenStep application on MSWindows to GNUstep
+|
 |}
 
 Note: if possible, we should get all the slides before the fosdem, and create a livecd along with copies of the slides, booklets, etc.

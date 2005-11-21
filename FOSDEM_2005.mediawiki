@@ -62,27 +62,27 @@ Proposed Talks :
 ! Name
 ! Subject
 ! Estimated length
-|+
+|-
 | Quentin Mathé, Nicolas Roard
 | Étoilé desktop environment ideas and frameworks (BookmarkKit, ExtendedWorkspaceKit, IconKit,etc.)
 | 45 mn
-|+
+|-
 | GNUstep contributors
 | GNUstep marketing : better GNUstep installation and development with GNUstep Kits, better look with new GNUstep icons and themes, etc.
 | 45 mn
-|+
+|-
 | Wim Oudshoorn & others 
 | GNUstep on Windows, presentation and discussion
 | 45 mn
-|+
+|-
 | Fabien Vallon
 | GNUstep image application project ,presentation
 | 15 mn
-|+
+|-
 | Helge Hess
 | Using OpenGroupware.org Frameworks, presentation
 | 45 mn ?
-|+
+|-
 | Marcus Mueller
 | SOPE, presentation
 | 45 mn ?

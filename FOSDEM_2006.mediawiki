@@ -42,7 +42,7 @@ The following is a list of people of GNUstep fame (in alphabetical order) who ha
 |-
 | Nikolaus Schaller || yes || mySTEP
 |-
-| Richard Frith-Macdonald || yes || GNUsteo
+| Richard Frith-Macdonald || yes || GNUstep
 |-
 | Nicola Pero || yes || GNUstep
 |}

@@ -2,7 +2,16 @@ Strings in GNUstep use the NSString class in gnustep-base. See the reference man
 
 == Constant Strings ==
 
-As in plain C, you can create strings in GNUstep that automatically flatten out to be static instances of NSString. This is done by preceding the quoted string by an "at" symbol ('@'). For example:
+As you can create static instances of char* plain C, you can create strings in GNUstep that automatically flatten out to be static instances of NSString. This is done by preceding the quoted string by an "at" symbol ('@'). For example:
 
   NSString * myString = @"This is an example of a string.";
   NSLog(myString);
+
+myString is now an NSString object, and can have methods called on it like any other string.
+
+== Getting a C String ==
+
+You can convert an NSString object to a plain C string using the cString method. For example:
+
+  NSString* newString = @"This is a test string.";
+  char* theString = [newString cString];

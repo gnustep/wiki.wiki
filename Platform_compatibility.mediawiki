@@ -201,7 +201,8 @@ This repository contains packages made in unstable, so it's possible that the de
 ''To be provided.''
 
 ==== MingW ====
-''To be provided.''
+
+See [[Installation on Windows]] for details on MingW setup. Also look at precompiled binary installer, available from GNUstep's ftp site.
 
 ==== SFU ====
 Microsfot's Service For Unix.

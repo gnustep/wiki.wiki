@@ -1,0 +1,5 @@
+I was going to add:
+
+"This said, questions specifically regarding Window Maker should be directed towards the developers of Window Maker (GNUstep and Window Maker collaborate, but they are separate projects). "
+
+so we don't keep getting Window Maker specific questions. What do people think?

@@ -36,13 +36,14 @@ Example:
 Formal and informal protocols take slightly different implementation paths. For formal protocols, you enclose the protocol name in less than/greater than signs e.g.:
 
     @interface MyClass <MyFormalProtocol>
-
+    
     /* Methods in protocol */
+    
     -(void) someMethod;
     -(id) someOtherMethod;
     
     /* Your methods */
-
+    
     @end    
 
 With informal protocols, you place the protocol name in brackets after your class name, both in the interface and implemenation i.e.:
@@ -51,6 +52,6 @@ With informal protocols, you place the protocol name in brackets after your clas
 
 and
 
-    @implementation MyClass(MyInformalProtocol)
+    @implementation MyClass (MyInformalProtocol)
 
 Although the interface declaration is optional.

@@ -4,4 +4,6 @@ Class variables are shared values or properties of a specific class. This is use
 
 A way of implementing class variables is to declare static variables in the class's [[Implementation]] section, and define class accessor methods if the values need to be changed externally. Note that these statics are not true class variables and will not be inherited by subclasses, and will not be visible outside of the source file's scope.
 
+One can make use of the +initialize method to have class variables initialised when their class is loaded into the runtime.
+
 Compare with the concept of an [[Instance variable]].

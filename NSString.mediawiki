@@ -11,7 +11,15 @@ myString is now an NSString object, and can have methods called on it like any o
 
 == Getting a C String ==
 
-You can convert an NSString object to a plain C string using the cString method. For example:
+You can convert an NSString object to a plain C string using the cStringUsingEncoding: method. For example:
 
-  NSString* newString = @"This is a test string.";
-  char* theString = [newString cString];
+  NSString *newString = @"This is a test string.";
+  char     *theString;
+ 
+  theString = [newString cStringWithEncoding:[NSString defaultCStringEncoding]];
+
+or:
+
+  theString = [newString UTF8String];
+
+Note that using [string cString] is deprecated!

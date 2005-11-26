@@ -6,7 +6,7 @@ The GNUstep Roadmap represents where the team sees GNUstep going in future relea
 == GNUstep 1.0 ==
 * Current Base, Make, & Back
 * GUI
-** Complete coding on all existing classes.
+** Complete coding on all classes currently in the repository.
 ** Improve printing support.
 ** Correct any severe bugs.
 ** Remove any classes which are not going to be finished for or included in the 1.0 release.

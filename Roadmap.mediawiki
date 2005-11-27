@@ -6,10 +6,9 @@ The GNUstep Roadmap represents where the team sees GNUstep going in future relea
 == GNUstep 1.0 ==
 * Current Base, Make, & Back
 * GUI
-** Complete coding on all classes currently in the repository.
+** Determine which placeholder classes (examples: NSMovie, NSMovieView, etc) to implement and which ones should be moved to the next version.
 ** Improve printing support.
 ** Correct any severe bugs.
-** Remove any classes which are not going to be finished for or included in the 1.0 release.
 * Development Environment: 
 ** Gorm 1.0.x
 ** ProjectCenter 0.4.x 

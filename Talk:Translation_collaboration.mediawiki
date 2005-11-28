@@ -5,3 +5,5 @@
 My idea is every app to have its own internal page, where all external links should be. For the time being I've created only a page for Poe, but I'm planning to add other apps. This is because it is much easer for users to read about the app in the Wiki and visit the external link once they are interested; also that would keep apps' presentation consistent. My idea, though, others may think different.
 
 --[[User:YavorDoganov|Yavor Doganov]] 19:39 10 May 2005 (EEST)
+
+The best idea - for readers - is that everyone app has it's own page in wiki, with at least basic informations about the application. Developers sites have often completely different layout, and searching for some little information can be difficult. [[User:CzarnyZajaczek|CzarnyZajaczek]] 23:25, 28 November 2005 (CET)

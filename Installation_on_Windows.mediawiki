@@ -43,10 +43,10 @@ It took about 10 minutes with a cable modem connection.
 
 == Install GNUstep make ==
 
-cd gnustep/core/make<br>
-./configure --prefix=/C/xxx/GNUstep<br>
-make<br>
-make install<br>
+ cd gnustep/core/make
+ ./configure --prefix=/C/xxx/GNUstep
+ make
+ make install
 
 == Setup your GNUstep environment ==
 

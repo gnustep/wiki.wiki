@@ -1,6 +1,6 @@
 Proposed contents of the Marketing CD (directory structure):
 
-* index.html - main page for the wole CD contents
+* index.html - main page for the whole CD contents
 * Presentations - FOSDEM presentations (at least pre-final versions/drafts) and leaflets
 * Screen Shots - random GNUstep screenshots with descriptive filename or  .html gallery with appropriate comments
 * Documentation - ready-to-read documentation in as flat directory structure as possible or with index.html in it

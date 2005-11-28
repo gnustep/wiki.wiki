@@ -38,7 +38,7 @@ The following message appears:
 Type the following:
  yes
 
-The latest and greatest gnustep library will download into your homde directory/installs/gnustep.
+The latest and greatest gnustep library will download into your home directory/installs/gnustep.
 It took about 10 minutes with a cable modem connection.
 
 == Install GNUstep make ==

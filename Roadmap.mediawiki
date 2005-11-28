@@ -8,7 +8,6 @@ The GNUstep Roadmap represents where the team sees GNUstep going in future relea
 * Make
 ** Improvements for Windows
 * GUI
-** Determine which placeholder classes (examples: NSMovie, NSMovieView, etc) to implement and which ones should be moved to the next version.
 ** Improve printing support.
 ** Correct any severe bugs.
 ** stable interface

@@ -1,6 +1,8 @@
 {| border="1" cellpadding="2"
 ! Date         !! Application and Link  !!  Version
 |-
+| 23. Dec 2005 || [http://pmanager.sf.net/ ProjectManager] || 0.1.2
+|-
 | 21. Dec 2005 || [http://www.Cenon.info/ Cenon] || 3.80
 |-
 | 20. Nov 2005 || [http://freshmeat.net/projects/gorm Gorm] || 1.0.1

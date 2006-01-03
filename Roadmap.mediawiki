@@ -5,22 +5,40 @@ The GNUstep Roadmap represents where the team sees GNUstep going in future relea
 
 == GNUstep 1.0 ==
 * Base
+**  Improvements for Windows
 * Make
 ** Improvements for Windows
 * GUI
 ** Improve printing support.
-** Correct any severe bugs.
-** stable interface
+**  Correct any severe bugs.
+    popup/pulldown menu operation ... sometimes (often) popup menus 
+       seem to fail to track the mouse, so you can't select their buttons.
+    cursor bug?
+    #5871 (Cursor rect handling) 
+    #6152 (Focus problem) 
+    #10825 
+    #10856
+** Stable interface
 * Back
-** Better Windows Support
-** focus issues
-* Development Environment: 
-** Gorm 1.0.x
-** ProjectCenter 0.4.x 
+**  Better Windows Support
+**  Focus issues
+**    Reliable window manager/desktop interaction: several target WM?
+      1. window manager interaction ... I want clicking on windows to 
+         work *reliably*, so that when I click on any GNUstep window
+        a. The application activates (shows its menu and panels, and raises the window clicked on).
+        b. The clicked window starts accepting keyboard input
+        c. any other GNUstep application deactivates (hides its menu and panels)
+* Development Environment:
+**  Gorm 1.0.x
+**  ProjectCenter 0.4.x
 * User apps
-** GWorkspace 0.7.x
-** Need more basic user apps
+**  GWorkspace 0.7.x
+**  Need more basic user apps
+    GNUMail, GWorkspace, Terminal, Preferences, TextEdit, others?
+      Contribute as subprojects for more accessibility or at least mirror?
+      Common data formats and DnD.
 * Packaging
+**  Package name, like GNUstep 1.0 for everything...
 
 == GNUstep 1.1 ==
 * GUI

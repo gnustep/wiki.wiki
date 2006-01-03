@@ -1,0 +1,5 @@
+Real Name: 
+    Sheldon Gill
+GNUstep involvement: 
+    Contributor, author of Conf file for base
+    Win32 specialisations

@@ -1,6 +1,8 @@
 {| border="1" cellpadding="2"
 ! Date         !! Application and Link  !!  Version
 |-
+| 08. Jan 2006 || [http://www.random-ideas.net/Software/WildMenus-jd.tar.gz WildMenus] || modified by Jiva DeVoe
+|-
 | 04. Jan 2006 || [http://sourceforge.net/projects/dimvisual/ DIMVisual] || 0.2
 |}
 

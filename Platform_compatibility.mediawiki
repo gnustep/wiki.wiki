@@ -23,7 +23,7 @@ Following are procedures for installing GNUstep on different Operating Systems.<
 ==== FreeBSD-based Systems ==== 
 
 ===== DesktopBSD =====
-[http://desktopbsd.sourceforge.net/ DesktopBSD] joins the ranks of PC-BSD and FreeSBIE as a desktop-ready version of FreeBSD. However, their desktop is based on [http://www.kde.org KDE].
+[http://desktopbsd.sourceforge.net/ DesktopBSD] joins the ranks of [[Platform_compatibility#PC-BSD|PC-BSD]] and [[Platform_compatibility#FreeSBIE|FreeSBIE]] as a desktop-ready version of [[Platform_compatibility#FreeBSD|FreeBSD]]. However, their desktop is based on [http://www.kde.org KDE].
 
 ===== DragonFly =====
 [http://www.dragonflybsd.org/main/ DragonFly] is an operating system and environment designed to be the logical continuation of the [[Platform_compatibility#FreeBSD|FreeBSD]]-4.x OS series.
@@ -31,7 +31,7 @@ Following are procedures for installing GNUstep on different Operating Systems.<
 I have mostly ported GNUstep to DragonFly, I just need to submit patches now for both GNUstep and DragonFly. To know more, you can contact me. ''[[user:Qmathe | Quentin Mathé]]''
 
 ===== FreeBSD =====
-You can install GNUstep via ''/usr/ports/devel/gnustep''. However, not all required dependencies are installed.
+You can install GNUstep via ''/usr/ports/devel/gnustep''. However, not all required dependencies seem to get installed.
 
 If you install the following in advance, you should be fine: ''[http://www.freshports.org/x11-wm/windowmaker/ wmaker], [http://www.freshports.org/textproc/libxml2/ libxml2], [http://www.freshports.org/textproc/libxslt/ libxslt], [http://www.freshports.org/math/libgmp4/ libgmp4], [http://www.freshports.org/graphics/libart_lgpl2/ libart_lgpl2], [http://www.freshports.org/audio/libaudiofile/ libaudiofile], [http://www.freshports.org/audio/portaudio/ portaudio], [http://www.freshports.org/devel/ffcall ffcall], [http://www.freshports.org/graphics/glitz/ glitz]''
 
@@ -39,7 +39,7 @@ If you install the following in advance, you should be fine: ''[http://www.fresh
 Additionally, you may also want to install ''[http://www.freshports.org/net/mDNSResponder/ mDNSResponder]''.
 
 '''Note''':
-There is a bug in libkvm that '''requires''' a mounted ''/proc''. Until this bug is fixed, make sure you have an entry for ''/proc'' in your ''/etc/fstab'':
+Prior to FreeBSD-6.0, there is a bug in libkvm that '''requires''' a mounted ''/proc''. Until this bug is fixed, make sure you have an entry for ''/proc'' in your ''/etc/fstab'':
 
  proc                    /proc           procfs  rw              0       0
 

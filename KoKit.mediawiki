@@ -15,7 +15,7 @@ It currently consists of the following frameworks:
 
 ----
 
-[[Image:Tryst.png|right|thumbnail|Example screenshot of a net service browser (TBrowser.app).]]
+[[Image:Tryst.jpg|right|thumbnail|Example screenshot of a net service browser (TBrowser.app).]]
 
 * '''Tryst''' is a ''proof of concept'' implementation of [http://www.apple.com/ Apple]'s [http://www.apple.com/macosx/features/bonjour/ Bonjour] (formerly known as Rendezvous) for GNUstep.<br/><br/>Bonjour allows you to register a network service, such as a printer or file server, so that it can be found by name or browsed for by service type and domain.<br/><br/>Using Tryst, applications can discover what services are available on the network, along with all necessary access information such as name, IP address, and port number for a given service. 
 

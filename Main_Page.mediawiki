@@ -34,6 +34,8 @@ __NOTOC__
 
 [[Development Subprojects]] ([[Themability]], [[Portability]], [[Package management]], [[I18n]], [[Subversion Migration]], ...)
 
+[[Using Subversion]]
+
 [[Development tools]]
 
 [[Applications]]

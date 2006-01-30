@@ -35,3 +35,10 @@ It will tell me that the svn:externals property contains:
  make    svn+ssh://svn.gna.org/svn/gnustep/tools/make/trunk
 
 So everytime I checkout /devmodules/core the svn client will automatically go to these URLs and check them out into subdirectories.  When I make changes in gui/ and commit them, it will really commit to /libs/gui/trunk.  For the most part if you checkout /devmodules, the externals have already been setup such that it will checkout something similar to checking out the whole repository before.
+
+== Tips, Tricks, and Resources ==
+
+* [http://svnbook.red-bean.com Version Control with Subversion]
+* [http://svnbook.red-bean.com/en/1.1/apa.html Appendix A: Subversion for CVS Users]
+* [http://gcc.gnu.org/wiki/SvnSetup GCC's SVN Setup page] (especially the ssh connection caching)
+* [[Subversion_Migration]] (notes on the initial migration)

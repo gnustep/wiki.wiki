@@ -202,7 +202,7 @@ Actually, Cenon (see above) is able to do some limited font editing. Not to knoc
 
 == GuileServices / StepTalk Services ==
 
-On NeXTSTEP there was an application (service?) called [TickleServices|http://www.doubleu.com/TickleServices.html] that allowed you to write your own services in the Tcl language. Something along these lines, but using guile/steptalk would be a nice addition to gnustep.
+On NeXTSTEP there was an application (service?) called [http://www.doubleu.com/TickleServices.html TickleServices] that allowed you to write your own services in the Tcl language. Something along these lines, but using guile/steptalk would be a nice addition to gnustep.
 
 == Printer.app ==
 

@@ -6,7 +6,7 @@ Contains:
 
 * '''[https://savannah.gnu.org/bugs/?group=gnustep Bug tracking]'''
 * [https://savannah.gnu.org/mail/?group=gnustep Mailing Lists]
-* [https://savannah.gnu.org/cvs/?group=gnustep CVS infromation]
+* [https://savannah.gnu.org/cvs/?group=gnustep CVS information]
 * [http://savannah.gnu.org/cgi-bin/viewcvs/gnustep/ Browse CVS Repository]
 * [https://savannah.gnu.org/patch/?group=gnustep Patches]
 

@@ -19,7 +19,7 @@ Most of the best ideas ([http://www.mozilla.org/projects/camino/ Camino] and [ht
 Stefan began porting [http://mac.wms-network.de/gnustep/WebCore/blog/ Webcore to GNUstep] by splitting the Objective-C++ code into C++ and Objective-C modules. Unfortunately, while it can render pages using an (old) version of WebCore, it still lacks a significant amount of implementation before it could actually be the GNUstep WebKit.
 
 [[User:Geocar]] worked on Stefan's code for a bit to get something that looked like this:
-[[:Image:webkit-on-gnustep.png]]
+[[Image:webkit-on-gnustep.png]]
 before deciding to try using the new Objective-C++ compiler in GCC. Will note how this all turns out :)
 
 ------

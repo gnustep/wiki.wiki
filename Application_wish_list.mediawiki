@@ -210,7 +210,7 @@ An application/framework for managing printers, printer properties and print que
 
 == DivX/XViD/DVD/VCD Player ==
 
-I see that there was at least an attempt to port mplayer at one point but it seems to be dead. Maybe VLC (http://www.videolan.org/) which does have an OSX version, could be ported.
+I see that there was at least an attempt to port mplayer at one point but it seems to be dead. Maybe [http://www.videolan.org/ VLC] which does have an OSX version, could be ported.
 
 == Abiword (Word Processor) ==
 

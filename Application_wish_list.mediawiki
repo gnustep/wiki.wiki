@@ -222,7 +222,7 @@ A spreadsheet application would be great for GNUstep.  A clone of Lotus Improv o
 
 == Pixen (Pixel Art Tool) ==
 
-[Pixen|http://www.opensword.org] is a decent, open source pixel art tool and there aren't alot of free or professional programs like it. There is also a compliment tool by the same guys for mapping called Reptile.
+[http://www.opensword.org/ Pixen] is a decent, open source pixel art tool and there aren't alot of free or professional programs like it. There is also a compliment tool by the same guys for mapping called Reptile.
 
 We're working on a GNUstep port now, in fact.
 

@@ -214,7 +214,7 @@ I see that there was at least an attempt to port mplayer at one point but it see
 
 == Abiword (Word Processor) ==
 
-A port of the Cocoa version of [AbiWord|http://www.abisource.com] would be great, considering a word processor is a pretty vital application, and that Abiword is a pretty good one.
+A port of the Cocoa version of [http://www.abisource.com/ AbiWord] would be great, considering a word processor is a pretty vital application, and that Abiword is a pretty good one.
 
 == Spreadsheet ==
 

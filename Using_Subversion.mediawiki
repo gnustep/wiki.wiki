@@ -40,6 +40,6 @@ So everytime I checkout /devmodules/core the svn client will automatically go to
 
 * [http://svnbook.red-bean.com Version Control with Subversion]
 * [http://svnbook.red-bean.com/en/1.1/apa.html Appendix A: Subversion for CVS Users]
-* [http://gcc.gnu.org/wiki/SvnSetup GCC's SVN Setup page] - Look especially at the section on ssh connection caching.
+* [http://gcc.gnu.org/wiki/SvnSetup GCC's SVN Setup page] - Look especially at the section on [http://gcc.gnu.org/wiki/SSH%20connection%20caching ssh connection caching].
 * [[Subversion_Migration]] - Some initial notes on the layout of the repository.
 * [http://www.aeruder.net/software/misc/softwarelist.html ZSH svn tab completion] - On this page is a tab completion module that can tab complete into subversion repositories.  Very handy for ZSH users.

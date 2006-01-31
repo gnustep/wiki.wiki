@@ -5,9 +5,9 @@ The GNUstep Roadmap represents where the team sees GNUstep going in future relea
 
 == GNUstep 1.0 ==
 * Base
-**  Improvements for Windows
+**  Improvements for Windows (''see [[Roadmap to Windows#Base|Base on Windows]]'')
 * Make
-** Improvements for Windows
+** Improvements for Windows (''see [[Roadmap to Windows#Make|Make on Windows]]'')
 * GUI
 ** Improve printing support.
 **  Correct any severe bugs.
@@ -20,7 +20,7 @@ The GNUstep Roadmap represents where the team sees GNUstep going in future relea
     #10856
 ** Stable interface
 * Back
-**  Better Windows Support
+**  Better Windows Support (''see [[Roadmap to Windows#Gui|Gui on Windows]]'')
 **  Focus issues
 **    Reliable window manager/desktop interaction: several target WM?
       1. window manager interaction ... I want clicking on windows to 

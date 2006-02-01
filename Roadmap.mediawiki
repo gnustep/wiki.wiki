@@ -3,6 +3,7 @@ The roadmap is a living document- if you're a maintainer, please update it with 
 == Roadmap Introduction ==
 The GNUstep Roadmap represents where the team sees GNUstep going in future releases.  As decisions are made regarding what should go into a given release, it will be added here for that release.  This will help to track what features are planned in the future and what direction GNUstep will take in the future.
 
+
 == GNUstep 1.0 ==
 
 * Base
@@ -53,14 +54,20 @@ The GNUstep Roadmap represents where the team sees GNUstep going in future relea
 * Packaging
 **  Package name, like GNUstep 1.0 for everything...
 
+
 == GNUstep 1.1 ==
+
 * GUI
 ** Integration of Camaelon into gui
 ** Integration of WildMenus into gui
 ** Nib support in gui and Gorm/Complete keyed archiving support.
+
+
 * General
 ** Breakup of gui and base into component libraries
 ** Make GNUstep more compliant with the FHS as an option
 
+
 == Some considerations for the future ==
+
 * Include distcc as part of the GNUstep developement environment, somewhat akin to XCode's distributed compilation.

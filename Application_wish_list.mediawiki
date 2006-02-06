@@ -224,7 +224,7 @@ A spreadsheet application would be great for GNUstep.  A clone of Lotus Improv o
 
 [http://www.opensword.org/ Pixen] is a decent, open source pixel art tool and there aren't alot of free or professional programs like it. There is also a compliment tool by the same guys for mapping called Reptile.
 
-We're working on a GNUstep port now, in fact.
+A port can be found [http://home.gna.org/gsimageapps/ here].
 
 == Growl! (Global notification system) ==
 

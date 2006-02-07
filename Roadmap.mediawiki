@@ -58,15 +58,14 @@ The GNUstep Roadmap represents where the team sees GNUstep going in future relea
 == GNUstep 1.1 ==
 
 * GUI
-** Integration of Camaelon into gui
-** Integration of WildMenus into gui
-** Nib support in gui and Gorm/Complete keyed archiving support.
+** Integration of Camaelon into gui 
+** Integration of WildMenus into gui (DONE)
+** Nib support in gui and Gorm/Complete keyed archiving support. (In progress)
 
 
 * General
 ** Breakup of gui and base into component libraries
 ** Make GNUstep more compliant with the FHS as an option
-
 
 == Some considerations for the future ==
 

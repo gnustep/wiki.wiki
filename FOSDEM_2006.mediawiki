@@ -142,15 +142,20 @@ Here is the proposed timing:
 ! starting time 
 ! who
 |-
-| GroupDAV Meeting
-| 45min
-| 12:00
-| Helge Hess
-|-
 | Windows Development with GNUstep
 | 45min
-| 13:00
+| 10:00
 | Richard Frith-Macdonald / Wim Oudshoorn
+|-
+| Project Manager IDE
+| 45min
+| 11:00
+| Sašo Kiselkov
+|-
+| GroupDAV Meeting
+| 45min
+| 13:00
+| Helge Hess
 |-
 | OpenGroupware.org Project and Applications
 | 45min
@@ -160,12 +165,7 @@ Here is the proposed timing:
 | Etoile Desktop Environment
 | 45min
 | 15:00
-| Quentin Mathé
-|-
-| Project Manager IDE
-| 45min
-| 16:00
-| Sašo Kiselkov
+| Quentin Mathé / Nicolas Roard
 |}
 
 == Survey ==

@@ -21,43 +21,18 @@ http://www.ivt.baug.ethz.ch/oev/RailMLEditor_d.html#Gnustep
 
 = Closed-Source Applications =
 
-== Lighthouse Design ==
+* Concurrence
+* Diagram
+* EquationBuilder
+* OpenWrite
+* ParaSheet
+* Quantrix
+* Tables
+* TaskMaster
+* VarioBuilder
+* WetPaint
 
-=== Concurrence ===
-http://www.levenez.com/NeXTSTEP/Concurrence.gif
-
-http://www.levenez.com/NeXTSTEP/Concurrence2.gif
-
-=== Diagram ===
-http://www.levenez.com/NeXTSTEP/Diagram.gif
-
-=== EquationBuilder ===
-http://www.levenez.com/NeXTSTEP/EquationBuilder.gif
-
-=== OpenWrite ===
-http://www.levenez.com/NeXTSTEP/OpenWrite.gif
-
-=== ParaSheet ===
-http://www.levenez.com/NeXTSTEP/ParaSheet.gif
-
-=== Quantrix ===
-http://www.levenez.com/NeXTSTEP/Quantrix.gif
-
-=== Tables ===
-http://www.levenez.com/NeXTSTEP/Tables.gif
-
-=== TaskMaster ===
-http://www.levenez.com/NeXTSTEP/TaskMaster.gif
-
-=== VarioBuilder ===
-http://www.levenez.com/NeXTSTEP/VarioBuilder.gif
-
-http://www.levenez.com/NeXTSTEP/VarioData.gif
-
-=== WetPaint ===
-http://www.levenez.com/NeXTSTEP/WetPaint.gif
-
-
+See http://www.levenez.com/NeXTSTEP/meApps.html
 
 = More Apps and Screenshots =
 

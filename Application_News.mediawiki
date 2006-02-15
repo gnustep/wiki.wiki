@@ -1,6 +1,10 @@
 {| border="1" cellpadding="2"
 ! Date         !! Application and Link  !!  Version
 |-
+| 15. Feb 2005 || [[KoKit#Tryst|Tryst]] || 107pre5
+|-
+| 15. Feb 2005 || [[KoKit#KoBase|KoBase]] || 0.3.2
+|-
 | 09. Feb 2006 || [http://mail.rochester.edu/~asveikau/grouch/ Grouch] || (currently snapshot only)
 |-
 | 08. Feb 2006 || [http://notebook.cowgar.com/ NoteBook] || 0.3

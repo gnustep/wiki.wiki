@@ -1,6 +1,8 @@
 {| border="1" cellpadding="2"
 ! Date         !! Application and Link  !!  Version
 |-
+| 22. Feb 2005 || [http://www.etoile-project.org Etoile] || 0.1
+|-
 | 15. Feb 2005 || [[KoKit#Tryst|Tryst]] || 107pre5
 |-
 | 15. Feb 2005 || [[KoKit#KoBase|KoBase]] || 0.3.2

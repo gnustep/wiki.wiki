@@ -9,6 +9,8 @@ __NOTOC__
 
 '''[http://www.gnustep.org GNUstep home page]'''
 
+'''[http://en.wikipedia.org/wiki/GNUstep Wikipedia entry for GNUstep]'''
+
 [[Blogs]] concerning GNUstep
 
 [[Project development|Contact and Project development]]

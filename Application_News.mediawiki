@@ -1,11 +1,13 @@
 {| border="1" cellpadding="2"
 ! Date         !! Application and Link  !!  Version
 |-
-| 22. Feb 2005 || [http://www.etoile-project.org Étoilé] || 0.1
+| 01. Mar 2006 || [http://www.vaisburd.net/PhotoClip PhotoClip] || 0.2.4
 |-
-| 15. Feb 2005 || [[KoKit#Tryst|Tryst]] || 107pre5
+| 22. Feb 2006 || [http://www.etoile-project.org Étoilé] || 0.1
 |-
-| 15. Feb 2005 || [[KoKit#KoBase|KoBase]] || 0.3.2
+| 15. Feb 2006 || [[KoKit#Tryst|Tryst]] || 107pre5
+|-
+| 15. Feb 2006 || [[KoKit#KoBase|KoBase]] || 0.3.2
 |-
 | 09. Feb 2006 || [http://mail.rochester.edu/~asveikau/grouch/ Grouch] || (currently snapshot only)
 |-

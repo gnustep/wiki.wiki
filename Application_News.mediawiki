@@ -3,6 +3,8 @@
 |-
 | 03. Mar 2006 || [http://www.gnustep.it/marko/Ticker/index.html Ticker] ||
 |-
+| 02. Mar 2006 || [http://home.gna.org/imggeoref/ ImgGeoRef] || 0.1
+|-
 | 01. Mar 2006 || [http://www.vaisburd.net/PhotoClip PhotoClip] || 0.2.4
 |-
 | 22. Feb 2006 || [http://www.etoile-project.org Étoilé] || 0.1

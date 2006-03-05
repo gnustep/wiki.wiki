@@ -11,9 +11,9 @@ around 60 EUR, 30 T-shirts to ~85 EUR, and 50 T-shirts around ~130 EUR.
 == Portability demonstration ==
 
 Use several machines side-by side with:
-- GNUstep with Camaelon, and perhaps the Etoile system
-- some Apple hardware for showing that the same apps can run on GNUstep and OSX
-- some Linux machine
-- some BSD machine
-- some x86 hardware to show that GNUstep is even available on Windows
-- some other hardware (connected to the LCD we had) showing a presentation/video on GNUstep - something flashy, with sound and talk
+* GNUstep with Camaelon, and perhaps the Etoile system
+* some Apple hardware for showing that the same apps can run on GNUstep and OSX
+* some Linux machine
+* some BSD machine
+* some x86 hardware to show that GNUstep is even available on Windows
+* some other hardware (connected to the LCD we had) showing a presentation/video on GNUstep - something flashy, with sound and talk

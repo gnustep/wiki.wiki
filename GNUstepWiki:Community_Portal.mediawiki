@@ -20,6 +20,7 @@ Notes:
 
 == Events ==
 
+* [[FOSDEM 2007]]
 * [[FOSDEM 2006]]
 * [[FOSDEM 2005]]
 * [[FOSDEM 2004]]

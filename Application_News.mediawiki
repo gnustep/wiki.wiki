@@ -2,6 +2,7 @@
 ! Date         !! Application and Link  !!  Version !! Short description
 |-
 | 06. Mar 2006 || [http://www.gnustep.it/enrico/gworkspace GWorkspace] || 0.8.1 || GNUstep Workspace Manager
+|-
 | 03. Mar 2006 || [http://www.gnustep.it/marko/Ticker/index.html Ticker] || (first release) || RSS monitor
 |-
 | 02. Mar 2006 || [http://home.gna.org/imggeoref/ ImgGeoRef] || 0.1 || Application for geo-referencing an image

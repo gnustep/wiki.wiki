@@ -58,17 +58,19 @@ The GNUstep Roadmap represents where the team sees GNUstep going in future relea
 == GNUstep 1.1 ==
 
 * GUI
-** Integration of Camaelon into gui 
-** Integration of WildMenus into gui (DONE)
+** Integration of Camaelon into gui (and windows theme)
+** In-window menu support for windows
 ** Nib support in gui, complete keyed archiving support. (In progress)
 
 
 * General
-** Breakup of gui and base into component libraries
-** Make GNUstep more compliant with the FHS as an option
+
+** Make GNUstep more compliant with the FHS and other native layouts as an option
+** Maybe extract functionality from core libraries into other lightwight libraries if useful?
 
 * Development Environment
 ** Nib support in Gorm
+** Renaissance/Gorm integration?
 ** Create an "xcodebuild" like tool, perhaps called simply "codebuild" which will allow users to build xcodeprojects on a GNUstep system without having to resort to writing GNUmakefiles.  
 *** Since the files used by xcode are plists, it's possible to do this.   It shouldn't be impossible to decode.
 

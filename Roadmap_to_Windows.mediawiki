@@ -18,18 +18,14 @@ Relies on a unix shell
 
 == Base ==
 
-* register_printf_handler() -> make Unicode version which calls wprint
-
 NSDate
-* Clean GSTimeNow for win32
 * Olsen <-> Windows timezone name mapping
 * knownTimeZoneNames returns Olsen
 * timeZoneWithName takes Olsen
 * unicode improvements (I have code for this...)
 
 GSXML
-* loadEntityFunction() -> Munge (:) in URL specs as well. Can't be used on Win32!
-  Use single url expansion mechanism for all (no special -//GNUstep//DTD
+* Use single url expansion mechanism for all (no special -//GNUstep//DTD
   Add option for loading from URL, not just local files. (cache in ~)
   ?? org as
     /Library/DTDs/GNUstep/
@@ -39,7 +35,7 @@ GSXML
 === Additions & Improvements ===
 
 ==== General ====
-* More flexible layout mechanism & options to control.
+* More flexible layout mechanism (what needs doing for this) & options to control in config file.
 * Win32 "native" mechanism over-rides
 
 ==== Logging ====

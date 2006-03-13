@@ -4,10 +4,10 @@ More detailed information can be found at http://developer.apple.com/cocoa/
 
 The Predcessor to Cocoa was [[OpenStep]].
 
-===Cocoa/GNUstep relationship===
-
-[[Image:GNUstep_and_Cocoa.png|Created by [[http://mediawiki.gnustep.org/index.php/User:Stefan_Urbanek]]Stefan Urbanek]]
-
 ===Cocoa/GNUstep API Compatiblity map===
 
 TBW - to be written - please contribute. What is envisioned for this section is a color-coded compatibility matrix listing all Cocoa API elements, with green for 'should be fully fully compatible', yellow for partially compatible, grey for 'currently incompatible', and red for 'not within the scope of GNUstep/no current or future plans to implement')
+
+===Cocoa/GNUstep relationship===
+
+[[Image:GNUstep_and_Cocoa.png|Created by [[http://mediawiki.gnustep.org/index.php/User:Stefan_Urbanek]]Stefan Urbanek]]

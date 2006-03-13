@@ -6,8 +6,7 @@ The Predcessor to Cocoa was [[OpenStep]].
 
 ===Cocoa/GNUstep relationship===
 
-[[Image:GNUstep_and_Cocoa.png|thumb|
-Created by [[http://mediawiki.gnustep.org/index.php/User:Stefan_Urbanek]Stefan Urbanek]]
+[[Image:GNUstep_and_Cocoa.png|frame|Created by [[http://mediawiki.gnustep.org/index.php/User:Stefan_Urbanek]]Stefan Urbanek]]
 
 ===Cocoa/GNUstep API Compatiblity map===
 

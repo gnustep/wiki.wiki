@@ -1,4 +1,4 @@
-== Checking GNUstep out of SVN Anonymously ==
+== Anonymous GNUstep SVN Checkout ==
 
 Simply run: 
  svn co http://svn.gna.org/svn/gnustep/modules

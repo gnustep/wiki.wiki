@@ -11,7 +11,7 @@ The first thing you will want to do is setup the ssh access to svn.gna.org.  If 
 
  svn list svn+ssh://svn.gna.org/svn/gnustep/devmodules
 
-without having to type a password or in some way change the above command, you will need to visit the [[Svn SSH Setup]] page (this includes if you have to specify a different user).
+without having to type a password or in some way change the above command, you will need to visit the [[SVN SSH Setup]] page (this includes if you have to specify a different user).
 
 == Some background on repository layout ==
 

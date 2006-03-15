@@ -1,11 +1,9 @@
 == Checking GNUstep out of SVN Anonymously ==
 
-(this is what 90% of you will want)
 Simply run: 
  svn co http://svn.gna.org/svn/gnustep/modules
 
-Using SVN+SSH will not work unless you are a developer. You cannot check out /devmodules unless you are a developer. /modules is the same as devmodules, except the SVN external references work for anonymous SVN checkouts.
-
+You cannot use SVN+SSH unless you are a developer, and have a username and SSH public key registered at gna.org. See below for more detauls. You cannot check out /devmodules unless you are a developer. /modules is the same as devmodules, except the SVN external references work for anonymous SVN checkouts.
 
 == Setting up Subversion for Developer Use ==
 

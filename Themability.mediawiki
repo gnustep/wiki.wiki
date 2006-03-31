@@ -40,3 +40,5 @@ knows everything that he should implement.
 ----
 
 See also: [[Camaelon]]
+
+[[Category:Themes]]

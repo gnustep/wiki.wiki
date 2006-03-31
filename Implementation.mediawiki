@@ -1,0 +1,1 @@
+Part of an Objective-C [[class]] specification that defines its implementation. This section defines both public [[method|methods]] as well as private methods —- methods that are not declared in the class’s [[interface]].

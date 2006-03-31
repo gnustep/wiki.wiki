@@ -101,8 +101,8 @@
 * [[Scripting]]
 * [[Service]]
 * [[Application Services|Services, application]]
-* [[Class#Subclass|Subclass]]
-* [[Class#Superclass|Superclass]]
+* Subclass - see [[Class#Subclass|Class]]
+* Superclass - see [[Class#Superclass|Class]]
 * Synchronous Message - see [[Message#Synchronous_Message|Message]]
 
 == T ==

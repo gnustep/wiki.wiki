@@ -2,7 +2,7 @@ At the moment, the ways available to install GNUstep is heavily dependent on the
 
 ==Installing from source code==
 
-If you wish to install from source code, instructions are available from [http://www.gnustep.org/resources/documentation/User/GNUstep/gnustep-howto_toc.html GNUstep Howto] - and if you want to stay on the bleeding edge, check out point 7 on that page.
+If you wish to install from source code, instructions are available from [http://www.gnustep.org/resources/documentation/User/GNUstep/gnustep-howto_toc.html GNUstep Howto] - and if you want to stay on the bleeding edge, check out point 7 on that page or Dennis Leeuw's [http://gnustep.made-it.com/BuildGuide/index.html GNUstep Build Guide for Unix Systems].
 
 * latest instructions for [[Installation on Windows]]
 * latest instructions for [[Gorm Installation On Windows]]

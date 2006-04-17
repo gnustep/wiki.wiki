@@ -1,0 +1,19 @@
+== Summer Of Code 2006 ==
+
+The [http://code.google.com/soc/ Summer Of Code] is a Google program that offers student developers stipends to create new open source programs or to help currently established projects. It would be an excellent opportunity for GNUstep to fund some developments.
+
+Here is some ideas:
+
+- Improve the Printing Support (better postcript generation, etc.)
+
+- Bindings, KVO support
+
+- Improve the Cairo backend
+
+- Improve Windows support
+
+Feel free to add other ideas !
+
+== Note ==
+
+We need [http://code.google.com/soc/mentorfaq.html mentor(s)] to manage the volunteers...

@@ -12,6 +12,8 @@ Here is some ideas:
 
 - Improve Windows support
 
+- Improve GNUstepWeb (add script language support, etc)
+
 Feel free to add other ideas !
 
 == Note ==

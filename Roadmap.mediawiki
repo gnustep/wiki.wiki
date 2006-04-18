@@ -61,7 +61,8 @@ The GNUstep Roadmap represents where the team sees GNUstep going in future relea
 ** Integration of Camaelon into gui (and windows theme)
 ** In-window menu support for windows
 ** Nib support in gui, complete keyed archiving support. (In progress)
-
+*** Phase 1: Nib reading (Percent complete: 70%)
+*** Phase 2: Nib writing (Percent complete: 50%)
 
 * General
 

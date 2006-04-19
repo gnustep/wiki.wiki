@@ -25,3 +25,11 @@ Feel free to add other ideas !
 == Note ==
 
 We need [http://code.google.com/soc/mentorfaq.html mentor(s)] to manage the volunteers...
+
+=== Mentors ===
+
+none ?
+
+=== Students ===
+
+Nicolas Roard

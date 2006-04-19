@@ -16,7 +16,9 @@ Here is some ideas:
 
 - Finish input server [http://svn.gna.org/viewcvs/gnustep/libs/gui/branches/kazunobu_input_management/ support]
 
-- Port webCore to GNUstep using gcc4.1
+- Port WebCore to GNUstep using gcc4.1
+
+- Compare current API with Tiger API, indicates  which are missing, and the status of the existing ones, then work to complete them... ;)
 
 Feel free to add other ideas !
 

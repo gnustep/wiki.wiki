@@ -42,6 +42,8 @@ Here is some ideas:
 
 - AppKit: Updating NSDocument architecture with numerous modern methods which were introduced in 10.4. In 10.4, Apple deprecated many methods in NSDocument in favor of a more flexible and well-designed implementation.
 
+- AppKit: NSFormatter isn't working very well at this time (Quentin Mathe)
+
 - Base: NSError improvements to allow better user messages. 10.4's NSDocument uses this.
 
 - Base: NSLocale-compatible locale implementation could be useful for internationalization.

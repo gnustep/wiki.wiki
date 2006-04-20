@@ -14,6 +14,8 @@ Here is some ideas:
 
 - Improve GNUstepWeb (add script language support, etc)
 
+- Create a AJAX Framework for GNUstepWeb
+
 - Finish input server [http://svn.gna.org/viewcvs/gnustep/libs/gui/branches/kazunobu_input_management/ support]
 
 - Port WebCore to GNUstep using gcc4.1

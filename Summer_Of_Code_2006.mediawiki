@@ -52,6 +52,8 @@ Here is some ideas:
 
 - Base: NSCalendar implementation.
 
+- Base: NSIndexPath implementation.
+
 - Base: Finish the NSPredicate implementation. This was mostly done by Quentin Mathe, but is untested. The most important part is not done, which is to write a parser and lexer for the custom language used by NSPredicate. Also needed for this are NSComparisonPredicate, NSCompoundPredicate, and NSExpression implementations.
 
 - Base: Test the NSXMLParser Cocoa class wrapper around GSXML, written by Richard-Frith Macdonald. Once this is thoroughly tested, NSXMLDocument, NSXMLDTD, and NSXMLDTDNode, and NSXMLElement, and NSXMLNode implementations may be useful for compatibility.
@@ -65,7 +67,8 @@ We need [http://code.google.com/soc/mentorfaq.html mentor(s)] to manage the volu
 === Mentors ===
 
 - David Wetzel (dave at turbocat dot de) could mentor GSWeb related projects
-- Quentin Mathe is willing to mentor AppKit related projects.
+
+- Quentin Mathe is willing to mentor GUI/AppKit and some Base related projects.
 
 === Students ===
 

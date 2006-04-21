@@ -70,3 +70,7 @@ Then finish the loop:
  
     [self setNeedsDisplay:YES];
  }
+
+
+[[Category:AppKit]]
+[[Category:Snippets]]

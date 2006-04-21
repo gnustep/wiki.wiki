@@ -2,7 +2,7 @@
 
 '''E-mail''': cbv at gmx dot net
 
-'''IRC''': server irc.irc.freenode.net, channel #GNUstep, nick cbv
+'''IRC''': server irc.gnu.org, channel #GNUstep, nick cbv
 
 == About ==
 I currently work as an IT-security consultant at a major German international airport.

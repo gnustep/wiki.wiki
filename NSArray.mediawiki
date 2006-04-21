@@ -27,5 +27,5 @@ Following NSArray category method creates a dictionary which works as an index b
  }
 
 
-[[Category:AppKit]]
+[[Category:Foundation]]
 [[Category:Snippets]]

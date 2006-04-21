@@ -45,3 +45,8 @@ method.
                 return YES; //allowing
            else
                 return NO; // not allowing
+
+
+
+[[Category:AppKit]]
+[[Category:Snippets]]

@@ -21,3 +21,7 @@ If your document uses multiple editors and each is represented with a single [[N
         }
     }
  }
+
+
+[[Category:AppKit]]
+[[Category:Snippets]]

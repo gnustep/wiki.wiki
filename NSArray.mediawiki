@@ -25,3 +25,7 @@ Following NSArray category method creates a dictionary which works as an index b
     
     return AUTORELEASE(retval);
  }
+
+
+[[Category:AppKit]]
+[[Category:Snippets]]

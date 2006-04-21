@@ -17,3 +17,7 @@ Following code autosizes the row height according to the size of data cell font:
  }
 
 Use the method in a category of NSTableView.
+
+
+[[Category:AppKit]]
+[[Category:Snippets]]

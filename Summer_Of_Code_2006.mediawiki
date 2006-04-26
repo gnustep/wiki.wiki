@@ -6,7 +6,7 @@ Here are some ideas:
 
 * '''Bindings, KVO support'''
 ** We need NSController, NSArrayController, NSObjectController, NSTreeController, NSUserDefaultController, NSValueTransformer implementations. NSSortDescriptor has already been implemented by Saso Kiselkov. The current NSTreeController is known to be buggy, as Apple rushed the release of this Class in 10.4. It is widely believed that these shortcomings will be fixed in Leopard (10.5), so perhaps we should wait a while. 
-** Key Value Observing implentation was written by Richard Frith-Macdonald, and is only about 80% finished. Needs completion and testing.
+** Key Value Observing implementation was written by Richard Frith-Macdonald, and is only about 80% finished. Needs completion and testing.
 
 * '''Porting'''
 ** Port WebCore to GNUstep using GCC 4.1

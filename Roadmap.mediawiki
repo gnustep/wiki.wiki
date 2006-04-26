@@ -6,12 +6,12 @@ The GNUstep Roadmap represents where the team sees GNUstep going in future relea
 
 == GNUstep 1.0 ==
 
-* Base
-**  Improvements for Windows (''see [[Roadmap to Windows#Base|Base on Windows]]'')
-
-
 * Make
 ** Improvements for Windows (''see [[Roadmap to Windows#Make|Make on Windows]]'')
+
+
+* Base
+**  Improvements for Windows (''see [[Roadmap to Windows#Base|Base on Windows]]'')
 
 
 * GUI
@@ -64,10 +64,11 @@ The GNUstep Roadmap represents where the team sees GNUstep going in future relea
 *** Phase 1: Nib reading (Percent complete: 70%)
 *** Phase 2: Nib writing (Percent complete: 50%)
 
-* General
 
+* General
 ** Make GNUstep more compliant with the FHS and other native layouts as an option
 ** Maybe extract functionality from core libraries into other lightwight libraries if useful?
+
 
 * Development Environment
 ** Nib support in Gorm

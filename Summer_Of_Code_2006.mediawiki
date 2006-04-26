@@ -11,7 +11,7 @@ Here are some ideas:
 
 
 * '''Porting'''
-** Port WebCore to GNUstep using GCC 4.1
+** Port WebCore (using GCC 4.x with ObjC++ support)
 
 
 * '''General Improvements'''
@@ -20,7 +20,7 @@ Here are some ideas:
 ** Windows support
 ** GNUstepWeb (add script language support, etc)
 ** Finish input server [http://svn.gna.org/viewcvs/gnustep/libs/gui/branches/kazunobu_input_management/ support]
-** Compare current API with Tiger API, indicates which are missing, and the status of the existing ones, then work to complete them... ;) The best would to have a tool which parse every headers (both from Cocoa and GNUstep) and output differences in HTML (XML probably too by the way). This would summarize missing classes, missing or partial implementation methods in existing classes and GNUstep only extensions. Eventually we should include links to the related documentation on both GNUstep and Cocoa web sites.
+** Compare current API with Tiger's API, indicate which classes are missing, and summarize the current status of the existing ones, then work to complete them... ;) The best would be to have a tool which parses all headers (both from Cocoa and GNUstep) and outputs differences in HTML (XML probably too by the way). This would summarize missing classes, missing or partially implementated methods in existing classes and GNUstep-specific extensions. Eventually we should include links to the related documentation on both GNUstep and Cocoa web sites.
 
 
 * '''AppKit'''

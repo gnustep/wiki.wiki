@@ -2,22 +2,26 @@
 
 The [http://code.google.com/soc/ Summer Of Code] is a Google program that offers student developers stipends to create new freely available programs or to help currently established projects. It would be an excellent opportunity for GNUstep to fund some developments.
 
+
 Here are some ideas:
 
 * '''Bindings, KVO support'''
-** We need NSController, NSArrayController, NSObjectController, NSTreeController, NSUserDefaultController, NSValueTransformer implementations. NSSortDescriptor has already been implemented by Saso Kiselkov. The current NSTreeController is known to be buggy, as Apple rushed the release of this Class in 10.4. It is widely believed that these shortcomings will be fixed in Leopard (10.5), so perhaps we should wait a while. 
+** We need NSController, NSArrayController, NSObjectController, NSTreeController, NSUserDefaultController, NSValueTransformer implementations. NSSortDescriptor has already been implemented by Saso Kiselkov. The current NSTreeController is known to be a bit buggy and have an API a bit flawed, as Apple rushed the release of this class in Mac OS 10.4. It is widely believed that these shortcomings will be fixed in Leopard (10.5), so perhaps we should wait a while. 
 ** Key Value Observing implementation was written by Richard Frith-Macdonald, and is only about 80% finished. Needs completion and testing.
+
 
 * '''Porting'''
 ** Port WebCore to GNUstep using GCC 4.1
 
+
 * '''General Improvements'''
-** The Printing Support (better postcript generation, etc.)
-** The Cairo backend
+** Printing Support (better postcript generation, etc.)
+** Cairo backend
 ** Windows support
 ** GNUstepWeb (add script language support, etc)
 ** Finish input server [http://svn.gna.org/viewcvs/gnustep/libs/gui/branches/kazunobu_input_management/ support]
-** Compare current API with Tiger API, indicates  which are missing, and the status of the existing ones, then work to complete them... ;)
+** Compare current API with Tiger API, indicates which are missing, and the status of the existing ones, then work to complete them... ;)
+
 
 * '''AppKit'''
 ** A PDFKit wrapper implementation around the Freedesktop Poppler library, which is also used in ViewPDF, a GNUstep PDF Viewer. Afterwards, having a built-in NSImageRep for   NSBitmapImageRep would be great.
@@ -32,6 +36,7 @@ Here are some ideas:
 ** Updating NSDocument architecture with numerous modern methods which were introduced in 10.4. In 10.4, Apple deprecated many methods in NSDocument in favor of a more flexible and well-designed implementation.
 ** NSFormatter isn't working very well at this time (Quentin Mathe)
 
+
 * '''Base'''
 ** NSError improvements to allow better user messages. 10.4's NSDocument uses this.
 ** NSLocale-compatible locale implementation could be useful for internationalization.
@@ -40,22 +45,27 @@ Here are some ideas:
 ** Finish the NSPredicate implementation. This was mostly done by Quentin Mathe, but is untested. The most important part is not done, which is to write a parser and lexer for the custom language used by NSPredicate. Also needed for this are NSComparisonPredicate, NSCompoundPredicate, and NSExpression implementations.
 ** Test the NSXMLParser Cocoa class wrapper around GSXML, written by Richard-Frith Macdonald. Once this is thoroughly tested, NSXMLDocument, NSXMLDTD, and NSXMLDTDNode, and NSXMLElement, and NSXMLNode implementations may be useful for compatibility.
 
+
 * '''Misc'''
 ** Create a AJAX Framework for GNUstepWeb
 
+
 Feel free to add other ideas !
+
 
 == Note ==
 
 We need [http://code.google.com/soc/mentorfaq.html mentor(s)] to manage the volunteers...
 
+
 === Mentors ===
 
 - David Wetzel (dave at turbocat dot de) could mentor GSWeb related projects
 
-- Quentin Mathe is willing to mentor GUI/AppKit and some Base related projects.
+- Quentin Mathé is willing to mentor GUI/AppKit and some Base related projects.
 
 - Adam Fedor (backup mentor)
+
 
 === Students ===
 

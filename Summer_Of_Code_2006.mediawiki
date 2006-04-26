@@ -24,8 +24,8 @@ Here are some ideas:
 
 
 * '''AppKit'''
-** A PDFKit wrapper implementation around the Freedesktop Poppler library, which is also used in ViewPDF, a GNUstep PDF Viewer. Afterwards, having a built-in NSImageRep for   NSBitmapImageRep would be great.
-*** there is [http://home.gna.org/gsimageapps/ PopplerKit/Vindaloo] which works well, but is currently lacking a maintainer. 
+** PDFKit wrapper implementation around the Freedesktop Poppler library, probably by wrapping PopplerKit (used in ViewPDF/Vindaloo, a GNUstep PDF Viewer). Afterwards, providing support in AppKit trough NSPDFImageRep would be great.
+*** Here is a link to [http://home.gna.org/gsimageapps/ PopplerKit/Vindaloo] that works well, but is currently lacking a maintainer. 
 ** The Text System should be cleaned, profiled and finished. Many methods in NSLayoutManager are unfinished or unimplemented, so we currently cannot tweak the test system as much as the one provided by Cocoa. (Quentin Mathe)
 ** We need NSTypeSetter, NSGlyphStorage, NSGlyphInfo, and NSGlyphGenerator implementations. If NSTypeSetter and NSLayoutManager were implemented, I (Quentin Mathe) would use them in Etoile.
 ** NSTextTable, NSTextTableBlock, NSTextList, & NSTextBlock implementations would also bring the GNUstep text system in line with that of Cocoa as of Panther. NSTextList could be useful to build a powerful word processor. (Quentin Mathe)
@@ -38,7 +38,7 @@ Here are some ideas:
 
 
 * '''Base'''
-** NSError improvements to allow better user messages. 10.4's NSDocument uses this.
+** NSError related improvements to allow better user messages (with the new error responder chain). In Mac OS 10.4, NSDocument version uses this.
 ** NSLocale-compatible locale implementation could be useful for internationalization.
 ** NSDateComponents implementation.
 ** NSCalendar implementation.
@@ -51,7 +51,6 @@ Here are some ideas:
 
 
 Feel free to add other ideas !
-
 
 == Note ==
 

@@ -37,7 +37,6 @@ Here are some ideas:
 ** NSLocale-compatible locale implementation could be useful for internationalization.
 ** NSDateComponents implementation.
 ** NSCalendar implementation.
-** NSIndexPath implementation.
 ** Finish the NSPredicate implementation. This was mostly done by Quentin Mathe, but is untested. The most important part is not done, which is to write a parser and lexer for the custom language used by NSPredicate. Also needed for this are NSComparisonPredicate, NSCompoundPredicate, and NSExpression implementations.
 ** Test the NSXMLParser Cocoa class wrapper around GSXML, written by Richard-Frith Macdonald. Once this is thoroughly tested, NSXMLDocument, NSXMLDTD, and NSXMLDTDNode, and NSXMLElement, and NSXMLNode implementations may be useful for compatibility.
 

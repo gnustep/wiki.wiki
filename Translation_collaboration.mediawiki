@@ -9,13 +9,13 @@
 |-
 | [[Calculator]]     || .  || .  || .  || .  || .  || y  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  ||  [[NicolaPero]]
 |-
-| [[Cenon]]          || .  || .  || .  || y  || .  || y  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || [[GeorgFleischmann]]
+| [http://www.cenon.info/ Cenon]          || .  || .  || .  || y  || .  || y  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || [[GeorgFleischmann]]
 |-
 | [[ClipBook]]       || .  || .  || .  || .  || .  || y  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || [[EnricoSersale]]
 |-
 | [[CodeEditor]]     || .  || .  || .  || .  || .  || y  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  ||
 |-
-| [[Cynthiune]]      || .  || y  || .  || .  || .  || y  || .  || y  || .  || y  || .  || .  || .  || .  || .  || .  || .  || .  || [[WolfgangSourdeau]]
+| [http://organact.mine.nu/~wolfgang/cynthiune/ Cynthiune]      || .  || y  || .  || .  || .  || y  || .  || y  || .  || y  || .  || .  || .  || .  || .  || .  || .  || .  || [[WolfgangSourdeau]]
 |-
 | [[EasyDiff]]       || .  || .  || .  || .  || .  || y  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  ||  [[Pierre-YvesRivaille]]
 |-
@@ -25,9 +25,9 @@
 |-
 | [[Gomoku]]         || .  || y  || .  || y  || .  || y  || y  || y  || .  || y  || .  || .  || .  || .  || .  || y  || .  || .  || [[NicolaPero]]
 |-
-| [[Gorm]]           || .  || .  || .  || .  || .  || y  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || [[User: Bheron|GregoryCasamento]]
+| [http://gnustep.org/experience/Gorm.html Gorm]           || .  || .  || .  || .  || .  || y  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || [[User: Bheron|GregoryCasamento]]
 |-
-| [[GWorkspace]]     || .  || .  || .  || y  || y  || y  || y  || y  || y  || y  || .  || .  || .  || y  || .  || .  || .  || .  || [[EnricoSersale]]
+| [http://www.gnustep.it/enrico/gworkspace/ GWorkspace]     || .  || .  || .  || y  || y  || y  || y  || y  || y  || y  || .  || .  || .  || y  || .  || .  || .  || .  || [[EnricoSersale]]
 |-
 | [[GWRemote]]       || .  || .  || .  || .  || .  || y  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || [[EnricoSersale]]
 |-
@@ -41,19 +41,19 @@
 |-
 | [[Preferences]]    || .  || y  || .  || .  || .  || y  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || [[JeffTeunissen]]
 |-
-| [[Preview]]        || .  || y  || .  || .  || .  || y  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || [[FabienVallon]]
+| [http://home.gna.org/gsimageapps/ Preview]        || .  || y  || .  || .  || .  || y  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || [[FabienVallon]]
 |-
 | [[ProjectCenter]]  || .  || .  || .  || .  || .  || y  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || [[SergStoyan]]
 |-
 | [[SlideShow]]      || .  || .  || .  || .  || .  || y  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || [[FabienVallon]]
 |-
-| [[StepBill]]       || .  || y  || .  || .  || .  || y  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || 
+| [http://www.linuks.mine.nu/stepbill/ StepBill]       || .  || y  || .  || .  || .  || y  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || 
 |-
 | [[Terminal]]       || .  || y  || .  || y  || .  || y  || y  || y  || y  || .  || .  || y  || .  || .  || y  || y  || .  || y  || [[AlexanderMalmberg]]
 |-
 | [[TextEdit]]       || .  || y  || .  || y  || .  || y  || .  || .  || .  || .  || .  || .  || .  || .  || y  || .  || .  || .  || [[JeffTeunissen]]
 |-
-| [[ViewPDF]]        || .  || .  || .  || .  || .  || y  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || [[StefanKleineStegemann]]
+| [http://home.gna.org/gsimageapps/ ViewPDF]        || .  || .  || .  || .  || .  || y  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || [[StefanKleineStegemann]]
 |-
 | [[WrapperFactory]] || .  || .  || .  || .  || .  || y  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || .  || [[RaffaelHerzog]]
 |-

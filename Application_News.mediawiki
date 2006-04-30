@@ -1,6 +1,8 @@
 {| border="1" cellpadding="2"
 ! Date         !! Application and Link  !!  Version !! Short description
 |-
+| 30. Apr 2006 || [http://price.sf.net/ Price] || 0.8.0 || Precision Raster Image Convolution Engine
+|-
 | 21. Apr 2006 || [http://organact.mine.nu/~wolfgang/gskrab/ GSKrab] || 0.0.1 || A GNUstep Keyboard Grabber
 |-
 | 08. Apr 2006 || [http://gnustep.org/experience/Gorm.html Gorm] || 1.0.6 || Graphical Object Relationship Modeller

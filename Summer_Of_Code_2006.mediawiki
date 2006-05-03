@@ -3,7 +3,8 @@
 The [http://code.google.com/soc/ Summer Of Code] is a Google program that offers student developers stipends to create new freely available programs or to help currently established projects. It would be an excellent opportunity for GNUstep to fund some developments.
 
 
-Here are some ideas:
+Here are some ideas -- Feel free to add more
+
 
 * '''Bindings, KVO support'''
 ** We need NSController, NSArrayController, NSObjectController, NSTreeController, NSUserDefaultController, NSValueTransformer implementations. NSSortDescriptor has already been implemented by Saso Kiselkov. The current NSTreeController is known to be a bit buggy and have an API a bit flawed, as Apple rushed the release of this class in Mac OS 10.4. It is widely believed that these shortcomings will be fixed in Leopard (10.5), so perhaps we should wait a while. 
@@ -11,7 +12,7 @@ Here are some ideas:
 
 
 * '''Porting'''
-** Port WebCore (using GCC 4.x with ObjC++ support)
+** Port [http://developer.apple.com/opensource/internet/webkit.html WebKit] (using GCC 4.x with ObjC++ support)
 
 
 * '''General Improvements'''
@@ -49,8 +50,6 @@ Here are some ideas:
 * '''Misc'''
 ** Create a AJAX Framework for GNUstepWeb
 
-
-Feel free to add other ideas !
 
 == Note ==
 

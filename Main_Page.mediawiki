@@ -34,9 +34,7 @@ __NOTOC__
 
 == Developers ==
 
-[[Development Subprojects]] ([[Themability]], [[Portability]], [[Package management]], [[I18n]], ...)
-
-[[Summer Of Code 2006 | Summer of Code]]
+[[Development Subprojects]] ([[Summer Of Code 2006|Summer of Code]], [[Themability]], [[Portability]], [[Package management]], [[I18n]], ...)
 
 [[Using Subversion]]
 

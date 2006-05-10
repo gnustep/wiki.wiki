@@ -36,6 +36,8 @@ __NOTOC__
 
 [[Development Subprojects]] ([[Themability]], [[Portability]], [[Package management]], [[I18n]], ...)
 
+[[Summer Of Code 2006 | Summer of Code]]
+
 [[Using Subversion]]
 
 [[Development tools]]

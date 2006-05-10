@@ -8,6 +8,8 @@
 
 * [[User knowledge requirements]]
 
+* [[Summer Of Code 2006 | Summer of Code 2006]]
+
 == Marketing ==
 
 * [[Marketing CD]]

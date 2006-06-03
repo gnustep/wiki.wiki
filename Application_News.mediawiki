@@ -1,6 +1,8 @@
 {| border="1" cellpadding="2"
 ! Date         !! Application and Link  !!  Version !! Short description
 |-
+| 03. Jun 2006 || [[KoKit#Tryst|Tryst]] || 108pre1 || ''proof of concept'' implementation of Apple's Bonjour
+|-
 | 20. May 2006 || [http://gnustep.org/experience/Gorm.html Gorm] || 1.0.8 || Graphical Object Relationship Modeller
 |-
 | 30. Apr 2006 || [http://price.sf.net/ Price] || 0.8.0 || Precision Raster Image Convolution Engine

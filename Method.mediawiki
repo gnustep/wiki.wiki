@@ -11,3 +11,6 @@ Same as class method.
 == Instance Method ==
 
 Any method that can be used by an [[object#instance_object|instance of a class]] rather than by the [[object|class object]].
+
+
+[[Category:Objective-C]]

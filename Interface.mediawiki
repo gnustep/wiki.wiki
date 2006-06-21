@@ -1,1 +1,4 @@
 Part of an Objective-C [[class]] specification that declares its public interface, which include its [[superclass]] name, [[instance_variable|instance variables]], and public-method prototypes.
+
+
+[[Category:Objective-C]]

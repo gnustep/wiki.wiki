@@ -21,3 +21,6 @@ A message sent from one [[application]] to an [[object]] in another [[applicatio
 == Synchronous Message ==
 
 A remote message that doesn't return until the receiving [[application]] finishes responding to the message. Because the [[application]] that sends the message waits for an acknowledgment or return information from the receiving [[application]], the two applications are kept "in sync."
+
+
+[[Category:Objective-C]]

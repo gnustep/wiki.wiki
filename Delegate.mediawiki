@@ -3,3 +3,6 @@ A delegate object is an [[object]] which acts on behalf of another object by imp
 Delegates are typically used to avoid [[Class#SubClass|subclassing]].
 
 Extend with Delegates: http://cocoadevcentral.com/articles/000075.php
+
+
+[[Category:Objective-C]]

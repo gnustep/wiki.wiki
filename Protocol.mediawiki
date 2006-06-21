@@ -55,3 +55,6 @@ and
     @implementation MyClass (MyInformalProtocol)
 
 Although the interface declaration is optional.
+
+
+[[Category:Objective-C]]

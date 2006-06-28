@@ -2,7 +2,7 @@ HOM (short for ''High Order Messaging'') is a mechanism for encapsulating contro
 
 Objective-C does not have blocks. They're not a part of the language, although [http://virtualschool.edu/cox/ Brad Cox]'s [http://virtualschool.edu/cox/pub/TaskMaster/index.html TaskMaster Paper] outlines them nicely (and the [http://users.pandora.be/stes/compiler.html Portable Object Compiler] implements them).
 
-However, it is possible to implement HOM (using trampolines), but HOM is not a language feature at this point.
+However, it is possible to implement HOM (using [[trampoline|trampolines]]), but HOM is not a language feature at this point.
 
 
 
@@ -20,6 +20,8 @@ instead.
 
 Simply put: the ''-do'' message tells myArray to call ''-someOtherMessage'' on each of its objects.
 
+
+
 == HOM related messages ==
 
 To further explain how HOM works, here's a list of usual methods including a simple example.
@@ -35,7 +37,7 @@ We start by assuming there's an array
 Now let's see how to use HOM methods on that array and what the results will be:
 
 
-* -select
+* ''-select''
 Returns members of the array if they respond YES to the argument message -- which necessarily returns a BOOL.
 
   NSArray *array2 = [[array select] hasPrefix: @"t"];
@@ -46,7 +48,7 @@ This will give us all numbers starting with a ''t''
   (two, three, ten)
 
 
-* -reject
+* ''-reject''
 The inverse of ''-select''; it returns the elements responding NO.
 
   NSArray *array3 = [[array2 reject] hasSuffix: @"e"];
@@ -57,15 +59,15 @@ will return all numbers in ''array2'' that do '''not''' end with an ''e''
   (two, ten)
 
 
-* -collect
+* ''-collect''
 Executes the argument message and returns an array of the responses to the argument message.
 
-  NSArray *array4 = [[array3 collect] stringByAppendingString: @" book"];
+  NSArray *array4 = [[array3 collect] stringByAppendingString: @" books"];
   NSLog([array4 description]);
 
-will add ''book'' to all objects in ''array3''
+will add ''books'' to all objects in ''array3''
 
-  ("two book", "ten book")
+  ("two books", "ten books")
 
 
 * ''-do''
@@ -124,6 +126,18 @@ Performs the argument message after a specified delay.
 Traps and ignores any exception that may occur during execution of the argument message.
 
   [[someArray ignoreExceptions] messageThatMayRaiseAnException];
+
+
+* ''-ifResponds''
+Sends the argument message only if the receiver reponds to it.
+Instead of writing
+
+  if( [receiver respondsToSelector: @selector(foobar)] ) [receiver foobar]
+
+you simply use
+
+  [[receiver ifResponds] foobar].
+
 
 
 [[Category:Objective-C]]

@@ -1,0 +1,1 @@
+'''Key Value Coding''' is a mechanism for accessing an [[object|object’s]] properties indirectly, using strings to identify properties, rather than through [[invocation]] of an accessor [[method]] or accessing them directly through [[instance_variable|instance variables]].

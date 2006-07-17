@@ -186,7 +186,15 @@ This repository contains packages made in unstable, so it's possible that the de
 
 
 ==== Intel ====
-''To be provided.''
+
+Move over to http://www.blastwave.org/ or http://www.sunfreeware.com/
+Personally, I recommend the packages from BlastWave which usually are quite up-to-date. Interestingly, they already offer GNUstep-make as a package.
+
+Download and install all required dependencies.
+
+If you follow the installation instructions for GNUstep, you should not run into any problems.
+
+However, if you want to select Window Maker from the X login, you need to do some additional editing. Check out http://www.gunfleet.com/solaris/winman.htm for that.
 
 ==== Sparc ====
 

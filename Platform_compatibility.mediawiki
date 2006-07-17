@@ -184,7 +184,6 @@ This repository contains packages made in unstable, so it's possible that the de
 
 === Solaris ===
 
-
 ==== Intel ====
 
 Move over to http://www.blastwave.org/ or http://www.sunfreeware.com/

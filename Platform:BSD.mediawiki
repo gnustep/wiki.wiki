@@ -1,34 +1,36 @@
-= Darwin-based Systems =
+= Darwin / Mac OS X =
 ''To be provided.''
 
-===== Intel =====
+=== Intel ===
 ''To be provided.''
 
-===== PowerPC =====
+=== PowerPC ===
 ''To be provided.''
 
 
 
-= FreeBSD-based Systems =
+= FreeBSD-based systems =
 
-===== DesktopBSD =====
-[http://desktopbsd.sourceforge.net/ DesktopBSD] joins the ranks of [[Platform_compatibility#PC-BSD|PC-BSD]] and [[Platform_compatibility#FreeSBIE|FreeSBIE]] as a desktop-ready version of [[Platform_compatibility#FreeBSD|FreeBSD]]. However, their desktop is based on [http://www.kde.org KDE].
+=== DesktopBSD ===
+[http://desktopbsd.sourceforge.net/ DesktopBSD] joins the ranks of [[#PC-BSD|PC-BSD]] and [[#FreeSBIE|FreeSBIE]] as a desktop-ready version of [[Platform_compatibility#FreeBSD|FreeBSD]]. However, their desktop is based on [http://www.kde.org KDE].
 
-===== DragonFly =====
-[http://www.dragonflybsd.org/main/ DragonFly] is an operating system and environment designed to be the logical continuation of the [[Platform_compatibility#FreeBSD|FreeBSD]]-4.x OS series.
+
+=== DragonFly ===
+[http://www.dragonflybsd.org/main/ DragonFly] is an operating system and environment designed to be the logical continuation of the [[#FreeBSD|FreeBSD]]-4.x OS series.
 
 I have mostly ported GNUstep to DragonFly, I just need to submit patches now for both GNUstep and DragonFly. To know more, you can contact me. ''[[user:Qmathe | Quentin Mathé]]''
 
-===== FreeBSD =====
-You can install GNUstep via ''/usr/ports/devel/gnustep''. However, not all required dependencies seem to get installed.
 
-If you install the following in advance, you should be fine: ''[http://www.freshports.org/x11-wm/windowmaker/ wmaker], [http://www.freshports.org/textproc/libxml2/ libxml2], [http://www.freshports.org/textproc/libxslt/ libxslt], [http://www.freshports.org/math/libgmp4/ libgmp4], [http://www.freshports.org/graphics/libart_lgpl2/ libart_lgpl2], [http://www.freshports.org/audio/libaudiofile/ libaudiofile], [http://www.freshports.org/audio/portaudio/ portaudio], [http://www.freshports.org/devel/ffcall ffcall], [http://www.freshports.org/graphics/glitz/ glitz]''
+=== FreeBSD ===
+You can install GNUstep using the ''/usr/ports/devel/gnustep'' meta-port. However, not all required dependencies seem to get installed.
 
-''[http://www.freshports.org/print/cups/ CUPS]'' is used for printing functionality. OTOH, it is a good idea to go for [http://www.freshports.org/net/samba/ Samba] directly, which also includes CUPS.
+If you install the following in advance, you should be fine: ''[http://www.freshports.org/x11-wm/windowmaker/ wmaker], [http://www.freshports.org/textproc/libxml2/ libxml2], [http://www.freshports.org/textproc/libxslt/ libxslt], [http://www.freshports.org/math/libgmp4/ libgmp4], [http://www.freshports.org/graphics/libart_lgpl2/ libart_lgpl2], [http://www.freshports.org/audio/libaudiofile/ libaudiofile], [http://www.freshports.org/audio/portaudio/ portaudio], [http://www.freshports.org/devel/ffcall ffcall], [http://www.freshports.org/graphics/glitz/ glitz]''. A complete list of dependencies can [[Dependencies|be found here]].
+
+''[http://www.freshports.org/print/cups/ CUPS]'' is used for printing functionality. OTOH, it is a good idea to go for [http://www.freshports.org/net/samba/ Samba] directly, which also includes CUPS as a dependency.
+
 Additionally, you may also want to install ''[http://www.freshports.org/net/mDNSResponder/ mDNSResponder]''.
 
-'''Note''':
-Prior to FreeBSD-6.0, there is a bug in libkvm that '''requires''' a mounted ''/proc''. Until this bug is fixed, make sure you have an entry for ''/proc'' in your ''/etc/fstab'':
+'''Note''' : Prior to FreeBSD-6.0, there is a bug in ''kvm(3)'' that '''requires''' a mounted ''/proc'' for GNUstep to work properly. Until this bug is fixed, make sure you have an entry for ''/proc'' in your ''/etc/fstab'':
 
  proc                    /proc           procfs  rw              0       0
 
@@ -36,23 +38,22 @@ References:
 [http://www.freebsd.org/cgi/ports.cgi?query=gnustep&stype=all FreeBSD GNUstep ports], 
 [http://www.freshports.org/search.php?query=gnustep&search=go&num=10&stype=name&method=match&deleted=excludedeleted&start=1&casesensitivity=caseinsensitive Freshports GNUstep]
 
-===== FreeBSD-Kernel w/ GNU userland =====
+
+=== FreeBSD-Kernel w/ GNU userland ===
 It was reported that this runs GNUstep as well. For more details see the topic of
 the IRC channel #gnu-kbsd on irc.gnu.org
 
-===== FreeSBIE =====
+
+=== FreeSBIE ===
 [http://www.freesbie.org/ FreeSBIE] is a Live-CD Version of FreeBSD.
 
-===== PicoBSD =====
-[http://people.freebsd.org/~picobsd/picobsd.html PicoBSD] is a one floppy version of [[Platform_compatibility#FreeBSD|FreeBSD]] 3.0-current. You won't be able to use it as a platform for GNUstep.
 
-===== PC-BSD =====
-[http://www.pcbsd.org/ PC-BSD] has as its goals to be an easy to install and use desktop OS, which is built on the [[Platform_compatibility#FreeBSD|FreeBSD]] operating system.
+=== PicoBSD ===
+[http://people.freebsd.org/~picobsd/picobsd.html PicoBSD] is a one floppy version of [[#FreeBSD|FreeBSD]] 3.0-current. You won't be able to use it as a platform for GNUstep.
 
 
-
-= Mac OS X =
-''To be provided.''
+=== PC-BSD ===
+[http://www.pcbsd.org/ PC-BSD] has as its goals to be an easy to install and use desktop OS, which is built on the [[#FreeBSD|FreeBSD]] operating system.
 
 
 

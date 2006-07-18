@@ -3,12 +3,12 @@
 Following are procedures for installing GNUstep on different Operating Systems.<br>
 
 
-
 = AIX =
 ''To be provided.''
 
 
-= [[Platform:BSD | BSD-based Systems]] =
+= BSD-based systems =
+To keep this list as brief as possible, information about these systems can [[Platform:BSD|be found here]].
 
 
 = GNU/Hurd =
@@ -23,12 +23,13 @@ GNUstep also runs on GNU/Hurd on the GNUMach kernel.
 ''To be provided.''
 
 
-= [[Platform:Linux | Linux-based Systems]] =
+= Linux-based systems =
+To keep this list as brief as possible, information about these systems can [[Platform:Linux|be found here]].
 
 
 = Solaris =
 
-==== Intel ====
+=== Intel ===
 
 Move over to http://www.blastwave.org/ or http://www.sunfreeware.com/ to download and install all required dependencies. (Personally, I recommend the packages from BlastWave which usually are quite up-to-date. Interestingly, they already offer GNUstep-make as a package.)
 
@@ -36,7 +37,7 @@ If you follow the installation instructions for GNUstep, you should not run into
 
 However, if you want to select Window Maker from the X login, you need to do some additional editing. Check out http://www.gunfleet.com/solaris/winman.htm for that.
 
-==== Sparc ====
+=== Sparc ===
 
 * http://www.linuks.mine.nu/gnustep/solaris is one of package sources to create solaris packages for GNUstep.
 * GNUstep-core-1.0, please see http://en.wikibooks.org/wiki/CPAM_with_TWW#GNUstep_and_TWW_HPMS. look for the gnustep-core-1.0.sb and gnustep-core-1.0.pb file for building and packaging information.
@@ -44,15 +45,16 @@ However, if you want to select Window Maker from the X login, you need to do som
 
 = Windows =
 
-==== Cygwin ====
+=== Cygwin ===
 ''To be provided.''
 
-==== MingW ====
+=== MingW ===
 
 See [[Installation on Windows]] for details on MingW setup. Also look at precompiled binary installer, available from GNUstep's ftp site.
 
-==== SFU ====
+=== SFU ===
 Microsoft's Service For Unix.
 
 
-= [[Platform:Other | Others]] =
+= Others =
+To keep this list as brief as possible, information about these systems can [[Platform:Other|be found here]].

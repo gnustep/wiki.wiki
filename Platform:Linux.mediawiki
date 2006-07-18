@@ -1,0 +1,58 @@
+= Debian =
+Since Debian "Sarge" you can just say
+
+ apt-get install x-window-system-core wmaker gnustep gnustep-devel gnustep-games
+
+to get GNUstep, X11 and Window Maker installed.
+
+But what happen if you are on Debian stable (3.0) release ?
+
+Here is an answer from gnustep irc channel:
+<pre>
+ <fsmunoz> change every occurence of "stable" for "testing"
+ <fsmunoz> remove the security.debian.org line
+ <fsmunoz> do apt-get update
+ <fsmunoz> apt-get dist-upgrade
+ <fsmunoz> repeat  this last one until nothing gets installed or removed.
+ <fsmunoz> the, replace "testing" with "unstable"
+ <fsmunoz> then, apt-get update
+ <fsmunoz> apt-get dist-upgrade
+ <fsmunoz> repeat, repeat.
+ <fsmunoz> done
+</pre>
+
+The above was a general guide to upgrade from Debian stable to unstable, not exactly the best way to install GNUstep packages. If one doesn't want to upgrade it is possible to simply add the unstable apt lines to the sources.list and specify the distribution when installing the packages, e.g.
+<pre>
+# apt-get install -t unstable gnumail.app
+</pre>
+
+This will probably upgrade some other packages to satisfy dependencies, but will have a much small impact on the system since only the packages on which GNUstep depends will be upgraded.
+
+Yet another way is to add tarzeau's repository (powerpc and source); he packages a huge ammount of GNUstep packages. Just add this to your sources.list:
+<pre>
+deb http://www.linuks.mine.nu/debian/ ./   
+deb-src http://www.linuks.mine.nu/debian/ ./
+</pre>
+
+This repository contains packages made in unstable, so it's possible that the dependencies only are satisfied in unstable systems.
+
+
+
+= RedHat =
+''To be provided.''
+
+===== Advance Server 3.0 =====
+* GNUstep-core-1.0, please see http://en.wikibooks.org/wiki/CPAM_with_TWW#GNUstep_and_TWW_HPMS. look for the gnustep-core-1.0.sb and gnustep-core-1.0.pb file for building and packaging information.
+
+===== FC 3 =====
+''To be provided.''
+
+
+
+= Slackware =
+''To be provided.''
+
+
+
+= SuSE =
+''To be provided.''

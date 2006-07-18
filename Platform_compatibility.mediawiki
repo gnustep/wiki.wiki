@@ -186,10 +186,7 @@ This repository contains packages made in unstable, so it's possible that the de
 
 ==== Intel ====
 
-Move over to http://www.blastwave.org/ or http://www.sunfreeware.com/
-Personally, I recommend the packages from BlastWave which usually are quite up-to-date. Interestingly, they already offer GNUstep-make as a package.
-
-Download and install all required dependencies.
+Move over to http://www.blastwave.org/ or http://www.sunfreeware.com/ to download and install all required dependencies. (Personally, I recommend the packages from BlastWave which usually are quite up-to-date. Interestingly, they already offer GNUstep-make as a package.)
 
 If you follow the installation instructions for GNUstep, you should not run into any problems.
 

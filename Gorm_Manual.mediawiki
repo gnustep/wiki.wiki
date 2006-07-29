@@ -465,6 +465,11 @@ Custom objects are an interesting challenge in Gorm.  By definition, custom clas
 
 All custom instances have awakeFromNib invoked on them when they are unarchived from the .gorm file.   This allows the user to do whatever additional setup that needs to be done, such as setting attribute.   Classes which are "known" are, of course, directly encoded into the .gorm file.
 
+== NIB File Structure ==
+NIB files contain a number of data structures which are used to unarchive the objects.   These include a map which maintains the relationships between the objects themselves, a map which maintains the relationship between each object and it's name, a map which holds the relationship between an object and it's custom class and an array of connections which will determine how all of the objects messages and outlets are connected.
+
+The maps are contained in the objects.nib file, while metadata for use by InterfaceBuilder itself is contained in info.nib and classes.nib.   The info.nib file contains all of the information regarding the version of IB used to save the file.  The classes.nib file contains any definitions of custom classes which were defined by the user in IB.
+
 == References ==
 
 [[ProjectCenter]] - GNUstep integrated development environment

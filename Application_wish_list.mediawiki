@@ -212,6 +212,8 @@ An application/framework for managing printers, printer properties and print que
 
 I see that there was at least an attempt to port mplayer at one point but it seems to be dead. Maybe [http://www.videolan.org/ VLC] which does have an OSX version, could be ported.
 
+''Looks cool, but requires CoreFoundation''
+
 == Abiword (Word Processor) ==
 
 A port of the Cocoa version of [http://www.abisource.com/ AbiWord] would be great, considering a word processor is a pretty vital application, and that Abiword is a pretty good one.
@@ -229,6 +231,8 @@ A port can be found [http://home.gna.org/gsimageapps/ here].
 == Growl! (Global notification system) ==
 
 [http://growl.info/ Growl!] uses distributed notification center to display a graphic message on screen. Every application can send messages to it, for example, when new emails arrive, buddies sign in the instant messager, a task end, etc. It is very easy to implement.
+
+''Parts require CoreFoundation and/or WebKit''
 
 == Digital Librarian-like ==
 

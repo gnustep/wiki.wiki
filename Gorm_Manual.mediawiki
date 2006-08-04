@@ -477,3 +477,5 @@ The maps are contained in the objects.nib file, while metadata for use by Interf
 [[Category:Development]]
 
 == Links ==
+
+* [http://www.sophos.ca/~ludovic/article/article.html Programming under GNUstep -- An Introduction] by Ludovic Marcotte

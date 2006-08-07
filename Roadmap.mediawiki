@@ -72,7 +72,6 @@ The GNUstep Roadmap represents where the team sees GNUstep going in future relea
 
 * Development Environment
 ** Nib support in Gorm
-** Renaissance/Gorm integration?
 ** Create an "xcodebuild" like tool, perhaps called simply "codebuild" which will allow users to build xcodeprojects on a GNUstep system without having to resort to writing GNUmakefiles.  
 *** Since the files used by xcode are plists, it's possible to do this.   It shouldn't be impossible to decode.
 

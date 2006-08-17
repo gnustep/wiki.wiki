@@ -213,6 +213,12 @@ I never installed to the end with this method (halfway through I just decided to
 go in gnustep-base, and type 
 
  cd ~/install/gnustep/core/base
+ ./configure
+ make
+ make install
+
+If you didn't install libxml,
+
  ./configure --disable-xml
  make
  make install

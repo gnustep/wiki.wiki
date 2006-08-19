@@ -1,35 +1,40 @@
 What applications do you want for GNUstep? Add below:
-(Please check [All GNUstep Applications] before adding)
-
-
-Old NeXTSTEP/OPENSTEP apps: http://www.levenez.com/NeXTSTEP/meApps.html
-
-__Frontend for different platform to www.granddictionnaire.com__
+(Please check [[All GNUstep Applications]] before adding)
 
 -------------------------------
 
+
+== Old NeXTSTEP/OPENSTEP apps ==
+See [http://www.levenez.com/NeXTSTEP/meApps.html this side (in French)] for a list.
+
+
+== Frontend for different platform to [http://www.granddictionnaire.com/ Grand Dictionnaire (in French)] ==
+
+
 == Keyboard switcher application ==
+
 
 == Web browser ==
 
 Seems to be a popular request :).
 
-Most of the best ideas ([http://www.mozilla.org/projects/camino/ Camino] and [http://www.apple.com/safari/ Apple's Safari]) rely on Objective-C++ support that wasn't available with the stock GCC until the 4.1 snapshots.
+* Most of the best ideas ([http://www.mozilla.org/projects/camino/ Camino] and [http://www.apple.com/safari/ Apple's Safari]) rely on Objective-C++ support that wasn't available with the stock GCC until the 4.1 snapshots.
 
-Stefan began porting [http://mac.wms-network.de/gnustep/WebCore/blog/ Webcore to GNUstep] by splitting the Objective-C++ code into C++ and Objective-C modules. Unfortunately, while it can render pages using an (old) version of WebCore, it still lacks a significant amount of implementation before it could actually be the GNUstep WebKit.
+* Stefan began porting [http://mac.wms-network.de/gnustep/WebCore/blog/ Webcore to GNUstep] by splitting the Objective-C++ code into C++ and Objective-C modules. Unfortunately, while it can render pages using an (old) version of WebCore, it still lacks a significant amount of implementation before it could actually be the GNUstep WebKit.
 
-[[User:Geocar]] worked on Stefan's code for a bit to get something that looked like this:
+* [[User:Geocar]] worked on Stefan's code for a bit to get something that looked like this:
 [[Image:webkit-on-gnustep.png]]
 before deciding to try using the new Objective-C++ compiler in GCC. Will note how this all turns out :)
 
-------
+* I could port [http://ibn.com/~hdiwan/orchidWeb.html OrchidWeb] to GNUStep. I'd just need enough examples on developing the views from code to do it.
 
-* I could port [http://ibn.com/~hdiwan/orchidWeb.html OrchidWeb] to GNUStep. I'd just need enough examples on developing the views from code to {do it.
-Apparently, camino is written in Objective-C++, which GCC can't compile (although Apple is supposed to have contibuted the patch). Until gcc can compile mixed obj-c and c++, it can't be ported. There is a thread about this at [http://linuxfr.org/2003/03/10/11647.html] (it's in french).
+* Apparently, [http://www.caminobrowser.org/ Camino] is written in Objective-C++, which GCC can't compile (although Apple is supposed to have contibuted the patch). Until gcc can compile mixed obj-c and c++, it can't be ported. There is a thread about this at [http://linuxfr.org/2003/03/10/11647.html] (it's in french).
+
 
 == Project Management app ==
 
 Something like [http://mrproject.codefactory.se/screenshots.php MrProject]. It has to be simple, not overbloated as MS Project.
+
 
 == Google.app ==
 
@@ -39,6 +44,7 @@ Something like [http://mrproject.codefactory.se/screenshots.php MrProject]. It h
 * Ability to select which Google server (www.google.ca, www.google.co.jp)
 * Google News, Google Groups, Google Images too.
 
+
 == DMG.app? ==
 
 * Installer/extractor/viewer for DMG images.
@@ -46,6 +52,7 @@ Something like [http://mrproject.codefactory.se/screenshots.php MrProject]. It h
 * Useful for OSX source packages
 
 ''Note:'' The DMG format is Apple proprietary and undocumented. Basically, DMG support is only available under OSX and its unlikely to change.
+
 
 == Blender ==
 
@@ -55,6 +62,7 @@ Blender has recently (since October 2002) gone GPL. Consisting of porting the Bl
 
 Most of Blender is written in C++ doesn't seem to use CoreGraphics but Apple's GL.
 
+
 == CSS/html editor ==
 
 A cool html/css editor - emphasis on the css structural side.
@@ -62,6 +70,9 @@ A cool html/css editor - emphasis on the css structural side.
 Object oriented properties application to CSS element definitions, and insert those properties into HTML in web pages. Don't worry about WYSIWIG - that's what web browsers are for, displaying web pages. Just make a object-oriented CSS/HTML editor.
 
 Maybe port [http://www.w3.org/People/Berners-Lee/WorldWideWeb.html Nexus] for that?
+
+''This might actually be feasible, however, Nexus is based on [http://www.w3.org/Library/ libwww] and its source is, well, very NeXTSTEP'ish...'' -- cbv
+
 
 == OmniGraffle clone ==
 
@@ -79,6 +90,7 @@ It will have probably a Gorm-feel
 This is a really cool app which can be used for anything. Mostly i think it is used to organise your minds while being creative (some kind of knowledge manager).
 
 The inspiration for this was Jayson Adams' Millennium Software's NoteBook.app, which lives again as the (commercial) program [http://www.aquaminds.com/ NoteTaker].
+
 
 == A text editor ==
 
@@ -128,6 +140,7 @@ Also, for a programming text editor, scintilla is great. One thing to consider i
 
 -- JosephSolbrig
 
+
 == Painting app (photoshop) ==
 
 Bitmap drawing app.
@@ -150,14 +163,17 @@ then having a decent photoshop like app would be as simple as writing a gui for 
 
 Maliwan project is aiming to achieve the same goal of GEGL. Right now GEGL isn't even half complete but we can still reimplement it base on GEGL's design. lastlife is waiting for you in irc if you want to discuss the idea. Maliwan is planned to be the heart of the BluTulip which is the actual application.
 
+
 == Calendar ==
 
 check  SKYRIX libs (Opengroupware).
  http://www.opengroupware.org/cvsweb/cvsweb.cgi/OpenGroupware.org/SOPE/skyrix-core/NGiCal/
 
+
 == CVS app ==
 
 Port CVL
+
 
 == Task management app ==
 
@@ -167,18 +183,22 @@ or
 
 Check SKYRIX libs (Opengroupware)
 
+
 == ICQ ==
 
 and other instant messengers.
 check http://freshmeat.net/projects/fireapp/
 
+
 == DatabaseModeller.app ==
 
 See [[DBModeler]], currently a work in progress.
 
+
 == Database management ==
 
 A desktop software (Like [http://www.flex.ro/pgaccess/ PgAccess] for example) to manage database. This program could use the GDL2 (Gnustep Database Library). It could be a good exercice and demonstration of this very good library.
+
 
 == Video conferencing software ==
 
@@ -186,11 +206,13 @@ There's [http://www.gnomemeeting.org/ Gnomemeeting] (excellent piece of software
 
 Update: Gnomemeeting 0.9.6 is supposed to work without Gnome libs (limited functionality).
 
+
 == CronniX - A cron front end ==
 
 http://www.koch-schmidt.de/cronnix/
 
 That won't be easily portable, as different OSs use a different cron setup. Eg. BSD has (and uses) both, /etc/crontab __and__ /var/cron/tabs/<username> ...
+
 
 == PfaEdit - A font editor ==
 
@@ -200,27 +222,33 @@ http://pfaedit.sourceforge.net
 
 Actually, Cenon (see above) is able to do some limited font editing. Not to knock pfaedit, I use it a lot and think it's a way cool program. Wonder if the two could be merged somehow.
 
+
 == GuileServices / StepTalk Services ==
 
 On NeXTSTEP there was an application (service?) called [http://www.doubleu.com/TickleServices.html TickleServices] that allowed you to write your own services in the Tcl language. Something along these lines, but using guile/steptalk would be a nice addition to gnustep.
+
 
 == Printer.app ==
 
 An application/framework for managing printers, printer properties and print queues. (CUPS frontend?) (NOTE: To an extent, GNUstep already has CUPS support, and has number of builtin classes and panels for managing printers and printer settings. They may just need to be extended a little for different uses and environments.)
 
+
 == DivX/XViD/DVD/VCD Player ==
 
 I see that there was at least an attempt to port mplayer at one point but it seems to be dead. Maybe [http://www.videolan.org/ VLC] which does have an OSX version, could be ported.
 
-''Looks cool, but requires CoreFoundation''
+''Looks cool, but requires CoreFoundation'' -- cbv
+
 
 == Abiword (Word Processor) ==
 
 A port of the Cocoa version of [http://www.abisource.com/ AbiWord] would be great, considering a word processor is a pretty vital application, and that Abiword is a pretty good one.
 
+
 == Spreadsheet ==
 
 A spreadsheet application would be great for GNUstep.  A clone of Lotus Improv or Lighthouse Design's Parasheet would be a nice thing for GNUstep to have.
+
 
 == Pixen (Pixel Art Tool) ==
 
@@ -228,11 +256,13 @@ A spreadsheet application would be great for GNUstep.  A clone of Lotus Improv o
 
 A port can be found [http://home.gna.org/gsimageapps/ here].
 
+
 == Growl! (Global notification system) ==
 
 [http://growl.info/ Growl!] uses distributed notification center to display a graphic message on screen. Every application can send messages to it, for example, when new emails arrive, buddies sign in the instant messager, a task end, etc. It is very easy to implement.
 
-''Parts require CoreFoundation and/or WebKit''
+''Parts require CoreFoundation and/or WebKit'' -- cbv
+
 
 == Digital Librarian-like ==
 
@@ -244,9 +274,11 @@ As a postgrad student I have a LOT of articles in PDF/PS/DVI/html on my hard dri
 A Digital Librarian screenshot: http://www.levenez.com/NeXTSTEP/Librarian.jpg
 A screenshot of Vertex Librarian, a similar program for NeXTSTEP: http://www.levenez.com/NeXTSTEP/VertexLibrarian.jpg
 
+
 == nib2gmodel/nib2gorm without OPENSTEP/MacOSX ==
 
 I want;but I heard it is so hard to implementation. :-(
+
 
 == iTunes/Rhythmbox clone ==
 

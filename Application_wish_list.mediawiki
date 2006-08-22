@@ -163,6 +163,9 @@ then having a decent photoshop like app would be as simple as writing a gui for 
 
 Maliwan project is aiming to achieve the same goal of GEGL. Right now GEGL isn't even half complete but we can still reimplement it base on GEGL's design. lastlife is waiting for you in irc if you want to discuss the idea. Maliwan is planned to be the heart of the BluTulip which is the actual application.
 
+* porting http://seashore.sourceforge.net/ from their website: Seashore is an open source image editor for Cocoa. It features gradients, textures and anti-aliasing for both text and brush strokes. It supports multiple layers and alpha channel editing. It is based around the GIMP's technology and uses the same native file format.
+
+a screenshot is here: [http://seashore.sourceforge.net/screenshot.php] which looks very clean and easy to use.
 
 == Calendar ==
 

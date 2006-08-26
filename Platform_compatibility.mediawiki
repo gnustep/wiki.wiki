@@ -36,6 +36,7 @@ Move over to http://www.blastwave.org/ or http://www.sunfreeware.com/ to downloa
 If you follow the installation instructions for GNUstep, you should not run into any problems.
 
 However, if you want to select Window Maker from the X login, you need to do some additional editing. Check out http://www.gunfleet.com/solaris/winman.htm for that.
+The information about Window Maker found there basically also applies if you plan on using Azalea from [http://www.etoile-project.org/etoile/mediawiki/index.php?title=Main Étoilé].
 
 === Sparc ===
 

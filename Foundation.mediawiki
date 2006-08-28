@@ -15,7 +15,12 @@ Features:
 * [[Lock]]s
 * [[Exception handling]]
 
-== Classes ==
+== Class and Protocol Reference ==
+
+{| border="0" cellpadding="2"
+! Class Reference        !! Protocol Reference
+|-
+|
 
 * [[NSArchiver]]
 * [[NSArray]]
@@ -126,5 +131,19 @@ Features:
 * [[NXMLParser]]
 * [[NXConstantString]]
 
+| valign="top" |
+
+* [[NSCoding]]
+* [[NSCopying]]
+* [[NSDecimalNumberBehaviors]]
+* [[NSLocking]]
+* [[NSMutableCopying]]
+* [[NSObjCTypeSerializationCallBack]]
+* [[NSObject]]
+* [[NSURLAuthenticationChallengeSender]]     
+* [[NSURLHandleClient]]
+* [[NSURLProtocolClient]]  
+
+|}
 
 [[Category:Frameworks]]

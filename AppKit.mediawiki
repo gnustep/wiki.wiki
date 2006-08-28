@@ -20,7 +20,12 @@ The GNUstep GUI Library is divided into a front and back-end. The front-end cont
 * [[Application services|services]] sharing among applications
 
 
-== Classes ==
+== Class and Protocol Reference ==
+
+{| border="0" cellpadding="2"
+! Class Reference        !! Protocol Reference
+|-
+|
 
 * [[NSActionCell]]
 * [[NSAffineTransform]]
@@ -140,6 +145,25 @@ The GNUstep GUI Library is divided into a front and back-end. The front-end cont
 * [[NSWindow]]
 * [[NSWindowController]]
 * [[NSWorkspace]]
+
+| valign="top" |
+
+* [[NSChangeSpelling]]
+* [[NSColorPickingCustom]]
+* [[NSColorPickingDefault]]
+* [[NSDraggingInfo]]
+* [[NSIgnoreMisspelledWords]]
+* [[NSInputServerMouseTracker]]
+* [[NSInputServiceProvider]]
+* [[NSMenuItem]]
+* [[NSMenuValidation]]
+* [[NSMenuView]]
+* [[NSTextAttachmentCell]]
+* [[NSTextInput]]
+* [[NSUserInterfaceValidations]]
+* [[NSValidatedUserInterfaceItem]]
+
+|}
 
 
 [[Category:Frameworks]]

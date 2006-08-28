@@ -17,11 +17,11 @@ and commit the changed files.
 
 5. Tag the release
 
- make cvs-tag
+ make svn-tag
 
 6. Make a source distribution
 
- make cvs-dist
+ make svn-dist
 
 7. Administrative stuff (scripts that I use to make this easier are in brackets):
 

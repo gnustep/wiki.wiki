@@ -39,7 +39,7 @@ If the packages are used by the GNUstep umbrella package (runtime or development
 
 == Preparation ==
 
-It is desired that the release is made from CVS checkout. The release should correspond to a tagged state in the CVS.
+It is desired that the release is made from SVN checkout. The release should correspond to a tagged state in the SVN.
 
 Also it is required that all release test passed. If not, the release should not be created. For more information about the tests see [[Quality assurance]].
 

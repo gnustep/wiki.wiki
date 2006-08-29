@@ -3,18 +3,125 @@ What applications do you want for GNUstep? Add below:
 
 -------------------------------
 
+== Database ==
 
-== Old NeXTSTEP/OPENSTEP apps ==
-See [http://www.levenez.com/NeXTSTEP/meApps.html this side (in French)] for a list.
+=== DatabaseModeller.app ===
 
-
-== Frontend for different platform to [http://www.granddictionnaire.com/ Grand Dictionnaire (in French)] ==
-
-
-== Keyboard switcher application ==
+See [[DBModeler]], currently a work in progress.
 
 
-== Web browser ==
+=== Database management ===
+
+A desktop software (Like [http://www.flex.ro/pgaccess/ PgAccess] for example) to manage database. This program could use the GDL2 (Gnustep Database Library). It could be a good exercice and demonstration of this very good library.
+
+
+
+== Development ==
+
+=== Project Management app ===
+
+Something like [http://mrproject.codefactory.se/screenshots.php MrProject]. It has to be simple, not overbloated as MS Project.
+
+
+=== nib2gmodel/nib2gorm without OPENSTEP/MacOSX ===
+
+I want;but I heard it is so hard to implementation. :-(
+
+
+=== CVS app ===
+
+Port CVL
+
+
+
+== Graphics ==
+
+=== Blender ===
+
+Blender has recently (since October 2002) gone GPL. Consisting of porting the Blender GUI/WM abstract library GHOST, using NSOpenGLContext, or a CoreGraphics implementation one day. Objective-C++ might be needed for implementing GHOST, but probably can be worked around easily enough. There is an OSX port, probably using CoreGraphics.
+
+[http://www.blender.org/ Blender Foundation Homepage]
+
+Most of Blender is written in C++ doesn't seem to use CoreGraphics but Apple's GL.
+
+
+=== OmniGraffle clone ===
+
+(I don't really know what this is, but people have said they want one. Someone please add a description! :)
+
+This is for diagram, UML ....
+I 'm thinking to write it. But not *right now*.
+It will have probably a Gorm-feel
+
+[http://www.omnigroup.com/applications/omnigraffle/ OmniGraffle] was a clone of Lighthouse Design's Diagram.app, which was a re-working of the NeXT Developer Example Sketch.app, adding rubber-banding / angular connection lines.
+
+
+=== OmniOutliner clone ===
+
+This is a really cool app which can be used for anything. Mostly i think it is used to organise your minds while being creative (some kind of knowledge manager).
+
+The inspiration for this was Jayson Adams' Millennium Software's NoteBook.app, which lives again as the (commercial) program [http://www.aquaminds.com/ NoteTaker].
+
+
+=== Painting app (photoshop) ===
+
+Bitmap drawing app.
+
+Think Photoshop, not [http://www.gimp.org/ The Gimp].
+
+In fact, forget that. Something new.
+
+Something usable - can do Photoshop, but easy to learn. The Gimp can nearly do photoshop, but who can use it?
+
+It would be great if it consisted of two parts - a very small very useful image viewer/manager (eg gqview) and the actual editor plugin (the big part). So installing image-core would give a very small useful app, then adding image-edit would make it into photoshop.
+
+When opening an image file eg by clicking on it or running image-core thefile.jpg then only the core apps should start, so it starts real quick. If i right-click and choose edit or something .. THEN the other stuff is pulled in.
+
+Or whatever. Just an idea. But makes development path cool. Could also have a vector plugin, or whatever.
+
+Maybe we should wait, when (if?) Gimp gets '[http://gegl.org/ gegl]'ed.
+then having a decent photoshop like app would be as simple as writing a gui for the gegl foundation.
++ gives us a nice featureset + plugins!
+
+Maliwan project is aiming to achieve the same goal of GEGL. Right now GEGL isn't even half complete but we can still reimplement it base on GEGL's design. lastlife is waiting for you in irc if you want to discuss the idea. Maliwan is planned to be the heart of the BluTulip which is the actual application.
+
+* porting http://seashore.sourceforge.net/ from their website: Seashore is an open source image editor for Cocoa. It features gradients, textures and anti-aliasing for both text and brush strokes. It supports multiple layers and alpha channel editing. It is based around the GIMP's technology and uses the same native file format.
+
+a screenshot is here: [http://seashore.sourceforge.net/screenshot.php] which looks very clean and easy to use.
+
+
+=== Pixen (Pixel Art Tool) ===
+
+[http://www.opensword.org/ Pixen] is a decent, open source pixel art tool and there aren't alot of free or professional programs like it. There is also a compliment tool by the same guys for mapping called Reptile.
+
+A port can be found [http://home.gna.org/gsimageapps/ here].
+
+
+
+== MultiMedia ==
+
+=== iTunes/Rhythmbox clone ===
+
+It would be nice to see a music or video player with real music/media management like [http://www.gnome.org/projects/rhythmbox/ Rhythmbox] or [http://www.apple.com/itunes/ iTunes]. iTunes has started to support management of movies and videoclips, so maybe media management is the way to go?
+
+
+=== DivX/XViD/DVD/VCD Player ===
+
+I see that there was at least an attempt to port mplayer at one point but it seems to be dead. Maybe [http://www.videolan.org/ VLC] which does have an OSX version, could be ported.
+
+''Looks cool, but requires CoreFoundation'' -- cbv
+
+
+
+== Networking ==
+
+=== ICQ ===
+
+and other instant messengers.
+check http://freshmeat.net/projects/fireapp/
+
+
+=== Web browser ===
 
 Seems to be a popular request :).
 
@@ -31,39 +138,49 @@ before deciding to try using the new Objective-C++ compiler in GCC. Will note ho
 * Apparently, [http://www.caminobrowser.org/ Camino] is written in Objective-C++, which GCC can't compile (although Apple is supposed to have contibuted the patch). Until gcc can compile mixed obj-c and c++, it can't be ported. There is a thread about this at [http://linuxfr.org/2003/03/10/11647.html] (it's in french).
 
 
-== Project Management app ==
+=== Video conferencing software ===
 
-Something like [http://mrproject.codefactory.se/screenshots.php MrProject]. It has to be simple, not overbloated as MS Project.
+There's [http://www.gnomemeeting.org/ Gnomemeeting] (excellent piece of software), but I don't like Gnome too much (all those dependencies).
 
-
-== Google.app ==
-
-* Complete with ApplicationServices
-* WebBrowser integration
-* Using proper NS* classes for HTML retrieval
-* Ability to select which Google server (www.google.ca, www.google.co.jp)
-* Google News, Google Groups, Google Images too.
+Update: Gnomemeeting 0.9.6 is supposed to work without Gnome libs (limited functionality).
 
 
-== DMG.app? ==
 
-* Installer/extractor/viewer for DMG images.
-* Create DMG packages
-* Useful for OSX source packages
+== PIM ==
 
-''Note:'' The DMG format is Apple proprietary and undocumented. Basically, DMG support is only available under OSX and its unlikely to change.
+=== Calendar ===
 
-
-== Blender ==
-
-Blender has recently (since October 2002) gone GPL. Consisting of porting the Blender GUI/WM abstract library GHOST, using NSOpenGLContext, or a CoreGraphics implementation one day. Objective-C++ might be needed for implementing GHOST, but probably can be worked around easily enough. There is an OSX port, probably using CoreGraphics.
-
-[http://www.blender.org/ Blender Foundation Homepage]
-
-Most of Blender is written in C++ doesn't seem to use CoreGraphics but Apple's GL.
+check  SKYRIX libs (Opengroupware).
+ http://www.opengroupware.org/cvsweb/cvsweb.cgi/OpenGroupware.org/SOPE/skyrix-core/NGiCal/
 
 
-== CSS/html editor ==
+=== Task management app ===
+
+Chronographer (lobbying by ludovic) + libical
+or
+~TaskManager (lobbying by Fabien) + libical
+
+Check SKYRIX libs (Opengroupware)
+
+
+
+== Security ==
+
+
+
+== Text Processing / Office ==
+
+=== Abiword (Word Processor) ===
+
+A port of the Cocoa version of [http://www.abisource.com/ AbiWord] would be great, considering a word processor is a pretty vital application, and that Abiword is a pretty good one.
+
+
+=== Spreadsheet ===
+
+A spreadsheet application would be great for GNUstep.  A clone of Lotus Improv or Lighthouse Design's Parasheet would be a nice thing for GNUstep to have.
+
+
+=== CSS/html editor ===
 
 A cool html/css editor - emphasis on the css structural side.
 
@@ -74,25 +191,7 @@ Maybe port [http://www.w3.org/People/Berners-Lee/WorldWideWeb.html Nexus] for th
 ''This might actually be feasible, however, Nexus is based on [http://www.w3.org/Library/ libwww] and its source is, well, very NeXTSTEP'ish...'' -- cbv
 
 
-== OmniGraffle clone ==
-
-(I don't really know what this is, but people have said they want one. Someone please add a description! :)
-
-This is for diagram, UML ....
-I 'm thinking to write it. But not *right now*.
-It will have probably a Gorm-feel
-
-[http://www.omnigroup.com/applications/omnigraffle/ OmniGraffle] was a clone of Lighthouse Design's Diagram.app, which was a re-working of the NeXT Developer Example Sketch.app, adding rubber-banding / angular connection lines.
-
-
-== OmniOutliner clone ==
-
-This is a really cool app which can be used for anything. Mostly i think it is used to organise your minds while being creative (some kind of knowledge manager).
-
-The inspiration for this was Jayson Adams' Millennium Software's NoteBook.app, which lives again as the (commercial) program [http://www.aquaminds.com/ NoteTaker].
-
-
-== A text editor ==
+=== A text editor ===
 
 A simple text editor that can read and write plain or rich text, including both simple word processing functionality (nothing too splashy, like frames) and optional programming features (like syntax highlighting -- not just coloring; controllable tabs; tab v. space indentation, multiple language support). Programming features could be provided by a bundle, but it would be good to for the app to be designed with that bundle in mind.
 
@@ -112,7 +211,7 @@ How about interfacing with [http://www.scintilla.org Scintilla]?
 -- Hasan --
 
 
-== A simple DTP application ==
+=== A simple DTP application ===
 
 A simple frame-based application for desktop publishing. Something like [http://www.calamus.net/ Calamus] ([http://www.calamus.net/man/index_us.htm here] is the documentation of tools and modules). Nothing fancy, just application that can lay out frames, control text flow, use paragraph styles and master pages.
 
@@ -141,133 +240,7 @@ Also, for a programming text editor, scintilla is great. One thing to consider i
 -- JosephSolbrig
 
 
-== Painting app (photoshop) ==
-
-Bitmap drawing app.
-
-Think Photoshop, not [http://www.gimp.org/ The Gimp].
-
-In fact, forget that. Something new.
-
-Something usable - can do Photoshop, but easy to learn. The Gimp can nearly do photoshop, but who can use it?
-
-It would be great if it consisted of two parts - a very small very useful image viewer/manager (eg gqview) and the actual editor plugin (the big part). So installing image-core would give a very small useful app, then adding image-edit would make it into photoshop.
-
-When opening an image file eg by clicking on it or running image-core thefile.jpg then only the core apps should start, so it starts real quick. If i right-click and choose edit or something .. THEN the other stuff is pulled in.
-
-Or whatever. Just an idea. But makes development path cool. Could also have a vector plugin, or whatever.
-
-Maybe we should wait, when (if?) Gimp gets '[http://gegl.org/ gegl]'ed.
-then having a decent photoshop like app would be as simple as writing a gui for the gegl foundation.
-+ gives us a nice featureset + plugins!
-
-Maliwan project is aiming to achieve the same goal of GEGL. Right now GEGL isn't even half complete but we can still reimplement it base on GEGL's design. lastlife is waiting for you in irc if you want to discuss the idea. Maliwan is planned to be the heart of the BluTulip which is the actual application.
-
-* porting http://seashore.sourceforge.net/ from their website: Seashore is an open source image editor for Cocoa. It features gradients, textures and anti-aliasing for both text and brush strokes. It supports multiple layers and alpha channel editing. It is based around the GIMP's technology and uses the same native file format.
-
-a screenshot is here: [http://seashore.sourceforge.net/screenshot.php] which looks very clean and easy to use.
-
-== Calendar ==
-
-check  SKYRIX libs (Opengroupware).
- http://www.opengroupware.org/cvsweb/cvsweb.cgi/OpenGroupware.org/SOPE/skyrix-core/NGiCal/
-
-
-== CVS app ==
-
-Port CVL
-
-
-== Task management app ==
-
-Chronographer (lobbying by ludovic) + libical
-or
-~TaskManager (lobbying by Fabien) + libical
-
-Check SKYRIX libs (Opengroupware)
-
-
-== ICQ ==
-
-and other instant messengers.
-check http://freshmeat.net/projects/fireapp/
-
-
-== DatabaseModeller.app ==
-
-See [[DBModeler]], currently a work in progress.
-
-
-== Database management ==
-
-A desktop software (Like [http://www.flex.ro/pgaccess/ PgAccess] for example) to manage database. This program could use the GDL2 (Gnustep Database Library). It could be a good exercice and demonstration of this very good library.
-
-
-== Video conferencing software ==
-
-There's [http://www.gnomemeeting.org/ Gnomemeeting] (excellent piece of software), but I don't like Gnome too much (all those dependencies).
-
-Update: Gnomemeeting 0.9.6 is supposed to work without Gnome libs (limited functionality).
-
-
-== CronniX - A cron front end ==
-
-http://www.koch-schmidt.de/cronnix/
-
-That won't be easily portable, as different OSs use a different cron setup. Eg. BSD has (and uses) both, /etc/crontab __and__ /var/cron/tabs/<username> ...
-
-
-== PfaEdit - A font editor ==
-
-(This is now called FontForge)
-
-http://pfaedit.sourceforge.net
-
-Actually, Cenon (see above) is able to do some limited font editing. Not to knock pfaedit, I use it a lot and think it's a way cool program. Wonder if the two could be merged somehow.
-
-
-== GuileServices / StepTalk Services ==
-
-On NeXTSTEP there was an application (service?) called [http://www.doubleu.com/TickleServices.html TickleServices] that allowed you to write your own services in the Tcl language. Something along these lines, but using guile/steptalk would be a nice addition to gnustep.
-
-
-== Printer.app ==
-
-An application/framework for managing printers, printer properties and print queues. (CUPS frontend?) (NOTE: To an extent, GNUstep already has CUPS support, and has number of builtin classes and panels for managing printers and printer settings. They may just need to be extended a little for different uses and environments.)
-
-
-== DivX/XViD/DVD/VCD Player ==
-
-I see that there was at least an attempt to port mplayer at one point but it seems to be dead. Maybe [http://www.videolan.org/ VLC] which does have an OSX version, could be ported.
-
-''Looks cool, but requires CoreFoundation'' -- cbv
-
-
-== Abiword (Word Processor) ==
-
-A port of the Cocoa version of [http://www.abisource.com/ AbiWord] would be great, considering a word processor is a pretty vital application, and that Abiword is a pretty good one.
-
-
-== Spreadsheet ==
-
-A spreadsheet application would be great for GNUstep.  A clone of Lotus Improv or Lighthouse Design's Parasheet would be a nice thing for GNUstep to have.
-
-
-== Pixen (Pixel Art Tool) ==
-
-[http://www.opensword.org/ Pixen] is a decent, open source pixel art tool and there aren't alot of free or professional programs like it. There is also a compliment tool by the same guys for mapping called Reptile.
-
-A port can be found [http://home.gna.org/gsimageapps/ here].
-
-
-== Growl! (Global notification system) ==
-
-[http://growl.info/ Growl!] uses distributed notification center to display a graphic message on screen. Every application can send messages to it, for example, when new emails arrive, buddies sign in the instant messager, a task end, etc. It is very easy to implement.
-
-''Parts require CoreFoundation and/or WebKit'' -- cbv
-
-
-== Digital Librarian-like ==
+=== Digital Librarian-like ===
 
 I would really, really like a Digital Librarian for GNUstep. Basically, imagine an application that manage your documents the same way iTunes manage your music or iPhoto your photos... (to take well-known OSX apps as example ;-)
 
@@ -278,11 +251,65 @@ A Digital Librarian screenshot: http://www.levenez.com/NeXTSTEP/Librarian.jpg
 A screenshot of Vertex Librarian, a similar program for NeXTSTEP: http://www.levenez.com/NeXTSTEP/VertexLibrarian.jpg
 
 
-== nib2gmodel/nib2gorm without OPENSTEP/MacOSX ==
 
-I want;but I heard it is so hard to implementation. :-(
+== Misc ==
+
+=== Old NeXTSTEP/OPENSTEP apps ===
+See [http://www.levenez.com/NeXTSTEP/meApps.html this side (in French)] for a list.
 
 
-== iTunes/Rhythmbox clone ==
+=== Frontend for different platform to [http://www.granddictionnaire.com/ Grand Dictionnaire (in French)] ===
 
-It would be nice to see a music or video player with real music/media management like [http://www.gnome.org/projects/rhythmbox/ Rhythmbox] or [http://www.apple.com/itunes/ iTunes]. iTunes has started to support management of movies and videoclips, so maybe media management is the way to go?
+
+=== Keyboard switcher application ===
+
+
+=== Google.app ===
+
+* Complete with ApplicationServices
+* WebBrowser integration
+* Using proper NS* classes for HTML retrieval
+* Ability to select which Google server (www.google.ca, www.google.co.jp)
+* Google News, Google Groups, Google Images too.
+
+
+=== DMG.app? ===
+
+* Installer/extractor/viewer for DMG images.
+* Create DMG packages
+* Useful for OSX source packages
+
+''Note:'' The DMG format is Apple proprietary and undocumented. Basically, DMG support is only available under OSX and its unlikely to change.
+
+
+=== CronniX - A cron front end ===
+
+http://www.koch-schmidt.de/cronnix/
+
+That won't be easily portable, as different OSs use a different cron setup. Eg. BSD has (and uses) both, /etc/crontab __and__ /var/cron/tabs/<username> ...
+
+
+=== PfaEdit - A font editor ===
+
+(This is now called FontForge)
+
+http://pfaedit.sourceforge.net
+
+Actually, Cenon (see above) is able to do some limited font editing. Not to knock pfaedit, I use it a lot and think it's a way cool program. Wonder if the two could be merged somehow.
+
+
+=== GuileServices / StepTalk Services ===
+
+On NeXTSTEP there was an application (service?) called [http://www.doubleu.com/TickleServices.html TickleServices] that allowed you to write your own services in the Tcl language. Something along these lines, but using guile/steptalk would be a nice addition to gnustep.
+
+
+=== Printer.app ===
+
+An application/framework for managing printers, printer properties and print queues. (CUPS frontend?) (NOTE: To an extent, GNUstep already has CUPS support, and has number of builtin classes and panels for managing printers and printer settings. They may just need to be extended a little for different uses and environments.)
+
+
+=== Growl! (Global notification system) ===
+
+[http://growl.info/ Growl!] uses distributed notification center to display a graphic message on screen. Every application can send messages to it, for example, when new emails arrive, buddies sign in the instant messager, a task end, etc. It is very easy to implement.
+
+''Parts require CoreFoundation and/or WebKit'' -- cbv

@@ -1,6 +1,6 @@
 The GNUstep project is being developed by many individuals from all around the world, and this page lists all means of participating in the development and communicating with the developers.
 
-== Main project development pages ==
+== Development ==
 
 The most important things for the GNUstep developer to know are:
 * [https://savannah.gnu.org/bugs/?group=gnustep The bug tracker] 
@@ -15,7 +15,7 @@ Some other places might be relevant, though they seem to be rarely used and migh
 
 You can sign up for the following mailing lists to ask questions and get answers. GNUstep mailing lists are being archived and made searchable, just click on the links below. Alternatively, most of them are also archived at [http://www.nabble.com/GNUstep-f1880.html Nabble] and [http://news.gmane.org/search.php?match=gnustep GMANE]. You can also post questions there which will get forwarded to the corresponding mailing list. 
 
-The most relevant lists for developers are:
+The most relevant lists are:
 
 * [http://mail.gnu.org/mailman/listinfo/discuss-gnustep discuss-gnustep@gnu.org] 
 : This is the most active list for all general discussions and questions. We also would like to hear about ideas for applications for the GNUstep environment and related issues.

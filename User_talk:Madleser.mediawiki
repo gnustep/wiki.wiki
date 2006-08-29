@@ -4,7 +4,7 @@ Regarding the news box, there should be a "older news" thingy. I saw that Wikipe
 
 The PoeIcon is obviously a placeholder.
 
-__NOTOC__
+__NOTOC__ __NOEDITSECTION__
 {| style="width: 100%; border:1px solid black; background-color:lavender; padding:10pt;"
 |+
 | [[Image:PoeIcon.png|64|The GNUstep icon]] '''GNUstep is a [[Portability|cross-platform]], object-oriented set of [[Frameworks|frameworks]] for desktop application [[Development tools|development]]'''. This set of frameworks, based on [[OpenStep]] (now [[Cocoa]]), enables developers to rapidly build sophisticated software by employing a large library of reusable software components. GNUstep is already used [[GNUstep in production|in production]] environments at several organizations. Sounds interesting? Have a look at the more in-depth [[Introduction to GNUstep|introduction]]!

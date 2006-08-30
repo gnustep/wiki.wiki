@@ -1,6 +1,6 @@
-''Each question should have a 'comment' field.''
-
-''For any multi-choice one can check more than one option''
+About the survey:
+* ''Each question should have a 'comment' field''
+* ''For any multi-choice one can check more than one option''
 
 
 == General ==
@@ -9,6 +9,7 @@ You are:
 * developer
 * future developer
 * user
+
 
 Operating system (and flavour) you use:
 * MS Windows: ....
@@ -30,9 +31,26 @@ What do you do not like about current applications you use: .....
 
 == For Developers ==
 
-''If you are not a developer and you are either planning to be one or imagining to be one, fill this part too.''
+=== Cross-platform ===
 
-Your development platform: .....
+Please state whether you develop for/use/are familiar with/know/do not know one of the following environments:
+* KDE
+* Gnome
+* ... list other environments as well, including Win32, Cocoa,...
+
+* What are the features you like in the environments?
+* What are you missing in those environments?
+
+* What are you using for developing cross-platform applications and why?
+
+What platform/environment you plan/want to port your applications to?
+
+=== Development ===
+
+''If you are not a developer and you are either planning to be one or imagining to be one, fill this part as well.''
+
+* Your development platform: .....
+* Reason for using the platform (for example: company choice, because of feature ..., only one I learned)
 
 Type of applications you develop:
 (FIXME: put a list of app types here)
@@ -46,7 +64,6 @@ Type of applications you develop:
 ** FIXME: add languages here
 
 == GNUstep ==
-
 
 * What do you think gnustep is? .....
 * Have you heard about gnustep? .....

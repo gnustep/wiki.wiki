@@ -7,6 +7,7 @@ Extract:
 GNUstep stickers, etc. Though I'm not sure we could so easily afford these yet.
 Quickly lurking through the Internet, I calculated that 20 T-shirts come to
 around 60 EUR, 30 T-shirts to ~85 EUR, and 50 T-shirts around ~130 EUR.
+* perform a [Survey]
 
 == Portability demonstration ==
 

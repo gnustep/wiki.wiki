@@ -1,4 +1,10 @@
-* GWorkspace 0.8.3 released
-* Gorm 1.1.0 with full NIB support released
-* GNUstep GUI Version 0.11.0, Back Version 0.11.0 released
-* GNUstep Base Version 1.13.0 and Make Version 1.13.0 released
+== News ==
+* '''GWorkspace 0.8.3 released:''' Everybody loves bugfixes. ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-back-0.11.0.tar.gz Download], [http://link/to/release/notes release notes])
+* '''Gorm 1.1.0 released:''' Working Nib support! ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-back-0.11.0.tar.gz Download], [http://link/to/release/notes release notes])
+* '''GNUstep GUI and Backend 0.11.0 released:''' This release includes several bugfixes to art and xlib and some work done on the GDI interface by Christopher Armstrong. Also features more AppKit classes. ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-gui-0.11.0.tar.gz Download GUI], [http://link/to/release/notes GUI release notes], [ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-back-0.11.0.tar.gz Download Backend], [http://link/to/release/notes Backend release notes])
+* '''GNUstep Base and Make 1.13.0 released:''' Description. ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-back-0.11.0.tar.gz Download Base], [http://link/to/release/notes Base release notes], [ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-back-0.11.0.tar.gz Download Make], [http://link/to/release/notes Make release notes])
+* '''New article on [[Subversion]]:''' Goes over the basics of how to work with the GNUstep SVN repository.
+* '''Title:''' Description. (Relevant external links (internal links go somewhere in description))
+
+== Older News ==
+None. (Yearly archives here?)

@@ -1,11 +1,12 @@
 == Testlayout for the main page (work in progress) ==
-I'm working on a new main page to make the wiki look a bit more welcoming. This is just a temporary solution until the GNUstep homepage moves to the wiki (if at all), then the plain but elegant look of www.gnustep.org should be ported.
+I'm working on a new main page to make the wiki look a bit more welcoming. This is just a temporary solution until the GNUstep homepage moves to the wiki (if at all), then the plain but elegant look of www.gnustep.org should be ported. The idea here is to move away from the "wiki == place for jotting down quick notes" attitude.
 
 Here's a first mock-up. I lifted most of the style and tables-code from the Wikipedia frontpage, hope nobody hunts me down for that~ 
 
-* Regarding the news box, there should be a "older news" thingy. I saw that Wikipedia uses some sort of template or something to include the article of the day. This could be abused for a special news tempate with 2 headings (recent and old news), where the 10 most recent news are kept under the first and the rest under the second heading. Then, some sort of template-referencing-voodoo is used to include the new stuff somehow. But this is pure speculation on my part.
+* Regarding the news box, I was considering having a page with 2 headers ("news" and "older news") and including the content from one heading as the news to minimize the tedious moving of old news to the archives. Well, it seems that there's no direct way of doing this, making macro programming necessary... which I am not bored enough to do. Meh. I'll leave it at simply including the news template since it's easier to edit that than to wade though all the tables-code here.
 * The PoeIcon is a placeholder.
-* Put the "Users" and "Developers" boxes in the navigation on the left or maybe in a template or a simple float? I opt for the nav box but got to see how that works :o
+* Put the "Users" and "Developers" boxes in the navigation on the left or maybe in a template or a simple float? I opt for the nav box since that's what it's for: [[MediaWiki:Sidebar]] + some CSS makeup.
+* If a new part of core or dev-apps is released, someone's gotta update the gnustep-core/dev-apps package AND the corresponding windows installer :P
 
 __NOTOC__ __NOEDITSECTION__
 {| style="width: 100%; border:1px solid black; background-color:lavender; padding:10pt;"
@@ -16,23 +17,14 @@ __NOTOC__ __NOEDITSECTION__
 * '''Developer applications:''' [http://link/to/release gstep-dev-X.X.X.tar.bz2] or [http://link/to/release Windows Installer] ([http://link/to/release/notes release notes]).
 |}
 
-{|style="border-spacing:8px;margin:0px -8px"
-|style="width:80%;vertical-align:top;color:#000";|
-{|width="100%" cellpadding="2" cellspacing="5" style="vertical-align:top";valign=top
-! <h1 style="text-align:left">News</h1>
-|-
-|style="color:#000"|
-* '''Backend v.0.11.0 released:''' This release includes several bugfixes to art and xlib and some work done on the GDI interface by Christopher Armstrong. ([ftp://ftp.gnustep.org/pub/gnustep/core/gstep-back-0.11.0.tar.gz Download], [http://link/to/release/notes release notes])
-* '''New article on [[Subversion]]:''' Goes over the basics of how to work with the GNUstep SVN repository.
-* '''Title:''' Description. (Relevant external links (internal links go somewhere in description))
-
-Using [[Template:GNUstep_News]] :
-
+{|valign=top
+|style="width:80%; vertical-align:top; color:#000";|
+{|
+|
 {{GNUstep_News}}
-
 |-
 |}
-| valign="top" |
+|
 {|
 |style="width:55%;border:1px solid #cef2e0;background-color:#f5fffa;vertical-align:top;color:#000;"|
 {|width="100%" cellpadding="2" cellspacing="5" style="vertical-align:top;background-color:#f5fffa"

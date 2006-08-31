@@ -1,1 +1,1 @@
-GNUstep applications! This should replace the app database on www.gnustep.org.
+GNUstep applications! This should replace [http://www.gnustep.org/GSWeb/GSApps.woa the GNUstep Application Database].

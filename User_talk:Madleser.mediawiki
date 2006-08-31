@@ -53,9 +53,9 @@ Using [[Template:GNUstep_News]] :
 |-
 |style="color:#000"|
 * [[Project Development]]
-* [[Developer Guides]]
-* [[Base API]]
-* [[GUI API]]
+* [[Developer Guides|Guides]]
+* [[Foundation|Base API]] (Foundation)
+* [[AppKit|GUI API]] (AppKit)
 |-
 |}
 |}
@@ -65,6 +65,8 @@ Using [[Template:GNUstep_News]] :
 
 This looks great. GJC
 
-''Indeed -- CBV''
+''Indeed -- [[User:Cbv|cbv]]''
 
 Thanks. Now, lemme skim the help on wikipedia/mediawiki (there's a lot in there, urg) for some suitable template-voodoo to select a specific heading.. I'm also planning to import wikipedia's [http://en.wikipedia.org/wiki/Template:Infobox_software software infobox template], create a new category "Applications" and use that as a replacement for the app db on www.gnustep.org. I'm also looking for template messages ("this is a stub", "this needs to be cleaned up", ...) and such to flag articles ([[Writing portable code]] is out of date concerning Nibs), how to have these articles appear on a special page and so on. Also, I want to move the "users" and "developers" box to the [[MediaWiki:Sidebar]] and maybe use some CSS for coloring them. [[User:Madleser|Madleser]]
+
+''seconded -- [[User:Cbv|cbv]]''

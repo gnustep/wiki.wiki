@@ -1,0 +1,4 @@
+* GWorkspace 0.8.3 released
+* Gorm 1.1.0 with full NIB support released
+* GNUstep GUI Version 0.11.0, Back Version 0.11.0 released
+* GNUstep Base Version 1.13.0 and Make Version 1.13.0 released

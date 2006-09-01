@@ -5,3 +5,5 @@ GJC
 Well, yeah. I could think of using this as a place for snippets and such, but.. I think there already are Cocoa wikis for that. BTW, you can sign your comments with 3 tildes. [[User:Madleser|Madleser]]
 
 Oh, and, the introductory text and features stuff can serve as a jumppad for other articles on AppKit, so just the class listing has to go if we're not going to use them for snippets and such :) [[User:Madleser|Madleser]]
+
+I added the list of classes and protocols for a quicker access to snippets. [[User:Cbv|cbv]]

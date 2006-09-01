@@ -1,3 +1,5 @@
 Why do we need this page???   Wouldn't it be better to link to the documentation that's already available and is generated with each release than to recreate it in wiki format?
 
 GJC
+
+Well, yeah. I could think of using this as a place for snippets and such, but.. I think there already are Cocoa wikis for that. BTW, you can sign your comments with 3 tildes. [[User:Madleser|Madleser]]

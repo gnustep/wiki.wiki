@@ -1,6 +1,12 @@
 {| style="border:1px solid black; background-color:lavender; padding:10pt;"
 |+
-| '''GNUstep''' is a [[Portability|cross-platform]], object-oriented set of [[Frameworks|frameworks]] for desktop application [[Development tools|development]]. The set of frameworks, based on [[OpenStep]] (now [[Cocoa]]), enables developers to rapidly build sophisticated software by employing a large library of reusable software components. GNUstep is already used [[GNUstep in production|in production]] environments at several organizations.
+| '''GNUstep''' is a [[Portability|cross-platform]], object-oriented set of [[Frameworks|frameworks]] for desktop application [[Development tools|development]].<br>This set of frameworks, based on [[OpenStep]] (now [[Cocoa]]), enables developers to rapidly build sophisticated software by employing a large library of reusable software components. GNUstep is already used [[GNUstep in production|in production]] environments at several organizations.
+
+Sounds interesting? Have a look at the more in-depth [[Introduction to GNUstep|introduction]]!
+
+* '''Core packages :''' [http://ftpmain.gnustep.org/pub/gnustep/core/gnustep-make-1.13.0.tar.gz Make Version 1.13.0], [http://ftpmain.gnustep.org/pub/gnustep/core/gnustep-base-1.13.0.tar.gz Base Version 1.13.0], [http://ftpmain.gnustep.org/pub/gnustep/core/gnustep-gui-0.11.0.tar.gz GUI Version 0.11.0], [http://ftpmain.gnustep.org/pub/gnustep/core/gnustep-back-0.11.0.tar.gz Back Version 0.11.0]
+
+* '''Developer applications:''' [http://ftpmain.gnustep.org/pub/gnustep/dev-apps/gorm-1.1.0.tar.gz Gorm 1.1.0], [http://ftpmain.gnustep.org/pub/gnustep/dev-apps/ProjectCenter-0.4.3.tar.gz ProjectCenter 0.4.3]
 |}
 
 __NOTOC__ 

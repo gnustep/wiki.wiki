@@ -17,11 +17,12 @@ The core libraries contain classes for developing a complete graphical applicati
 
 === ...a desktop ===
 
-Many GNUstep [[applications]] have been written to provide a powerful user experience for working on your computer. These include our workspace manager, [[GWorkspace]], and mail client, [[GNUMail]]. GNUstep does NOT have a window manager. You can use any window manager you want, although we recommend that you use [[WindowMaker]] for a better experience (The WindowMaker project is not associated with GNUstep). Many other applications that are useful for a desktop are not contained on this web site, nor are the controlled by the GNUstep project - there are too many ideas about what a desktop should look like that we have not made up our minds about which one to endose yet. Here are some current ones:
+Many GNUstep [[applications]] have been written to provide a powerful user experience for working on your computer. These include our workspace manager, [[GWorkspace]], and mail client, [[GNUMail]]. GNUstep does NOT have a window manager. You can use any window manager you want, although we recommend that you use [[WindowMaker]] for a better experience -- the WindowMaker project, however, is not associated with GNUstep. Many other applications that are useful for a desktop are not contained on this web site, nor are they controlled by the GNUstep project - there are too many ideas about what a desktop should look like that we have not made up our minds about which one to endorse yet.
+
+Here are some current ones:
 
 * [http://www.nongnu.org/backbone/ Project Backbone]
 * [http://www.etoile-project.org/ Etoile]
-
 
 == GNUstep is not a window manager ==
 

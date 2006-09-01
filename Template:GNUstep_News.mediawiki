@@ -1,5 +1,12 @@
 == News ==
 
+* ''' IMImage Inspector released'''
+: An image Inspector for GWorkspace.app.
+: ([http://www.gnustep.it/enrico/gworkspace/inspectors/IMImageViewer.tar.gz Download], [http://article.gmane.org/gmane.comp.lib.gnustep.general/26736 release notes])
+
+* '''FT 0.2.0, Encore 0.3.0 and BDB 0.2.1 released'''
+: ([http://fortytwo.sourceforge.net/ Download and release notes])
+
 * '''GWorkspace 0.8.3 released'''
 : Everybody loves bugfixes
 : ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-back-0.11.0.tar.gz Download], [http://www.gnustep.it/enrico/gworkspace/ release notes])

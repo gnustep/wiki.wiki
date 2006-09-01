@@ -1,7 +1,5 @@
 __NOTOC__
 
-== Getting Help ==
-
 Like many free software projects, the mailing lists are the main means of getting support from the rest of the community. Details of the main project lists are below. If unsure, send it to discuss-gnustep and include an invitation to direct you to a more appropriate list. Please notice that some lists are at gnu.org and some are at gna.org else you may get an error back.
 
 

@@ -10,11 +10,11 @@ To subscribe to, unsubscribe from or view the archives of any of the mailing lis
 
 === For Users and Developers ===
 
-* [http://mail.gnu.org/mailman/listinfo/info-gnustep info-gnustep@gnu.org]
-: For infos and announcements related to GNUstep libraries and applications.
-
 * [http://mail.gnu.org/mailman/listinfo/discuss-gnustep discuss-gnustep@gnu.org] 
 : This is the most active list for all general discussions and questions. We also would like to hear about ideas for applications for the GNUstep environment and related issues.
+
+* [http://mail.gnu.org/mailman/listinfo/info-gnustep info-gnustep@gnu.org]
+: For infos and announcements related to GNUstep libraries and applications.
 
 * [http://mail.gnu.org/mailman/listinfo/apps-gnustep apps-gnustep@gnu.org]
 : For discussions related to GNUstep applications.

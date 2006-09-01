@@ -31,7 +31,7 @@ Sounds interesting? Have a look at the more in-depth [[Introduction to GNUstep|i
 * [[FAQ]]
 * [[Get Help]]
 * [[Site_support|Donate]]
-* [http://bug/tracker Report Bugs]
+* [https://savannah.gnu.org/bugs/?group=gnustep Report Bugs]
 |-
 |}<!-- Start of right-column -->
 |-

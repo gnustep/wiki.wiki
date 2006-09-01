@@ -13,9 +13,7 @@ Some other places might be relevant, though they seem to be rarely used and migh
 
 == Mailing Lists ==
 
-You can sign up for the following mailing lists to ask questions and get answers. GNUstep mailing lists are being archived and made searchable, just click on the links below. Alternatively, most of them are also archived at [http://www.nabble.com/GNUstep-f1880.html Nabble] and [http://news.gmane.org/search.php?match=gnustep GMANE], and questions you post there will get forwarded to the corresponding mailing list. 
-
-The most relevant lists are are listed on the [[Get Help# Email lists for developing GNUstep|Get Help]] page.
+The most relevant lists for developers are are listed on the [[Get Help#Mailing Lists|Get Help]] page.
 
 == IRC ==
 

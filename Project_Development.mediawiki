@@ -5,15 +5,11 @@ The GNUstep project is being developed by many individuals from all around the w
 The most important things for the GNUstep developer to know are:
 * [https://savannah.gnu.org/bugs/?group=gnustep The bug tracker] 
 * [[Using Subversion]] to access the source-code repository
-* The [[#Mailing Lists|mailing lists]] to communicate with other developers
+* The [[Get Help#Mailing Lists|mailing lists]] to communicate with other developers
 * [https://savannah.gnu.org/task/?group=gnustep The tasks tracker] for things that need to be done
 
 Some other places might be relevant, though they seem to be rarely used and might be deprecated at some point in the future:
 * [https://savannah.gnu.org/patch/?group=gnustep The patches page]
-
-== Mailing Lists ==
-
-The most relevant lists for developers are are listed on the [[Get Help#Mailing Lists|Get Help]] page.
 
 == IRC ==
 

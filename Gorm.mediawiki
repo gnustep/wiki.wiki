@@ -1,0 +1,12 @@
+Gorm stands for "Graphical Object Relationship Modeller" and is GNUstep's easy-to-use interface designer. 
+
+
+As part of the GNUstep project, Gorm is meant to be the counter part to NeXT's [[Interface Builder]]. With Gorm designing tough and complex graphical interfaces for your applications can easy and quickly be done using drag & drop, powerful inspectors and teamwork with [[ProjectCenter]].
+
+
+* [[Gorm Manual]]
+* [[Gorm FAQ]]
+* [[Gorm Installation On Windows]]
+
+[[Category:Applications]]
+[[Category:Development]]

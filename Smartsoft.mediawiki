@@ -1,0 +1,8 @@
+[http://www.smartsoft.de Smartsoft] develops misson critical software.
+=== GNUstep Applications ===
+* SmartObjects3
+* TimberNav
+* WoodManager
+* Timber Modules
+* Scientific Assistant
+* EasyDispatcher

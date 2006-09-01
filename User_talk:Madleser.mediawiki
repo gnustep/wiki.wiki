@@ -48,4 +48,4 @@ Thanks. Now, lemme skim the help on wikipedia/mediawiki (there's a lot in there,
 
 == Software Template Test ==
 
-Steal this from [http://en.wikipedia.org/wiki/Template:Infobox_software] and copy all the .infobox stuff from [http://en.wikipedia.org/w/index.php?title=MediaWiki:Common.css&usemsgcache=yes&action=raw&ctype=text/css&smaxage=2678400] to [[MediaWiki:Common.css]]. I can't edit the .css file.
+Steal this from [http://en.wikipedia.org/wiki/Template:Infobox_software] and copy all the .infobox stuff from [http://en.wikipedia.org/w/index.php?title=MediaWiki:Common.css&usemsgcache=yes&action=raw&ctype=text/css&smaxage=2678400] to [[MediaWiki:Monobook.css]]. I can't edit the .css file.

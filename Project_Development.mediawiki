@@ -15,28 +15,7 @@ Some other places might be relevant, though they seem to be rarely used and migh
 
 You can sign up for the following mailing lists to ask questions and get answers. GNUstep mailing lists are being archived and made searchable, just click on the links below. Alternatively, most of them are also archived at [http://www.nabble.com/GNUstep-f1880.html Nabble] and [http://news.gmane.org/search.php?match=gnustep GMANE], and questions you post there will get forwarded to the corresponding mailing list. 
 
-The most relevant lists are:
-
-* [http://mail.gnu.org/mailman/listinfo/discuss-gnustep discuss-gnustep@gnu.org] 
-: This is the most active list for all general discussions and questions. We also would like to hear about ideas for applications for the GNUstep environment and related issues.
-
-* [http://mail.gnu.org/mailman/listinfo/gnustep-dev gnustep-dev@gnu.org]
-: This mailing list has been established to keep the noise low when it comes to core topics and generally boring discussions about technical aspects of GNUstep.
-
-* [http://mail.gnu.org/mailman/listinfo/bug-gnustep bug-gnustep@gnu.org]
-: A mailing list for submitting bug reports and patches. Reports filed in the bug tracker are also sent here.
-
-* [http://mail.gnu.org/mailman/listinfo/info-gnustep info-gnustep@gnu.org]
-: For infos and announcements related to GNUstep libraries and applications.
-
-* [http://mail.gnu.org/mailman/listinfo/apps-gnustep apps-gnustep@gnu.org]
-: For discussions related to GNUstep applications.
-
-* [http://mail.gnu.org/mailman/listinfo/help-gnustep help-gnustep@gnu.org]
-: For help with GNUstep libraries and applications. This list is rarely read, so it is better to use discuss-gnustep.
-
-* [http://mail.gnu.org/mailman/listinfo/gnustep-webmasters gnustep-webmasters@gnustep.org]
-: For comments and discussions about GNUstep web pages.
+The most relevant lists are are listed on the [[Get Help# Email lists for developing GNUstep|Get Help]] page.
 
 == IRC ==
 

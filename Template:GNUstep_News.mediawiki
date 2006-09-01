@@ -1,14 +1,15 @@
 == News ==
 
-* '''GWorkspace 0.8.3 released:''' Everybody loves bugfixes. ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-back-0.11.0.tar.gz Download], [http://www.gnustep.it/enrico/gworkspace/ release notes])
+* '''GWorkspace 0.8.3 released'''<br>Everybody loves bugfixes.<br>([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-back-0.11.0.tar.gz Download], [http://www.gnustep.it/enrico/gworkspace/ release notes])
 
-* '''Gorm 1.1.0 released:''' Working Nib support! ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-back-0.11.0.tar.gz Download], [http://www.gnustep.org/experience/Gorm-ANNOUNCE release notes])
+* '''Gorm 1.1.0 released'''<br>Working Nib support!<br>([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-back-0.11.0.tar.gz Download], [http://www.gnustep.org/experience/Gorm-ANNOUNCE release notes])
 
-* '''GNUstep GUI and Backend 0.11.0 released:''' This release includes several bugfixes to art and xlib and some work done on the GDI interface by Christopher Armstrong. Also features more AppKit classes. ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-gui-0.11.0.tar.gz Download GUI], [http://www.gnustep.org/resources/documentation/gnustep-gui-ANNOUNCE GUI release notes], [ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-back-0.11.0.tar.gz Download Backend], [http://www.gnustep.org/resources/documentation/gnustep-back-ANNOUNCE Backend release notes])
+* '''GNUstep GUI and Backend 0.11.0 released'''<br>This release includes several bugfixes to art and xlib and some work done on the GDI interface by Christopher Armstrong. Also features more AppKit classes.<br>([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-gui-0.11.0.tar.gz Download GUI], [http://www.gnustep.org/resources/documentation/Developer/Gui/ReleaseNotes/ReleaseNotes.html GUI release notes], [ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-back-0.11.0.tar.gz Download Backend], [http://www.gnustep.org/resources/documentation/Developer/Back/ReleaseNotes/ReleaseNotes.html Backend release notes])
 
-* '''GNUstep Base and Make 1.13.0 released:''' Description. ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-back-0.11.0.tar.gz Download Base], [http://www.gnustep.org/resources/documentation/gnustep-base-ANNOUNCE Base release notes], [ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-back-0.11.0.tar.gz Download Make], [http://www.gnustep.org/resources/documentation/gnustep-make-ANNOUNCE Make release notes])
+* '''GNUstep Base and Make 1.13.0 released'''<br>Several classes added that deal with URL handling.<br>([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-back-0.11.0.tar.gz Download Base], [http://www.gnustep.org/resources/documentation/Developer/Base/ReleaseNotes/ReleaseNotes.html Base release notes], [ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-back-0.11.0.tar.gz Download Make], [http://www.gnustep.org/resources/documentation/Developer/Make/ReleaseNotes/ReleaseNotes.htmlMake release notes])
 
-* '''New article on [[Using_Subversion|Subversion]]:''' Goes over the basics of how to work with the GNUstep SVN repository.
+* '''New article on [[Using_Subversion|Subversion]]'''<br>Goes over the basics of how to work with the GNUstep SVN repository.
+
 
 == Older News ==
 None.

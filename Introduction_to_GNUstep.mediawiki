@@ -1,7 +1,3 @@
-__NOTOC__
-
-== Introduction to GNUstep ==
-
 GNUstep is a free, object-oriented, cross-platform development environment that strives for simplicity and elegance. GNUstep is based on and completely compatible with the [[OpenStep]] specification developed by NeXT (now Apple Computer Inc.) as well as implementing many extensions including Mac OS X/Cocoa.
 
 * [http://www.gnustep.org/information/GNUstep-brochure.pdf Summary brochure] (2Mb PDF)

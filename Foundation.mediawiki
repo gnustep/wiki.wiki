@@ -128,7 +128,7 @@ Features:
 * [[NSUndoManager]]
 * [[NSUserDefaults]]
 * [[NSValue]]
-* [[NXMLParser]]
+* [[NSXMLParser]]
 * [[NXConstantString]]
 
 | valign="top" |

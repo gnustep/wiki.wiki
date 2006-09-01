@@ -1,9 +1,14 @@
-__NOTOC__
-
 Like many free software projects, the mailing lists are the main means of getting support from the rest of the community. Details of the main project lists are below. If unsure, send it to discuss-gnustep and include an invitation to direct you to a more appropriate list. Please notice that some lists are at gnu.org and some are at gna.org else you may get an error back.
 
+== Bug Reports ==
 
-== Email lists about using GNUstep ==
+Please, report any bugs that you find. Read more about [http://www.gnustep.org/developers/bugs.html how to report bugs] and then get started. User testing is vital for improving GNUstep. Thanks!
+
+== Mailing Lists ==
+
+To subscribe to, unsubscribe from or view the archives of any of the mailing lists, just click on the links below and follow the instructions. Alternatively, most of them are also archived at [http://www.nabble.com/GNUstep-f1880.html Nabble] and [http://news.gmane.org/search.php?match=gnustep GMANE], and questions you post there will get forwarded to the corresponding mailing list.
+
+=== For Users and Developers ===
 
 * [http://mail.gnu.org/mailman/listinfo/info-gnustep info-gnustep@gnu.org]
 : For infos and announcements related to GNUstep libraries and applications.
@@ -17,13 +22,7 @@ Like many free software projects, the mailing lists are the main means of gettin
 * [http://mail.gnu.org/mailman/listinfo/help-gnustep help-gnustep@gnu.org]
 : For help with GNUstep libraries and applications. This list is rarely read, so it is better to use discuss-gnustep.
 
-
-== Bug Reports ==
-
-Please, report any bugs that you find. Read more about [http://www.gnustep.org/developers/bugs.html how to report bugs] and then get started. User testing is vital for improving GNUstep. Thanks!
-
-
-== Email lists for developing GNUstep ==
+=== For Developers ===
 
 * [http://mail.gnu.org/mailman/listinfo/gnustep-dev gnustep-dev@gnu.org]
 : This mailing list has been established to keep the noise low when it comes to core topics and generally boring discussions about technical aspects of GNUstep.
@@ -42,19 +41,3 @@ Please, report any bugs that you find. Read more about [http://www.gnustep.org/d
 
 * [http://mail.gnu.org/mailman/listinfo/gnustep-webmasters gnustep-webmasters@gnustep.org]
 : For comments and discussions about GNUstep web pages.
-
-
-== About List Access ==
-
-Most people will simply email the list address shown, after subscribing as explained below.
-
-The "Newsgroup" links will work if you have a working newsreader configured and the group is available on your newsserver. If not, please ask your sysadmin or newsadmin or Internet Service Provider. We cannot support other people's newsservers, generally.
-
-The "Archive" links are the primary archives for the lists. These are hosted on the same set of servers as the list.
-
-An alternative archive for many of these lists are at [http://news.gmane.org/search.php?match=gnustep GMANE] but the names are not exact matches. You can also interact with the lists as newsgroups by using GMANE's servers, or read them as RSS feeds, or search them, or... see the [http://gmane.org/ GMANE home page] for instructions.
-
-
-== Subscribing to lists ==
-
-To (un)subscribe from/to one of these lists, send a message to the address with -request added before the @. For example, discuss-gnustep-request@gnu.org would be one. Put either subscribe or unsubscribe in the subject line. You can also subscribe using the web interface links above. To change your subscription options, go to the options page for the list you are interested in. For example, discuss-gnustep is at: http://mail.gnu.org/mailman/options/discuss-gnustep/<nowiki>''your_email_address''</nowiki>

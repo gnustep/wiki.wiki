@@ -1,0 +1,3 @@
+== TOCs ==
+
+Please don't disable TOCs. The TOC is placed before the first == 2nd Level Heading ==, so use that wisely~ [[User:Madleser|Madleser]]

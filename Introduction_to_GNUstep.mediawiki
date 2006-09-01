@@ -24,6 +24,7 @@ Here are some current ones:
 * [http://www.nongnu.org/backbone/ Project Backbone]
 * [http://www.etoile-project.org/ Etoile]
 
+
 == GNUstep is not a window manager ==
 
 GNUstep is [http://www.gnustep.org/information/wm.html not a window manager]. And the libraries are not used by WindowMaker at present, although WindowMaker shares a similar look.

@@ -9,7 +9,7 @@
 
 * '''GWorkspace 0.8.3 released'''
 : Everybody loves bugfixes
-: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-back-0.11.0.tar.gz Download], [http://www.gnustep.it/enrico/gworkspace/ release notes])
+: ([http://www.gnustep.it/enrico/gworkspace/gworkspace-0.8.3.tar.gz Download], [http://www.gnustep.it/enrico/gworkspace/ release notes])
 
 * '''Gorm 1.1.0 released'''
 : Working Nib support!

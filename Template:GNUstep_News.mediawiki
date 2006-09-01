@@ -13,7 +13,7 @@
 
 * '''Gorm 1.1.0 released'''
 : Working Nib support!
-: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-back-0.11.0.tar.gz Download], [http://www.gnustep.org/experience/Gorm-ANNOUNCE release notes])
+: ([ftp://ftp.gnustep.org/pub/gnustep/dev-apps/gorm-1.1.0.tar.gz Download], [http://www.gnustep.org/experience/Gorm-ANNOUNCE release notes])
 
 * '''GNUstep GUI and Backend 0.11.0 released'''
 : This release includes several bugfixes to art and xlib and some work done on the GDI interface by Christopher Armstrong. Support for keyed encoding has been added to all gui classes and Nib loading as well as RTFD read and write support has been implemented. For the most part, nibs are (or should be) compatible between GNUstep and Mac OS X. Additionally, better support for color schemes and themes has been added. In the near future theming should be integrated into gui itself.
@@ -25,7 +25,6 @@
 
 * '''New article on [[Using_Subversion|Subversion]]'''
 : Goes over the basics of how to work with the GNUstep SVN repository.
-
 
 == Older News ==
 None.

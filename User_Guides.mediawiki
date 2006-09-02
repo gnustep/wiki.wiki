@@ -1,0 +1,47 @@
+This page is intended as a collection of guides for users.
+
+== Installing GNUstep ==
+
+Installation can be easy or complex, depending on the system you use. If you encounter problems that aren't discussed here, please [[Get Help|ask for help on the mailing lists]].
+
+* [http://www.gnustep.org/resources/documentation/User/GNUstep/gnustep-howto_toc.html GNUstep Installation] instructions ([http://www.gnustep.org/resources/documentation/User/GNUstep/gnustep-howto.pdf PDF], [http://www.gnustep.org/resources/documentation/GNUstep-HOWTO-Italian.text Italian])
+* Make sure you also check the [http://www.gnustep.org/resources/documentation/User/GNUstep/machines_toc.html platform-specific] instructions as well.
+* Comprehensive [http://gnustep.made-it.com/BuildGuide/ build guide] for GNUstep on GNU/Linux.
+* [http://www.gnustep.org/resources/documentation/User/Gui/KeyboardSetup.html User Keyboard Setup]
+* [http://www.gnustep.org/resources/documentation/User/Gui/LanguageSetup.html Setup for East Asian Languages]
+* User Defaults ([http://www.gnustep.org/resources/documentation/User/Gui/DefaultsSummary.html GUI]) ([http://www.gnustep.org/resources/documentation/Developer/Back/General/DefaultsSummary.html Back])
+* [[FAQ|GNUstep Users' FAQ]] ([http://www.gnustep.org/resources/documentation/User/GNUstep/userfaq.pdf PDF])
+
+
+== Using GNUstep ==
+
+* [[Applications|User Applications]]
+* [http://www.gnustep.org/resources/documentation/User/GNUstep/filesystem_toc.html Filesystem Layout] ([http://www.gnustep.org/resources/documentation/User/GNUstep/filesystem.pdf PDF])
+* [[FAQ|GNUstep Users' FAQ]] ([http://www.gnustep.org/resources/documentation/User/GNUstep/userfaq.pdf PDF])
+* [[Get Help|Mailing Lists, IRC and Newsgroups]]
+
+
+== Other Info ==
+
+* News and info:
+** [http://www.gnustep.de/ GNUstep.de] - Alternative GNUstep info site, also in German
+** [http://freshmeat.net/browse/806/?topic_id=806 Freshmeat]
+* Projects:
+** [http://www.nongnu.org/backbone/ Backbone] - GNUstep Desktop project
+** [http://www.etoile-project.org/etoile/mediawiki/index.php?title=Main Étoilé] - GNUstep based user environment
+** [http://mirror.inode.at/data/gnustep/ GNUstep Live CD Project] - based on Morphix
+* Developer sites:
+** [http://www.gnustep.org/developers/ Developers]
+** [http://www.gnustep.it/ GNUstep.it] - Italian developer site
+** [http://www.advogato.org/proj/GNUstep/ Advogato] - basic GNUstep project info and links to some developer diaries
+** [http://www.collaboration-world.com/ Collaboration World] - home to GNUMail, Affiche and more
+** [http://www.roard.com/docs/ GNUstep HelpCenter]
+** [http://freshmeat.net/projects/gnustep-icons/ GNUstep Icons project]
+* [http://www.gnustep.org/resources/Success.html GNUstep success stories]
+
+
+== Stores ==
+
+* [http://www.cafepress.com/openlogic "Openlogic" GNUstep store] - A portion of these proceeds go to the FSF and GNUstep. GNUstep does not spoonsor these items.
+* [http://www.cafepress.com/gnustep "GNUstep" store] - The GNUstep project does not sponsor or benefit from these items.
+* [http://www.cafepress.com/opengnustep "OPENGNUstep" store] - The GNUstep project does not sponsor or benefit from these items.

@@ -4,4 +4,4 @@ The current version of GNUMail.app is already quite stable and rich in functiona
 
 The official homepage is [http://www.collaboration-world.com/gnumail/ located here].
 
-[[Category:Applications]]
+[[Category:Network_Applications]]

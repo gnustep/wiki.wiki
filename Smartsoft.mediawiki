@@ -1,8 +1,8 @@
 [http://www.smartsoft.de Smartsoft] develops misson critical software.
-=== GNUstep Applications ===
-* SmartObjects3
-* TimberNav
-* WoodManager
-* Timber Modules
-* Scientific Assistant
-* EasyDispatcher
+== GNUstep Applications ==
+* ''SmartObjects3'' is a versatile Database Application Development Environment. 
+* ''TimberNav'' is a onboard solution for trucks. It allows on-the-fly dispatching. The driver is able to enter delivery notes and the system is capable to navigate through the forest. The system includes CAN-Bus, GPRS and GPS connectivity.
+* ''WoodManager'' connects some scales with software to allow easy management of incoming and outgoing bulk cargo. 
+* ''Timber Modules''
+* ''Scientific Assistant'' is a WYSIWYG LaTeX Editor. Based upon a database its pretty powerful.
+* ''EasyDispatcher'' is a software for easy and powerful fleet management. Not only for 	armored car services.

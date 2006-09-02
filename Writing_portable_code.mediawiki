@@ -91,7 +91,7 @@ short overview:
 
 detailed instructions:
 # you need to write a new GNUstep make file for the project (very easy, still there is currently no automatic way to do so) 
-# you need to convert the NIB files to GNUstep format. At some point in time GORM will be able to read NIB files, but currently you need to use the gmodel intermediate format for this and for this the above mentioned tools are used.
+# you need to make sure the NIB files are readable by GNUstep.   Make certain that they are 10.2.x or later nibs so that they can be read by GUI.   Another option is to load them into Gorm and convert them into .gorm files.
 
 ==== Don'ts ====
 

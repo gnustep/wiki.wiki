@@ -1,2 +1,6 @@
 There may be a call to mention both Instance and Class variables due to the fundamental different roles they play in class-instance style of object oriented programming. Additionally, they're implemented in fairly wildly different ways.
 <pre>-Peter</pre>
+
+== necessary? ==
+
+Is this page really necessary? Synonyms could be redirected and users/devs can use the search function to the left if they're looking for a definition. [[User:Madleser|Madleser]]

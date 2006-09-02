@@ -1,0 +1,6 @@
+{| align=left width=100% style="border:3px solid blue; background-color:#E0E0FF; margin-right: 2em;"
+!style="margin:0 auto;" class="toccolours" align=center align=center colspan=2 style="background:#ccccff" |'''This category is being or has been relocated.''' 
+|-
+|align=center|
+''The contents are now (or should soon be) located at '''[[:Category:{{{1}}}]]'''.''
+|}

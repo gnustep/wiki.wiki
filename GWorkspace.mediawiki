@@ -35,4 +35,4 @@ A contents Inspector for VCF files.
 
 [http://www.gnustep.it/enrico/gworkspace/inspectors/VCFViewer.tar.gz Download]
 
-[[Category:Applications]]
+[[Category:Workspace_Application]]

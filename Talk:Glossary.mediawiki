@@ -12,3 +12,5 @@ And why is that :o? [[User:Madleser|Madleser]]
 Quicker access, think of it as a "reference book" [[User:Cbv|cbv]]
 
 Uhm, that's why I was questioning the need for a glossary. Redirecting synonyms (e.g. "Anonymous Object" then points to "Object") and using the search form would be quicker if you want a quick definition for something. [[User:Madleser|Madleser]]
+
+Oh, you mean using Redirects instead of anchors? Uhm, I used anchors on purpose. If a page is longer you then wouldn't have to scroll down to the section you actually are interested in. [[User:Cbv|cbv]]

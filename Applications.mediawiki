@@ -1,7 +1,1 @@
-There are several lists of applications:
-
-* [http://www.gnustep.org/GSWeb/GSApps.woa GNUstep Application Database]
-
-* [http://freshmeat.net/search/?fourohfour=1&q=gnustep GNUstep projects on Freshmeat]
-
-* http://livecd.gnustep.org/
+#REDIRECT [[Category:Applications]]

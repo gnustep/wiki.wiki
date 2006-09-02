@@ -19,7 +19,7 @@ You should be able to point it at the project directory you wish to convert and 
 
 All of the files are converted in place.  You must run all of the tops scripts in the ConversionScripts directory against the application code.  It is considerably simply to use the existing applications.  Unfortunately these scripts do not exist on Mac OS X, otherwise porting the Conversion application might be useful.
 
-When you start the scripts, if you're running them on black hardware you should go get a cup of coffe and watch a movie with your wife or go code something else for a while.   The conversion will take a good long while on an older machine.   I haven't timed it on the Mac, though.  Once this is done, there is still a long way to go.  Read on.
+When you start the scripts, if you're running them on black hardware you should go get a cup of coffee and watch a movie with your wife or go code something else for a while.   The conversion will take a good long while on an older machine.   I haven't timed it on the Mac, though.  Once this is done, there is still a long way to go.  Read on.
 
 OPENSTEP4.2/Mach had a class called NSCStringText.  This class was primarily for apps which were converted from NeXTSTEP to use as a stop-gap measure in OpenStep.  This is one of the main reasons why it isn't in GNUstep.  You will need to make sure that any classes modified by the scripts to use NSCStringText will use NSText and it's related classes as appropriate. OPENSTEP4.2/Mac also had some other extensions on the OpenStep standard such as NXStreams.  You will also need to convert any and all instances of NXStream to use NSData instead in order to make your app work with GNUstep.
 
@@ -40,7 +40,7 @@ Second you have all the additional frameworks and libraries programmers on Mac O
 * don't use altivec features or the vecLib.framework (a collection of functions for vector manipulation, an Apple specific extension)
 * don't use anything else we do not provide
 
-If you commited none of these portability evils, the rest is relatively straightforward:
+If you committed none of these portability evils, the rest is relatively straightforward:
 
 # [[Writing Makefiles|Write a new GNUstep make file]] for the project (very easy, still there is currently no automatic way to do so).
 # Make sure the Nib files are readable by GNUstep.  Make certain that they are 10.2.x or later nibs so that they can be read by GUI.  Another option is to load them into Gorm and convert them into .gorm files. If they're from OPENSTEP or Mac OS X 10.1 or earlier, you'll have to use [[#Porting the .nib files|nib2gmodel]]

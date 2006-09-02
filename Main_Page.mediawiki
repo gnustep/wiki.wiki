@@ -15,9 +15,9 @@ Sounds interesting? Have a look at the more in-depth [[Introduction to GNUstep|i
 |
 == News ==
 <span class="plainlinks"><div style="text-align:right; vertical-align:top; font-size:10px;"><nowiki>[</nowiki>[{{SERVER}}{{localurl:Template:GNUstep_News|action=edit}} '''Add Entry''']<nowiki>]</nowiki></div></span>
-
+<div style="font-size:smaller">
 {{GNUstep_News}}
-
+</div>
 == Older News ==
 [[Application_News|2006]],
 [[Application_News_2005|2005]],

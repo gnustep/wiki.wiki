@@ -102,3 +102,6 @@ Please try to stay '''alphabetically''' ...
 See also:
 [[Scripting of frameworks|How to make frameworks scriptable]],
 [[PrefixIndex|Index of prefixes used by different GNUstep-related libraries and frameworks]]
+
+
+[[Category:Development]]

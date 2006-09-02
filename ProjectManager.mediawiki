@@ -2,4 +2,6 @@ ProjectManager is an alternative Integrated Development Environment (IDE) for GN
 
 The official homepage is [http://home.gna.org/pmanager/ located here].
 
+{{stub}}
+
 [[Category:Development_Application]]

@@ -1,15 +1,9 @@
-__NOTOC__
-
-== Donations ==
-
 While GNUstep is a fairly large project, with 10-20 active developers and perhaps hundreds or more individuals and corporations that use GNUstep, it is not large enough to attract all the help we need. Yet our needs are growing each day. Our proposed solution is to begin accepting donations so that we can pay for some of the things that we can't get people to give us. Current ideas include a bounties for high-priority projects (list in the works), a server-farm for testing and packaging, and better documentation.
 
-
-== Donate Two Ways ==
+== Donate ==
 
 * Donate via the [https://www.fsf.org/donate/directed-donations/gnustep.html FSF]
 * Donate via [http://www.spi-inc.org/projects/gnustep SPI, Inc]. GNUstep is now associated with SPI and can accept donations through them!
-
 
 == Current Campaigns ==
 

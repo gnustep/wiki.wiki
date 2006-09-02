@@ -4,8 +4,6 @@ Some portability gotchas are listed below (please update when you run into a new
 
 == Porting Applications ==
 
-[[Gorm]] can open Cocoa Nibs created under Mac OS X 10.2.x and later directly. For older versions or NeXTSTEP/OPENSTEP Nibs, see [[#Porting_.nib_files_from_OPENSTEP_or_Mac_OS_X_10.1_and_earlier|below]].
-
 === Porting from NeXTSTEP (NX*) to GNUstep ===
 
 For this you should have access to an old OPENSTEP installation, or find a friend who has one, otherwise you're simply better off just rewriting the application from scratch. There are some scripts which can be used to convert an application from NeXTSTEP to OPENSTEP located in <tt>/NextDeveloper/OpenStepConversion/ConversionScripts</tt>. They use a scripting language called "tops".  I haven't been able, as yet, to locate a version of tops for Linux or any other operating system other than Mac OS X or OPENSTEP/Mach or NeXTSTEP. There are a few conversion applications which basically just use the tops scripts to do the conversion.  They are actually two versions of the same program, but the second one doesn't run on NeXT, so here's both.  These are:
@@ -43,7 +41,7 @@ Second you have all the additional frameworks and libraries programmers on Mac O
 If you committed none of these portability evils, the rest is relatively straightforward:
 
 # [[Writing Makefiles|Write a new GNUstep make file]] for the project (very easy, still there is currently no automatic way to do so).
-# Make sure the Nib files are readable by GNUstep.  Make certain that they are 10.2.x or later nibs so that they can be read by GUI.  Another option is to load them into Gorm and convert them into .gorm files. If they're from OPENSTEP or Mac OS X 10.1 or earlier, you'll have to use [[#Porting the .nib files|nib2gmodel]]
+# Make sure the Nib files are readable by GNUstep.  Make certain that they are 10.2.x or later nibs so that they can be read by GUI.  Another option is to load them into Gorm and convert them into .gorm files. If they're from OPENSTEP or Mac OS X 10.1 or earlier, see [[#Porting_.nib_files_from_OPENSTEP_or_Mac_OS_X_10.1_and_earlier|below]].
 # Provide an Info.plist.
 
 === Porting from GNUstep to Cocoa ===

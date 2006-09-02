@@ -1,3 +1,1 @@
-== TOCs ==
-
-Please don't disable TOCs. The TOC is placed before the first == 2nd Level Heading ==, so use that wisely~ [[User:Madleser|Madleser]]
+You don't need to place redirectors in obsolete categories if nobody uses or points to them :P Just write "Remove sometime" or something in them and tell an admin to search for that string. [[User:Madleser|Madleser]]

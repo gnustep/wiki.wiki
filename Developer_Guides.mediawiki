@@ -2,6 +2,10 @@ This page is intended as a collection of guides for developers.
 
 == Introductory Articles on GNUstep Development ==
 
+=== [[Writing Makefiles]] ===
+
+The Makefile package is a system of make commands that is designed to encapsulate all the complex details of building and installing various types of projects from libraries to applications to documentation. This frees the developer to focus on the details of their particular project. Only a fairly simple main makefile need to be written which specifies the type of project and files involved in the project.
+
 {{Stub}}
 
 == General ==

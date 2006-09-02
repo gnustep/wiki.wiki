@@ -1,5 +1,8 @@
 == News ==
 
+* '''[https://gna.org/projects/gnustep-nonfsf/ New Project Website]'''
+: Adam Fedor announced the opening of a [https://gna.org/projects/gnustep-nonfsf/ new project website], intended for people to put GNUstep-related frameworks and applications without having to sign a copyright assignment form to [http://www.fsf.org the FSF].
+
 * ''' [[GWorkspace#IMImage|IMImage]] Inspector released'''
 : An image Inspector for GWorkspace.app.
 : ([http://www.gnustep.it/enrico/gworkspace/inspectors/IMImageViewer.tar.gz Download], [http://article.gmane.org/gmane.comp.lib.gnustep.general/26736 release notes])

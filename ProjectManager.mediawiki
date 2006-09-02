@@ -4,4 +4,4 @@ The official homepage is [http://home.gna.org/pmanager/ located here].
 
 {{stub}}
 
-[[Category:Development_Application]]
+[[Category:Development_Applications]]

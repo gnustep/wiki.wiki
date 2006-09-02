@@ -72,3 +72,6 @@ The following is the current (as of July 18, 2006) list of ''direct'' dependenci
 
 = Documentation =
 * tetex -- if you want to create the API documentation
+
+
+[[Category:Development]]

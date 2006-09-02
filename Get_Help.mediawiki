@@ -1,9 +1,5 @@
 Like many free software projects, the mailing lists are the main means of getting support from the rest of the community. Details of the main project lists are below. If unsure, send it to discuss-gnustep and include an invitation to direct you to a more appropriate list. Please notice that some lists are at gnu.org and some are at gna.org else you may get an error back.
 
-== Bug Reports ==
-
-Please, report any bugs that you find. Read more about [http://www.gnustep.org/developers/bugs.html how to report bugs] and then get started. User testing is vital for improving GNUstep. Thanks!
-
 == Mailing Lists ==
 
 To subscribe to, unsubscribe from or view the archives of any of the mailing lists, just click on the links below and follow the instructions. Alternatively, most of them are also archived at [http://www.nabble.com/GNUstep-f1880.html Nabble] and [http://news.gmane.org/search.php?match=gnustep GMANE], and questions you post there will get forwarded to the corresponding mailing list.
@@ -41,3 +37,19 @@ To subscribe to, unsubscribe from or view the archives of any of the mailing lis
 
 * [http://mail.gnu.org/mailman/listinfo/gnustep-webmasters gnustep-webmasters@gnustep.org]
 : For comments and discussions about GNUstep web pages.
+
+== IRC ==
+
+Some, but not all, GNUstep developers can also be reached through IRC at [irc://irc.freenode.net/gnustep]. If that link doesn't work for you, connect manually to <tt>irc.freenode.net</tt> (or <tt>irc.gnu.org</tt> or <tt>irc.debian.org</tt>, same network) and <tt>/join #GNUstep</tt>.
+
+Examples of IRC clients you can use: [http://www.xchat.org/ xchat] (UNICES and Windows), [http://gaim.sourceforge.net gaim] (UNICES and Windows), [http://www.mirc.com/ mirc] (Windows) or [http://www.aeruder.net/talksoup/ TalkSoup] on GNUstep's [http://livecd.gnustep.org/ LiveCD for Intel].
+
+== Newsgroups ==
+
+[http://news.gmane.org/search.php?match=gnustep GMANE] carries the GNUstep mailinglists by NNTP
+
+* comp.lang.objective-c* : The Objective-C language and environment.
+* gnu.gnustep.announce* : Info and announcements (Moderated)
+* gnu.gnustep.bug* : Bug reports for gnustep.
+* gnu.gnustep.discuss* : Discussion of gnustep.
+* gnu.gnustep.help* : Requests for help with gnustep.

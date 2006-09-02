@@ -4,5 +4,35 @@ GWorkspace is probably one of the most useful and usable workspace managers avai
 
 Please see [http://www.gnustep.it/enrico/gworkspace/ its homepage] or the [http://gnustep.made-it.com/GWorkspace/GWorkspace.html GWorkspace User Guide] for more information.
 
+== Additional Inspectors ==
+
+=== IMImage ===
+
+IMImage image Inspector for GWorkspace.app to preview many types of 
+graphics formats not supported by NSImage utilizing Image Magick. The 
+following graphics formats are currently supported: art, bmp, cgm, 
+eps, fig, fpx, hpgl, ico, miff, mng, mvg, pbm, pcd, pcl, pcx, pgm, 
+pict, pix, pnm, ppm, psd, rla, rle, svg, tga, wmf, wpg, xbm, xcf, xpm, 
+and xwd. It can also be used to preview Type 1 and Truetype fonts.
+
+[http://www.gnustep.it/enrico/gworkspace/inspectors/IMImageViewer.tar.gz Download]
+
+=== SGContentViewer ===
+
+A contents Inspector that can play Ogg Vorbis, mp3, speex, flac, shorten, voc, midi, and mod files.
+
+[http://www.gnustep.it/enrico/gworkspace/inspectors/SGContentViewer.tar.gz Download]
+
+=== RpmViewer ===
+
+A contents Inspector to see the contents of rpm packages.
+
+[http://www.gnustep.it/enrico/gworkspace/inspectors/RpmViewer.tar.gz Download]
+
+=== VCFViewer ===
+
+A contents Inspector for VCF files.
+
+[http://www.gnustep.it/enrico/gworkspace/inspectors/VCFViewer.tar.gz Download]
 
 [[Category:Applications]]

@@ -56,3 +56,6 @@ This repository contains packages made in unstable, so it's possible that the de
 
 = SuSE =
 ''To be provided.''
+
+
+[[Category:Development]]

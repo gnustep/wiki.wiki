@@ -42,7 +42,6 @@ Sounds interesting? Have a look at the more in-depth [[Introduction to GNUstep|i
 * [[Developer Guides|Guides]]
 * [[Foundation|Base API]] (Foundation)
 * [[AppKit|GUI API]] (AppKit)
-* [[Glossary]]
 |-
 |}
 |}

@@ -6,3 +6,5 @@ There may be a call to mention both Instance and Class variables due to the fund
 Is this page really necessary? Synonyms could be redirected and users/devs can use the search function to the left if they're looking for a definition. [[User:Madleser|Madleser]]
 
 Yes, I'm all in favour for keeping the glossary [[User:Cbv|cbv]]
+
+And why is that :o? [[User:Madleser|Madleser]]

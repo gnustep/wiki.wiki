@@ -9,7 +9,6 @@ Sounds interesting? Have a look at the more in-depth [[Introduction to GNUstep|i
 * '''Developer applications:''' [http://ftpmain.gnustep.org/pub/gnustep/dev-apps/gorm-1.1.0.tar.gz Gorm 1.1.0], [http://ftpmain.gnustep.org/pub/gnustep/dev-apps/ProjectCenter-0.4.3.tar.gz ProjectCenter 0.4.3]
 |}
 
-
 {|valign=top
 |style="width:80%; vertical-align:top; color:#000";|
 {|

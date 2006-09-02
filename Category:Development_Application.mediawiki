@@ -1,2 +1,1 @@
-[[Category:Applications]]
-[[Category:Development]]
+{{category redirect|Development_Applications}}

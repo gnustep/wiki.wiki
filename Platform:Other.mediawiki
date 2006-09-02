@@ -135,3 +135,6 @@ bash-2.05b#
 ** more strong testing is needed. please add instructon below if you know how to run objective-c's testsuite in crosstool.
 
 References: http://lists.gnu.org/archive/html/discuss-gnustep/2005-02/msg00124.html
+
+
+[[Category:Development]]

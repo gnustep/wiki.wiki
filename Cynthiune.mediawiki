@@ -1,0 +1,5 @@
+The first free software and romantic music player for GNUstep and MacOSX.
+
+{{stub}}
+
+[[Category:Audio_Applications]]

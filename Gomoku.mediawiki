@@ -1,0 +1,5 @@
+Gomoku.app is an extended TicTacToe game for GNUstep.
+
+{{stub}}
+
+[[Category:Games_Applications]]

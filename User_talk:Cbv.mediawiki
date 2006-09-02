@@ -1,1 +1,3 @@
 You don't need to place redirectors in obsolete categories if nobody uses or points to them :P Just write "Remove sometime" or something in them and tell an admin to search for that string. [[User:Madleser|Madleser]]
+
+I know. Did that in case we might need it at some point in time.

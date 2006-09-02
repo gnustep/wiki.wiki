@@ -1,5 +1,8 @@
 === September 02, 2006 ===
 
+* '''[[KoKit#Tryst|Tryst]] version 1.0.8.pl1'''
+: Patches added, that fix a bug with respect to monitoring TXT updates and add IPv6 support for Solaris and FreeBSD.
+
 * '''[https://gna.org/projects/gnustep-nonfsf/ New Project Website]'''
 : Adam Fedor announced the opening of a [https://gna.org/projects/gnustep-nonfsf/ new project website], intended for people to put GNUstep-related frameworks and applications without having to sign a copyright assignment form to [http://www.fsf.org the FSF].
 

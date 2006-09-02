@@ -65,23 +65,22 @@ You should preserve your original directory structure if you want to distribute 
 
 == Stumbling Blocks ==
 
-* Apple's Cocoa.h
+=== Apple's Cocoa.h ===
 
-it is there to enable pre-compiled headers and speed up compile time thusly. Anyway, it contains just two lines:
+It is there to enable pre-compiled headers and speed up compile time thusly. Anyway, it contains just two lines:
 
  #import <Foundation/Foundation.h>
  #import <AppKit/AppKit.h>
 
 So you can easily work around this by providing your own or replace your include of <Cocoa/Cocoa.h> with just the above, which will also work on OS-X.
 
-* When you need to distinguish between Cocoa and GNUstep, you may use the following
+=== Distinguishing Between Cocoa and GNUstep ===
 
  #ifdef GNUSTEP
      ''/* GNUstep code goes here ... */''
  #else
      ''/* OS-X Cocoa native code goes here ... */''
  #endif
-
 
 === Porting .nib files from OPENSTEP or Mac OS X 10.1 and earlier ===
 

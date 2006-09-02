@@ -2,4 +2,4 @@ ProjectCenter is a clone of the ProjectBuilder application under OPENSTEP4.2/Mac
 
 * [[ProjectCenter FAQ]]
 
-[[Category:Development_Application]]
+[[Category:Development_Applications]]

@@ -4,32 +4,16 @@ Some portability gotchas are listed below (please update when you run into a new
 
 == Porting Applications ==
 
-You can generally convert NIB bundles from NeXTSTEP and OPENSTEP to
-GNUstep using the nib2gmodel tool. 
-
-* nib2gmodel Something.nib Something.gmodel
-* Open the gmodel file in Gorm on GNUstep and save it as gorm
-
-The nib2gmodel step must be done on either an OPENSTEP or Cocoa platform.
+[[Gorm]] can open Cocoa Nibs created under Mac OS X 10.2.x and later directly. For older versions or NeXTSTEP/OPENSTEP Nibs, see [[#Porting_.nib_files_from_OPENSTEP_or_Mac_OS_X_10.1_and_earlier|below]].
 
 === Porting from NeXTSTEP (NX*) to GNUstep ===
 
-For this you should have access to an old OPENSTEP installation, or find a friend who has one, otherwise you're simply better off just rewriting the application from scratch.
+For this you should have access to an old OPENSTEP installation, or find a friend who has one, otherwise you're simply better off just rewriting the application from scratch. There are some scripts which can be used to convert an application from NeXTSTEP to OPENSTEP located in <tt>/NextDeveloper/OpenStepConversion/ConversionScripts</tt>. They use a scripting language called "tops".  I haven't been able, as yet, to locate a version of tops for Linux or any other operating system other than Mac OS X or OPENSTEP/Mach or NeXTSTEP. There are a few conversion applications which basically just use the tops scripts to do the conversion.  They are actually two versions of the same program, but the second one doesn't run on NeXT, so here's both.  These are:
 
-There are some scripts which can be used to convert an application from NeXTSTEP to OPENSTEP located in:
+* [ftp://next-ftp.peak.org/openstep/mach/apps/devtools/Conversion.0.5.NI.tar.gz]
+* [ftp://next-ftp.peak.org/openstep/mach/apps/devtools/ConversionII.1.0.I.tar.gz]
 
-   /NextDeveloper/OpenStepConversion/ConversionScripts
-
-They use a scripting language called "tops".  I haven't been able, as yet, to locate a version of tops for Linux or any other operating system other than Mac OS X or OPENSTEP/Mach or NeXTSTEP.
-
-There are a few conversion applications which basically just use the tops scripts to do the conversion.  They are actually two versions of the same program, but the second one doesn't run on NeXT, so here's both.  These are:
-
-[ftp://next-ftp.peak.org/openstep/mach/apps/devtools/Conversion.0.5.NI.tar.gz]
-[ftp://next-ftp.peak.org/openstep/mach/apps/devtools/ConversionII.1.0.I.tar.gz]
-
-You should be able to point it at the project directory you wish to convert and start the conversion.  The GUI is very straightforward.
-
-You can also run the tops scripts on a Mac simply by saying:
+You should be able to point it at the project directory you wish to convert and start the conversion.  The GUI is very straightforward. You can also run the tops scripts on a Mac simply by saying:
 
    tops -verbose -scriptfile {scriptfilename} {filestoconvert}
 
@@ -37,23 +21,34 @@ All of the files are converted in place.  You must run all of the tops scripts i
 
 When you start the scripts, if you're running them on black hardware you should go get a cup of coffe and watch a movie with your wife or go code something else for a while.   The conversion will take a good long while on an older machine.   I haven't timed it on the Mac, though.  Once this is done, there is still a long way to go.  Read on.
 
-OPENSTEP4.2/Mach had a class called NSCStringText.  This class was primarily for apps which were converted from NeXTSTEP to use as a stop-gap measure in OpenStep.  This is one of the main reasons why it isn't in GNUstep.  You will need to make sure that any classes modified by the scripts to use NSCStringText will use NSText and it's related classes as appropriate.
-
-OPENSTEP4.2/Mac also had some other extensions on the OpenStep standard such as NXStreams.  You will also need to convert any and all instances of NXStream to use NSData instead in order to make your app work with GNUstep.
+OPENSTEP4.2/Mach had a class called NSCStringText.  This class was primarily for apps which were converted from NeXTSTEP to use as a stop-gap measure in OpenStep.  This is one of the main reasons why it isn't in GNUstep.  You will need to make sure that any classes modified by the scripts to use NSCStringText will use NSText and it's related classes as appropriate. OPENSTEP4.2/Mac also had some other extensions on the OpenStep standard such as NXStreams.  You will also need to convert any and all instances of NXStream to use NSData instead in order to make your app work with GNUstep.
 
 If your app is fairly small, you shouldn't be in for a great shock, but if your app is heavily reliant on the old Text object from NeXTSTEP, you have a lot of work ahead.  Other gaps which the scripts might leave are problems with NSUserDefaults which it can't fix on it's own.
 
-=== Porting from OPENSTEP (NS*) to GNUstep ===
+=== Porting from Cocoa or OPENSTEP (NS*) to GNUstep ===
 
-See the section on Porting from Cocoa.  Basically, porting from OPENSTEP is the same with the exception of the "Don'ts" (as those are not available on OpenStep) and the "Stubling Blocks" sections.
+Porting from Cocoa or OPENSTEP to GNUstep has different aspects. First there is the compatibility of the basic Foundation Kit and Application Kit. We support a lot of classes, but not all of them and the same is true for specific methods, specifically newly introduced classes and methods in Cocoa may still be missing as GNUstep started out aiming at OpenStep compatibility.
 
-Unless otherwise noted here, follow the instructions there.
+Second you have all the additional frameworks and libraries programmers on Mac OS X take for granted, for some of them free replacements exists, for most they are still missing. Mac OS X developers should try and avoid CoreFoundation as this will complicate your dependency situation on non-Mac hosts, even if that part of CoreFoundation has actually been ported. GNUstep Base and the FoundationKit offer many parts of the CoreFoundation functionality in a natural [[Objective-C]] manner. To be a bit more specific:
+
+* don't use Core* (CoreFoundation, CoreSound, CoreAnimation, ...)
+* don't use KeyChain
+* don't use Carbon
+* don't use Quartz
+* don't use QuickTime
+* don't use WebKit (GCC 4.1 and up support ObjC++, but currently, there exists no WebKit port for GNUstep)
+* don't use altivec features or the vecLib.framework (a collection of functions for vector manipulation, an Apple specific extension)
+* don't use anything else we do not provide
+
+If you commited none of these portability evils, the rest is relatively straightforward:
+
+# [[Writing Makefiles|Write a new GNUstep make file]] for the project (very easy, still there is currently no automatic way to do so).
+# Make sure the Nib files are readable by GNUstep.  Make certain that they are 10.2.x or later nibs so that they can be read by GUI.  Another option is to load them into Gorm and convert them into .gorm files. If they're from OPENSTEP or Mac OS X 10.1 or earlier, you'll have to use [[#Porting the .nib files|nib2gmodel]]
+# Provide an Info.plist.
 
 === Porting from GNUstep to Cocoa ===
 
-This should be an easy transition since GNUstep implements most of Cocoa, except for the very Apple specific classes such as the scripting extensions.
-
-Since Gorm does not yet save .nib files, you will need to create the interfaces using IB.   Also there is a gorm reading/parsing framework for Cocoa in the works as well, so please stay tuned.
+This should be an easy transition since GNUstep implements most of Cocoa, except for the very Apple specific classes such as the scripting extensions. Since Gorm does not yet save .nib files, you will need to create the interfaces using IB.   Also there is a gorm reading/parsing framework for Cocoa in the works as well, so please stay tuned.
 
 Will will need to:
 
@@ -69,46 +64,6 @@ Do the following:
 * Using the "Add Existing Files" option to add these file to your project.
 
 You should preserve your original directory structure if you want to distribute one package for both GNUstep and Cocoa.
-
-=== Porting from Cocoa to GNUstep ===
-
-Porting from Cocoa to GNUstep has different aspects.
-
-First there is the compatibility of the basic Foundation Kit and Application Kit. We support a lot of classes, but not all of them and the same is true for specific methods, Specifically newly introduced classes and methods may still be missing as GNUstep started out aiming at OpenStep compatibility.
-
-Second you have all the additional frameworks and libraries programmers on Mac OS X take for granted, for some of them free replacements exists, for most they are still missing.
-
-Mac OS X developers should try and avoid CoreFoundation as this will complicate your dependency situation on non-Mac hosts, even if that part of CoreFoundation has actually been ported.
-
-GNUstep Base and the FoundationKit offer many parts of the CoreFoundation functionality in a natural [[Objective-C]] manner.
-
-==== The porting itself ====
-
-short overview:
-* write a makefile 
-* convert your NIB files to gmodel
-* provide an Info.plist.
-
-detailed instructions:
-# you need to write a new GNUstep make file for the project (very easy, still there is currently no automatic way to do so) 
-# you need to make sure the NIB files are readable by GNUstep.   Make certain that they are 10.2.x or later nibs so that they can be read by GUI.   Another option is to load them into Gorm and convert them into .gorm files.
-
-==== Don'ts ====
-
-Don't use anything we do not provide:
-
-* don't use CoreFoundation
-* don't use KeyChain
-* don't use Carbon
-* don't use Quartz
-* don't use QuickTime
-
-gcc mainline currently doesn't support ObjC++ although it is already in the works somewhat (expected for gcc 4.1). that means:
-
-* don't use WebKit (currently)
-
-gcc mainline also does not support altivec, this is an apple specific extentsion, that means:
-* don't use altivec features or the vecLib.framework (a collection of functions for vector manipulation).
 
 == Stumbling Blocks ==
 
@@ -130,11 +85,11 @@ So you can easily work around this by providing your own or replace your include
  #endif
 
 
-=== Porting the .nib files ===
+=== Porting .nib files from OPENSTEP or Mac OS X 10.1 and earlier ===
 
 First get [http://freshmeat.net/projects/nib2gmodel/ nib2gmodel], follow the included instructions to build and install it.  Once that's done you're ready to begin:
 
-* Run the nib2gmodel program on your nib like so:
+Run the nib2gmodel program on your nib (must be done on either an OPENSTEP or Cocoa platform):
 
    nib2gmodel mygui.nib mygui.gmodel
 
@@ -144,7 +99,7 @@ This should create the .gmodel as a plist.   I recommend that you convert the gm
    pl > mygui.gmodel -input mygui.ser
    rm mygui.ser
 
-* Now you can either use the gmodel as it is, or you can convert it to a .gorm file.
+Now you can either use the gmodel as it is, or you can convert it to a .gorm file.
 
 ==== Gmodel to .gorm conversion ====
 
@@ -158,7 +113,7 @@ Conversion to a .gorm file is relatively straightforward:
 
 After you've defined all of the unknown classes, Gorm should complete the conversion.  Once this is done you should save the result to make sure you don't loose your work.
 
-'''Xcode conversion'''
+=== Xcode conversion ===
 
 * how to convert Xcode project to GNUstep project (creating a GNUstep [http://www.gnustep.it/nicola/Tutorials/WritingMakefiles/index.html Makefile] or [[ProjectCenter]])
 

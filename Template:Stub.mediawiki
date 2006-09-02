@@ -1,1 +1,3 @@
-This article or section is a stub (i.e., in need of additional material). You can help GNUstep Wiki by [{{SERVER}}{{localurl:{{NAMESPACE}}:{{PAGENAME}}|action=edit}} '''expanding it''']''.
+{| width="100%" cellpadding="2" cellspacing="5" style="vertical-align:top;background-color:#f5faff"
+! ''This article or section is a stub (i.e., in need of additional material). You can help GNUstep Wiki by [{{SERVER}}{{localurl:{{NAMESPACE}}:{{PAGENAME}}|action=edit}} '''expanding it''']''.
+|}

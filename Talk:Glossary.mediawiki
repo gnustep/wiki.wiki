@@ -16,3 +16,5 @@ Uhm, that's why I was questioning the need for a glossary. Redirecting synonyms 
 Oh, you mean using Redirects instead of anchors? Uhm, I used anchors on purpose. If a page is longer you then wouldn't have to scroll down to the section you actually are interested in. [[User:Cbv|cbv]]
 
 Mh. Table of Contents? Besides, using the glossary is already slower that being redirected and scolling down. First you have to click the glossary link, press strg+f to find what you're looking for and then click again. [[User:Madleser|Madleser]]
+
+Good point. Well then, go ahead. [[User:Cbv|cbv]]

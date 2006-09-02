@@ -8,5 +8,4 @@ As part of the GNUstep project, Gorm is meant to be the counter part to NeXT's [
 * [[Gorm FAQ]]
 * [[Gorm Installation On Windows]]
 
-[[Category:Applications]]
-[[Category:Development]]
+[[Category:Development_Application]]

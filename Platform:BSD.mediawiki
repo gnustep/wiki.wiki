@@ -1,3 +1,5 @@
+[[Category:Development]]
+
 = Darwin / Mac OS X =
 ''To be provided.''
 
@@ -100,7 +102,4 @@ This may be overkill - if you don't need all the applications etc, you can insta
 
 
 = OpenBSD =
-''To be provided.''
-
-
-[[Category:Development]]
+Please take a look at http://mail.rochester.edu/~asveikau/gnustep-openbsd/

@@ -84,9 +84,9 @@ So you can easily work around this by providing your own or replace your include
 
 === Porting .nib files from OPENSTEP or Mac OS X 10.1 and earlier ===
 
-First get [http://freshmeat.net/projects/nib2gmodel/ nib2gmodel], follow the included instructions to build and install it.  Once that's done you're ready to begin:
+On Mac OS X, this is a simple matter of loading the .nibs into InterfaceBuilder.app and saving them in the new format. Read on if you don't have access to a Mac. First get [http://freshmeat.net/projects/nib2gmodel/ nib2gmodel], follow the included instructions to build and install it.  Once that's done you're ready to begin:
 
-Run the nib2gmodel program on your nib (must be done on either an OPENSTEP or Cocoa platform):
+Run the nib2gmodel program on your nib:
 
    nib2gmodel mygui.nib mygui.gmodel
 

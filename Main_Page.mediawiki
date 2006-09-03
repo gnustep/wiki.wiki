@@ -1,5 +1,5 @@
 {| style="background: #ff958e;"
-| '''If you want to edit stuff here:''' Due to spam, you need to create an account and send a mail to <tt>webmasters [AT] gnustep.org</tt> with your user name and request write-access. We are sorry for the inconvenience.
+| If you want to participate, you need to create an account and send a mail to ''<tt>webmasters [AT] gnustep.org</tt>'' with your user name and request write-access, to prevent SPAM'ing of this site. We are sorry for the inconvenience.
 |}
 
 

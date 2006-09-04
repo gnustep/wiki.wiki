@@ -1,1 +1,2 @@
-See [http://www.gnustep.org/resources/documentation/Developer/Make/Manual/make_toc.html the Make manual] on the website.
+* [http://www.gnustep.it/nicola/Tutorials/WritingMakefiles/ GNUstep Make tutorial]
+* [http://www.gnustep.org/resources/documentation/Developer/Make/Manual/make_toc.html GNUstep Make manual]

@@ -6,4 +6,6 @@ Document based applications in GNUstep use NSDocument and NSDocumentController t
 
 [[Creating document based applications]]
 
+Sašo Kiselkov has put together several [http://home.gna.org/pmanager/videos.html video tutorials], one of which shows the process of creating a document-based application using ProjectManager.
+
 [[Category:Development]]

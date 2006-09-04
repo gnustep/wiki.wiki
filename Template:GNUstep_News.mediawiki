@@ -20,7 +20,7 @@
 === August 29, 2006 ===
 
 * '''[[Gorm]] 1.1.0 released'''
-: Working Nib support!  Please note that only 10.2.x and later nibs are supported by this.  Notes are how to convert older nibs are available on the [[Portability]] page.
+: Working Nib support!  Please note that only 10.2.x and later nibs are supported by this.  Notes about how to convert older nibs are available on the [[Writing portable code#Porting_.nib_files_from_OPENSTEP_or_Mac_OS_X_10.1_and_earlier|portability]] page.
 : ([ftp://ftp.gnustep.org/pub/gnustep/dev-apps/gorm-1.1.0.tar.gz Download], [http://www.gnustep.org/experience/Gorm-ANNOUNCE release notes])
 
 * '''GNUstep [[AppKit|GUI]] and [[Backend]] 0.11.0 released'''

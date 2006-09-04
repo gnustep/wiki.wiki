@@ -3,3 +3,21 @@ Thanks for helping me put this into some context. I'm sorta new to wiki's. --[[U
 == TODO: porting of rest of articles... ==
 
 ... on http://www.gnustep.org/developers/documentation.html and http://www.gnustep.org/experience/DeveloperTools.html
+
+Which reminds me. If you start a new article or guide, you can automatically display your introduction in the list by saying:
+
+<nowiki>
+{{:SiteName}}
+</nowiki>
+
+But when writing the page, you first need to this:
+
+<pre>
+Introduction. text text text text.
+
+<noinclude>
+the rest of the article
+</noinclude>
+</pre>
+
+This causes only the introduction to be included in the list. [[User:Madleser|Madleser]]

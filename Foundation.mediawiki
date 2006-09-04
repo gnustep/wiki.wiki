@@ -5,14 +5,14 @@ You can find the automatically generated API documentation [http://www.gnustep.o
 == Features ==
 
 * [[Strings]]
-* [[Collections]] (arrays, sets, dictionaries) and enumerators
+* [[Collections]] (arrays, sets, and dictionaries) and [[NSEnumerator|enumerators]]
 * [[File management]]
-* [[Archiving|object archiving]]
-* advanced calendar [[Date|date]] manipulation
+* [[Archiving|Object Archiving]]
+* Advanced calendar [[Date|date]] manipulation
 * [[Distributed Objects]] and inter-process communication
 * [[URL]] handling
 * [[Notifications]] (and distributed notifications)
-* easy [[Threading|multi-threading]]
+* Easy [[Threading|multi-threading]]
 * [[Timer]]s
 * [[Lock]]s
 * [[Exception handling]]

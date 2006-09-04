@@ -8,18 +8,18 @@ You can find the automatically generated API documentation [http://www.gnustep.o
 
 == Features ==
 
-* user interface elements (table views, browsers, matrices, scroll views)
-* graphics (WYSIWYG, postscript-like graphics, bezier paths, image handling with multiple representations, graphical contextes)
-* [[Colors|color management]] (calibrated vs. device colors; CMYK, RGB, HSB, gray and named color representations; alpha transparency)
+* User interface elements: table views, browsers, matrices, scroll views, ...
+* Graphics: WYSIWYG, Postscript-like graphics, Bezier paths, image handling with multiple representations, graphical contextes
+* [[Colors|Color management]]: calibrated vs. device colors, CMYK, RGB, HSB, gray and named color representations, alpha transparency
 * [[Text]] system features: rich text format, text attachements, layout manager, typesetter, rules, paragraph styles, font management, [[Spell checking|spell checking]]
-* [[Document architecture|document management]]
-* [[Printing|printing features]]: print operations, print panel and page layout
-* help manager
-* [[Pasteboard|pasteboard]] (aka clip board) services
-* [[Spell checking|spell checker]]
-* [[Workspace|workspace]] bindings for applications
+* [[Document architecture|Document management]]
+* [[Printing|Printing features]]: print operations, print panel and page layout
+* Help manager
+* [[Pasteboard|Pasteboard]] (a.k.a. clip board) services
+* [[Spell checking|Spell checker]]
+* [[Workspace|Workspace]] bindings for applications
 * [[Drag and drop]] operations
-* [[Application services|services]] sharing among applications
+* [[Application services|Services]] shared among applications
 
 == Notes and Snippets ==
 

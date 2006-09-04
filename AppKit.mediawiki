@@ -4,6 +4,8 @@ It provides functionality that aims to implement the `AppKit' portion of the [[O
 
 The GNUstep GUI Library is divided into a front and back-end. The front-end contains the majority of implementation, but leaves out the low-level drawing and event code. Different back-ends will make GNUstep available on various platforms. The default GNU back-end currently runs on top of the X Window System and uses only Xlib calls for graphics. Another backend uses a Display Postscript Server for graphics. Much work will be saved by this clean separation between front and back-end, because it allows different platforms to share the large amount of front-end code. Documentation for how the individual backends work is coverered in a separate document.
 
+You can find the automatically generated API documentation [http://www.gnustep.org/resources/documentation/Developer/Gui/Reference/index.html here].
+
 == Features ==
 
 * user interface elements (table views, browsers, matrices, scroll views)
@@ -19,8 +21,7 @@ The GNUstep GUI Library is divided into a front and back-end. The front-end cont
 * [[Drag and drop]] operations
 * [[Application services|services]] sharing among applications
 
-
-== Class and Protocol Reference ==
+== Notes and Snippets ==
 
 {| border="0" cellpadding="2"
 ! Class Reference        !! Protocol Reference

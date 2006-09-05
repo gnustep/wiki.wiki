@@ -1,0 +1,8 @@
+{{stub}}
+
+PRICE (Precision Raster Image Convolution Engine) allows opening of different image formats (as supported by GNUstep itself). It allows various manipulations like simple rotating and flipping up to edge tracing or noise reduction. Custom convolutions are supported.
+
+Its homepage is [http://price.sourceforge.net/ located here].
+
+
+[[Category:Graphics_Applications]]

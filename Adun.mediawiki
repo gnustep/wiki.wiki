@@ -1,0 +1,8 @@
+{{stub}}
+
+Multipurpose open source molecular simulation framework. Adun is an object oriented program entirely written in Objective C that aims at incorporating most current implementations of molecular simulations algorithms at bthe micro-, meso- and macrosco.
+
+Its homepage is [http://diana.imim.es/Adun located here].
+
+
+[[Category:Science_Applications]]

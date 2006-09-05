@@ -1,0 +1,8 @@
+{{stub}}
+
+HelpViewer is an online help viewer for GNUstep applications. It uses XML files, and its goal is to be fast and easy to use.
+
+Its homepage is [http://www.roard.com/helpviewer/ located here].
+
+
+[[Category:Development_Applications]]

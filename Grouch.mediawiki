@@ -1,0 +1,8 @@
+{{stub}}
+
+Grouch in an AOL Instant MessengerSM and ICQ client for GNUstep.
+
+Its homepage is [http://mail.rochester.edu/~asveikau/grouch/ located here].
+
+
+[[Category:Network_Applications]]

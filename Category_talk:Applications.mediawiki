@@ -1,1 +1,3 @@
 TODO: sort applications by purpose. make extra page for that? Wait, subcategories! [[User:Madleser|Madleser]]
+
+Maybe we should "mark" applications as such, eg. Price.app, Adun.app,... instead of just Price, Adun, ... in case there's a name conflict. [[User:Cbv|cbv]]

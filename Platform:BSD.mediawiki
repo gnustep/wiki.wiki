@@ -13,16 +13,17 @@
 
 = FreeBSD-based systems =
 
-=== DesktopBSD ===
+== DesktopBSD ==
 [http://desktopbsd.sourceforge.net/ DesktopBSD] joins the ranks of [[#PC-BSD|PC-BSD]] and [[#FreeSBIE|FreeSBIE]] as a desktop-ready version of [[#FreeBSD|FreeBSD]]. However, their desktop is based on [http://www.kde.org KDE].
 
-=== DragonFly ===
+
+== DragonFly ==
 [http://www.dragonflybsd.org/main/ DragonFly] is an operating system and environment designed to be the logical continuation of the [[#FreeBSD|FreeBSD]]-4.x OS series.
 
 I have mostly ported GNUstep to DragonFly, I just need to submit patches now for both GNUstep and DragonFly. To know more, you can contact me. ''[[user:Qmathe | Quentin Mathé]]''
 
 
-=== FreeBSD ===
+== FreeBSD ==
 You can install GNUstep using the ''/usr/ports/devel/gnustep'' meta-port. However, not all required dependencies seem to get installed.
 
 If you install the following in advance, you should be fine: ''[http://www.freshports.org/x11-wm/windowmaker/ wmaker], [http://www.freshports.org/textproc/libxml2/ libxml2], [http://www.freshports.org/textproc/libxslt/ libxslt], [http://www.freshports.org/math/libgmp4/ libgmp4], [http://www.freshports.org/graphics/libart_lgpl2/ libart_lgpl2], [http://www.freshports.org/audio/libaudiofile/ libaudiofile], [http://www.freshports.org/audio/portaudio/ portaudio], [http://www.freshports.org/devel/ffcall ffcall], [http://www.freshports.org/graphics/glitz/ glitz]''. A complete list of dependencies can [[Dependencies|be found here]].
@@ -40,20 +41,26 @@ References:
 [http://www.freshports.org/search.php?query=gnustep&search=go&num=10&stype=name&method=match&deleted=excludedeleted&start=1&casesensitivity=caseinsensitive Freshports GNUstep]
 
 
-=== FreeBSD-Kernel w/ GNU userland ===
+== FreeBSD-Kernel w/ GNU userland ==
 It was reported that this runs GNUstep as well. For more details see the topic of
 the IRC channel #gnu-kbsd on irc.gnu.org
 
 
-=== FreeSBIE ===
+== FreeSBIE ==
 [http://www.freesbie.org/ FreeSBIE] is a Live-CD Version of FreeBSD.
 
 
-=== PicoBSD ===
+== MidnightBSD ==
+[http://www.midnightbsd.org/ MidnightBSD] is based on FreeBSD 6.1 pre-release. The goal of the project is to create a BSD with ease of use and simplicity in mind.
+
+The most intriguing thing about MidnightBSD is their integration of GNUstep into the system.
+
+
+== PicoBSD ==
 [http://people.freebsd.org/~picobsd/picobsd.html PicoBSD] is a one floppy version of [[#FreeBSD|FreeBSD]] 3.0-current. You won't be able to use it as a platform for GNUstep.
 
 
-=== PC-BSD ===
+== PC-BSD ==
 [http://www.pcbsd.org/ PC-BSD] has as its goals to be an easy to install and use desktop OS, which is built on the [[#FreeBSD|FreeBSD]] operating system.
 
 

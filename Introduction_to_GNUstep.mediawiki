@@ -2,7 +2,7 @@ GNUstep is a free, object-oriented, cross-platform development environment that 
 
 * [http://www.gnustep.org/information/GNUstep-brochure.pdf Summary brochure] (2Mb PDF)
 * [http://www.gnustep.org/information/Booklet.pdf Summary Booklet] (3Mb PDF)
-* Our [http://www.gnustep.org/information/mission.html Mission]
+* Our [[Mission]]
 
 
 == GNUstep is... ==

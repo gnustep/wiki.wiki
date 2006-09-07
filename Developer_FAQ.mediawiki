@@ -1,0 +1,55 @@
+{{stub}}
+
+
+= GNUstep Frequently Asked Questions with Answers =
+
+
+== Compatibility ==
+=== Is it easy to port OPENSTEP programs to GNUstep? ===
+=== How about porting between Cocoa and GNUstep? ===
+=== Tools for porting ===
+=== Can I transfer archived data from GNUstep to Cocoa? ===
+=== Does distributed objects work between GNUstep and Cocoa? ===
+=== Is there an Interface Builder for GNUstep? ===
+=== Can I use my original NIB files? ===
+=== Can one use the hybrid "Objective-C++" ? ===
+=== Is there a plan to support the Java/YellowBox Bindings? ===
+=== What if I compile GNUstep under OPENSTEP/MacOS X? ===
+=== Is the Objective C API for GTK related? ===
+=== How about implementing parts of the Application Kit with GTK? ===
+
+
+== Compiling and Developing ==
+=== How can I get started programming? ===
+=== How can I help with GNUstep? ===
+=== Helping develop GNUstep === 
+=== Helping document GNUstep ===
+=== How do I assign my contribution? ===
+=== How do I update the task list? ===
+=== How do I start writing tests? ===
+=== How do I start writing applications? ===
+=== How can I help with the GNUstep website? ===
+=== Why doesn't GDB support Objective-C? ===
+
+
+== GNU Objective C Compiler and Runtime ==
+=== What is the Objective C Runtime? ===
+
+
+== GNUstep Base Library ==
+=== What is the GNUstep Base Library? ===
+=== What is its current state of development? ===
+=== What are the features of GNU Distributed Objects? ===
+
+
+== GNUstep GUI Library ==
+=== What is the GUI Library? ===
+=== Explain the organization of the front- and back-ends ===
+=== What is the current state of development of the front-end? ===
+=== What is the current state of development of the back-ends? ===
+
+
+== GNUstep DisplayGhostScript Server ==
+=== What is the Display Ghostscript Server? ===
+=== What is its current state of development? ===
+=== What is the relationship between the Display Ghostscript Server and X Windows? ===

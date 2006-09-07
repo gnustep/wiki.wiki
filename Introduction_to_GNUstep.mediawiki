@@ -27,7 +27,7 @@ Here are some current ones:
 
 == GNUstep is not a window manager ==
 
-GNUstep is [[GNUstepIsNotWindowMaker not a window manager]]. And the libraries are not used by WindowMaker at present, although WindowMaker shares a similar look.
+GNUstep is [[GNUstepIsNotWindowMaker|not a window manager]]. And the libraries are not used by WindowMaker at present, although WindowMaker shares a similar look.
 
 At no stage will you ever 'run' GNUstep - you will run applications and tools and will make use of its services. At some point you may well find packages distributed as 'GNUstep' systems in the way that you get 'GNU/Linux' systems packaged today. Look at the [http://linuks.mine.nu/gnustep/ GNUstep Live CD] for example.
 

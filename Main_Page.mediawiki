@@ -55,8 +55,11 @@ Sounds interesting? Have a look at the more in-depth [[Introduction to GNUstep|i
 |style="color:#000"|
 * [[Project Development]]
 * [[Developer Guides|Guides]]
-* [[Foundation|Base API]] (Foundation)
-* [[AppKit|GUI API]] (AppKit)
+* [[Developer FAQ]]
+* GNUstep API
+** [[Foundation]]
+** [[AppKit]]
+* [[Frameworks]]
 |-
 |}
 |}

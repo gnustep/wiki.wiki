@@ -158,6 +158,7 @@ Um, it does. As of GDB 6.0, gdb supports debugging of Objective-C code.
 
 
 == GNU Objective C Compiler and Runtime ==
+=== What is the Objective C Runtime? ===
 The Objective C Runtime Library provides C functions and data structures required to execute an Objective C program.
 
 The GNU Objective C Runtime Library offers everything NeXT's runtime does, including Categories, Protocols, `+poseAs:', thread-safety, class initialization on demand, delayed loading of classes, and initialization of static instances (such as @""-style string objects).
@@ -168,16 +169,25 @@ It also has several differences over NeXT's implementation:
 
 * Many of the GNU functions have different names than their corresponding NeXT functions; the GNU names conform to the GNU coding standards. The GNUstep base library contains a compatibility header that works with both runtimes. You should use functions there or use OpenStep Foundation methods/functions instead of the basic runtime functions so that you code can run with either system.
 
-Apple has recently added new functionality to their runtime, including built-in exception handling, etc. Hopefully these will be ported to the GNU runtime in the future. 
+Apple has recently added new functionality to their runtime, including built-in exception handling, etc. Hopefully these will be ported to the GNU runtime in the future.
 
-=== What is the Objective C Runtime? ===
 
 
 == GNUstep Base Library ==
 === What is the GNUstep Base Library? ===
-=== What is its current state of development? ===
-=== What are the features of GNU Distributed Objects? ===
+The GNUstep Base Library is a library of general-purpose, non-graphical Objective C objects. For example, it includes classes for strings, object collections, byte streams, typed coders, invocations, notifications, notification dispatchers, moments in time, network ports, remote object messaging support (distributed objects), event loops, and random number generators.
 
+It provides functionality that aims to implement the non-graphical portion of the OpenStep standard (the Foundation library).
+
+=== What is its current state of development? ===
+GNUstep base is currently stable and, to the best of our knowledge, implements all of the OpenStep functionality (except for a few classes that we feel are not useful). It also implements most all of the new Cocoa classes. However we do some things, like scripting, differently, so we don't implement all the Cocoa classes.
+
+=== What are the features of GNU Distributed Objects? ===
+GNU Distributed Objects has many of the features of other distributed objects implementations, but, since it is free software, it can be ported to platforms for which other distributed objects implementations are not available.
+
+ NOTE: The GNU distributed object facilities have the same ease-of-use as Apple's; be warned, however, that they are not compatible with each other. They have different class hierarchies, different instance variables, different method names, different implementation strategies and different network message formats. You cannot communicate with a Apple NSConnection using a GNU NSConnection.
+
+Here are some differences between GNU distributed objects and Apple's distributed objects: Apple NSDistantObject asks it's remote target for the method encoding types and caches the results; GNU NSDistantObject gets the types directly from the local GNU "typed selector" mechanism if the information is known locally and only queries the remote target or caching encoding types when using a method that is not known to the local process. The NSProxy for the remote root object always has name and, once set, you cannot change the root object of a NSConnection; the GNU Proxy for the remote root object has a target address value just like all other Proxy's, and you can change the root object as many times as you like. 
 
 == GNUstep GUI Library ==
 === What is the GUI Library? ===

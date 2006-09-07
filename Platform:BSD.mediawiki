@@ -38,8 +38,7 @@ Additionally, you may also want to install ''[http://www.freshports.org/net/mDNS
 
 References:
 [http://www.freebsd.org/cgi/ports.cgi?query=gnustep&stype=all FreeBSD GNUstep ports], 
-[http://www.freshports.org/search.php?query=gnustep&search=go&num=10&stype=name&method=match&deleted=excludedeleted&start=1&casesensitivity=caseinsensitive Freshports GNUstep]
-
+[http://www.freshports.org/search.php?stype=longdescription&method=match&query=gnustep&num=10&orderby=category&orderbyupdown=asc&search=Search Freshports GNUstep]
 
 == FreeBSD-Kernel w/ GNU userland ==
 It was reported that this runs GNUstep as well. For more details see the topic of

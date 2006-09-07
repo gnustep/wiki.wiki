@@ -1,8 +1,3 @@
-{| style="background: #ff958e;"
-| If you want to participate, you need to create an account and send a mail with your user name to ''<tt>webmasters [AT] gnustep.org</tt>'' to request write-access. We are sorry for the inconvenience, but this procedure has become necessary to prevent SPAM'ing of this site.
-|}
-
-
 {| style="border:1px solid black; background-color:lavender; padding:10pt; width:100%"
 |+
 | '''GNUstep''' is a [[Portability|cross-platform]], object-oriented set of [[Frameworks|frameworks]] for desktop application [[Development tools|development]].<br>This set of frameworks, based on [[OpenStep]] (now [[Cocoa]]), enables developers to rapidly build sophisticated software by employing a large library of reusable software components. GNUstep is already used [[GNUstep in production|in production]] environments at several organizations.
@@ -65,5 +60,8 @@ Sounds interesting? Have a look at the more in-depth [[Introduction to GNUstep|i
 |}
 |}
 
+{| style="background: #ff958e;"
+| If you want to participate, you need to create an account and send a mail with your user name to ''<tt>webmasters [AT] gnustep.org</tt>'' to request write-access. We are sorry for the inconvenience, but this procedure has become necessary to prevent SPAM'ing of this site.
+|}
 
 __NOTOC__ __NOEDITSECTION__

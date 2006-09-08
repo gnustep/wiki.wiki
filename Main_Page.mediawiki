@@ -36,7 +36,7 @@ Sounds interesting? Have a look at the more in-depth [[Introduction to GNUstep|i
 |style="color:#000"|
 * [[:Category:Applications|Applications]]
 * [[User Guides|Guides]]
-* [[FAQ]]
+* [[User FAQ]]
 * [[Get Help]]
 * [[Site_support|Donate]]
 * [[Report Bugs]]

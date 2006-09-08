@@ -21,3 +21,5 @@ In many people's minds the environment and the frameworks used to create program
 === Please note ===
 
 [[Window Maker]] is an excellent window manager and none of the preceeding should be construed to imply otherwise.
+
+[[Category:FAQ]]

@@ -1,3 +1,6 @@
+{{stub}}
+
+
 = Debian =
 Since Debian "Sarge" you can just say
 
@@ -50,7 +53,12 @@ This repository contains packages made in unstable, so it's possible that the de
 
 
 = Slackware =
-''To be provided.''
+
+=== Intel ===
+
+'''Version 10.2'''
+
+Libraries and accompanying applications will build with no modifications. Slackware 10.2 ships with GCC 3.3.6, so mixed Objective-C and C++ code is not supported, meaning additional frameworks/libraries may not be supported.
 
 
 

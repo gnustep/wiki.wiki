@@ -9,12 +9,12 @@ Last updated September 7, 2006. Please send corrections to gnustep-maintainer@gn
 It is probably easy for simple programs. There are some portability tools to make this easier, or rewrite the Makefiles yourself. You will also have to translate the NIB files (if there are any) to GNUstep model files using the nib2gmodel program (from ftp://ftp.gnustep.org/pub/gnustep/dev-apps).
 
 === How about porting between Cocoa and GNUstep? ===
-t's easier from GNUstep to Cocoa than Cocoa to GNUstep. Cocoa is constantly changing, much faster than GNUstep could hope to keep up. They have added extensions and new classes that aren't available in GNUstep yet. Plus there are some other issues. If you start with Cocoa:
+It's easier from GNUstep to Cocoa than Cocoa to GNUstep. Cocoa is constantly changing, much faster than GNUstep could hope to keep up. They have added extensions and new classes that aren't available in GNUstep yet. Plus there are some other issues. If you start with Cocoa:
 * Use #ifndef GNUSTEP for Apple only code.
 * Do not use CoreFoundation
 * Do not use Objective-C++ (except with gcc 4.1 or later)
 * Do not use Quicktime or other proprietary extension
-* You need to convert .nib files (see next question see section 1.1.3 Tools for porting) 
+* You need to convert .nib files (see next question see the section on [[Developer FAQ#Tools for porting|tools for porting]])
 See also http://mediawiki.gnustep.org/index.php/Writing_portable_code for more information. 
 
 === Tools for porting ===

@@ -1,3 +1,6 @@
+{{stub}}
+
+
 '''Note''': Anyone know how to convert [http://www.gnustep.org/resources/documentation/User/GNUstep/gnustep-howto_toc.html Platform Compatibility HowTO] source into wiki language, so we can work on others' effort?
 
 Following are procedures for installing GNUstep on different Operating Systems.<br>You may also want to take a look at the [[Dependencies|dependencies]].

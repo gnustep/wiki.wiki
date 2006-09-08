@@ -112,3 +112,5 @@
     is possible with them and it eases the burden each time there is a new release.   The
     Gorm maintainer and others are currently, as of this writing, working on implementation
     of modern XML nib support in GNUstep.
+
+[[Category:FAQ]]

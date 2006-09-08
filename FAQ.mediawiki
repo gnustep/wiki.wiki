@@ -1,3 +1,1 @@
-* [[User FAQ]]
-* [[Developer FAQ]]
-* [[GNUstepIsNotWindowMaker | GNUstep vs. Window Maker]]
+#delete me

@@ -133,7 +133,7 @@ If a class or method is in OpenStep but not in MacOS-X or GNUstep - it's a low p
 There are a couple of people working on this already, so it's a good idea to get in touch with Adam or Richard to coordinate efforts.
 
 === How do I start writing tests? ===
- You can write testcases - where the libraries fail tests, you could either fix the problem, or add it to the task list.
+You can write testcases - where the libraries fail tests, you could either fix the problem, or add it to the task list.
 
 To write testcases, you need to use svn to install the latest GNUstep sourcecode you can find. Then checkout the 'gnustep/tools/testsuite' module from svn.
 

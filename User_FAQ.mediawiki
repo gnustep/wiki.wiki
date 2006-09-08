@@ -1,5 +1,5 @@
 {{stub}}
-
+[[Category:FAQ]]
 
 = GNUstep Frequently Asked Questions for Users =
 

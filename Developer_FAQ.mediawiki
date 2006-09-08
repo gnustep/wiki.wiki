@@ -116,7 +116,7 @@ GNUstep documentation should have copyright assigned to the Free Software Founda
 Everyone who contributes more than 20 lines of code or so needs to sign a copyright assignment so that the FSF can have legal control of the copyright. This makes it easier to defend against any copyright infringement suits. Contact the GNUstep maintainer for instructions on how to do this or download and fill out the form http://www.gnustep.org/resources/request-assign.future (instructions are included).
 
 === How do I update the task list? ===
- The task list (http://savannah.gnu.org/pm/?group_id=99) is supposed to tell people what jobs are waiting to be done. Feel free to add to it or update the tasks that are there (you need to create a login for yourself first).
+The [http://savannah.gnu.org/pm/?group_id=99 task list] is supposed to tell people what jobs are waiting to be done. Feel free to add to it or update the tasks that are there (you need to create a login for yourself first).
 
 One job of major importance that pretty much anyone can do is to look for jobs to add to the task list. In the case of methods from the OpenStep specification or the MacOS-X documentation not being present in the GNUstep libraries, it is also helpful to add the method prototypes to the library header files.
 
@@ -130,7 +130,7 @@ If a class or method is in MacOS-X but not OpenStep or GNUstep - it's a low prio
 
 If a class or method is in OpenStep but not in MacOS-X or GNUstep - it's a low priority TODO. It should be added to the GNUstep headers bracketed in #ifndef STRICT_MACOS_X
 
-There are a couple of people working on this already, so it's a good idea to get in touch with Adam or Richard to coordinate efforts. 
+There are a couple of people working on this already, so it's a good idea to get in touch with Adam or Richard to coordinate efforts.
 
 === How do I start writing tests? ===
  You can write testcases - where the libraries fail tests, you could either fix the problem, or add it to the task list.

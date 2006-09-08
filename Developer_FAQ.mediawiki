@@ -1,6 +1,3 @@
-{{stub}}
-
-
 = GNUstep Frequently Asked Questions with Answers =
 Last updated September 7, 2006. Please send corrections to gnustep-maintainer@gnu.org. Also look at the user FAQ for more user oriented questions.
 

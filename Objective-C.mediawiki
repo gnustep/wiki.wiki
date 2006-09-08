@@ -1,9 +1,11 @@
-Objective-C consists of a set of object-oriented extensions to the C language, featuring things like dynamic binding and a powerful runtime system. That makes Objective-C a superset of C. It is the main  programming language used to program with GNUstep.
+'''Objective-C''' is a reflective, object-oriented programming language that adds [[Smalltalk]]-style [[Message|messaging]] to C.
 
-Objective-C was created by [http://virtualschool.edu/cox/ Brad Cox].
+It is a very "thin" layer on top of C, which makes Objective-C a strict superset of C. That means it is possible to compile any C program with an Objective-C compiler -- something that cannot be said of C++ ...
 
+Objective-C derives its syntax from both C and Smalltalk. Most of the syntax (including preprocessing, expressions, function declarations and function calls) is inherited from C, while the syntax for object-oriented features was created to enable Smalltalk-style message passing.
 
-Some resources:
-# Apple Site: [http://developer.apple.com/documentation/Cocoa/Conceptual/ObjectiveC/ The Objective-C Programming Language]
+== Some Resources ==
+# [http://en.wikipedia.org/wiki/Objective-C Objective-C] on Wikipedia
+# [http://developer.apple.com/documentation/Cocoa/Conceptual/ObjectiveC/ The Objective-C Programming Language]
 # [http://www.toodarkpark.org/computers/objc/ Object-Oriented Programming and the Objective-C Language]
 # [http://www.faqs.org/faqs/computer-lang/Objective-C/faq/ Objective-C FAQ]

@@ -29,9 +29,9 @@ Installation can be easy or complex, depending on the system you use. If you enc
 * Projects:
 ** [http://www.nongnu.org/backbone/ Backbone] - GNUstep Desktop project
 ** [http://www.etoile-project.org/ Étoilé] - GNUstep based user environment
-** [http://mirror.inode.at/data/gnustep/ GNUstep Live CD Project] - based on Morphix
+** [http://www.linuks.mine.nu/gnustep/ GNUstep Live CD Project] - based on Morphix
 * Developer sites:
-** [http://www.gnustep.org/developers/ Developers] - List of developers
+** [[For_Developers | Developers]] - List of developers
 ** [http://www.gnustep.it/ GNUstep.it] - Italian developer site
 ** [http://www.advogato.org/proj/GNUstep/ Advogato] - basic GNUstep project info and links to some developer diaries
 ** [http://www.collaboration-world.com/ Collaboration World] - home to GNUMail, Affiche and more

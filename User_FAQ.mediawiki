@@ -203,7 +203,7 @@ Philosophical and architectural incompatibilities.
 
 === Is there a way to install GNUstep on Mac OS X? ===
 
-Yes! 
+[[Platform:BSD#Mac_OS_X|Yes]]!
 
 === Is there any way to use gnustep-make and gnustep-base without using openapp/opentool? ===
 

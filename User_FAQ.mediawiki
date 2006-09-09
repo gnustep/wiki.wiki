@@ -1,6 +1,3 @@
-{{stub}}
-
-
 == GNUstep General Information ==
 === What is GNUstep? ===
 GNUstep is the Free Software Foundation's effort to implement NeXT Software, Inc.'s (now Apple Computer, Inc.) [[OpenStep]] Standard. Also we are building developer and user applications based on this standard which may someday be used to form a complete desktop experience. For more details, take a look at the [[Introduction to GNUstep|introduction]].
@@ -78,21 +75,124 @@ Up until gcc 3.4, the #import directive was not implemented correctly. As a resu
 
 
 == Compatibility and Layout ==
-=== Can I run NeXT OPENSTEP or Mac OS X programs on GNUstep? ===  
-=== Is GNUstep following changes to OpenStep and Mac OS X? ===   
-=== Do we have to have the NEXTSTEP look and feel? ===  
-=== What's up with the directory structure? ===  
+=== Can I run NeXT OPENSTEP or Mac OS X programs on GNUstep? ===
+You can't run these programs on GNUstep, but if you have the source code for the programs, you should be able to port them to GNUstep and compile them. Whether or not you will be able to run them depends on how complete GNUstep is at the time.
+
+=== Is GNUstep following changes to OpenStep and Mac OS X? ===
+Yes, gnustep-base already contains the documented changes in the Foundation library. GNUstep aims to be compatible with both the OpenStep specification and with Mac OS X. It should be easy to write an application that compiles cleanly under both GNUstep and Cocoa.
+
+=== Do we have to have the NEXTSTEP look and feel? ===
+GNUstep is aiming for something like the NEXTSTEP 3.3 look and feel. Although we don't want to force anyone into this, a lot of the power and ease of use comes from this feel. The look of GNUstep is something different -- buttons and other widgets can look different but still act the same way. We hope to implement themes which will allow this.
+
+=== What's up with the directory structure? ===
+First of all, GNUstep uses a slightly different directory structure than NEXTSTEP or Mac OS X. Part of this is historical, part is because we can't do things the same way (see the section [[User FAQ#Why not use framework bundles?]]). Although currently the structure is very similar to the one used in Mac OS X.
+
 === Why not use framework bundles? ===  
+Framework bundles are much more difficult to port and to use, and are very unnatural on a UNIX system; extremely unnatural on Windows. In a framework bundle, the shared dynamic library is inside a framework wrapper directory. Because of this, the dynamic linker can't find it.
+
+We have frameworks, so how do we work around that? Well, we build dynamic links from a directory inside the dynamic linker path into the framework, which work, but then you can't move the framework anywhere else on the system, otherwise you break the link, and nothing will find the framework any longer!
+
+On systems without dynamic links, like Windows, we can't even do this! We have to copy the library from the framework into the dynamic linker path, but that is simply a shared library then! Absolutely no difference. You put the dynamic library in a system directory in the dynamic linker path, and associate with that library a resource directory.
+
+OpenStep for Windows did that, and still called them frameworks. So we can do the same, and call our libraries frameworks.
+
+In a shared library, the shared dynamic library is in a directory which is in the path to the dynamic linker. the dynamic linker can find it very easily. this is how all shared and static libraries work on UNIX systems, Windows systems and possibly most system at all.
+
+Moreover, the OpenStep API requires us to provide some stuff for frameworks, like creating and registering automatically a framework object each time a framework is used (linked at runtime, or linked into the app), and attaching to it the list of classes inside the framework - which are not particularly trivial to implement -- they depend on playing with the linker and the object file format -- and might produce troubles when porting. And we never use these facilities.
+
+For Apple Mac OS X sure it's easier. They can modify the system linker, compiler, the system dynamical linker. They always know on which platform they are working (their own), etc. They can modify the system to support frameworks natively. Easy that way.
+
+But GNUstep is meant to run on many different platforms, platforms which we don't control (Windows, Sun Solaris, Darwin, GNU/Linux, UNIX system variants) and which have different linkers and do not support frameworks natively. On some systems it's difficult to just load a bundle or compile a shared library!
+
+So building the core libraries as 'libraries' means that it's much easier to port them, and it's much more difficult to break them.
+
+Sure, frameworks have a bundle of resources associated with it -- but we can very easily associate a bundle of resource with a shared library, no reason why not. We are doing it.
+
+So please note that GNUstep libraries are meant to be much similar to Mac OS X frameworks. They are composed of a shared library and associated with a bundle of resources. There is a difference in terminology, in where the resources are installed, and possibly a slight difference in the NSBundle API to get to the resource bundle (anyway, it's a one line difference between Mac OS X and GNUstep, so it looks like very easy to #ifdef).
+
+In other words, GNUstep libraries are meant to basically do the same as frameworks do on Mac OS X, but to be portable to very different platforms (such as Windows).
 
 
 == Troubleshooting ==
-=== Problems compiling (loading shared libs) ===  
-=== Problems compiling (GNUstep Internal Error) ===  
-=== Problems with Alt key ===  
-=== Problems with gcc3 ===  
+=== Problems compiling (loading shared libs) ===
+If you get something like
+
+  plmerge: error while loading shared libraries:
+  libgnustep-base.so.1: cannot open shared object file: No such file or directory
+
+or this:
+
+  Making all for service example...
+  make[2]: *** [example.service/Resources/Info-gnustep.plist] Error 1
+  make[1]: *** [example.all.service.variables] Error 2
+  make[1]: Leaving directory `/home/multix/gnustep-gui-0.8.6/Tools'
+  make: *** [internal-all] Error 2
+
+This means your GNU make is being overly protective. When you try to become root (e.g. to install something), certain environment variables like LD_LIBRARY_PATH are unset in order to reduce the possibility of a security breach. If you are becoming root to install something, you need to exec the GNUstep.sh file as root, just as you do when you login. Although for simplicity, you can also try this:
+
+  make LD_LIBRARY_PATH=$LD_LIBRARY_PATH
+
+You could also be having problems with gcc. gcc 2.96 does not work (Mandrake 8.1, perhaps others). Use a different compiler, like gcc 3.x.
+
+=== Problems compiling (GNUstep Internal Error) ===
+If you get
+
+  GNUSTEP Internal Error:
+  The private GNUstep function to establish the argv and environment
+  variables was not called.
+  Please report the error to bug-gnustep@gnu.org.
+
+when compiling the gui library, there could be several things wrong. One is that you installed the gnustep-objc library, but the compiler found another Objecive-C library (like the one that came with gcc). If you are using gcc 3.x, DO NOT use the gnustep-objc library.
+
+There could also be a mismatch between the base and gui library versions. Make sure you have the latest release of each library installed.
+
+=== Problems with Alt key ===
+It's possible the Alt key is not where you think it is or is defined incorrectly. Try running the GSTest application, KeyboardInput test (located in the examples package at ftp://ftp.gnustep.org/pub/gnustep/core) to test it. See http://www.gnustep.org/resources/documentation/User/Gui/KeyboardSetup.html for information on how to change the settings.
+
+If you are using WindowMaker, it's possible it is grabing this key and using it for itself. To check, open Window Maker's WPrefs and go to the Mouse Preferences. Then use another value for the "Mouse grab modifier" (bottom right). That will allow you to alt-drag things.
+
+=== Problems with gcc3 ===
+Don't forget you need to update binutils and libc also.
+
 === Problems with fonts ===  
-=== No characters displayed ===  
+Why do the characters get changed to asterisks ('*')?
+
+The problem you are getting come from the fact that the xlib backend (when not using Xft) will only use one fixed X font for a given font name. If the font "helvetica" is used inside of GNUstep the one selected X font, in your case "-*-helvetica-medium-r-normal--12-*-*-*-p-*-iso8859-1" is used. So only characters (or glyphs) that are available in that font can be displayed. The selection of which font name to use happens inside the font_cacher and is more or less at random (the order fonts are listed by the X system).
+
+You can influence the fonts that are available by setting:
+
+  defaults write NSGlobalDomain GSFontMask "*iso8859-13"
+  font_cacher
+
+(or using a different character set, like iso8859-2). This is really a bug in GNUstep, but it hasn't been fixed yet.
+
+The other option is the use the art backend, which handles fonts much better. When compiling gnustep-back, start with
+
+  ./configure --enable-graphics=art
+
+=== No characters displayed ===
+When using the xlib backend, no characters are displayed in any GNUstep applications.
+
+The xlib backend has font anti-aliasing turned on by default. It's possible that GNUstep can't find any fonts on your system that can be properly anti- aliased. Try
+
+  defaults write NSGlobalDomain GSFontAntiAlias NO
+
+to turn off font anti-aliasing.
+
 === No Makefile ===  
+I tried to compile something and I get:
+
+  GNUmakefile:27: /Makefiles/common.make: No such file or directory 
+  GNUmakefile:39: /Makefiles/aggregate.make: No such file or directory 
+  gmake: *** No rule to make target `/Makefiles/aggregate.make'.  Stop. 
+
+Make sure you have installed the gnustep-make package and also type something like
+
+  source /usr/GNUstep/System/Library/Makefiles/GNUstep.sh
+
+depending on your GNUstep's installation path.
+
+You can put this line in your `.profile' or `.bash_profile' file so that it is done automatically when you log in.
 
 
 == Misc ==

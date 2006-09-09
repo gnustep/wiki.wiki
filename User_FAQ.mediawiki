@@ -59,7 +59,7 @@ What does this mean for users? Many applications will run quite well. Applicatio
 
 == Compiling and Installing ==
 === How do I compile GNUstep on my machine? ===
-Read the file `GNUstep-HOWTO', which comes with the GNUstep distribution (gnustep-make), and also is available separately on the GNUstep web site.
+Read the file `GNUstep-HOWTO', which comes with the GNUstep distribution (gnustep-make), and also is available separately on the GNUstep web site. To check beforehand, take a look at the [[Platform compatibility]] list.
 
 === Are there any precompiled packages available? ===
 Check http://www.gnustep.org/resources/sources.html for links to RPMs, Debian packages, and BSD ports. There's also Windows installers, Mac OS X binaries and others.

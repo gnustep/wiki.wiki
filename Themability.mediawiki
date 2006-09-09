@@ -26,8 +26,5 @@ Then GUI should not use drawing by using bezier paths nor DPS operators, it shou
 
 It is not easy for the average user who doesn't know how to code.   Whereas with KDE/GNOME/etc it's a matter of creating a few textures and pixmaps etc.
 
-----
-
-See also: [[Camaelon]]
 
 [[Category:Themes]]

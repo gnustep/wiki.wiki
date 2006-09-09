@@ -1,13 +1,47 @@
-[[Category:Development]]
+{{stub}}
 
-= Darwin / Mac OS X =
-''To be provided.''
+
+= Darwin =
 
 === Intel ===
-''To be provided.''
+Currently tested on Darwin 7.x
+
+'''Recommended compiler'''
+<br>gcc 3.3.2 or greater 3.3.* versions. Older versions will not compile on Darwin and 3.4.* versions don't support GNU runtime compilation on Darwin currently (The GCC bug report is http://gcc.gnu.org/bugzilla/show_bug.cgi?id=11572).
+
+Default compiler (Apple GCC) has unknown problems. Download the FSF GCC compiler and configure it with -enable-threads=posix. You don't need binutils or anything else. Use the GNU runtime. Make sure to add
+
+  export CC=/usr/local/bin/gcc (use the correct path to FSF gcc)
+
+so that the correct compiler is found
+
+'''Extra libs needed'''
+<br>Use ffcall because libffi hasn't been ported to Darwin x86.
+
+'''Special Instructions'''
+<br>Read the README.Darwin file in the gnustep-make/Documentation directory for complete instructions. 
 
 === PowerPC ===
-''To be provided.''
+This section is for building the complete GNUstep system. This system will not interact at all with Mac OS X/Cocoa. It uses different complilers, different display systems, etc. For building GNUstep extensions to be used with Mac OS X (for instance, if you want to build something based on GNUstep, such as GSWeb or GNUMail), see the MacOSX/PowerPC section.
+
+Currently tested on Darwin 6.x, 7.x
+
+'''Recommended compiler'''
+<br>gcc 3.3.2 or greater 3.3.* versions. Older versions will not compile on Darwin and 3.4.* versions don't support GNU runtime compilation on Darwin currently (The GCC bug report is http://gcc.gnu.org/bugzilla/show_bug.cgi?id=11572).
+
+Default compiler (Apple GCC) has unknown problems. Download the FSF GCC compiler and configure it with -enable-threads=posix. You don't need binutils or anything else. Use the GNU runtime. Make sure to add
+
+  export CC=/usr/local/bin/gcc (use the correct path to FSF gcc)
+
+so that the correct compiler is found
+
+'''Extra libs needed'''
+<br>Use libffi (not ffcall). This should be enabled by default in gnustep-base so you don't have to type --enable-libffi. For 6.x, you need the dlcompat library (from www.opendarwin.org) to load bundles (not needed for 7.x).
+
+'''Special Instructions'''
+<br>Read the README.Darwin file in the gnustep-make/Documentation directory for complete instructions.
+
+See also the [[Platform:BSD#Mac_OS_X|Mac OSX / PowerPC]] section 
 
 
 
@@ -64,6 +98,45 @@ The most intriguing thing about MidnightBSD is their integration of GNUstep into
 
 
 
+= Mac OS X =
+
+=== Intel ===
+''To be provided''
+
+=== Power PC ===
+This section is for building the GNUstep extensions only. Use this if, for instance, if you want to build something based on GNUstep, such as GSWeb or GNUMail. If you want to build the complete GNUstep system independant of Mac OS X, see the Darwin/PowerPC section.
+
+Currently tested on MacOSX 10.1.5, 10.2, 10.3
+
+'''Recommended compiler'''
+<br>Default. For 10.1.5, you need to add -no-cpp-precomp to CFLAGS (For instance, ./configure CFLAGS="-no-cpp-precomp" ...)
+
+'''Extra libs needed'''
+<br>None.
+
+'''Special Instructions'''
+<br>Warning ! To know how to install a complete GNUstep system on Mac OS X, read the Darwin/PowerPC section. By default, on Mac OS X, only the GNUstep extensions are built. Read the README.Darwin file in the gnustep-make/Documentation directory for complete instructions.
+
+To build the GNUstep extensions only is useful, when you want to build on Mac OS X, GNUstep related projects like gdl2, etc linked to Cocoa. Xcode project files exist, but they may not be up-to-date. Make sure /usr/sbin is in your path:
+
+  PATH=$PATH:/usr/sbin
+
+Then type:
+
+  cd make
+  ./configure --with-library-combo=apple-apple-apple
+  make install
+  . /usr/GNUstep/System/Library/Makefiles/GNUstep.sh
+  cd ../base
+  ./configure --with-xml-prefix=/usr --disable-xmltest
+  make debug=yes install
+
+On Mac OS X 10.1.5, there is no libxml. Either install libxml2 or configure base with --disable-xml. 
+
+See also the [[Platform:BSD#Darwin|Darwin / PowerPC]] section. 
+
+
+
 = NetBSD =
 Installing GNUstep from pkgsrc is really straight-forward for NetBSD if you're using a recent pkgsrc distribution. NetBSD/i386 has no known problems right now, however there are reports of crashout problems for gdomap on NetBSD/sparc which may be related to ffi/ffcall issues.
 
@@ -109,3 +182,6 @@ This may be overkill - if you don't need all the applications etc, you can insta
 
 = OpenBSD =
 Please take a look at http://mail.rochester.edu/~asveikau/gnustep-openbsd/
+
+
+[[Category:Development]]

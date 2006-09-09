@@ -1,3 +1,8 @@
+=== September 08, 2006 ===
+
+* '''JIGS version 1.5.6''' in [http://svn.gna.org/viewcvs/gnustep/libs/java/trunk/ SVN]
+: New advanced support for exposing enumeration: the wrapper tool can now recognize and parse enumeration declarations in the Objective-C header files, so it automatically maps them to ints, and upon request can expose any enumeration you want using static Java constants in a class.
+
 === September 02, 2006 ===
 
 * '''[[KoKit#Tryst|Tryst]] version 1.0.8.pl1'''

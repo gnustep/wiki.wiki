@@ -74,7 +74,7 @@
 === Do we have to have the NEXTSTEP look and feel? ===
 :GNUstep is aiming for something like the NEXTSTEP 3.3 look and feel. Although we don't want to force anyone into this, a lot of the power and ease of use comes from this feel. The look of GNUstep is something different -- buttons and other widgets can look different but still act the same way. We hope to implement themes which will allow this.
 
-:For a different desktop feel please seen [http://www.etoile-project.org Etoile Project] for the Camaelon theme engine.
+:For a different desktop feel please see [[Themability]].
 
 === What's up with the directory structure? ===
 :First of all, GNUstep uses a slightly different directory structure than NEXTSTEP or Mac OS X. Part of this is historical, part is because we can't do things the same way (see the section [[User FAQ#Why not use framework bundles?]]). Although currently the structure is very similar to the one used in Mac OS X.

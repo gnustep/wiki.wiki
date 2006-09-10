@@ -4,7 +4,7 @@
 24. Feb 2007 (Sa)
 25. Feb 2007 (Su)
 
-== Material/Thougts (to be deleted when worked in) ==
+== Material/Thoughts (to be deleted when worked in) ==
 
 Few ideas:
 * http://groups.google.com/group/gnu.gnustep.discuss/browse_thread/thread/9580d4fb865bfa4c/f6edba0f74411dec?q=fosdem&rnum=1#f6edba0f74411dec

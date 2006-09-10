@@ -1,1 +1,2 @@
-
+=== [[FOSDEM 2007]] ===
+* Scheduled for Feb 24-25, 2007 (Sat & Sun)

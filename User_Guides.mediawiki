@@ -17,9 +17,8 @@ Installation can be easy or complex, depending on the system you use. If you enc
 
 * [[:Category:Applications|User Applications]]
 * [http://www.gnustep.org/resources/documentation/User/GNUstep/filesystem_toc.html Filesystem Layout] ([http://www.gnustep.org/resources/documentation/User/GNUstep/filesystem.pdf PDF])
-* [[FAQ|GNUstep Users' FAQ]] ([http://www.gnustep.org/resources/documentation/User/GNUstep/userfaq.pdf PDF])
+* [[User_FAQ|GNUstep Users' FAQ]] ([http://www.gnustep.org/resources/documentation/User/GNUstep/userfaq.pdf PDF])
 * [[Get Help|Mailing Lists, IRC and Newsgroups]]
-
 
 == Other Info ==
 

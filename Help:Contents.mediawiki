@@ -1,5 +1,27 @@
-= Users =
-* [[User_FAQ | Users' FAQ]]
+;Reading
+:[[Help:Navigation|Navigation]]
+:[[Help:Searching|Searching]]
+:[[Help:Tracking changes|Tracking changes]]
+;Editing
+:[[Help:Editing pages|Editing pages]]
+:[[Help:Starting a new page|Starting a new page]]
+:[[Help:Formatting|Formatting]]
+:[[Help:Links|Links]]
+:[[Help:Categories|Categories]]
+;Advanced Editing
+:[[Help:Images|Images]]
+:[[Help:Tables|Tables]]
+:[[Help:Templates|Templates]]
+:[[Help:Variables|Variables]]
+:[[Help:Managing files|Managing files]]
+;Customizing
+:[[Help:Preferences|Preferences]]
+:[[Help:Skin|Skin]]
+;Administration
+:[[Help:Interwiki linking|Interwiki linking]]
+:[[Help:Cleanup|Cleanup]]
+:[[Help:Managing user rights|Managing user rights]]
+:[[Help:Managing pages|Managing pages]]
+:[[Help:Namespaces|Namespaces]]
 
-= Developers =
-* [[Developer_FAQ | Developers' FAQ]]
+[[Category:Help|!]]

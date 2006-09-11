@@ -2,4 +2,4 @@
 
 This is unnecessary and additional work. [[User:Madleser|Madleser]]
 
-I did it for the same reason why the first line of a paragraph is indented: readability.  In my opinion, having the whole thing indented makes browsing through the FAQ a lot easier.  If no one else likes it, let me know and I'll stop doing it!
+I did it for the same reason why the first line of a paragraph is indented: readability.  In my opinion, having the whole thing indented makes browsing through the FAQ a lot easier.  If no one else likes it, let me know and I'll stop doing it! [[User:Stefanbidi]]

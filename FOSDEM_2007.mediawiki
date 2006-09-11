@@ -94,6 +94,30 @@ We should have teams of 2 plus one volunteer for fallback if someone can't atten
 |  || 18:00 - 18:30 || tear down || ||
 |}
 
+== Devroom Presentations ==
+
+{| border="1"
+! Day !! Time Slot !! Author !! Title
+|-
+| Sa 24 Feb 2007 || 13:00 - 14:00 ||  || 
+|-
+|  || 14:00 - 15:00 || || 
+|-
+|  || 15:00 - 16:00 || ||
+|-
+|  || 16:00 - 17:00 || ||
+|-
+|  || 17:00 - 18:00 || moderator? || GNUstep Roadmap, User and Developer Meeting
+|-
+| Sa 24 Feb 2007 || 12:00 - 13:00 ||  || 
+|-
+|  || 13:00 - 14:00 || || 
+|-
+|  || 14:00 - 15:00 || ||
+|-
+|  || 15:00 - 16:00 || ||
+|}
+
 == Older Material/Thoughts (to be deleted when worked in) ==
 
 Few ideas:

@@ -3,6 +3,9 @@
 
 == Merchandise and Give-Aways ==
 
+We have to define how many of each we have produced and define a reasonable price.
+We could ask someone who already sells CDs and T-Shirts to give us some - and we return those that have not been sold.
+
 {| border="1"
 ! Merchandise !! Price !! Number !! Responsible !! Comment
 |-
@@ -15,8 +18,81 @@
 | GNUstep leaflet || free || 200? || tbd ||
 |}
 
-24. Feb 2007 (Sa)
-25. Feb 2007 (Su)
+== Demos ==
+
+Showing something and letting people touch. We need permanently 2 persons to keep some
+eyes at the booth.
+
+{| border="1"
+! System !! Device !! Responsible !! Requirements !! Comments
+|-
+| GNU/Linux || PC wih Linux || tbd || space for PC+Screen || 2xpower, Kensington locker
+|-
+| Windows|| PC wih Windows || tbd || space for PC+Screen || 2xpower, Kensington locker
+|-
+| MacOS X || Mac mini ? || tbd || space for Mac+Screen || 2xpower, Kensington locker
+|-
+| PDA || Sharp Zaurus || N. Schaller || space for device, 1xpower outlet || confirmed
+|}
+
+== Books to Show ==
+
+We should have some Cocoa and Objective-C training books.
+
+{| border="1"
+! Title !! Author !! Responsible
+|-
+| tbd || tbd || tbd
+|}
+
+== Posters ==
+
+Posters shoud have size DIN A0 in color.
+
+{| border="1"
+! Topic !! Size !! Responsible !! Comments
+|-
+| GNUstep banner|| 2m x 30cm? || tbd || 
+|-
+| GORM|| DIN A0 || tbd || 
+|-
+| Cross Platform Development || DIN A0 || tbd ||  
+|-
+| embedded GNUstep (mySTEP) || DIN A0 || N. Schaller || confirmed
+|-
+| ... || DIN A0 || tbd || please propose!
+|}
+
+== Who is at the booth ==
+We should have teams of 2 plus one volunteer for fallback if someone can't attend at all. And, please be there!
+
+{| border="1"
+! Day !! Time Slot !! First Name !! Second Name || Fallback
+|-
+| Sa 24 Feb 2007 || 09:00 - 10:00 || setup by all responsibles || || 
+|-
+|  || 10:00 - 12:00 || N.N. || N.N. || N.N.
+|-
+|  || 12:00 - 14:00 || N.N. || N.N. || N.N.
+|-
+|  || 14:00 - 16:00 || N.N. || N.N. || N.N.
+|-
+|  || 16:00 - 18:00 || N.N. || N.N. || N.N.
+|-
+|  || 18:00 - 18:30 || tear down || ||
+|-
+| Su 25 Feb 2007 || 09:00 - 10:00 || Setup by all responsibles || || 
+|-
+|  || 10:00 - 12:00 || N.N. || N.N. || N.N.
+|-
+|  || 12:00 - 14:00 || N.N. || N.N. || N.N.
+|-
+|  || 14:00 - 16:00 || N.N. || N.N. || N.N.
+|-
+|  || 16:00 - 18:00 || N.N. || N.N. || N.N.
+|-
+|  || 18:00 - 18:30 || tear down || ||
+|}
 
 == Older Material/Thoughts (to be deleted when worked in) ==
 

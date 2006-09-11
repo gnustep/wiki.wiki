@@ -135,6 +135,7 @@ We should have teams of 2 plus one volunteer for fallback if someone can't atten
 == Organizing Committee ==
 
 * A. Fedor
+* H. Hess
 * N. Roard
 * N. Schaller
 * volunteers welcome!

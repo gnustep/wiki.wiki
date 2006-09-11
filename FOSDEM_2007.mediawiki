@@ -20,7 +20,7 @@ We could ask someone who already sells CDs and T-Shirts to give us some - and we
 
 == Demos ==
 
-Showing something and letting people touch. We need permanently 2 persons to keep some
+Showing something and let people touch. We need permanently 2 persons to keep some
 eyes at the booth.
 
 {| border="1"

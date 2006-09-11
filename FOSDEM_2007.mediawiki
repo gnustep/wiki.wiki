@@ -130,8 +130,7 @@ We should have teams of 2 plus one volunteer for fallback if someone can't atten
 * Define Posters to show and confirmation
 * who collects Poster's PDFs and takes care of printing them?
 * Define Presentations and get Presenter's confirmations
-
-
+* post a Call for Presentations/Demos/Posters/Volunteers to news:gnu.gnustep.discuss
 
 == Organizing Committee ==
 

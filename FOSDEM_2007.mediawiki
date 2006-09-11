@@ -1,10 +1,24 @@
+== Stand Overview ==
+2 Pictures to come
 
-== Schedule ==
+== Merchandise and Give-Aways ==
+
+{| border="1"
+! Merchandise !! Price !! Number !! Responsible !! Comment
+|-
+| T-Shirt || x EUR || 20 L, 20 XL || tbd || what is a fair price?
+|-
+| LifeCD || 5 EUR || 100? || tbd || which version?
+|-
+| GNUstep brochure || free || 200? || tbd ||
+|-
+| GNUstep leaflet || free || 200? || tbd ||
+|}
 
 24. Feb 2007 (Sa)
 25. Feb 2007 (Su)
 
-== Material/Thoughts (to be deleted when worked in) ==
+== Older Material/Thoughts (to be deleted when worked in) ==
 
 Few ideas:
 * http://groups.google.com/group/gnu.gnustep.discuss/browse_thread/thread/9580d4fb865bfa4c/f6edba0f74411dec?q=fosdem&rnum=1#f6edba0f74411dec
@@ -17,7 +31,7 @@ Quickly lurking through the Internet, I calculated that 20 T-shirts come to
 around 60 EUR, 30 T-shirts to ~85 EUR, and 50 T-shirts around ~130 EUR.
 * perform a [Survey]
 
-== Portability demonstration ==
+=== Portability demonstration ===
 
 Use several machines side-by side with:
 * GNUstep with Camaelon, and perhaps the Etoile system

@@ -99,7 +99,7 @@ We should have teams of 2 plus one volunteer for fallback if someone can't atten
 {| border="1"
 ! Day !! Time Slot !! Author !! Title
 |-
-| Sa 24 Feb 2007 || 13:00 - 14:00 ||  || 
+| Sa 24 Feb 2007 || 13:00 - 14:00 ||  N.N. || History and Future of GNUstep (should be made part of the general FOSDEM presentation track!)
 |-
 |  || 14:00 - 15:00 || || 
 |-
@@ -117,6 +117,19 @@ We should have teams of 2 plus one volunteer for fallback if someone can't atten
 |-
 |  || 15:00 - 16:00 || ||
 |}
+
+== Questions / ToDo List ==
+
+* How to Secure valuable devices?
+* How to collect payments? Who is treasurer?
+* Request a Devroom
+* Request additional Presentation to the main audience
+* Clarify Size of Booth tables, posters with FOSDEM organizers
+* Clarify number and price of Merchandize to create
+* Define Demos
+* Define Posters to show and confirmation
+* who collects Poster's PDFs and takes care of printing them?
+* Define Presentations and get Presenter's confirmations
 
 == Older Material/Thoughts (to be deleted when worked in) ==
 

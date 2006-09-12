@@ -60,86 +60,84 @@ Please send corrections to gnustep-maintainer@gnu.org. Also look at the [[User F
 == Compiling and Developing ==
 
 === How can I get started programming? ===
-:Good question.  Please refer to the tutorials for some suggestions.  Also look at Apple's documentation (pointers in the Resources section on the GNUstep web site.)
-
-=== How can I help with GNUstep? ===
-:*1. Write/debug library code;
-:*2. Write documentation;
-:*3. Update the task list and library headers;
-:*4. Write applications.
-
-:Let people know what you are doing. Break your project up into the smallest units you can. Feed back frequent updates to the maintainers. Ask questions in the discussion mailing list.
-
-:Do remember that any changes beyond a few lines of code (or documentation) require a disclaimer or copyright assignment to the Free Software Foundation before they can be incorporated into the project. Get in touch with the GNUstep maintainer about this.
-
-:Don't start with large-scale reorganization of anything - instead, get a general idea in mind of what you want to do, and proceed as much as possible with incremental changes that don't break anything - that way you can make those incremental changes available to the rest of the community at frequent intervals.
-
-:Don't be afraid to give up - there is no shame in finding out that you have take on too large/complex a project. It's much better to 'resign' and take on a smaller job than to just stop without telling anyone.
-
-:Please document the code you add or change (using autogsdoc comments that begin with a slash and two asterices). But PLEASE, do not copy from the Apple documentation or any other copyrighted documentation. 
-
-=== Helping develop GNUstep === 
-:There is plenty of unimplemented stuff in the gui library and backend libraries that volunteers can work on - just browse through the code and see if it conforms to the documentation.
-
-:Specific tasks are noted in the developers section on the GNUstep website.
-
-:Once you have coded something, you could always write a testcase and documentation for it.
-
-=== Helping document GNUstep ===
-:All class documentation is written directly in the source code itself and translated using the autogsdoc program. See the source code and documentation for autogsdoc for information on documenting the classes.
-
-:Newcomers could write documentation for individual classes by comparing the OpenStep specification, the MacOS-X documentation, and the GNUstep source. Documentation should clearly note where individual methods are specific to OpenStep, MacOS-X or are GNustep extensions.
-
-:More experienced people could write documentation on general programming topics, and tutorials for new users.
-
-:Anyone willing to write documentation, either tutorials for using GNUstep, or reference documentation for individual classes, should either write it in gsdoc or as plain ascii text for someone else to format into gsdoc.
-
-:GNUstep documentation should have copyright assigned to the Free Software Foundation.
-
-=== How do I assign my contribution? ===
-:Everyone who contributes more than 20 lines of code or so needs to sign a copyright assignment so that the FSF can have legal control of the copyright. This makes it easier to defend against any copyright infringement suits. Contact the GNUstep maintainer for instructions on how to do this or download and fill out the form http://www.gnustep.org/resources/request-assign.future (instructions are included).
-
-=== How do I update the task list? ===
-:The [http://savannah.gnu.org/pm/?group_id=99 task list] is supposed to tell people what jobs are waiting to be done. Feel free to add to it or update the tasks that are there (you need to create a login for yourself first).
-
-:One job of major importance that pretty much anyone can do is to look for jobs to add to the task list. In the case of methods from the OpenStep specification or the MacOS-X documentation not being present in the GNUstep libraries, it is also helpful to add the method prototypes to the library header files.
-
-:Send any changes or additions to bug-gnustep@gnu.org.
-
-:A beginner can look through the MacOS-X documentation, the OpenStep specification and the GNUstep source and contribute task items.
-
-:If a class or method is in MacOS-X and OpenStep but is not in GNUstep - it's a high priority TODO and should at least be added to the GNUstep headers and a dummy version added to the source with a FIXME comment.
-
-:If a class or method is in MacOS-X but not OpenStep or GNUstep - it's a low priority TODO. It should be added to the GNUstep headers bracketed in #ifndef STRICT_OPENSTEP
-
-:If a class or method is in OpenStep but not in MacOS-X or GNUstep - it's a low priority TODO. It should be added to the GNUstep headers bracketed in #ifndef STRICT_MACOS_X
-
-:There are a couple of people working on this already, so it's a good idea to get in touch with Adam or Richard to coordinate efforts.
-
-=== How do I start writing tests? ===
-:You can write testcases - where the libraries fail tests, you could either fix the problem, or add it to the task list.
-
-:To write testcases, you need to use svn to install the latest GNUstep sourcecode you can find. Then checkout the 'gnustep/tools/testsuite' module from svn.
-
-=== How do I start writing applications? ===
-:You can either look at the links on the GNUstep website for applications that have been started, and email their owners to volunteer to help, or you can start your own project.
-
-=== How can I help with the GNUstep website? ===
-:'''Please consider contributing to this Wiki as opposed to the website.'''
-:Talk to Adam Fedor fedor@gnu.org, the maintainer.
-
-:The GNUstep website is kept as a CVS module, but the largest portions of it (the FAQ and the Documentation) are actually generated from files in the individual GNUstep packages.
-
-:If you want to update the FAQ or documentation - grab the latest snapshot of the GNUstep core you can find, update it from the svn repository, and work with the contents of the appropriate documentation directory.
-
-:If you want to work on other parts of the website, you can grab a copy of the website via anonymous CVS. See http://savannah.gnu.org/cvs/?group_id=99 for instructions on how to do that.
-
-:The main task with the website is to figure out which bits are out-of-date (or wrong) and update/mark-as-outdated as required.
+Good question.  Please refer to the tutorials for some suggestions.  Also look at Apple's documentation (pointers in the Resources section on the GNUstep web site.)
 
 === Why doesn't GDB support Objective-C? ===
-:Um, it does. As of GDB 6.0, gdb supports debugging of Objective-C code.
+Um, it does. As of GDB 6.0, gdb supports debugging of Objective-C code.
 
+== How can I help with GNUstep? ==
+The first task is probably just to get familiar with it, then there's a lot you can do. Write library code, document undocumented things, write applications...
 
+=== How do I start writing applications? ===
+
+You can either look at the links on the GNUstep website for applications that have been started, and email their owners to volunteer to help, or you can start your own project.
+
+Let people know what you are doing. Break your project up into the smallest units you can. Feed back frequent updates to the maintainers. Ask questions in the discussion mailing list.
+
+=== Helping develop GNUstep === 
+
+There is plenty of unimplemented stuff in the gui library and backend libraries that volunteers can work on, just browse through the code and see if it conforms to the documentation.
+
+Do remember that any changes beyond a few lines of code (or documentation) require a disclaimer or copyright assignment to the Free Software Foundation before they can be incorporated into the project. [[#How_do_I_assign_my_contribution.3F|See below]].
+
+Don't start with large-scale reorganization of anything -- instead, get a general idea in mind of what you want to do, and proceed as much as possible with incremental changes that don't break anything - that way you can make those incremental changes available to the rest of the community at frequent intervals.
+
+Don't be afraid to give up - there is no shame in finding out that you have take on too large/complex a project. It's much better to 'resign' and take on a smaller job than to just stop without telling anyone.
+
+Please document the code you add or change (using autogsdoc comments that begin with a slash and two asterices) and maybe write a testcase for it. But PLEASE, do not copy from the Apple documentation or any other copyrighted documentation. 
+
+Specific tasks are noted in the developers section on the GNUstep website.
+
+=== Helping document GNUstep ===
+
+All class documentation is written directly in the source code itself and translated using the autogsdoc program. See the source code and documentation for autogsdoc for information on documenting the classes.
+
+Newcomers could write documentation for individual classes by comparing the OpenStep specification, the MacOS-X documentation, and the GNUstep source. Documentation should clearly note where individual methods are specific to OpenStep, MacOS-X or are GNustep extensions.
+
+More experienced people could write documentation on general programming topics, and tutorials for new users. Contributors to the wiki are welcome!
+
+Anyone willing to write documentation, either tutorials for using GNUstep, or reference documentation for individual classes, should either write it in gsdoc or as plain ascii text for someone else to format into gsdoc.
+
+GNUstep documentation should have copyright assigned to the Free Software Foundation.
+
+=== How do I assign my contribution? ===
+
+Everyone who contributes more than 20 lines of code or so needs to sign a copyright assignment so that the FSF can have legal control of the copyright. This makes it easier to defend against any copyright infringement suits. Contact the GNUstep maintainer for instructions on how to do this or download and fill out the form [http://www.gnustep.org/resources/request-assign.future] (instructions are included).
+
+=== How do I update the task list? ===
+
+The [http://savannah.gnu.org/pm/?group_id=99 task list] is supposed to tell people what jobs are waiting to be done. Feel free to add to it or update the tasks that are there (you need to create a login for yourself first).
+
+One job of major importance that pretty much anyone can do is to look for jobs to add to the task list. In the case of methods from the OpenStep specification or the MacOS-X documentation not being present in the GNUstep libraries, it is also helpful to add the method prototypes to the library header files.
+
+Send any changes or additions to bug-gnustep@gnu.org.
+
+A beginner can look through the MacOS-X documentation, the OpenStep specification and the GNUstep source and contribute task items.
+
+If a class or method is
+
+* in MacOS-X and OpenStep but is not in GNUstep, it's a high priority TODO and should at least be added to the GNUstep headers and a dummy version added to the source with a FIXME comment.
+* in MacOS-X but not OpenStep or GNUstep, it's a low priority TODO. It should be added to the GNUstep headers bracketed in #ifndef STRICT_OPENSTEP
+* in OpenStep but not in MacOS-X or GNUstep, it's a low priority TODO. It should be added to the GNUstep headers bracketed in #ifndef STRICT_MACOS_X
+
+There are a couple of people working on this already, so it's a good idea to get in touch with Adam or Richard to coordinate efforts.
+
+=== How do I start writing tests? ===
+You can write testcases - where the libraries fail tests, you could either fix the problem, or add it to the task list.
+
+To write testcases, you need to use svn to install the latest GNUstep sourcecode you can find. Then checkout the 'gnustep/tools/testsuite' module from svn.
+
+=== How can I help with the GNUstep website? ===
+'''Please consider contributing to this Wiki as opposed to the website.'''
+Talk to Adam Fedor fedor@gnu.org, the maintainer.
+
+The GNUstep website is kept as a CVS module, but the largest portions of it (the FAQ and the Documentation) are actually generated from files in the individual GNUstep packages.
+
+If you want to update the FAQ or documentation - grab the latest snapshot of the GNUstep core you can find, update it from the svn repository, and work with the contents of the appropriate documentation directory.
+
+If you want to work on other parts of the website, you can grab a copy of the website via anonymous CVS. See http://savannah.gnu.org/cvs/?group_id=99 for instructions on how to do that.
+
+The main task with the website is to figure out which bits are out-of-date (or wrong) and update/mark-as-outdated as required.
 
 == GNU Objective C Compiler and Runtime ==
 === What is the Objective C Runtime? ===

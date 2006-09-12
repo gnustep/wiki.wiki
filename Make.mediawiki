@@ -1,3 +1,5 @@
 GNUstep's '''make''' package is a configuration system and set of rules that makes compilation of GNUstep source as easy as simply listing the files.
 
+See [[Writing Makefiles]] for more info.
+
 {{stub}}

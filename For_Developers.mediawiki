@@ -1,5 +1,5 @@
 === '''Useful Links''' ===
-* [http://www.gnustep.org/developers/suite.html Introduction to the Libraries and Tools]
+* [[GNUstep_Suite | Introduction to the Libraries and Tools]]
 * [[Roadmap]]
 * [http://www.gnustep.org/developers/documentation.html Manuals and Documentation]
 * [http://www.gnustep.org/developers/map.html Map of Libraries]
@@ -7,8 +7,6 @@
 * [http://www.gnustep.org/developers/bugs.html Report Bugs]
 * [http://savannah.gnu.org/projects/gnustep/ Project Page]
 * [[Get_Help#For Developers | Mailing Lists]]
-
-
 
 = '''How do I Help GNUstep?''' =
 There are a variety of ways to help with GNUstep. The first task is probably just to get familiar with it. Download and install GNUstep, a few applications, etc. Hopefully you will like the applications so much or wish to write your own that it will be natural to want to improve GNUstep as well.

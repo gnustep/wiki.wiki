@@ -1,7 +1,18 @@
-GNUMail is the official GNUstep mail application. It is a clone of NeXT's Mail.app.
+==== Current Version: [http://www.collaboration-world.com/cgi-bin/project/download.cgi/GNUMail-1.2.0pre1.tar.gz?rid=97 1.2.0pre1] ====
+* Released January 02, 2005
 
-The current version of GNUMail.app is already quite stable and rich in functionalities and will work well for a day-to-day MUA use. Check out the homepage of the project for a complete feature overview.
+=== Overview ===
+GNUMail is the official GNUstep mail application and a clone of NeXT's Mail.app.
 
-The official homepage is [http://www.collaboration-world.com/gnumail/ located here].
+The current version of GNUMail.app is already quite stable and rich in functionalities and will work well for a day-to-day MUA use.
+
+=== Features ===
+Please check the project's [http://www.collaboration-world.com/gnumail/ homepage] for a complete feature overview.
+
+=== Maintainer ===
+* [mailto:ludovic@sophos.ca Ludovic Marcotte]
+
+=== Related Links ===
+* [http://www.collaboration-world.com/gnumail/ GNUMail's Official Web Site]
 
 [[Category:Network_Applications]]

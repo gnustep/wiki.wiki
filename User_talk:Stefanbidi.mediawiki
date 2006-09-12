@@ -4,4 +4,6 @@ I see that you're porting pages from gnustep.org to the wiki. Now, I don't think
 
 Also, please don't put headings in bold print, because it's unnecessary and looks kinda out-of-place compared to other pages in the wiki. Any headings you start on a page should be 2nd level headings (==), the 1st level heading is used only for the page title. [[User:Madleser|Madleser]]
 
-:Wait, no, this wouldn't really fit in [[Project Development]].. But there's got to be a better place for it. *looks around* [[User:Madleser|Madleser]]
+: Wait, no, this wouldn't really fit in [[Project Development]].. But there's got to be a better place for it. *looks around* [[User:Madleser|Madleser]]
+
+:: Ah, I know! Put these things under [[Developer Guides]], much more consistent. I'll have to do some merging and shuffling around, though. [[User:Madleser|Madleser]]

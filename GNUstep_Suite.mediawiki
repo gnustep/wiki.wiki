@@ -24,7 +24,7 @@ The core packages of libraries and tools are the basis of GNUstep. There are fou
 :The ''Graphical Object Relationship Modeller'' lets you graphically design a user interface for your application.
 
 == Auxiliary Libraries ==
-==== [GNUstep Database Library Version 2 (GDL2)] ====
+==== [http://www.gnustep.org/resources/documentation/Developer/GDL2/GDL2.html GNUstep Database Library Version 2 (GDL2)] ====
 
 ==== [http://www.gnustepweb.org GNUstep Web Applications Framework (GSWeb)] ====
 :The GNUstepWeb library is a logic extension of the GNUstep project designed to be compatible with NeXT's WebObjects 4.x.

@@ -1,8 +1,17 @@
-{{stub}}
+==== Current Version: [http://prdownloads.sourceforge.net/price/PRICE-0.8.0.tar.gz?download 0.8.0] ====
+* Released April 29, 2006
 
-PRICE (Precision Raster Image Convolution Engine) allows opening of different image formats (as supported by GNUstep itself). It allows various manipulations like simple rotating and flipping up to edge tracing or noise reduction. Custom convolutions are supported.
+=== Overview ===
+PRICE (Precision Raster Image Convolution Engine) is a high quality iamge manipulation and enhancement application and allows opening of different image formats (as supported by GNUstep). It allows various manipulations like simple rotating and flipping up to edge tracing or noise reduction. Custom convolutions are supported.
 
-Its homepage is [http://price.sourceforge.net/ located here].
+=== Features ===
+For an up-to-date list of features please go to: [http://price.sourceforge.net/ PRICE's Web Site].
 
+=== Maintainer ===
+* Unknown
+
+=== Related Links ===
+* [http://price.sourceforge.net/ PRICE's Official Web Site]
+* [http://price.sourceforge.net/manual/index.html PRICE Manual]
 
 [[Category:Graphics_Applications]]

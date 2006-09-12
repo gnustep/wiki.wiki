@@ -1,3 +1,6 @@
 GNUstep Database Library
 
 [[EOF]] Compatible library
+
+
+[[Category:Frameworks]]

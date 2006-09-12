@@ -1,5 +1,6 @@
 The GNUstep suite consists of the core packages, the development tools and some auxiliary libraries. You can see a representation of how they are related on the [http://www.gnustep.org/developers/map.html library map].
 
+
 == The Core ==
 
 The core packages of libraries and tools are the basis of GNUstep. There are four parts at present: makefiles, base library, GUI library and the back-end. All four are available in the Startup package from the downloads pages.
@@ -9,6 +10,7 @@ The core packages of libraries and tools are the basis of GNUstep. There are fou
 * [[GUI|GUI Library]]: This implements the ApplicationKit from the OpenStep spec.
 * [[Backend]]: The back-end provides a small set of functions used by the GUI library to interface to the actual window system (X11, etc). It also has a drawing engine which emulates common PostScript functions.
 
+
 == Development Tools ==
 
 * [http://gcc.gnu.org/ GNU Objective-C Compiler (GCC)]: To produce applications, we compile source code to make executable binaries. The GNU C compiler has supported Objective-C for years, and it has been ported to almost every operating system.
@@ -16,10 +18,13 @@ The core packages of libraries and tools are the basis of GNUstep. There are fou
 * [[ProjectCenter]]: Good development systems always build on project management. Project Center lets you search, edit, debug and design your applications and libraries with a range of tools.
 * [[Gorm]]: The ''Graphical Object Relationship Modeller'' lets you graphically design a user interface for your application.
 
+
 == Auxiliary Libraries ==
 
+;A list of currently available libraries and frameworks [[Frameworks|can be found here]].
 * [http://www.gnustep.org/resources/documentation/Developer/GDL2/GDL2.html GNUstep Database Library Version 2 (GDL2)]
 * [http://www.gnustepweb.org GNUstep Web Applications Framework (GSWeb)]: The GNUstepWeb library is a logic extension of the GNUstep project designed to be compatible with NeXT's WebObjects 4.x.
+
 
 == Other Projects ==
 

@@ -48,3 +48,7 @@ Maybe it needs to get information from a simple configuration file which a user 
 '''Packagers''' - I agree, that packaging should be matter of host operating system. However! GNUstep shuold have mechanisms and/or tools for managing GNUstep 'packages' such as applications and frameworks. The packages belong to the GNUstep Env., not to the host operating system, therefore installing an application can be compared to adding a new macro to the MS Word. Yes, it is very extreme analogy, however GNUstep is stand-alone guest environment interacting with its surroundings. Applications, frameworks and bundles are in fact 'modules' or 'plug-ins' of one environment.
 
 --[[User:Stefan Urbanek|Stefan Urbanek]] 15:13, 14 Mar 2005 (CET)
+
+== TODO ==
+
+outdated! [[User:Madleser|Madleser]]

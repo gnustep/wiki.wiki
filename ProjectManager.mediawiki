@@ -1,7 +1,16 @@
-ProjectManager is an alternative Integrated Development Environment (IDE) for GNUstep. It aims to provide a simple, but very usable development environment for all a programmer's everyday needs.
+==== Current Version: [http://download.gna.org/pmanager/0.2/ 0.2] ====
+* Released July 16, 2006
 
-The official homepage is [http://home.gna.org/pmanager/ located here].
+=== Overview ===
+ProjectManager is an alternative Integrated Development Environment (IDE) for GNUstep.  It aims to provide a simple, but very usable development environment for all a programmer's everyday needs.
 
-{{stub}}
+=== Features ===
+For an up-to-date list of features please go to: [http://home.gna.org/pmanager/features.html Application Features].
+
+=== Maintainer ===
+* [https://gna.org/users/saso Sašo Kiselkov]
+
+=== Related Links ===
+* [http://home.gna.org/pmanager/ Official ProjectManager Web Site]
 
 [[Category:Development_Applications]]

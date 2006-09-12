@@ -1,5 +1,5 @@
 Hello.  My name is Andrew Sveikauskas.  I like GNUstep so I created a wiki account to do what will probably amount to minor edits.
 
 Things I have done with GNUstep:
-* [http://mail.rochester.edu/~asveikau/grouch Grouch.app, an AOL Instant Messenger client]
+* [http://mail.rochester.edu/~asveikau/grouch Grouch.app, an AOL Instant Messenger client] -- This now has an artile at [[Grouch]]
 * [http://mail.rochester.edu/~asveikau/gnustep-openbsd OpenBSD port of GNUstep]

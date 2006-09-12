@@ -1,5 +1,22 @@
-Cenon is a vector graphics tool for GNUstep. It is built upon a modular graphical core, and offers a variety of applications beyond desktop publishing. It can convert, import, and export DXF, PostScript, Adobe Illustrator, DIN formats, HPGL, Gerber, and PDF.
+==== Current Version: [http://www.vhf-group.com/vhfInterservice/download/source/Cenon-3.81.tar.bz2 3.81] ====
+* Released June 19, 2006
 
-{{stub}}
+=== Overview ===
+Cenon is a vector graphics tool for GNUstep. It is built upon a modular graphical core, and offers a variety of applications beyond desktop publishing.
+
+* The Cenon Library is required in order to and distributed seperately (see link below).
+
+=== Features ===
+Cuurently Cenon can convert, import, and export DXF, PostScript, Adobe Illustrator, DIN formats, HPGL, Gerber, and PDF.
+
+For an up-to-date list of features please go to: [http://www.cenon.info/ Gomoku's Web Site].
+
+=== Maintainer ===
+* [mailto:n.pero@mi.flashnet.it Nicola Pero]
+
+=== Related Links ===
+* [http://www.cenon.info/ Official Cenon Web Site]
+* Cenon FAQ: [http://www.cenon.info/support_faq_gb.html English], [http://www.cenon.info/support_faq_de.html Deutsch]
+* [http://www.vhf-group.com/vhfInterservice/download/source/CenonLibrary-3.80-1.tar.bz2 Cenon Library 3.80-1]
 
 [[Category:Graphics_Applications]]

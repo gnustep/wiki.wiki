@@ -28,13 +28,8 @@ The core packages of libraries and tools are the basis of GNUstep. There are fou
 
 == Other Projects ==
 
-=== Foundation Extensions Library (extensions) ===
+* Foundation Extensions Library (extensions):  This library contains some classes and extensions that are not required for GNUstep, but provide some useful functions none the less.
 
-This library contains some classes and extensions that are not required for GNUstep, but provide some useful 
-functions none the less.
-
-=== libFoundation ===
-
-An alternate implementation of FoundationKit. libFoundation is more slim than gnustep-base, but still lacks several features of Foundation. It implements some extensions to Foundation that are also available separately for use with gnustep-base.
+* [http://sourceforge.net/projects/libfoundation libFoundation] (no longer developed):  An alternate implementation of FoundationKit. libFoundation is more slim than gnustep-base, but still lacks several features of Foundation. It implements some extensions to Foundation that are also available separately for use with gnustep-base.
 
 [[Category:Development]]

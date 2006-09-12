@@ -16,7 +16,8 @@ The core packages of libraries and tools are the basis of GNUstep. There are fou
 ==== GNU Objective-C Compiler ([http://gcc.gnu.org/ GCC]) ====
 :To produce applications, we compile source code to make executable binaries. The GNU C compiler has supported Objective-C for years, and it has been ported to almost every operating system.
 ==== GNU Debugger ([http://www.gnu.org/software/gdb/gdb.html GDB]) ====
-:GDB version 6.0, and higher, supports debugging Objective-C code natively. See our instructions for Objective-C debugging with gdb.
+:GDB version 6.0, and higher, supports debugging Objective-C code natively. See our [http://www.gnustep.org/resources/documentation/Developer/Base/General/Debugging.html instructions] for Objective-C debugging with gdb.
+
 ==== [[ProjectCenter | Project Center]] ====
 :Good development systems always build on project management. Project Center lets you search, edit, debug and design your applications and libraries with a range of tools.
 ==== [[Gorm | GORM]] ====

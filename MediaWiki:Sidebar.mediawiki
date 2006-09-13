@@ -1,3 +1,19 @@
+* users
+** Applications|Applications
+** User Guides|Guides
+** User FAQ|FAQ
+** Get Help|Get Help
+** Report Bugs|Report Bugs
+** sitesupport-url|sitesupport
+
+* developers
+** Project Development
+** Developer Guides|Guides
+** Developer FAQ|FAQ
+** GNUstep API
+*** Foundation|Base API (Foundation)
+*** AppKit|GUI API (AppKit)
+** Frameworks|Frameworks
 
 * navigation
 ** mainpage|mainpage
@@ -6,4 +22,3 @@
 ** recentchanges-url|recentchanges
 ** randompage-url|randompage
 ** helppage|help
-** sitesupport-url|sitesupport

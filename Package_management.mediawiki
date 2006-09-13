@@ -32,6 +32,6 @@ Multi-platform packages make sense for some application providers, especially if
 
 * should a multi-platform format be server-side strippable to decrease download size? (this could be hard, might be easier to develop strip tools instead)
 
-== Proposed solutions ==
+== Current implementations ==
 
-http://en.wikibooks.org/wiki/CPAM_with_TWW
+There is an implementation called (surprise!) Installer.app http://www.etoile-project.org/etoile/mediawiki/index.php?title=Installer in Etoile.

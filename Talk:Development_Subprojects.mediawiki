@@ -1,3 +1,5 @@
 == TODO ==
 
 integrate this with the rest of the wiki or delete it. [[User:Madleser|Madleser]]
+
+We have a lot of orphaned content, some of it interesting and useful including some of these links. Please ensure that if you nuke this page that the links are actually maintained somewhere useful. [[User:Comrade|Comrade]]

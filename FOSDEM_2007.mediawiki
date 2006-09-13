@@ -11,7 +11,7 @@ We could ask someone who already sells CDs and T-Shirts to give us some - and we
 |-
 | T-Shirt || x EUR || 20 L, 20 XL || tbd || what is a fair price?
 |-
-| LifeCD || 5 EUR || 100? || tbd || which version?
+| LiveCD || 5 EUR || 100? || tbd || which version?
 |-
 | GNUstep brochure || free || 200? || tbd ||
 |-

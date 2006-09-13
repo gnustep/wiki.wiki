@@ -8,7 +8,7 @@ PRICE (Precision Raster Image Convolution Engine) is a high quality iamge manipu
 For an up-to-date list of features please go to: [http://price.sourceforge.net/ PRICE's Web Site].
 
 === Maintainer ===
-* Unknown
+* [mailto:rmottola@users.sourceforge.net Riccardo Mottola]
 
 === Related Links ===
 * [http://price.sourceforge.net/ PRICE's Official Web Site]

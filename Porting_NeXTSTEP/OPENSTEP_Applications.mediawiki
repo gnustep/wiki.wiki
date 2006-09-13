@@ -16,6 +16,8 @@ http://www.nongnu.org/gap/
 
 == LatinByrd ==
 
+== NetHack ==
+
 == RailML Editor ==
 http://www.ivt.baug.ethz.ch/oev/RailMLEditor_d.html#Gnustep
 

@@ -1,34 +1,6 @@
-== For a better wiki!!! ==
+== Project "Make GNUstep Wiki Not Look Like Wikipedia!!!" ==
 
-I can't modify [[MediaWiki:Sidebar]], so someone who can please test/apply this (given the current state of the wiki, nobody will notice if it explodes or links lead nowhere ;)):
-<pre>
-* users
-** Applications|Applications
-** User Guides|Guides
-** User FAQ|FAQ
-** Get Help|Get Help
-** Report Bugs|Report Bugs
-** sitesupport-url|sitesupport
-
-* developers
-** Project Development
-** Developer Guides|Guides
-** Developer FAQ|FAQ
-** GNUstep API
-*** Foundation|Base API (Foundation)
-*** AppKit|GUI API (AppKit)
-** Frameworks|Frameworks
-
-* navigation
-** mainpage|mainpage
-** portal-url|portal
-** currentevents-url|currentevents
-** recentchanges-url|recentchanges
-** randompage-url|randompage
-** helppage|help
-</pre>
-
-Maybe this should be handled by the template mechanism? I don't know Mediawiki that well. These guys seem to do it differently:
+I don't know Mediawiki that well and I gotta figure out how these guys do it:
 
 * http://www.etoile-project.org/
 * http://beep-media-player.org/
@@ -41,7 +13,7 @@ TASKLIST:
 
 => New homepage!
 
-=== Software Template ===
+=== Software Infobox Template ===
 
 TASKLIST:
 

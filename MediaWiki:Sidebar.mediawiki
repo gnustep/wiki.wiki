@@ -1,5 +1,5 @@
 * users
-** Applications|Category:Applications
+** Category:Applications|Applications
 ** User Guides|Guides
 ** User FAQ|FAQ
 ** Get Help|Get Help

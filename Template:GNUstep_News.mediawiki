@@ -1,7 +1,7 @@
 === September 14, 2006 ===
 
-* '''GNUstep Database Library 2 Package''' version 0.10.0 released
-: This release includes many bug fixes and partial rewrites of existing implementations and should be more robust that the previous release. ([http://ftp.gnustep.org/pub/gnustep/libs/gnustep-dl2-0.10.0.tar.gz Download])
+* '''GNUstep Database Library 2 Package''' version 0.10.1 released
+: This release includes many bug fixes and partial rewrites of existing implementations and should be more robust that the previous release. ([http://ftp.gnustep.org/pub/gnustep/libs/gnustep-dl2-0.10.1.tar.gz Download])
 
 === September 11, 2006 ===
 

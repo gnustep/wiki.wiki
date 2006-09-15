@@ -33,6 +33,10 @@ some straight-forward steps to take to make your program easy to port to new pla
 
 A regular issue that programmers face is storing structured configuration information, and reading it back. GNUstep has a standard mechanism that can be used for this task, amongst others: Property Lists.
 
+=== [[Deployment on Windows]] ===
+
+This article will tell you how to deploy GNUstep applications on Windows.
+
 == Graphical Applications ==
 
 === Simple Graphical Application Design ===

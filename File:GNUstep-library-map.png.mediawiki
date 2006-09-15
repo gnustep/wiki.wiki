@@ -1,0 +1,1 @@
+Map of how the GNUstep libraries relate to each other and to other libraries

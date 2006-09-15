@@ -1,12 +1,12 @@
+These instructions are based on a mail from Lloyd Dupont.
+
 ==Preparation of your MinGW GNUstep environment==
 
 These directions seem to work but have been tested only on Lloyd Dupont's development machine so far - this has yet to be tested on a test machine without anything installed. (Please update this once someone's tested this!)
 
-First-off, it is recommended you build GNUstep from CVS yourself using [http://www.gnustep.org/resources/documentation/User/GNUstep/README.MinGW the MinGW README] or following the instructions for [[Installation on Windows]].
+First-off, it is recommended you build GNUstep from SVN yourself using [http://www.gnustep.org/resources/documentation/User/GNUstep/README.MinGW the MinGW README] or following the instructions for [[Installation on Windows]].
 
 It's a relatively long but painless process.
-
-Note: the installer "GNUstep-base-1.10.1-gui-0.9.4.exe" contains slightly buggy DLLs - please use a current CVS version!
 
 ==Making sure that DLLs are available to your application==
 
@@ -43,6 +43,3 @@ Warning: simply using putenv might fail if, for some reason, the class NSProcess
 Voila! Your GNUstep-based application can now be shipped without the user having to know about or install GNUstep - and you don't have the risk of an untested version of GNUstep being loaded by your application either.
 
 Happy GSCoding ;-)
-
-
-''based on a mail from Lloyd Dupont''

@@ -1,6 +1,4 @@
-GNUstep Database Library
-
-[[EOF]] Compatible library
+GNUstep Database Library, used in conjuction with [[GNUstepWeb]]. It is compatible to [[EOF]].
 
 
 [[Category:Frameworks]]

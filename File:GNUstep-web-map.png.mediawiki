@@ -1,0 +1,1 @@
+Map of how GNUstep web libraries interrelate

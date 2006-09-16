@@ -70,6 +70,7 @@ See also:
 * [http://maliwan.sourceforge.net/ Maliwan] - GNUstep Generic Graphic Manipulate Framework.
 * [http://home.gna.org/gsimageapps/ PDFKit] :  PDFKit is a framework that supports rendering of PDF content in GNUstep applications.
 * [http://home.gna.org/gsimageapps/ SlideShowKit] : a small kit to include slideshow in your application
+* [http://sourceforge.net/projects/narrative Narrative] - an LGPLed object oriented plotting framework for Cocoa and GNUstep
 
 === Networking ===
 

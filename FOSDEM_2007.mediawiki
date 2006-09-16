@@ -19,9 +19,9 @@ We could ask someone who already sells CDs and T-Shirts to give us some - and we
 |-
 | LiveCD || 5 EUR || 100? || tbd || which version? http://www.linuks.mine.nu/gnustep/ http://xlivecd.indiana.edu/
 |-
-| GNUstep brochure || free || 200? || tbd ||
+| GNUstep brochure || free || 200? || tbd || see download on [[Introduction_to_GNUstep]]
 |-
-| GNUstep leaflet || free || 200? || tbd ||
+| GNUstep booklet || free || 200? || tbd || see download on [[Introduction_to_GNUstep]]
 |}
 
 == Demos ==

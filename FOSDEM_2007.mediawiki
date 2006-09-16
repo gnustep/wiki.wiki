@@ -43,11 +43,13 @@ eyes at the booth.
 |-
 | GNU/Linux || PC wih Linux || tbd || space for PC+Screen || 2xpower, Kensington locker
 |-
+| BSD || PC wih xBSD || tbd || space for PC+Screen || 2xpower, Kensington locker
+|-
 | Windows|| PC wih Windows || tbd || space for PC+Screen || 2xpower, Kensington locker
 |-
 | MacOS X || Mac mini ? || tbd || space for Mac+Screen || 2xpower, Kensington locker
 |-
-| PDA || Sharp Zaurus || N. Schaller || space for device, 1xpower outlet || confirmed
+| Linux PDA || Sharp Zaurus || N. Schaller || space for device, 1xpower outlet || confirmed
 |}
 
 == Books to Show ==

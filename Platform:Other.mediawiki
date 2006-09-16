@@ -6,7 +6,8 @@ Find the instructions to install and the CD itself [http://livecd.gnustep.org/ h
 
 
 = Embedded GNUstep: mySTEP =
-There is a "fork" of GNUstep with optimizations for embedded systems. It is called "mySTEP" - my being the German pronunciation of the letter mu.
+There is a "fork" of GNUstep with optimizations for embedded systems. It is called "mySTEP" - my being the German pronunciation of the greek letter mu (for micro).
+
 More information can be found at http://www.quantum-step.com/wiki.php?page=mySTEP and the source file tree at http://www.quantum-step.com/download/sources/
 
 = Linksys NSLU2 =

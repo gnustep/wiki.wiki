@@ -18,6 +18,8 @@ ToDo:
 |-
 | T-Shirt || x EUR || 20 L, 20 XL || tbd || what is a fair price? http://www.cafepress.com/buy/gnustep/
 |-
+| Mouse Pad || x EUR || tbd|| tbd || what is a fair price?
+|-
 | LiveCD || 5 EUR || 100? || tbd || which version? http://www.linuks.mine.nu/gnustep/ http://xlivecd.indiana.edu/
 |-
 | GNUstep brochure || free || 200? || tbd || see download on [[Introduction_to_GNUstep]]

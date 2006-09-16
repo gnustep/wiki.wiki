@@ -15,9 +15,9 @@ We could ask someone who already sells CDs and T-Shirts to give us some - and we
 {| border="1"
 ! Merchandise !! Price !! Number !! Responsible !! Comment
 |-
-| T-Shirt || x EUR || 20 L, 20 XL || tbd || what is a fair price?
+| T-Shirt || x EUR || 20 L, 20 XL || tbd || what is a fair price? http://www.cafepress.com/buy/gnustep/
 |-
-| LiveCD || 5 EUR || 100? || tbd || which version?
+| LiveCD || 5 EUR || 100? || tbd || which version? http://www.linuks.mine.nu/gnustep/ http://xlivecd.indiana.edu/
 |-
 | GNUstep brochure || free || 200? || tbd ||
 |-

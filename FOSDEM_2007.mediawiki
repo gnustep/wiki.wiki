@@ -22,6 +22,8 @@ ToDo:
 |-
 | LiveCD || 5 EUR || 100? || tbd || which version? http://www.linuks.mine.nu/gnustep/ http://xlivecd.indiana.edu/
 |-
+| GNUstep stickers || free || 1000 || tbd || tbd
+|-
 | GNUstep brochure || free || 200? || tbd || see download on [[Introduction_to_GNUstep]]
 |-
 | GNUstep booklet || free || 200? || tbd || see download on [[Introduction_to_GNUstep]]

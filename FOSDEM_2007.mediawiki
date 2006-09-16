@@ -73,7 +73,10 @@ Posters shoud have size DIN A0 in color.
 |-
 | ... || DIN A0 || tbd || please propose!
 |}
-Someone should take care of setting a deadline, collecting the PDF files from the authors and have them printed in same quality at a local copy shop.
+Someone should take care of 
+* setting a deadline, 
+* collecting the PDF files from the authors and,
+* have them printed in same quality at a local copy shop.
 
 == Who is at the booth ==
 We should have teams of 2 plus one volunteer for fallback if someone can't attend at all. And, please be there!

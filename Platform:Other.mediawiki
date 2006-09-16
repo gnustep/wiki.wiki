@@ -5,6 +5,10 @@ Find the instructions to install and the CD itself [http://livecd.gnustep.org/ h
 
 
 
+= Embedded GNUstep: mySTEP =
+There is a "fork" of GNUstep with optimizations for embedded systems. It is called "mySTEP" - my being the German pronunciation of the letter mu.
+More information can be found at http://www.quantum-step.com/wiki.php?page=mySTEP and the source file tree at http://www.quantum-step.com/download/sources/
+
 = Linksys NSLU2 =
 * First thing need to happen is to gnerate a gcc cross compiler with objc enabled.
  Current nslu2 supported gcc only has c and c++ enabled when building the crosstool-native package.

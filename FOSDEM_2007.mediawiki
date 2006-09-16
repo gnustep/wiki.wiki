@@ -1,8 +1,10 @@
 == Stand Overview ==
 From the Front:
+
 [[Image:FOSDEM_2007_FRONT.png|350px]]
 
 From Top:
+
 [[Image:FOSDEM_2007_TOP.png|350px]]
 
 ToDo:

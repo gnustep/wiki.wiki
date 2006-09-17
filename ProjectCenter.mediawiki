@@ -1,11 +1,9 @@
+ProjectCenter is GNUstep's Integrated Developement Environment (IDE). It is based in part on NeXT's original Project Builder application under OPENSTEP4.2/Mach. It assists you in starting new projects and lets you manage your project files using a intuitive and well ordered graphical user interface.
+
 ==== Current Version: [http://ftpmain.gnustep.org/pub/gnustep/dev-apps/ProjectCenter-0.4.3.tar.gz 0.4.3] ====
 * Released January 16, 2006
 
 === Overview ===
-
-ProjectCenter is GNUstep's Integrated Developement Environment (IDE). It is based in part on NeXT's original Project Builder application under OPENSTEP4.2/Mach. It assists you in starting new projects and lets you manage your project files using a intuitive and well ordered graphical user interface.
-
-Serg Stoyan is the current maintainer of ProjectCenter. Please contact him if you would like to submit a bug report or volunteer to improve ProjectCenter. The original author of ProjectCenter, Philippe C.D. Robert, no longer actively contributes to the application.
 
 Over a decade ago, NeXT Computer Inc. revolutionized application development by making two great developer tools available for their operation system OPENSTEP: Project Builder and Interface Builder. These applications made application development much easier and faster and took NeXT ahead of the other computer manufacturers and operating system vendors.
 
@@ -15,7 +13,7 @@ Supporting the project types 'Application', 'Bundle', 'Library', 'Tool', and 'Ag
 ProjectCenter is a very useable application, but is still evolving. Support is there for project creation and inspection as well as basic Makefile generation. Using the 'Application' project type, you can already create graphical applications using ProjectCenter and Gorm in conjunction.
 
 === Maintainer ===
-* [mailto:stoyan255@ukr.net Serg Stoyan]
+[mailto:stoyan255@ukr.net Serg Stoyan] is the current maintainer of ProjectCenter. Please contact him if you would like to submit a bug report or volunteer to improve ProjectCenter. The original author of ProjectCenter, Philippe C.D. Robert, no longer actively contributes to the application.
 
 === Related Links ===
 * [[ProjectCenter FAQ]]

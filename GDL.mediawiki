@@ -21,7 +21,7 @@ GDL2 consists of the following components:
 : This is a collection of concrete EOAdaptor projects needed to connect to specific databases. GDL2 currently only supplies an Adaptor for the PostgreSQL database. Even though the Adaptor is still called Postgres95 we aim to support PostgreSQL 7.2 and higher API. In fact the Adaptor may very soon be renamed to PostgreSQL.
 
 * DBModeler
-: GDL2 offers an alpha version of DBModeler to create and maintain .eomodel(d) files.
+: GDL2 offers an alpha version of [[DBModeler]] to create and maintain .eomodel(d) files.
 
 === State ===
 

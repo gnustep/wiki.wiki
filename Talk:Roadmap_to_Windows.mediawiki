@@ -1,0 +1,3 @@
+== -> Make ==
+
+KDE and others use [http://en.wikipedia.org/wiki/Cmake CMake], so it might be worth a look, especially since it has some nice features that gmake doesn't.

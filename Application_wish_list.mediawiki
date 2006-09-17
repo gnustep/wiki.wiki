@@ -1,7 +1,4 @@
-What applications do you want for GNUstep? Add below:
-(Please check [[All GNUstep Applications]] before adding)
-
--------------------------------
+What applications do you want for GNUstep? Please check [[All GNUstep Applications]] before adding.
 
 == Database ==
 
@@ -9,12 +6,9 @@ What applications do you want for GNUstep? Add below:
 
 See [[DBModeler]], currently a work in progress.
 
-
 === Database management ===
 
-A desktop software (Like [http://www.flex.ro/pgaccess/ PgAccess] for example) to manage database. This program could use the GDL2 (Gnustep Database Library). It could be a good exercice and demonstration of this very good library.
-
-
+A desktop software (like [http://www.flex.ro/pgaccess/ PgAccess] for example) to manage database. This program could use the GDL2 (Gnustep Database Library). It could be a good exercice and demonstration of this very good library.
 
 == Development ==
 
@@ -22,17 +16,13 @@ A desktop software (Like [http://www.flex.ro/pgaccess/ PgAccess] for example) to
 
 Something like [http://mrproject.codefactory.se/screenshots.php MrProject]. It has to be simple, not overbloated as MS Project.
 
-
 === nib2gmodel/nib2gorm without OPENSTEP/MacOSX ===
 
 I want;but I heard it is so hard to implementation. :-(
 
-
 === CVS app ===
 
-Port CVL
-
-
+Port CVL.
 
 == Graphics ==
 
@@ -44,7 +34,6 @@ Blender has recently (since October 2002) gone GPL. Consisting of porting the Bl
 
 Most of Blender is written in C++ doesn't seem to use CoreGraphics but Apple's GL.
 
-
 === OmniGraffle clone ===
 
 (I don't really know what this is, but people have said they want one. Someone please add a description! :)
@@ -55,13 +44,11 @@ It will have probably a Gorm-feel
 
 [http://www.omnigroup.com/applications/omnigraffle/ OmniGraffle] was a clone of Lighthouse Design's Diagram.app, which was a re-working of the NeXT Developer Example Sketch.app, adding rubber-banding / angular connection lines.
 
-
 === OmniOutliner clone ===
 
 This is a really cool app which can be used for anything. Mostly i think it is used to organise your minds while being creative (some kind of knowledge manager).
 
 The inspiration for this was Jayson Adams' Millennium Software's NoteBook.app, which lives again as the (commercial) program [http://www.aquaminds.com/ NoteTaker].
-
 
 === Painting app (photoshop) ===
 
@@ -89,14 +76,11 @@ Maliwan project is aiming to achieve the same goal of GEGL. Right now GEGL isn't
 
 a screenshot is here: [http://seashore.sourceforge.net/screenshot.php] which looks very clean and easy to use.
 
-
 === Pixen (Pixel Art Tool) ===
 
 [http://www.opensword.org/ Pixen] is a decent, open source pixel art tool and there aren't alot of free or professional programs like it. There is also a compliment tool by the same guys for mapping called Reptile.
 
 A port can be found [http://home.gna.org/gsimageapps/ here].
-
-
 
 == MultiMedia ==
 
@@ -104,14 +88,11 @@ A port can be found [http://home.gna.org/gsimageapps/ here].
 
 It would be nice to see a music or video player with real music/media management like [http://www.gnome.org/projects/rhythmbox/ Rhythmbox] or [http://www.apple.com/itunes/ iTunes]. iTunes has started to support management of movies and videoclips, so maybe media management is the way to go?
 
-
 === DivX/XViD/DVD/VCD Player ===
 
 I see that there was at least an attempt to port mplayer at one point but it seems to be dead. Maybe [http://www.videolan.org/ VLC] which does have an OSX version, could be ported.
 
 ''Looks cool, but requires CoreFoundation'' -- cbv
-
-
 
 == Networking ==
 
@@ -119,9 +100,8 @@ I see that there was at least an attempt to port mplayer at one point but it see
 
 And other instant messengers.
 
-*Check [http://freshmeat.net/projects/fireapp/]
-
-*See [[Grouch]].
+* Check http://freshmeat.net/projects/fireapp/
+* See [[Grouch]].
 
 === Web browser ===
 
@@ -146,15 +126,12 @@ There's [http://www.gnomemeeting.org/ Gnomemeeting] (excellent piece of software
 
 Update: Gnomemeeting 0.9.6 is supposed to work without Gnome libs (limited functionality).
 
-
-
 == PIM ==
 
 === Calendar ===
 
 check  SKYRIX libs (Opengroupware).
  http://www.opengroupware.org/cvsweb/cvsweb.cgi/OpenGroupware.org/SOPE/skyrix-core/NGiCal/
-
 
 === Task management app ===
 
@@ -164,11 +141,7 @@ or
 
 Check SKYRIX libs (Opengroupware)
 
-
-
 == Security ==
-
-
 
 == Text Processing / Office ==
 
@@ -176,11 +149,9 @@ Check SKYRIX libs (Opengroupware)
 
 A port of the Cocoa version of [http://www.abisource.com/ AbiWord] would be great, considering a word processor is a pretty vital application, and that Abiword is a pretty good one.
 
-
 === Spreadsheet ===
 
 A spreadsheet application would be great for GNUstep.  A clone of Lotus Improv or Lighthouse Design's Parasheet would be a nice thing for GNUstep to have.
-
 
 === CSS/html editor ===
 
@@ -191,7 +162,6 @@ Object oriented properties application to CSS element definitions, and insert th
 Maybe port [http://www.w3.org/People/Berners-Lee/WorldWideWeb.html Nexus] for that?
 
 ''This might actually be feasible, however, Nexus is based on [http://www.w3.org/Library/ libwww] and its source is, well, very NeXTSTEP'ish...'' -- cbv
-
 
 === A text editor ===
 
@@ -211,7 +181,6 @@ WordProcessor.app sould be an application that extends NSText system. (With easy
 
 How about interfacing with [http://www.scintilla.org Scintilla]?
 -- Hasan --
-
 
 === A simple DTP application ===
 
@@ -241,7 +210,6 @@ Also, for a programming text editor, scintilla is great. One thing to consider i
 
 -- JosephSolbrig
 
-
 === Digital Librarian-like ===
 
 I would really, really like a Digital Librarian for GNUstep. Basically, imagine an application that manage your documents the same way iTunes manage your music or iPhoto your photos... (to take well-known OSX apps as example ;-)
@@ -252,19 +220,14 @@ As a postgrad student I have a LOT of articles in PDF/PS/DVI/html on my hard dri
 A Digital Librarian screenshot: http://www.levenez.com/NeXTSTEP/Librarian.jpg
 A screenshot of Vertex Librarian, a similar program for NeXTSTEP: http://www.levenez.com/NeXTSTEP/VertexLibrarian.jpg
 
-
-
 == Misc ==
 
 === Old NeXTSTEP/OPENSTEP apps ===
 See [http://www.levenez.com/NeXTSTEP/meApps.html this side (in French)] for a list.
 
-
 === Frontend for different platform to [http://www.granddictionnaire.com/ Grand Dictionnaire (in French)] ===
 
-
 === Keyboard switcher application ===
-
 
 === Google.app ===
 
@@ -274,7 +237,6 @@ See [http://www.levenez.com/NeXTSTEP/meApps.html this side (in French)] for a li
 * Ability to select which Google server (www.google.ca, www.google.co.jp)
 * Google News, Google Groups, Google Images too.
 
-
 === DMG.app? ===
 
 * Installer/extractor/viewer for DMG images.
@@ -283,13 +245,11 @@ See [http://www.levenez.com/NeXTSTEP/meApps.html this side (in French)] for a li
 
 ''Note:'' The DMG format is Apple proprietary and undocumented. Basically, DMG support is only available under OSX and its unlikely to change.
 
-
 === CronniX - A cron front end ===
 
 http://www.koch-schmidt.de/cronnix/
 
 That won't be easily portable, as different OSs use a different cron setup. Eg. BSD has (and uses) both, /etc/crontab __and__ /var/cron/tabs/<username> ...
-
 
 === PfaEdit - A font editor ===
 
@@ -299,16 +259,13 @@ http://pfaedit.sourceforge.net
 
 Actually, Cenon (see above) is able to do some limited font editing. Not to knock pfaedit, I use it a lot and think it's a way cool program. Wonder if the two could be merged somehow.
 
-
 === GuileServices / StepTalk Services ===
 
 On NeXTSTEP there was an application (service?) called [http://www.doubleu.com/TickleServices.html TickleServices] that allowed you to write your own services in the Tcl language. Something along these lines, but using guile/steptalk would be a nice addition to gnustep.
 
-
 === Printer.app ===
 
 An application/framework for managing printers, printer properties and print queues. (CUPS frontend?) (NOTE: To an extent, GNUstep already has CUPS support, and has number of builtin classes and panels for managing printers and printer settings. They may just need to be extended a little for different uses and environments.)
-
 
 === Growl! (Global notification system) ===
 

@@ -4,7 +4,7 @@ This page is the starter for the "Road to Windows", a goal of the GNUstep projec
 Windows has many differences with *nix and OpenStep generally. These need to be dealt with in a way that delivers a 'Windows experience' to the end users but doesn't compromise the OpenStep API.
 Some differences are expected.
 
-If you'd like to work on any of these tasks you should put your hand up in gnustep-discuss or e-mail me directly.
+If you'd like to work on any of these tasks you should put your hand up in gnustep-discuss or e-mail [[User:Sheldon|me]] directly.
 
 = Core Modules =
 

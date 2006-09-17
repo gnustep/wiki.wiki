@@ -77,6 +77,20 @@ NSStringEncoding
 
 == Gui ==
 
+Drawing
+  Some controls are drawn. Others use pre-drawn images. These don't change
+  in response to color preferences. That should be corrected.
+  Notable: Radio buttons, check boxes. scrollbar arrows, menu arrows,
+* Clean drawing code to use right colors from system color map
+
+  Drawing should be improved generally so that it looks better and is faster
+
+Taskbar
+  Application icons should appear in the taskbar and on the applications windows in the same way as other windows applications. Behaviour should follow.
+
+NSImage
+* support for more image types
+
 NSColor/NSColorList
 * Load System color palette from current desktop settings (I have code for this...)
 * improve system color startup, don't automatically write System.clr to user folder
@@ -87,6 +101,9 @@ NSColor/NSColorList
 NSMenu
 * Want horizontal, in-window menus
 
+NSPopupButton
+* Menu shouldn't require continuous mousedown but rather behave like other windows menus.
+
 NSHelpPanel
 * Interface to native windows help system
 * [NSApplication showHelp] looks in Resources/(lang).lproj
@@ -94,15 +111,6 @@ NSHelpPanel
 ** opens "AppName Help.chm" or
 ** opens "AppName Help.hlp"
 * [NSApplication activateContextHelpMode] 
-
-Drawing
-  Some controls are drawn. Others use pre-drawn images. These don't change
-  in response to color preferences. That should be corrected.
-  Notable: Radio buttons, check boxes. scrollbar arrows, menu arrows,
-* Clean drawing code to use right colors from system color map
-
-NSPopupButton
-* Menu shouldn't require continuous mousedown but rather behave like other windows menus.
 
 === Additions & Improvements ===
 

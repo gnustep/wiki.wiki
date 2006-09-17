@@ -1,19 +1,20 @@
+GWorkspace is the official GNUstep workspace manager. It is a clone of NeXT's workspace manager and already ready for daily usage. GWorkspace is one of the most useful and usable workspace managers available on any platform, owing to its well-designed interface and the natural, consistent design that it inherits from the GNUstep framework.
+
 ==== Current Version: [http://www.gnustep.it/enrico/gworkspace/gworkspace-0.8.3.tar.gz 0.8.3] ====
 * Released August 31, 2006
 
-=== Overview ===
-GWorkspace is the official GNUstep workspace manager. It is a clone of NeXT's workspace manager and already ready for daily usage.
-
-GWorkspace is one of the most useful and usable workspace managers available on any platform, owing to its well-designed interface and the natural, consistent design that it inherits from the GNUstep framework.
-
 === Features ===
+
 Currently GWorkspace is a very stable application and can be used as your file manager for daily usage.
 
 === Maintainer ===
+
 * [mailto:enrico@dteudo.net Enrico Sersale]
 
 === Additional Inspectors ===
+
 ==== IMImage ====
+
 IMImage image Inspector for GWorkspace.app to preview many types of 
 graphics formats not supported by NSImage utilizing Image Magick. The 
 following graphics formats are currently supported: art, bmp, cgm, 
@@ -23,18 +24,22 @@ and xwd. It can also be used to preview Type 1 and Truetype fonts.
 * [http://www.gnustep.it/enrico/gworkspace/inspectors/IMImageViewer.tar.gz Download IMImage]
 
 ==== SGContentViewer ====
+
 A contents Inspector that can play Ogg Vorbis, mp3, speex, flac, shorten, voc, midi, and mod files.
 * [http://www.gnustep.it/enrico/gworkspace/inspectors/SGContentViewer.tar.gz Download SGContentViewer]
 
 ==== RpmViewer ====
+
 A contents Inspector to see the contents of rpm packages.
 * [http://www.gnustep.it/enrico/gworkspace/inspectors/RpmViewer.tar.gz Download RpmViewer]
 
 ==== VCFViewer ====
+
 A contents Inspector for VCF files.
 * [http://www.gnustep.it/enrico/gworkspace/inspectors/VCFViewer.tar.gz Download VCFViewer]
 
 === Related Links ===
+
 * [http://www.gnustep.it/enrico/gworkspace/ GWorkspace's Official Web Site]
 * [http://gnustep.made-it.com/GWorkspace/GWorkspace.html GWorkspace User Guide]
 

@@ -27,7 +27,7 @@ NSDate
 GSXML
 * Use single url expansion mechanism for all (no special -//GNUstep//DTD
   Add option for loading from URL, not just local files. (cache in ~)
-  ?? org as
+  Organise them as
     /Library/DTDs/GNUstep/
     /Library/DTDs/Apple Computer/
     /Library/DTDs/Microsoft/
@@ -41,17 +41,20 @@ GSXML
 ==== Logging ====
 NSLog() should only be used for vital/error messages. These should be localizable.
 Localize all error output.
-+ Should implement FACILITY options for logging to SYSLOG
+
+Should implement FACILITY options for logging to SYSLOG
 Use more flexible DebugLog for other output.
 
 ==== Dates & Times ====
 
 * Build option for native timezones only
-+ NSJulianCalendarDate
-+ NSHebrewCalendarDate
-+ NSChineseCalendarDate
-+ NSJapaneseCalendarDate
-+ NSBuddhistCalendarDate
+
+* Add classes for other calendars: 
+** + NSJulianCalendarDate
+** + NSHebrewCalendarDate
+** + NSChineseCalendarDate
+** + NSJapaneseCalendarDate
+** + NSBuddhistCalendarDate
 
 ==== Strings ====
 NSCaseInsensitiveSearch

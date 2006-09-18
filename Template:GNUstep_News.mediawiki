@@ -1,6 +1,6 @@
 === September 15, 2006 ===
 
-* '''Grouch''' version 20060915 released
+* '''[[Grouch]]''' version 20060915 released
 : This release includes preliminary preferences panel, other fixes. ([http://mail.rochester.edu/~asveikau/grouch/ Download])
 
 === September 14, 2006 ===

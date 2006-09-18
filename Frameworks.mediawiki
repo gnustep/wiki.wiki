@@ -68,9 +68,9 @@ See also:
 * [http://home.gna.org/gsimageapps/ DiagramKit] : DiagramKit is a framework for manipulating, linking, drawing diagrams.
 * [http://savannah.nongnu.org/projects/good GOOD] - GOOD stands for GNUstep Object Oriented Diagramming. It is a library that aims to provide GNUstep developers a way to add '''modern''' diagramming capabilities to their own application.
 * [http://maliwan.sourceforge.net/ Maliwan] - GNUstep Generic Graphic Manipulate Framework.
+* [http://sourceforge.net/projects/narrative Narrative] - an LGPLed object oriented plotting framework for Cocoa and GNUstep
 * [http://home.gna.org/gsimageapps/ PDFKit] :  PDFKit is a framework that supports rendering of PDF content in GNUstep applications.
 * [http://home.gna.org/gsimageapps/ SlideShowKit] : a small kit to include slideshow in your application
-* [http://sourceforge.net/projects/narrative Narrative] - an LGPLed object oriented plotting framework for Cocoa and GNUstep
 
 === Networking ===
 

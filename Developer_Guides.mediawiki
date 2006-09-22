@@ -14,6 +14,10 @@ The aim of this manual is to introduce you to the Objective-C language and the G
 
 While Objective-C is not a difficult language to learn or use, some of the terms may be unfamiliar, especially to those that have not programmed using an object-oriented programming language before. Whenever possible, concepts will be explained in simple terms rather than in more advanced programming terms, and comparisons to other languages will be used to aid in illustration.
 
+=== [http://www.roard.com/docs/lmf2.article/en.html (GUI) Programming under GNUstep] ===
+
+This guide will introduce you to the [[AppKit]] classes and how to use [[Gorm]] to create graphical interfaces.
+
 === [[Writing Makefiles]] ===
 
 The Makefile package is a system of make commands that is designed to encapsulate all the complex details of building and installing various types of projects from libraries to applications to documentation. This frees the developer to focus on the details of their particular project. Only a fairly simple main makefile need to be written which specifies the type of project and files involved in the project.

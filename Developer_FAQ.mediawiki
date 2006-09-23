@@ -34,7 +34,7 @@ See the answer to the previous question (on archive compatibility) for why this 
 
 === Is there an Interface Builder for GNUstep? ===
 
-There is an Interface Builder for GNUstep called [[Gorm]]. A lot of work has been put into it and it works very well. The project manager [[ProjectCenter]] is also available.
+There is an Interface Builder for GNUstep called [[Gorm]]. A lot of work has been put into it and it works very well. The project manager [[ProjectCenter]] is also available. There is also [[ProjectManager]].
 
 === Can I use my original NIB files? ===
 

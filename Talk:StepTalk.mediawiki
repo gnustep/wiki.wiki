@@ -1,0 +1,3 @@
+== abadon? ==
+
+I get the impression that StepTalk for GNUstep is unmaintained -- should I even bother with cleaning up the articles on scriping? [[User:Madleser|Madleser]] 15:59, 23 September 2006 (CEST)

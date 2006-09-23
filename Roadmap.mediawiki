@@ -66,7 +66,7 @@ The GNUstep Roadmap represents where the team sees GNUstep going in future relea
 
 * General
 ** Make GNUstep more compliant with the FHS and other native layouts as an option
-** Maybe extract functionality from core libraries into other lightwight libraries if useful?
+** Maybe extract functionality from core libraries into other lightweight libraries if useful?
 
 
 * Development Environment

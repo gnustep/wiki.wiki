@@ -44,7 +44,7 @@ The GNUstep Roadmap represents where the team sees GNUstep going in future relea
 
 
 * User apps
-**  GWorkspace 0.7.x
+**  GWorkspace 0.8.x
 **  Need more basic user apps
     GNUMail, GWorkspace, Terminal, Preferences, TextEdit, others?
       Contribute as subprojects for more accessibility or at least mirror?

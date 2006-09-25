@@ -2,7 +2,7 @@
 
 
 = Debian =
-''Packages in Debian repositories are currently extremely outdated, please consider building from source for a better experience.''
+'''Note:''' ''GNUstep packages in Debian's Unstable (Sid) repositories are currently broken.  This is due to upgrades in to GNUstep's libraries/frameworks.  To successfully install GNUstep under Debian Sid, do not '''apt-get gnustep''' as this will not work.  Packages will need to be installed seperately.''
 
 Since Debian "Sarge" (3.1) you can just say
 
@@ -29,13 +29,12 @@ The above was a general guide to upgrade from Debian stable to unstable, not exa
 
 This will probably upgrade some other packages to satisfy dependencies, but will have a much small impact on the system since only the packages on which GNUstep depends will be upgraded.
 
-Yet another way is to add tarzeau's repository (powerpc and source); he packages a huge ammount of GNUstep packages. Just add this to your sources.list:
- deb http://www.linuks.mine.nu/debian/ ./   
+=== PowerPC ===
+In addition to methods describe about, an additional repository is available for Debian PPC by tarzeau; he packages a huge ammount of GNUstep packages for PowerPC. Just add this to your sources.list:
+ deb http://www.linuks.mine.nu/debian/ ./
  deb-src http://www.linuks.mine.nu/debian/ ./
 
 This repository contains packages made in unstable, so it's possible that the dependencies only are satisfied in unstable systems.
-
-
 
 = RedHat =
 ''To be provided.''

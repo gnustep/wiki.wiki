@@ -30,7 +30,7 @@ The above was a general guide to upgrade from Debian stable to unstable, not exa
 This will probably upgrade some other packages to satisfy dependencies, but will have a much small impact on the system since only the packages on which GNUstep depends will be upgraded.
 
 === PowerPC ===
-In addition to methods describe about, an additional repository is available for Debian PPC by tarzeau; he packages a huge ammount of GNUstep packages for PowerPC. Just add this to your sources.list:
+In addition to methods describe above, an additional repository is available for Debian PPC by tarzeau; he packages a huge ammount of GNUstep packages for PowerPC. Just add this to your sources.list:
  deb http://www.linuks.mine.nu/debian/ ./
  deb-src http://www.linuks.mine.nu/debian/ ./
 

@@ -1,3 +1,7 @@
+=== September 25, 2006 ===
+* '''[[GNUMail]]''' version 1.2.0pre2 released
+: This pre-release introduces lots of new features, bug fixes, major refactorings, speed and usability improvements.  ([http://www.collaboration-world.com/cgi-bin/project/release.cgi?pid=2 Download])
+
 === September 15, 2006 ===
 
 * '''[[Grouch]]''' version 20060915 released

@@ -23,3 +23,7 @@ likely the important thing is to set the GNUSTEP_STRING_ENCODING environment var
 
 --[[User:Serge RU|Serge RU]] 04:48, 11 May 2005 (CEST)
 Thank you, it works :) I also had to make some font assignments not covered in "Asian language support" document (Preferences.app let me find out about them and fix menu font, etc.), but the direction was right.
+
+== None GNUstep Applications ==
+
+I thought we were only to have GNUstep projects linked in the Main Page's opening blurb!  Can we clear this up before going further? [[User:Stefanbidi|Stefanbidi]]

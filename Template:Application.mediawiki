@@ -1,16 +1,55 @@
+<noinclude>
+This template should be used whenever an application is added to the GNUstep Wiki.
+
+== Usage ==
+''All fields are requied, if not available, leave blank.''
+<pre>{{Application
+| shortdescription =
+| currentversion = 
+| releasedate =
+| overview =
+| features =
+| maintainer =
+| relatedlinks =
+| category =
+}}</pre>
+</noinclude>
+
+<includeonly>
 {{{shortdescription}}}
 
+{{#if:{{{shortdescription}}}|
 ==== Current Version: {{{currentversion}}} ====
+}}
+{{#if:{{{releasedate}}}|
 * {{{releasedate}}}
+}}
 
+
+{{#if:{{{overview}}}|
+=== Overview ===
+{{{overview}}}
+}}
+
+
+{{#if:{{{features}}}|
 === Features ===
 {{{features}}}
+}}
 
+{{#if:{{{maintainer}}}|
 === Maintainer ===
 {{{maintainer}}}
+}}
 
+
+{{#if:{{{relatedlinks}}}|
 === Related Links ===
 {{{relatedlinks}}}
+}}
 
 
+{{#if:{{{category}}}|
 {{{category}}}
+}}
+</includeonly>

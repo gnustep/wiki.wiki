@@ -3,3 +3,6 @@ In order to test some skins, and maybe learn some CSS in the process, the admini
  $wgAllowUserJs  = true;
  $wgAllowUserCss = true;
 It would be nice if we had this option! [[User:Stefanbidi|Stefanbidi]]
+
+Done
+[[User:Mguesdon|Mguesdon]]

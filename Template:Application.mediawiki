@@ -18,38 +18,25 @@ This template should be used whenever an application is added to the GNUstep Wik
 <includeonly>
 {{{shortdescription}}}
 
-{{#if:{{{shortdescription|}}}|
-==== Current Version: {{{currentversion|}}} ====
-}}
-{{#if:{{{releasedate|}}}|
-* {{{releasedate|}}}
-}}
+==== Current Version: {{{currentversion}}} ====
+* {{{releasedate}}}
 
 
-{{#if:{{{overview|}}}|
 === Overview ===
-{{{overview|}}}
-}}
+{{{overview}}}
 
 
-{{#if:{{{features|}}}|
 === Features ===
-{{{features|}}}
-}}
+{{{features}}}
 
-{{#if:{{{maintainer|}}}|
+
 === Maintainer ===
-{{{maintainer|}}}
-}}
+{{{maintainer}}}
 
 
-{{#if:{{{relatedlinks|}}}|
 === Related Links ===
-{{{relatedlinks|}}}
-}}
+{{{relatedlinks}}}
 
 
-{{#if:{{{category|}}}|
-{{{category|}}}
-}}
+{{{category}}}
 </includeonly>

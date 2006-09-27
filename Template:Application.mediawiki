@@ -1,0 +1,16 @@
+{{{shortdescription}}}
+
+==== Current Version: {{{currentversion}}} ====
+* {{{releasedate}}}
+
+=== Features ===
+{{{features}}}
+
+=== Maintainer ===
+{{{maintainer}}}
+
+=== Related Links ===
+{{{relatedlinks}}}
+
+
+{{{category}}}

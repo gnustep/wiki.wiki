@@ -1,6 +1,8 @@
 __NOTOC__
 
 <includeonly>
+__NOSECTIONEDIT__
+
 {{{shortdescription}}}
 
 ==== Current Version: {{{currentversion}}} ====

@@ -21,7 +21,6 @@
 {{{relatedlinks}}}
 
 
-{{{category}}}
 </includeonly>
 <noinclude>
 This template should be used whenever an application is added to the GNUstep Wiki.
@@ -39,3 +38,6 @@ This template should be used whenever an application is added to the GNUstep Wik
 | category =
 }}</pre>
 </noinclude>
+
+{{{category}}}
+[[Category:Applications]]

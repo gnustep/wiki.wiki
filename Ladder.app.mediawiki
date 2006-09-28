@@ -4,6 +4,8 @@ currentversion=[http://savannah.nongnu.org/download/gap/Ladder-1.0.tar.gz 1.0]|
 releasedate=Unknown|
 overview=|
 features=|
-maintainer=Banlu Kemiyatorn|
-relatedlinks=http://www.nongnu.org/gap/ladder/index.html|
+maintainer=
+* [mailto:object@gmail.com Banlu Kemiyatorn]|
+relatedlinks=
+* http://www.nongnu.org/gap/ladder/index.html|
 category=[[Category:Games_Applications]]}}

@@ -4,6 +4,8 @@ currentversion=[http://savannah.nongnu.org/download/gap/LapisPuzzle-1.0.tar.gz 1
 releasedate=Unknown|
 overview=|
 features=|
-maintainer=Banlu Kemiyatorn|
-relatedlinks=http://www.nongnu.org/gap/lapispuzzle/index.html|
+maintainer=
+* [mailto:object@gmail.com Banlu Kemiyatorn]|
+relatedlinks=
+* http://www.nongnu.org/gap/lapispuzzle/index.html|
 category=[[Category:Games_Applications]]}}

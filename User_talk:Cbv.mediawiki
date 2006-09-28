@@ -1,1 +1,7 @@
 
+
+== Templates ==
+
+I was toying around with the idea of using #if contructs on the templates, but then stopped before the template got crippled for life.  I was wondering if you had a change to look at the online documentation for this stuff?  I was reading it yesturday and got really confused with how to use it.
+
+I think it would be a good idea since it removes a whole section if it isn't used (in the case of some application not using "Overview" for example). [[User:Stefanbidi|Stefanbidi]]

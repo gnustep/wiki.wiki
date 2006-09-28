@@ -46,6 +46,7 @@ Any product has to be distributed. Current possible distribution channels are:
 * Direct distribution from GNUstep website through .tar.gz source or binaries
 * MS Windows executable
 * Debian based linux distributions with .deb packages
+* FreeBSD ports
 * RPM packaging based distributions
 
 Installation should be as easy as:

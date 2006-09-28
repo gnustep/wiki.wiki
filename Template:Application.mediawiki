@@ -1,20 +1,3 @@
-<noinclude>
-This template should be used whenever an application is added to the GNUstep Wiki.
-
-== Usage ==
-''All fields are requied, if not available, leave blank.''
-<pre>{{Application
-| shortdescription =
-| currentversion = 
-| releasedate =
-| overview =
-| features =
-| maintainer =
-| relatedlinks =
-| category =
-}}</pre>
-</noinclude>
-
 <includeonly>
 {{{shortdescription}}}
 
@@ -40,3 +23,19 @@ This template should be used whenever an application is added to the GNUstep Wik
 
 {{{category}}}
 </includeonly>
+<noinclude>
+This template should be used whenever an application is added to the GNUstep Wiki.
+
+== Usage ==
+''All fields are requied, if not available, leave blank.''
+<pre>{{Application
+| shortdescription =
+| currentversion = 
+| releasedate =
+| overview =
+| features =
+| maintainer =
+| relatedlinks =
+| category =
+}}</pre>
+</noinclude>

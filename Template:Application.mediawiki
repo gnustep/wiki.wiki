@@ -1,7 +1,7 @@
 __NOTOC__
 
 <includeonly>
-__NOSECTIONEDIT__
+__NOEDITSECTION__
 
 {{{shortdescription}}}
 

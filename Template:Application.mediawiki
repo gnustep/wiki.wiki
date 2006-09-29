@@ -26,8 +26,6 @@ __NOEDITSECTION__
 
 
 {{{category}}}
-[[Category:Applications]]
-
 </includeonly>
 <noinclude>
 This template should be used whenever an application is added to the GNUstep Wiki.
@@ -72,3 +70,5 @@ This section is reserved to listing links related to the particular application,
 === category ===
 The category to which this application belongs to should be refered here.  All applications should fall under a subcategory of ''Application'', and this is where it should be located.
 </noinclude>
+
+[[Category:Applications]]

@@ -3,7 +3,7 @@ __NOTOC__
 <includeonly>
 __NOEDITSECTION__
 
-{{ #if: {{{shortdescription|}}} | yes | no }}
+{{#if:{{{shortdescription|}}}|yes|no}}
 
 
 ==== Current Version: {{{currentversion}}} ====
@@ -11,7 +11,7 @@ __NOEDITSECTION__
 
 
 === Overview ===
-{{ #if: {{{overview|}}} | yes | no }}
+{{#if:{{{overview|}}}|yes|no}}
 
 
 === Features ===

@@ -1,8 +1,6 @@
 __NOTOC__
-
 <includeonly>
 __NOEDITSECTION__
-
 {{{shortdescription}}}
 
 

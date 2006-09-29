@@ -3,15 +3,14 @@ __NOTOC__
 <includeonly>
 __NOEDITSECTION__
 
-{{#if:{{{shortdescription|}}}|yes|no}}
-
+{{#ifeq:{{{shortdescription| }}}|yes|no}}
 
 ==== Current Version: {{{currentversion}}} ====
 * Released {{{releasedate}}}
 
 
 === Overview ===
-{{#if:{{{overview|}}}|yes|no}}
+{{#if:{{{overview| }}}|yes|no}}
 
 
 === Features ===

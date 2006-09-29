@@ -3,14 +3,14 @@ __NOTOC__
 <includeonly>
 __NOEDITSECTION__
 
-{{ #ifeq: {{{shortdescription}}} | | no | yes }}
+{{#ifeq: {{{shortdescription| }}} | | no | yes }}
 
 ==== Current Version: {{{currentversion}}} ====
 * Released {{{releasedate}}}
 
 
 === Overview ===
-{{ #ifeq: {{{overview}}} | | no | yes }}
+{{#ifeq: {{{overview| }}} | | no | yes }}
 
 === Features ===
 {{{features}}}

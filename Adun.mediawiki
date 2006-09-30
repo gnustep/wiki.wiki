@@ -3,7 +3,7 @@ Adun is a multipurpose, open source molecular simulation framework. It is also a
 ==== Current Version: [http://download.gna.org/adun/Adun0.6.tar.gz 0.6] ====
 * Released September 22, 2006
 
-=== Maintainer ===
+=== Maintainers ===
 * Michael A. Johnston
 * I. F. Galvn
 * Jordi Vill-Freixa

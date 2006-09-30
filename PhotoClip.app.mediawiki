@@ -9,5 +9,5 @@ features=* Read TIFF, JPEG, PNG and GIF;
 maintainer=
 * [mailto:tima@vaisburd.net Tima Vaisburd]|
 relatedlinks=
-* [http://www.vaisburd.net/PhotoClip/ PhotoClip's Official Home Page|
+* [http://www.vaisburd.net/PhotoClip/ PhotoClip's Official Home Page]|
 category=[[Category:Graphics_Applications]]}}

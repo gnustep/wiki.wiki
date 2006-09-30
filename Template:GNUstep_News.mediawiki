@@ -1,4 +1,9 @@
 === September 30, 2006 ===
+* '''[[Adun]]''' version 0.6 released
+: See http://diana.imim.es/Adun/versions/adunversion0.6/
+([http://download.gna.org/adun/Adun0.6.tar.gz Download])
+
+=== September 30, 2006 ===
 * '''[[PhotoClip.app]]''' version 0.2.5 released
 : Adds lossless JPEG transformation, keybindings and bug fixes. ([http://www.vaisburd.net/PhotoClip/PhotoClip-0.2.5.tar.gz Download])
 

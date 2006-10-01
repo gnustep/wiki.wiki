@@ -1,16 +1,1 @@
-Cynthiune is the first free ''and'' romantic music player for GNUstep and Mac OS X.
-
-==== Current Version: [http://organact.mine.nu/~wolfgang/cynthiune/Cynthiune-0.9.5.tar.gz 0.9.5] ====
-* Released March 31, 2006
-
-=== Features ===
-Support for MP3 and OGG files.
-
-=== Maintainer ===
-* Wolfgang Sourdeau
-
-=== Related Links ===
-* [http://freshmeat.net/projects/cynthiune/ Cynthiune's Freshmeat Project Page]
-
-{{stub}}
-[[Category:Audio_Applications]]
+#redirect [[Cynthiune.app]]

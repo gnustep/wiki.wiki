@@ -1,15 +1,1 @@
-HelpViewer is an online help viewer for GNUstep applications. It uses XML files, and its goal is to be fast and easy to use.
-
-==== Current Version: [http://www.roard.com/helpviewer/download/HelpViewer-0.3.tgz 0.3] ====
-* Released April 05, 2003
-
-=== Features ===
-For an up-to-date list of features please go to: [http://www.roard.com/helpviewer/ HelpViewer Web Site].
-
-=== Maintainer ===
-* [mailto:nicolas@roard.com Nicolas Roard]
-
-=== Related Links ===
-* [http://www.roard.com/helpviewer/ HelpViewer Official Web Site]
-
-[[Category:Development_Applications]]
+#redirect [[HelpViewer.app]]

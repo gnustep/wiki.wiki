@@ -5,8 +5,8 @@ __NOEDITSECTION__
 
 
 ==== Current Version: {{{currentversion}}} ====
-* Released {{{releasedate}}}
-
+* Released: {{{releasedate}}}
+* Licensed: {{license}}
 
 === Overview ===
 {{{overview}}}
@@ -30,16 +30,17 @@ __NOEDITSECTION__
 This template should be used whenever an application is added to the GNUstep Wiki.
 
 == Usage ==
-''All fields are requied, if not available, leave blank.''
-<pre>{{Application
-| shortdescription =
-| currentversion = 
-| releasedate =
-| overview =
-| features =
-| maintainer =
-| relatedlinks =
-| category =
+''All fields are required, if not available, leave blank.''
+<pre>{{Application|
+shortdescription = < ... > |
+currentversion = < ... > |
+releasedate = < ... > |
+license = < ... > |
+overview = < ... > |
+features = < ... > |
+maintainer = < ... > |
+relatedlinks = < ... > |
+category = < ... >
 }}</pre>
 
 === shortdescription ===
@@ -53,6 +54,10 @@ If the application is released by date stamps '''yyyymmdd''' format should be us
 === releasedate ===
 This is were the release date should be entered.  The date will need to be in standard US format:
  August 29, 2006
+
+=== license ===
+Specify the license the application is put under, eg.
+  GPL2.0, BSD, ...
 
 === overview ===
 This is where everything that isn't supposed to be in the ''shortdescription'' section should go, such as application history.

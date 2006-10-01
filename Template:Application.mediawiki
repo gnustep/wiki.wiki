@@ -6,7 +6,7 @@ __NOEDITSECTION__
 
 ==== Current Version: {{{currentversion}}} ====
 * Released: {{{releasedate}}}
-* Licensed: {{license}}
+* Licensed: {{licensed}}
 
 
 === Overview ===

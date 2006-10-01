@@ -1,7 +1,6 @@
 === September 30, 2006 ===
 * '''[[Adun]]''' version 0.6 released
-: See http://diana.imim.es/Adun/versions/adunversion0.6/
-([http://download.gna.org/adun/Adun0.6.tar.gz Download])
+: See http://diana.imim.es/Adun/versions/adunversion0.6/ ([http://download.gna.org/adun/Adun0.6.tar.gz Download])
 
 === September 30, 2006 ===
 * '''[[PhotoClip.app]]''' version 0.2.5 released

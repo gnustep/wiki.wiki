@@ -1,10 +1,10 @@
 {{Application|
-shortdescription=A simple 1-to-1 chat client that uses [[KoKit#Tryst|NSNetServices]] to discover possible chat partners.|
-currentversion=0.0.1|
-releasedate=December 08, 2003|
+shortdescription=Ladder is a graphically pleasing implementation of Go. It uses [http://www.gnu.org/software/gnugo/gnugo.html GNU Go] as it's engine and you must have a recent version of GNU Go installed in order to run it.|
+currentversion=[http://savannah.nongnu.org/download/gap/Ladder-1.0.tar.gz 1.0]|
+releasedate=Unknown|
 overview=|
 features=|
 maintainer=
-* [mailto:cbv@gmx.net Chris Vetter]|
-relatedlinks=|
-category=[[Category:Network_Applications]]}}
+* [mailto:object@gmail.com Banlu Kemiyatorn]|
+relatedlinks=http://www.nongnu.org/gap/ladder/index.html|
+category=[[Category:Games_Applications]]}}

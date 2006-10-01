@@ -1,5 +1,5 @@
 {{Application|
-shortdescription=Ladder is a graphically pleasing implementation of Go. It uses gnugo as it's engine and you must have a recent version of gnugo installed in order to run it.|
+shortdescription=Ladder is a graphically pleasing implementation of Go. It uses [http://www.gnu.org/software/gnugo/gnugo.html GNU Go] as it's engine and you must have a recent version of GNU Go installed in order to run it.|
 currentversion=[http://savannah.nongnu.org/download/gap/Ladder-1.0.tar.gz 1.0]|
 releasedate=Unknown|
 overview=|

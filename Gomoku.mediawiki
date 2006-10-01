@@ -1,15 +1,1 @@
-Gomoku.app is an extended TicTacToe game for GNUstep.  The goal of the game is to put 5 of your pieces in a row, column or diagonal.
-
-==== Current Version: [http://www.gnustep.it/nicola/Applications/Gomoku/Gomoku-1.2.7.tar.gz 1.2.7] ====
-* Release date unknown.
-
-=== Features ===
-For an up-to-date list of features please go to: [http://www.gnustep.it/nicola/Applications/Gomoku/ Gomoku's Web Site].
-
-=== Maintainer ===
-* [mailto:n.pero@mi.flashnet.it Nicola Pero]
-
-=== Related Links ===
-* [http://www.gnustep.it/nicola/Applications/Gomoku/ Official Gomoku Web Site]
-
-[[Category:Games_Applications]]
+#redirect [[Gomoku.app]]

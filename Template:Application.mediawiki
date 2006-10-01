@@ -8,7 +8,6 @@ __NOEDITSECTION__
 * Released: {{{releasedate}}}
 * Licensed: {{license}}
 
-* Licensed: {{ #if:{{{license|}}}|defined|undefined }}
 
 === Overview ===
 {{{overview}}}

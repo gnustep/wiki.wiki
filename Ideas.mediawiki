@@ -1,3 +1,5 @@
+Everybody loves to tinker. Ideas on future development should go here.
+__TOC__
 == Autogsdoc and wiki syntax ==
 
 The class documentation should have simpler syntax than XML. For example a wiki-like syntax, where references would be enclosed in <nowiki>[[ and ]] for the ObjectiveC message sends, one should prefix the first [ by a backslash. Like: \[[alloc] init]</nowiki>.
@@ -13,3 +15,26 @@ The class documentation should have simpler syntax than XML. For example a wiki-
 XML is a bit complicated for such simple task as documentation.
 
 I'd suggest something like ruby's rdoc [http://www.ruby-doc.org/stdlib/libdoc/rdoc/rdoc/index.html] --[[User:Frederik|Frederik]] 19:34, 27 Feb 2005 (CET)
+
+=== Doxygen === 
+
+It does most of the cross-referencing automatically and is way more powerful.
+
+The SideStep (and Etoile?) people and libFoundation already use
+Doxygen. See http://libfoundation.opendarwin.org/docs/ for
+libFoundation. To see how the GNUstep source tree documentation looks
+like, first install Doxygen, then do:
+
+ cd /tmp
+ svn co svn://svn.gna.org/svn/sidestep/trunk sidestep
+ cd sidestep
+ <edit Doxyfile.in -> replace "@DOTDIR@" by the path containing the dot
+  tool. If you don't have graphviz installed, set HAVE_DOT to NO
+  instead. You can also use 'doxywizard <file>' to configure stuff.>
+ doxygen Doxyfile.in
+
+and wait for it to finish (it generates no output except warnings). [[User:Madleser|Madleser]] 16:17, 2 October 2006 (CEST)
+
+== New Approach to a Code Editor ==
+
+Developers should focus on development and not mess with files. Synchronizing header files with source files is no fun, neither is having to jump around for documentation of different methods and such. See http://ide.roard.com/wakka.php?wiki=Goals for some brainstorming on this topic.

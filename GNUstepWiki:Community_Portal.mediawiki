@@ -12,8 +12,7 @@ The most important things for the GNUstep developer to know are:
 Miscellaneous things:
 * The [[Roadmap]]
 * [[Ideas]] on future development
-* Notes on [[Quality assurance]]
-* The [[GNUstep release procedure]]
+* [[:Category:Project procedures|GNUstep release checklist, quality assurance, etc.]] 
 * [https://savannah.gnu.org/patch/?group=gnustep The patches page]
 * Notes on [[User knowledge requirements]]
 

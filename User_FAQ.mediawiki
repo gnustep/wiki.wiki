@@ -64,6 +64,12 @@ Read the file 'GNUstep-HOWTO', which comes with the GNUstep distribution (gnuste
 
 Check [http://www.gnustep.org/resources/sources.html Download Section] for links to RPMs, Debian packages, and BSD ports. There's also Windows installers, Mac OS X binaries and others.
 
+=== How do I start the applications I just installed? ===
+
+First, read http://www.gnustep.org/resources/documentation/User/GNUstep/gnustep-howto_4.html#SEC7 to make sure you've set up your environment correctly. Then do:
+
+ openapp Application.app
+
 === What are these type and size warnings? ===
 
 These warnings:
@@ -77,7 +83,6 @@ Do you get this obnoxious warning whenever you compile an application, tool, or 
   warning: using `#import' is not recommended
   [...]
 Up until gcc 3.4, the #import directive was not implemented correctly. As a result, the GCC compiler automatically emitted a warning whenever #import was used. As of gcc 3.4, this problem has been fixed, so presumably, this warning is no longer emitted when code is compiled. If you are using an early compiler, you can supress these warnings by adding -Wno-import to your include (cpp) flags.
-
 
 == Compatibility and Layout ==
 

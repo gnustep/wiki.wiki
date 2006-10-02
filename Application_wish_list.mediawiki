@@ -220,6 +220,8 @@ As a postgrad student I have a LOT of articles in PDF/PS/DVI/html on my hard dri
 A Digital Librarian screenshot: http://www.levenez.com/NeXTSTEP/Librarian.jpg
 A screenshot of Vertex Librarian, a similar program for NeXTSTEP: http://www.levenez.com/NeXTSTEP/VertexLibrarian.jpg
 
+http://unix.freshmeat.net/projects/mylibrary/? [[User:Madleser|Madleser]] 17:19, 2 October 2006 (CEST)
+
 == Misc ==
 
 === Old NeXTSTEP/OPENSTEP apps ===

@@ -6,21 +6,21 @@ If you add a site to this list, please shortly specify the audience of the site,
 
 == News sites with audience that might be interested in GNUstep ==
 
-* [Slashdot http://slashdot.org]
-* [Freshmeat http://freshmeat.net] - for release announcements
-* [MacSlash http://www.macslash.org] - Why not? They should know that their applications can be ported to other environments as well.
-* [LWN http://www.lwn.net] - Linux Weekly News
-* [OSNews http://www.osnews.com] - It has GNUstep news regularly. It reports news about OS and other interesting things.
-* [Advogato http://www.advogato.org]
-* [DameonNews http://www.daemonnews.org] - BSD's gone global
-* [Kuro5hin http://www.kuro5hin.org/] - Kuro5hin
-* [LinuxToday http://linuxtoday.com/] - Linux Today
-* [RootPrompt http://rootprompt.org/] - Root Prompt
-* [OSX http://www.4osx.com/] - OS X
-* [OSXFAQ http://www.osxfaq.com/] - OS X FAQ
-* [MacMiner http://www.macminer.com/]
-* [MacDevCenter http://www.macdevcenter.com/mac/]
-* [UserInstinct http://www.userinstinct.com/aboutus]
+* [http://slashdot.org Slashdot]
+* [http://freshmeat.net Freshmeat] - for release announcements
+* [http://www.macslash.org MacSlash] - Why not? They should know that their applications can be ported to other environments as well.
+* [http://www.lwn.net LWN] - Linux Weekly News
+* [http://www.osnews.com OSNews] - It has GNUstep news regularly. It reports news about OS and other interesting things.
+* [http://www.advogato.org Advogato]
+* [http://www.daemonnews.org DameonNews] - BSD's gone global
+* [http://www.kuro5hin.org/ Kuro5hin] - Kuro5hin
+* [http://linuxtoday.com/ LinuxToday] - Linux Today
+* [http://rootprompt.org/ RootPrompt] - Root Prompt
+* [http://www.4osx.com/ 4 OS X]
+* [http://www.osxfaq.com/ OS X FAQ]
+* [http://www.macminer.com/ RootPrompt]
+* [http://www.macdevcenter.com/mac/ MacDevCenter]
+* [http://www.userinstinct.com/aboutus UserInstinct]
 
 == Language-specific News sites (general computer news) ==
 

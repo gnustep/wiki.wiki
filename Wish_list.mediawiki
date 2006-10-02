@@ -1,7 +1,7 @@
 What would you like to have in GNUstep?
 
-[[Application wish list]]
+* [[Application wish list]]
+* [[Framework wish list]]
+* [[GNUstep wish list]]
 
-[[Framework wish list]]
-
-[[GNUstep wish list]]
+See also [[Ideas]].

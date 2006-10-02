@@ -169,7 +169,7 @@ The main task with the website is to figure out which bits are out-of-date (or w
          cd Startup/scripts
          ./test-gnustep
 
-The results get posted to the gnustep-dev@gnu.org list and to http://ftp.gnustep.org/pub/testfarm/. You can also use SVN to get the latest updates to test.
+The results get posted to the gnustep-dev@gnu.org list and to http://ftp.gnustep.org/pub/testfarm/. The test script will automatically update using SVN if possible.
 
 == GNU Objective C Compiler and Runtime ==
 

@@ -1,4 +1,6 @@
 Everybody loves to tinker. Ideas on future development should go here.
+
+See also the different [[Wish list|wish lists]].
 __TOC__
 == Autogsdoc and wiki syntax ==
 
@@ -38,3 +40,11 @@ and wait for it to finish (it generates no output except warnings). [[User:Madle
 == New Approach to a Code Editor ==
 
 Developers should focus on development and not mess with files. Synchronizing header files with source files is no fun, neither is having to jump around for documentation of different methods and such. See http://ide.roard.com/wakka.php?wiki=Goals for some brainstorming on this topic.
+
+== Help Center and Librarian In One Application ==
+
+Use Yen-Ju Chen's MyLibrary (http://unix.freshmeat.net/projects/mylibrary/ -- currently down?) as the help center and the answer to Nextstep's Librarian. Applications install their help files where MyLibrary can find and index them and taadaa, you have a note keeping, help storing and things-of-your-choice indexing application all in one! The only thing that would be even better is an enhanced Spotlight clone to do all of the above on all platforms.
+
+== Better integration into Gnome/KDE/Windows desktops: AppWrapper.app ==
+
+A script of some sort that, once run, collects information about the user's preferences. Is Gnome, KDE or Windows running?  Which apps can handle which MIME types?  Which icons do they have? This information is saved in separate application bundles and make_services is run.  Documents for which there is no GNUstep app installed will fallback on Gnome/KDE/Windows alternatives and for other files, the user has the choice. Generated App bundles should be flagged to make updating of apps easier, e.g. when the user installs other apps.

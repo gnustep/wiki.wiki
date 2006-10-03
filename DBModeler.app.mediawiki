@@ -13,4 +13,7 @@ The resulting EOModels can be used to allow simple database connectivity in GNUs
 features = |
 maintainer = * [mailto:ratmice@yahoo.com Matt Rice] |
 relatedlinks = |
-category = [[Category:Development Applications]]}}
+category =
+[[Category:Database Applications]]
+[[Category:Development Applications]]
+}}

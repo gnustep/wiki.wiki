@@ -1,4 +1,4 @@
-What applications do you want for GNUstep? Please check [[All GNUstep Applications]] before adding.
+What applications do you want for GNUstep? Please check the [[:Category:Applications|list of applications]] before adding.
 
 == Database ==
 

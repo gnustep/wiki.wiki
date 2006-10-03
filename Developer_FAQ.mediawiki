@@ -37,10 +37,9 @@ See the answer to the previous question (on archive compatibility) for why this 
 There is an Interface Builder for GNUstep called [[Gorm]]. A lot of work has been put into it and it works very well. The project manager [[ProjectCenter]] is also available. There is also [[ProjectManager]].
 
 === Can I use my original NIB files? ===
+It is currently possible to use newer keyed archiving files which were created on Mac OS 10.2 or later.  
 
-No - NeXT/Apple never documented their nib format, so GNUstep supports both the 'gmodel' format (which stores information as text (property-lists) and can therefore be edited 'by hand') and binary archive format (which can be edited by Gorm). There IS a conversion tool called nib2gmodel that can be compiled under OPENSTEP to convert nib files to GNUstep gmodel files.
-
-Newer nib files use XML format keyed archiving and may possibly be transportable, although differences in class and ivar layout may still make this difficult. 
+Older nibs, such as those from Mac OS 10.1 or from OPENSTEP which don't use keyed archiving aren't readable since Apple/NeXT never documented their nib format.  These nibs must be translated into keyed nibs for use with GNUstep, if you have Mac OS 10.2 or later this is a simple matter of loading them into IB and saving them as keyed nibs.  Alternatively, if you only have OPENSTEP you can use nib2gmodel to translate them into gmodel format.
 
 === Can one use the hybrid "Objective-C++" ? ===
 

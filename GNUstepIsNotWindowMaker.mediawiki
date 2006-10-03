@@ -5,9 +5,13 @@ In order to prevent misinformation ...
 
 Why is this confusion floating around? [[Window Maker]] is the most often-used NeXT-looking application on a non-NeXT system.  [[Window Maker]] also uses a derivation of the GNUstep logo.  [[Window Maker]] is the official GNUstep window manager, but GNUstep applications also work with any window manager, although you're most likely, currently, to have a more cohesive desktop experience if you use the two in conjunction.
 
-=== What is GNUstep ? ===
+=== What is GNUstep? ===
 
 [[GNUstep]] is an advanced, cross-platform, object oriented environment composed of frameworks, tools and servers (daemons). It is very close to the [http://developer.apple.com/cocoa/ Cocoa] frameworks from [http://www.apple.com Apple] and tries to maintain compatibility with Cocoa wherever it is desired and possible. The roots of the GNUstep application interface are same as the roots of Cocoa: Ne XT and [[OpenStep]].
+
+=== Why is GNUstep using WindowMaker's icon? ===
+
+It's not.  WindowMaker is actually using ours.  The GNUstep yin/yang icon was created by Ayis Theseas Pyrros for GNUstep, not for WindowMaker.
 
 === Relation to [[Window Maker]] ===
 

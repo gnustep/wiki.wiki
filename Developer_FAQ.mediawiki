@@ -73,7 +73,7 @@ That being said, a backend library could be implemented using gtk if anyone want
 Good question.  Please refer to the tutorials for some suggestions.  Also look at Apple's documentation (pointers in the Resources section on the GNUstep web site.)
 
 === Why doesn't GDB support Objective-C? ===
-Um, it does. As of GDB 6.0, gdb supports debugging of Objective-C code.
+As of GDB 6.0, gdb supports debugging of Objective-C code.
 
 == How can I help with GNUstep? ==
 

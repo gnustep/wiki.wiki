@@ -5,7 +5,7 @@ Window Maker includes compatibility options which allow it to work with other po
 
 == Links ==
 
-* [http://www.windowmaker.org/ Window Maker Official Homepage]
+* [http://www.windowmaker.info/ Window Maker Official Homepage]
 * [http://www.linuxfocus.org/English/January2000/article128.shtml Window Maker, the spirit of NeXTStep]( Linux Focus )
 * Official Debian packages : [http://packages.debian.org/cgi-bin/search_packages.pl?keywords=wmaker&searchon=sourcenames&version=all&exact=1 wmaker]
 * FreeBSD Ports : [http://www.freshports.org/x11-wm/windowmaker windowmaker]

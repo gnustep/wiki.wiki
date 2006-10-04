@@ -7,7 +7,7 @@ This checklist details each step which needs to be taken in order to prepare a n
 # Make sure it compiles against the latest ''releases'' of GNUstep-core, not just CVS
 # Avoid version inconsistency - use single place for storing the version number and get it from there.
 # Make the tarball with version number in the name ''ProjectName-1.0.0.tar.gz''
-# Send an e-mail to '''both''': info-gnustep@gnu.org and gnustep-announce@gnu.org, optionaly you can send it to the gnustep-discuss@gnu.org
+# Send an e-mail to info-gnustep@gnu.org, optionaly you can send it to the gnustep-discuss@gnu.org
 
 == Detailed procedure ==
 

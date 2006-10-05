@@ -1,0 +1,11 @@
+{{Application|
+shortdescription = TalkSoup is a GNUstep IRC client with a minimalistic feel and by far one of the most extensible designs in existence. |
+currentversion = [http://prdownloads.sourceforge.net/talksoup/TalkSoup-1.0alpha.tar.bz2?download 1.0alpha] |
+releasedate = September 7, 2005 |
+license = Unknown |
+overview = |
+features = At the core is just a simple class which passes messages between bundles or plugins. The rest of the IRC client is formed entirely by these bundles. This means you can have multiple output bundles such as a GTK output bundle, GNUstep bundle, even a ncurses bundle! And all of these could use other bundles which can do everything from output your incoming messages through a speech program or filter all your outgoing messages through a spell checking bundle. |
+maintainer = * [mailto:andy@aeruder.net Andrew Ruder] |
+relatedlinks = * [http://talksoup.aeruder.net TalkSoup's Official Web Site] |
+category = [[Category:Network_Applications]]
+}}

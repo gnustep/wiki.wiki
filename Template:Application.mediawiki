@@ -3,27 +3,21 @@ __NOTOC__
 __NOEDITSECTION__
 {{{shortdescription}}}
 
-
 ==== Current Version: {{{currentversion}}} ====
 * Released: {{{releasedate}}}
 * Licensed: {{{license}}}
 
-
 === Overview ===
 {{{overview}}}
-
 
 === Features ===
 {{{features}}}
 
-
 === Maintainer ===
 {{{maintainer}}}
 
-
 === Related Links ===
 {{{relatedlinks}}}
-
 
 {{{category}}}
 </includeonly>

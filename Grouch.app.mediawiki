@@ -1,0 +1,13 @@
+{{Application|
+shortdescription = Grouch is an AOL Instant Messenger<sup>SM</sup> and ICQ client for GNUstep.|
+currentversion = [http://mail.rochester.edu/~asveikau/grouch/grouch-src-20060915.tar.gz snapshot-20060915] |
+releasedate = September 15, 2006 |
+license = Unknown |
+overview = |
+features = Grouch supports basic messaging and chat.  However it is lacking many ICQ-specific features. |
+maintainer =
+* Andrew L. Sveikauskas (a.l.sveikauskas&#64;gmail.com)|
+relatedlinks = 
+* [http://mail.rochester.edu/~asveikau/grouch/ Grouch's Temporary Web Site] |
+category = [[Category:Network_Applications]]
+}}

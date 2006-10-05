@@ -1,0 +1,13 @@
+{{Application|
+shortdescription = Innerspace is a screensaver |
+currentversion = [http://savannah.nongnu.org/download/gap/InnerSpace-0.2.tar.gz 0.2] |
+releasedate = Unknown |
+license = GPL |
+overview = http://gap.nongnu.org/innerspace/innerspace-scrshot1-prev.jpg |
+features = 
+* Compatible with BackSpace from the NeXTSTEP era |
+maintainer = Gregory Casamento |
+relatedlinks = 
+* http://gap.nongnu.org/innerspace/index.html |
+category = [[Category:Workspace Applications]]
+}}

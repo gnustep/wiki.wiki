@@ -1,6 +1,4 @@
-__NOTOC__
-<includeonly>
-__NOEDITSECTION__
+__NOTOC__ <includeonly> __NOEDITSECTION__
 {{{shortdescription}}}
 
 ==== Current Version: {{{currentversion}}} ====

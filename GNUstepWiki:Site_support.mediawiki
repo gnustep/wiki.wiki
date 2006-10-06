@@ -4,7 +4,3 @@ While GNUstep is a fairly large project, with 10-20 active developers and perhap
 
 * Donate via the [https://www.fsf.org/donate/directed-donations/gnustep.html FSF]
 * Donate via [http://www.spi-inc.org/projects/gnustep SPI, Inc]. GNUstep is now associated with SPI and can accept donations through them!
-
-== Current Campaigns ==
-
-We are already working on a compaign to fund a set of new icons. If you are interested in donating to this fund, please see the [http://www.gnustep.org/newiconcampaign/index.html New Icons Fund] page.

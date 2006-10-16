@@ -8,4 +8,5 @@ features=|
 maintainer=
 * [mailto:object@gmail.com Banlu Kemiyatorn]|
 relatedlinks=http://www.nongnu.org/gap/ladder/index.html|
-category=[[Category:Games_Applications]]}}
+category=[[Category:Games_Applications]]
+}}

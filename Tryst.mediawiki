@@ -1,5 +1,7 @@
 {{Framework|
-shortdescription = '''Tryst''' is a ''proof of concept'' implementation of [http://www.apple.com/ Apple]'s [http://www.apple.com/macosx/features/bonjour/ Bonjour] (formerly known as Rendezvous) for GNUstep. |
+shortdescription = [[Image:Tryst.jpg|right|thumbnail|Example screenshot of a net service browser (TBrowser.app).]]
+
+'''Tryst''' is a ''proof of concept'' implementation of [http://www.apple.com/ Apple]'s [http://www.apple.com/macosx/features/bonjour/ Bonjour] (formerly known as Rendezvous) for GNUstep. |
 
 currentversion = 108.pl1 |
 

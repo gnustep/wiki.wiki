@@ -14,12 +14,17 @@ overview = Bonjour allows you to register a network service, such as a printer o
 Using Tryst, applications can discover what services are available on the network, along with all necessary access information such as name, IP address, and port number for a given service. |
 
 features = 
+* Adheres to Apple's specification
 * Supports IPv6 (where available)
-* Full support for monitoring TXT record data updates |
+* Full support for monitoring TXT record data updates
+* Thread-Safe
+* Works with Apple's [http://developer.apple.com/networking/bonjour/download/ mDNSResponder] and (probably, it's untested) Avahi |
 
 maintainer = * [mailto:cbv@gmx.net Chris Vetter] |
 
-relatedlinks = * http://www.apple.com/macosx/features/bonjour/ |
+relatedlinks =
+* http://www.apple.com/macosx/features/bonjour/
+* http://developer.apple.com/networking/bonjour/download/ |
 
 category =
 }}

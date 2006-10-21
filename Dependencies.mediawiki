@@ -8,11 +8,11 @@ The following is the current (as of July 18, 2006) list of ''direct'' dependenci
 
 = GNUstep-make =
 === Required ===
-* GCC -- preferably version 4.x
+* GCC with ObjC support -- preferably version 4.x
 * GNU make -- called ''gmake'' or ''gnumake'' on some systems
 === Optional ===
-* gdb
-* Window Maker
+* gdb -- for debugging
+* Window Maker -- this would install a lot of dependencies beforehand
 
 
 = GNUstep-base =
@@ -32,12 +32,12 @@ The following is the current (as of July 18, 2006) list of ''direct'' dependenci
 = GNUstep-gui =
 === Required ===
 * GNUstep-base
-* tiff
+* tiff -- TIFF support
 === Recommended ===
-* jpeg
-* png
+* jpeg -- JPEG support
+* png -- PNG support
 === Optional ===
-* libungif
+* libungif -- for reading and writing gif images
 * aspell -- spell checking
 * cups-base -- printing
 * libaudiofile -- sound

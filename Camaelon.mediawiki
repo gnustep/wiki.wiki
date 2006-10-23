@@ -4,5 +4,5 @@ Home page: http://www.roard.com/camaelon/
 
 See the [http://www.etoile-project.org Etoile Project] for [http://www.etoile-project.org/etoile/mediawiki/index.php?title=Camaelon more recent information].
 
-
+[[Category:Bundles]]
 [[Category:Themes]]

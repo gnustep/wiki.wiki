@@ -22,3 +22,5 @@ This page links to sample code and snippets with tips & tricks.
 
 == Makefiles and compiler environment ==
 * [[Identifying the target platform]]
+
+[[Category:Snippets]]

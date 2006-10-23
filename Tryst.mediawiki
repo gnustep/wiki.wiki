@@ -26,5 +26,5 @@ relatedlinks =
 * http://www.apple.com/macosx/features/bonjour/
 * http://developer.apple.com/networking/bonjour/download/ |
 
-category =
+category = [[Category:Networking_Frameworks]]
 }}

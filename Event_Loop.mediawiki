@@ -11,3 +11,5 @@ In the [[AppKit|Application Kit]], the [[NSApplication]] [[object]] runs the mai
 A temporary event loop that's set up to get events directly from the event queue, bypassing the main event loop.
 
 Typically, a mouse-down event initiates the modal loop and the following mouse-up event ends it. The loop gets mouse-dragged events (or mouse-entered and mouse-exited events) to track the cursor's movement while the user holds the mouse button down.
+
+[[Category:Objective-C]]

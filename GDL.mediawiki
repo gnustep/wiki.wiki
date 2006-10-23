@@ -35,4 +35,4 @@ We currently do not support the EOSchemaSynchronization methods yet. But you are
 
 * [mailto:ayers@fsfe.org David Ayers]
 
-[[Category:Frameworks]]
+[[Category:Database_Frameworks]]

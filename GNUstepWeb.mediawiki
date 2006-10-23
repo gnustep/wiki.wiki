@@ -4,4 +4,4 @@ This library is a logic extension of the [[GNUstep]] project. I hope it can help
 
 See: http://www.gnustepweb.org/
 
-[[Category:Frameworks]]
+[[Category:Networking_Frameworks]]

@@ -1,0 +1,11 @@
+{{Framework|
+shortdescription = netclasses is an asynchronous networking library |
+currentversion = [http://netclasses.aeruder.net/ 1.06] |
+releasedate = Feb 12, 2006 |
+license = unknown, presumably LGPL2|
+overview =  netclasses is an easy to use, unbloated API for handling asynchronous connections in Objective-C under GNUstep as well as OS X. It can also be used for synchronous connections but this is -not- its primary use. |
+features =  |
+maintainer = [mailto:aeruder@ksu.edu Andrew Ruder] |
+relatedlinks = * http://netclasses.aeruder.net/ |
+category = [[Category:Networking_Frameworks]]
+}}

@@ -1,3 +1,5 @@
+{{stub}}
+
 GNUstep's '''backend''' provides a small set of functions used by the [[AppKit|GUI]] library to interface to the actual window system (X11, etc). It also has a drawing engine which emulates common PostScript functions.
 
-{{stub}}
+[[Category:Bundles]]

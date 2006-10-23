@@ -1,3 +1,5 @@
 A ''Responder Chain'' is a hierarchy of [[object|objects]] that have the opportunity to respond to [[event|events]] received.
 
 The first [[object]] in the responder chain is called the ''First Responder''.
+
+[[Category:Objective-C]]

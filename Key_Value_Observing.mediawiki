@@ -151,3 +151,6 @@ One thing worth noting ...  information for this case should be assembled when t
 otherwise the KVC system would be unable to attempt to access the ivars via accessor methods, and might attempt to access them directly ... which would mean that the notification systtem would be unaware of changes.
 
 Hope that this helps.
+
+
+[[Category:Objective-C]]

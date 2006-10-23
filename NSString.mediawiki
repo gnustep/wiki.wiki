@@ -23,3 +23,6 @@ or:
   theString = [newString UTF8String];
 
 Note that using [string cString] is deprecated!
+
+[[Category:Foundation]]
+[[Category:Snippets]]

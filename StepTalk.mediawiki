@@ -58,4 +58,4 @@ For more information about what should be done in StepTalk see [[StepTalk TODO]]
 
 See also: [[Scripting]], [http://www.smalltalk.org/ Smalltalk.org]
 
-[[Category:Scripting]] [[Category:Frameworks]]
+[[Category:Scripting]] [[Category:Scripting_Frameworks]]

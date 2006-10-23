@@ -25,4 +25,7 @@ maintainer = * [mailto:cbv@gmx.net Chris Vetter] |
 relatedlinks = |
 
 category =
+[[Category:Development_Frameworks]]
+[[Category:Networking_Frameworks]]
+[[Category:Security_Frameworks]]
 }}

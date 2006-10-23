@@ -91,4 +91,4 @@ Example:
 DevelKit reuses class [[AGSParser]] from [[autogsdoc]].
 
 
-[[Category:Frameworks]]
+[[Category:Development_Frameworks]]

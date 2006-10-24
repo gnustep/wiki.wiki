@@ -39,7 +39,6 @@
 
 === PIM ===
 
-* [http://giesler.biz/bjoern/en/sw_addr.html Addresses] - A framework that allows access to the addresses database in a way that is sourcecode-compatible with Apple's AddressBook framework. It also contains a view framework to facilitate the construction of applications that use the contact database.
 * [http://www.opengroupware.org/ SKYRIX Core] - Classes for iCalendar/vCard objects
 * [http://opengroupware.org/en/projects/syncml/index.html syncml] - SyncML is an XML based standard for data synchronization.
 

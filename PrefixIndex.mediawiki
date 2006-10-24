@@ -33,7 +33,7 @@ If you "register" your prefix below, '''please''' stay in alphabetical order.
 * CW : [http://www.collaboration-world.com/ Collaboration World]
 
 === D ===
-* DK : [http://savannah.nongnu.org/projects/develkit DevelopmentKit]
+* DK : [[DevelopmentKit]]
 * DNS : DNSServiceDiscovery on [http://developer.apple.com/documentation/Networking/Conceptual/dns_discovery_api/ OS X]
 
 === F ===

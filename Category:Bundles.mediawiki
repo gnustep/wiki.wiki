@@ -1,1 +1,8 @@
-GNUstep bundles.
+A bundle is a structured directory tree in which the executables and resources of a product are packaged as a single entity. [[:Category:Applications|Applications]] and library [[:Category:Frameworks|frameworks]] are the commonest examples of bundles.
+
+See also:
+* List of available [[:Category:Frameworks|frameworks]]
+* [[Scripting of frameworks|How to make frameworks scriptable]]
+* [[PrefixIndex|Index of prefixes used by different GNUstep-related libraries and frameworks]]
+
+[[Category:Development]]

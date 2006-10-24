@@ -7,7 +7,7 @@ overview = Ruby is a remarkably well designed OO scripting language written by Y
 features = There are a number of features in RIGS that makes programmers life easier: Ruby strings are automatically mapped on GNUstep strings and vice-versa. The same applies for Ruby numbers and Objective C NSNumbers.
 
 Another interesting feature that is worth mentionning is that RIGS is entirely dynamic. It means that RIGS interact with the Objective C runtime to automatically discover the classes and methods available in the version of GNUstep base and gui libraries installed on your machine. So there is no need to recompile RIGS each time a GNUstep method has been modified. Similarly you can require your own Objective C libraries on the fly in Ruby and immediately get all the classes/methods available. |
-maintainer = * [laurent@moldus.org Laurent Julliard] |
+maintainer = * [mailto:laurent@moldus.org Laurent Julliard] |
 relatedlinks = 
 * [http://www.gnustep.org/experience/RIGS.html Official Page]
 * [http://www.ruby-lang.org/ The Ruby Language]

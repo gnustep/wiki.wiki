@@ -1,2 +1,4 @@
+This category contains information about tools for development.
+
 [[Category:Applications]]
 [[Category:Development]]

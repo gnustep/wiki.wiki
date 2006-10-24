@@ -1,0 +1,24 @@
+{{Framework|
+shortdescription =  Addresses is a versatile address book application for managing contact information. |
+
+currentversion = [http://giesler.biz/bjoern/en/sw_addr_body.html#downloads_0.4.6 0.4.6] |
+
+releasedate = July 29, 2004 |
+
+license = Unknown |
+
+overview = It stores addresses, phone numbers, pictures, instant messaging information, email, homepages and whatever.
+
+Addresses is also a framework that allows access to the addresses database in a way that is sourcecode-compatible with Apple's AddressBook.framework. It also contains a view framework to facilitate the construction of applications that use the contact database.
+
+Addresses is currently being used by Ludovic Marcotte's [[GNUMail]] application. |
+
+features = |
+
+maintainer = * [mailto:bjoern@PLEASE.DELETE.ME.giesler.de Bjoern Giesler] |
+
+relatedlinks = 
+* [http://giesler.biz/bjoern/en/sw_addr.html Official Page] |
+
+category = [[Category:PIM_Frameworks]]
+}}

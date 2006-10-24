@@ -1,0 +1,15 @@
+{{Framework|
+shortdescription = A Framework for accessing and rendering PDF content. |
+currentversion = [http://download.gna.org/gsimageapps/PopplerKit/PopplerKit-20050720.tar.gz 20050720] |
+releasedate = July 20, 2005 |
+license = GPL2 |
+overview = PopplerKit is based on the [http://poppler.freedesktop.org/ poppler library] which itself based on the [http://www.foolabs.com/xpdf/ xpdf] codebase. |
+features =
+* Render PDF content
+* Extract text from a PDF document
+* Access a PDF document's outline
+* Search in PDF documents |
+maintainer = * [mailto:stefankst@gmail.com Stefan Kleine Stegemann] |
+relatedlinks = * [http://home.gna.org/gsimageapps/ Official Page] |
+category = [[Category:Graphics Frameworks]]
+}}

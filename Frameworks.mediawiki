@@ -6,8 +6,6 @@
 === Scripting and Binding ===
 
 * [ftp://ftp.gnustep.org/pub/gnustep/libs/ GNUstep Guile] - Extension to make use of the GUILE scripting language.
-* [http://www.gnustep.it/jigs/ JIGS] - GNUstep Java interface
-* [http://www.gnustep.org/experience/RIGS.html RIGS] - GNUstep Ruby bridge
 
 == Other frameworks (not official parts of GNUstep project) ==
 

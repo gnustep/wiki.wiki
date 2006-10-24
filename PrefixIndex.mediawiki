@@ -28,7 +28,7 @@ If you "register" your prefix below, '''please''' stay in alphabetical order.
 
 === C ===
 * CB : [http://camelbones.sourceforge.net/ CamelBones]
-* CF : [http://developer.apple.com/ Core Foundation]
+* CF : [http://developer.apple.com/corefoundation/ Core Foundation]
 * CS : [http://home.gna.org/garma/ Garma]
 * CW : [http://www.collaboration-world.com/ Collaboration World]
 

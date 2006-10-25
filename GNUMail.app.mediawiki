@@ -8,6 +8,7 @@ features = Please check the project's [http://www.collaboration-world.com/gnumai
 maintainer = 
 * [mailto:ludovic@sophos.ca Ludovic Marcotte] |
 relatedlinks = 
-* [http://www.collaboration-world.com/gnumail/ GNUMail's Official Web Site] |
+* [http://www.collaboration-world.com/gnumail/ GNUMail's Official Web Site]
+* [[Pantomime]] |
 category = [[Category:Network_Applications]]
 }}

@@ -1,1 +1,1 @@
-Services are used to provide functionality from your [[application]] throughout the system. For example, GNUMail offers the service to send a selected text via mail.
+Services are used to provide some functionality from your [[application]] throughout the system. As an example, GNUMail provides services for mailing to someone, and mailing the selected text. These projects also provide services: LaTeX.Bundle, [[DictionaryReader.app]].

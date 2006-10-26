@@ -1,0 +1,13 @@
+{{stub}}
+
+{{Framework|
+shortdescription = A small kit to include slideshows in your application. |
+currentversion = [http://download.gna.org/gsimageapps/SlideShowKit-20041011.tar.bz2 20041011] |
+releasedate = Oct 11, 2004 |
+license = Unknown |
+overview = |
+features = |
+maintainer = * [mailto:stefankst@gmail.com Stefan Kleine Stegemann] |
+relatedlinks = * [http://home.gna.org/gsimageapps/ Official Page] |
+category = [[Category:Graphics Frameworks]]
+}}

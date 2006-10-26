@@ -1,0 +1,22 @@
+{{Application|
+shortdescription = DictionaryReader is a dictionary application |
+
+currentversion = [http://www.unix-ag.uni-kl.de/~guenther/gnustep/downloads/dictionaryreader/DictionaryReader-STABLE.tar.gz 10-Oct-2006] |
+
+
+releasedate = Oct 10, 2006 |
+
+license = GPL2 |
+
+overview = DictionaryReader queries [http://www.dict.org/ dict] servers in the internet to let you look up words. It's aimed to be lightweight and easy to use. |
+
+features =  |
+
+maintainer = [mailto:guenther@unix-ag.uni-kl.de Guenther Noak] |
+
+relatedlinks =
+* [http://www.unix-ag.uni-kl.de/~guenther/gnustep/dictionaryreader.html Official Page]
+* [http://www.etoile-project.org/etoile/mediawiki/index.php?title=DictionaryReader DictionaryReader on Étoilé] |
+
+category = [[Category:Network Applications]]
+}}

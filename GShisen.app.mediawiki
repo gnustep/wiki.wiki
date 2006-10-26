@@ -1,15 +1,25 @@
 {{Application|
-shortdescription=GShisen.app, the first GNUstep game!|
-currentversion=[http://www.gnustep.it/enrico/gshisen/gshisen-1.2.1.tar.gz 1.2.1]|
-releasedate=Unknown|
-overview=The object of the game is to remove all tiles from the field. Only two matching tiles can be removed at a time. Two tiles can only be removed if they can be connected with at most three connected lines. Lines can be horizontal or vertical but not diagonal.
+shortdescription = GShisen.app, the first GNUstep game!|
+
+currentversion = [http://www.gnustep.it/enrico/gshisen/gshisen-1.2.1.tar.gz 1.2.1]|
+
+releasedate = Unknown |
+
+license = Unknown |
+
+overview = The object of the game is to remove all tiles from the field. Only two matching tiles can be removed at a time. Two tiles can only be removed if they can be connected with at most three connected lines. Lines can be horizontal or vertical but not diagonal.
 
 Remember that lines may cross the empty border. If you are stuck, you can use the Hint feature to find two tiles which may be removed.|
-features=|
-maintainer=
+
+features = |
+
+maintainer =
 * [mailto:enrico@imago.ro Enrico Sersale]
 * [mailto:james@skwirl.ca James Dessart]
 * [mailto:larryliberty@yahoo.com Larry Coleman]|
-relatedlinks=
+
+relatedlinks =
 * http://www.gnustep.it/enrico/gshisen/|
-category=[[Category:Games_Applications]]}}
+
+category = [[Category:Games_Applications]]
+}}

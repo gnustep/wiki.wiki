@@ -1,0 +1,19 @@
+{{Application|
+shortdescription = See the differences between two text files! |
+
+currentversion = 0.3.0 |
+
+releasedate = Unknown |
+
+license = GPL2 |
+
+overview = EasyDiff lets you easily see the differences betweem two text files. |
+
+features =  |
+
+maintainer = Pierre-Yves Rivaille |
+
+relatedlinks = * http://www.gnustep.org/experience/apps.html |
+
+category = [[Category:Development Applications]]
+}}

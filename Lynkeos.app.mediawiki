@@ -1,0 +1,19 @@
+{{Application|
+shortdescription = Lynkeos is an application dedicated to the processing of astronomical (mainly planetary) images taken with a webcam through a telescope. |
+
+currentversion = [http://lynkeos.sourceforge.net/english/download.html 1.4] |
+
+releasedate = Sep 02, 2006 |
+
+license = GPL |
+
+overview = You might want to take a look at the [http://lynkeos.sourceforge.net/english/help.html tutorial]. |
+
+features =  |
+
+maintainer = [mailto:j-etienne@users.sourceforge.net Jean-Etienne Lamiaud] |
+
+relatedlinks = [http://lynkeos.sourceforge.net/ Official Page] |
+
+category = [[Category:Science Applications]]
+}}

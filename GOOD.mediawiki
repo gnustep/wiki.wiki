@@ -1,0 +1,27 @@
+{{Framework|
+shortdescription = GOOD stands for GNUstep Object Oriented Diagramming. |
+
+currentversion = [http://cvs.savannah.nongnu.org/viewcvs/?root=good 0.0.1] |
+
+releasedate = Unknown |
+
+license = GPL2 |
+
+overview = GOOD is a library that aims to provide GNUstep developer a way to add MODERN diagramming capabilities to their own application. |
+
+features =
+MODERN for GOOD means a couple of things:
+* GOOD must understand all (at least the maximum ) types of data to render nodes such as:
+** Basic image rendering
+** SVG
+** PDF
+** Poscript
+** And so on ...
+* A diagram should be alive. (animation capabilities on node)
+* Event handling |
+maintainer = Frederic Loui |
+relatedlinks = 
+* [http://savannah.nongnu.org/projects/good Official Page] |
+
+category = [[Category:Graphics Frameworks]]
+}}

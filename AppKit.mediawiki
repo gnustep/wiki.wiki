@@ -19,7 +19,7 @@ You can find the automatically generated API documentation [http://www.gnustep.o
 * [[Spell checking|Spell checker]]
 * [[Workspace|Workspace]] bindings for applications
 * [[Drag and drop]] operations
-* [[Application services|Services]] shared among applications
+* [[Service|Services]] shared among applications
 
 == Notes and Snippets ==
 

@@ -1,0 +1,15 @@
+{{stub}}
+
+{{Framework|
+shortdescription = DiagramKit is a GPL'ed framework for managing shapes, bezier paths, lines and magnets for linking shapes and lines. |
+currentversion = 0.0.1 |
+releasedate = January 7 2005 |
+license = LGPL |
+overview = One can use DiagramKit to produce a diagram editor or may be even a simple vector graphic editor should be possible.
+
+DiagramKit's object are based on NSView so you will be able to introduce your own NSView to the diagram manager. eg. providing some informations on magnets to the diagram view and you can also make a simple UML editor without much effort to make your diagram looks best. |
+features = |
+maintainer = * [mailto:object@gmail.com Banlu Kemiyatorn] |
+relatedlinks = * [http://home.gna.org/garma/diagramkit/index.html Official Page] |
+category = [[Category:Graphics Frameworks]]
+}}

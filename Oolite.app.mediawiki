@@ -1,0 +1,32 @@
+{{Application|
+shortdescription = Oolite is a space sim game, inspired by Elite |
+
+currentversion = [http://oolite.aegidian.org/download.shtml 1.65] |
+
+releasedate = Unknown |
+
+license = [http://creativecommons.org/licenses/by-nc-sa/2.0/ Creative Commons License] |
+
+overview =
+Oolite is a space sim game, inspired by Elite, powered by Objective-C and OpenGL, and designed as a small game that is easy for users to pick up, modify and expand upon. Almost every aspect of the game can be changed by using simple, free graphics packages and text-editors.
+
+Originally written for Mac OS X, and under continuous development for over three years. Oolite is available for Mac OS X (10.3.9 and higher), Windows XP, and Unices. It requires at least a 400MHz processor, 256Mb of memory, and a graphics card capable of accelerating OpenGL graphics. |
+
+features =
+Oolite features a new high-resolution collision engine, new equipment and graphics, and many improvements to gameplay.
+
+* High resolution collision detection.
+* More new equipment for players to add to their ships.
+* External views of the player's ship.
+* Scooped escape pods now pay rewards and ransoms for their rescue.
+* Many enhancements to the graphics, explosions and data screens.
+* Improvements to the intelligence of AI opponents and expanded scripting.
+* Many bugfixes and improvements to gameplay. |
+
+maintainer = oolite@aegidian.org |
+
+relatedlinks = 
+* [http://oolite.aegidian.org/ Official Page] |
+
+category = [[Category:Games Applications]]
+}}

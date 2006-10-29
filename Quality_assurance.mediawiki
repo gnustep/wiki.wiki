@@ -8,23 +8,3 @@ Clean builds are run on a nightly basis and the results are sent to the gnustep 
 See http://wiki.gnustep.org/index.php/Developer_FAQ#How_can_I_take_part_with_a_GNUstep_autobuilder_for_the_testfarm.3F
 
 [[User:Aperez|Aperez]]: '' I'd also like to set this up for win32, since that seems to be the thing that breaks fairly often as other patches go into -core. ''
-
-== Compilability test ==
-
-As it is frustrating to check out CVS and have it fail to build for such a trivial reason. 
-
-Some sort of automated QA mechanism is necessary, where, upon a new CVS check-in to -base, for example, it is be checked out by an automated QA system and compiled on Linux/x86 as a  baseline test. The results of the compilation would be placed on a 
-webpage. If compilation breakage to any part of -core happened, a 
-message would be sent to -dev notifying the core team that this had 
-happpened, the offending file, and the version of the file in CVS at 
-which the breakage occurred.
-
-Idea of a primitive test script for compilability:
-
- cd test_directory
- rm -rf core GNUstep-test-root
- cvs co core
- cd core
- ./build-all $test_directory/GNUstep-test-root &> test-log.txt
-
-[[Category:Project procedures]]

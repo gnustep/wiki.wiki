@@ -19,3 +19,6 @@ GNUstep installation process could be and should be as simple as "pkg-inst GNUst
 Given GNUstep's cross-platform approach to application development activities, the application mangement activies should also be united across OS platforms.
 
 For "pkg-inst GNUstep-1.0" details, please see [[Package_management]].
+
+
+Few notes: http://lists.gnu.org/archive/html/discuss-gnustep/2005-01/msg00381.html

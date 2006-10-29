@@ -1,0 +1,3 @@
+Services are used to provide some functionality -- usually from an application -- throughout the system. As an example, [[GNUMail]] provides services for mailing, and [[DictionaryReader.app|DictionaryReader]] lets you look up the definition of the highlighted word.
+
+This category lists services that are independent of a specific application.

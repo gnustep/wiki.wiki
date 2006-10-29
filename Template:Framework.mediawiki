@@ -65,7 +65,7 @@ This is where the project's maintainer name and email address should be located,
 This section is reserved to listing links related to the particular framework, please use a bullet for each link.  Most importantly, this section should link the framework's home page.  Links to manuals and how-tos concerning the framework should also be located here.
 
 === category ===
-All frameworks automatically fall under a subcategory of ''Frameworks''. Use this entry to specify a specific category, like ''Development'' or ''Networking''.
+All frameworks automatically fall under a subcategory of ''[[:Category:Frameworks]]''.<br/>Use this entry to specify a specific category, like ''[[:Category:Development Frameworks]]'' or ''[[:Category:Networking Frameworks]]''.
 </noinclude>
 
 [[Category:Frameworks]]

@@ -65,7 +65,7 @@ This is where the project's maintainer name and email address should be located,
 This section is reserved to listing links related to the particular application, please use a bullet for each link.  Most importantly, this section should link the application's home page.  Links to manuals and how-tos concerning the application should also be located here.
 
 === category ===
-The category to which this application belongs to should be refered here.  All applications should fall under a subcategory of ''Application'', and this is where it should be located.
+All applications automatically fall under a subcategory of ''[[:Category:Applications]]''.<br/>Use this entry to specify a specific category, like ''[[:Category:Games Applications]]'' or ''[[:Category:Science Applications]]''.
 </noinclude>
 
 [[Category:Applications]]

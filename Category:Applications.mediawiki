@@ -1,1 +1,3 @@
 GNUstep applications!
+
+You may also want to take a look at the list of [[:Category:Bundles|Bundles]], [[:Category:Frameworks|Frameworks]] and [[:Category:Services|Services]].

@@ -1,0 +1,19 @@
+{{Service|
+shortdescription = A small service which could convert a LaTeX text into an image. |
+
+currentversion = [http://www.roard.com/latexservice/download/LaTeXService-0.1.tgz 0.1] |
+
+releasedate = Unknown |
+
+license = Unknown |
+
+overview = You just select the text, click on the service item menu, choose "Return the LaTeX rendering" and voila! your text is replaced by its LaTeX rendering.  |
+
+features = |
+
+maintainer = * [mailto:Nicolas@Roard.com Nicolas Roard] |
+
+relatedlinks = * [http://www.roard.com/latexservice/ Official Page] |
+
+category = [[Category:TextProcessing Services]]
+}}

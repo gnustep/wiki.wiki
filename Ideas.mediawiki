@@ -43,7 +43,7 @@ Developers should focus on development and not mess with files. Synchronizing he
 
 == Help Center and Librarian In One Application ==
 
-Use Yen-Ju Chen's MyLibrary (http://unix.freshmeat.net/projects/mylibrary/ -- currently down?) as the help center and the answer to Nextstep's Librarian. Applications install their help files where MyLibrary can find and index them and taadaa, you have a note keeping, help storing and things-of-your-choice indexing application all in one! The only thing that would be even better is an enhanced Spotlight clone to do all of the above on all platforms.
+Use Yen-Ju Chen's [[MyLibrary.app]] as the help center and the answer to Nextstep's Librarian. Applications install their help files where MyLibrary can find and index them and taadaa, you have a note keeping, help storing and things-of-your-choice indexing application all in one! The only thing that would be even better is an enhanced Spotlight clone to do all of the above on all platforms.
 
 == Better integration into Gnome/KDE/Windows desktops: AppWrapper.app ==
 

@@ -8,5 +8,6 @@ See also:
 * List of available [[:Category:Bundles | bundles]]
 * [[Scripting of frameworks|How to make frameworks scriptable]]
 * [[PrefixIndex|Index of prefixes used by different GNUstep-related libraries and frameworks]]
+* [[Framework wish list]]
 
 [[Category:Development]]

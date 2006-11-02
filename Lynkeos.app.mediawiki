@@ -1,3 +1,4 @@
+{{stub}}
 {{Application|
 shortdescription = Lynkeos is an application dedicated to the processing of astronomical (mainly planetary) images taken with a webcam through a telescope. |
 

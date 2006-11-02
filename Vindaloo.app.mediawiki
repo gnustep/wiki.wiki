@@ -1,3 +1,4 @@
+{{stub}}
 {{Application|
 shortdescription = A PDF reader. |
 

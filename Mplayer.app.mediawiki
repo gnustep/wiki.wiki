@@ -1,3 +1,4 @@
+{{stub}}
 {{Application|
 shortdescription = MPlayer is a GNUstep port of [http://mplayerosx.sourceforge.net/ MPlayerOSX]. |
 

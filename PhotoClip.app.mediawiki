@@ -1,14 +1,24 @@
+{{stub}}
 {{Application|
 shortdescription=PhotoClip is a simple image viewer and editor mostly designed for digital camera pictures. The plan is to make a program with an elegant and intuitive interface which at the same time will be powerful enough to be useful.|
+
 currentversion=[http://www.vaisburd.net/PhotoClip/PhotoClip-0.2.5.tar.gz 0.2.5]|
+
 releasedate=Sep. 30, 2006|
+
 license=LGPL|
+
 overview=|
+
 features=* Read TIFF, JPEG, PNG and GIF;
 * Able to browse all images in a given directory;
 * Images are reduced to fit working window, but never enlarged.|
+
 maintainer=
 * [mailto:tima@vaisburd.net Tima Vaisburd]|
+
 relatedlinks=
 * [http://www.vaisburd.net/PhotoClip/ PhotoClip's Official Home Page]|
-category=[[Category:Graphics_Applications]]}}
+
+category=[[Category:Graphics_Applications]]
+}}

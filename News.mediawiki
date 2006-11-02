@@ -24,6 +24,7 @@ If you add a site to this list, please shortly specify the audience of the site,
 
 == Language-specific News sites (general computer news) ==
 
+* English [LinuxFormat|http://www.linuxformat.co.uk]
 * French [Da Linux French Page|http://linuxfr.org]
 * German [Symlink|http://www.symlink.ch]
 * German [ProLinux|http://www.prolinux.de]

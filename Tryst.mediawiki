@@ -23,8 +23,9 @@ features =
 maintainer = * [mailto:cbv@gmx.net Chris Vetter] |
 
 relatedlinks =
-* http://www.apple.com/macosx/features/bonjour/
-* http://developer.apple.com/networking/bonjour/download/ |
+* [https://savannah.gnu.org/patch/download.php?file_id=10793 Tryst 1.0.8.pl1]
+* [http://www.apple.com/macosx/features/bonjour/ Bonjour Overview]
+* [http://developer.apple.com/networking/bonjour/download/ Bonjour Downloads]|
 
 category = [[Category:Networking_Frameworks]]
 }}

@@ -14,7 +14,7 @@ overview = EdenMath is a scientific calculator which does standard arithmetic, p
 features = |
 
 maintainer =
-* [User:RBurns Rob Burns] -- GNUstep version
+* [[User:Rburns | Rob Burns]] -- GNUstep version
 * Chad Armstrong -- OSX Version  |
 
 relatedlinks = 

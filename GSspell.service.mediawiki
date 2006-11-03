@@ -1,0 +1,19 @@
+{{Service|
+shortdescription = A spell checking service. |
+
+currentversion = ''GSspell is part of GNUstep-gui'' |
+
+releasedate = See GNUstep-gui. |
+
+license = GPL |
+
+overview = Let's you spell check your text.  |
+
+features = * Requires [http://aspell.sourceforge.net/ aspell]. |
+
+maintainer = * [mailto:greg_casamento@yahoo.com Greg Casamento] |
+
+relatedlinks = Has no web site, since it's part of GNUstep-gui |
+
+category = [[Category:TextProcessing Services]]
+}}

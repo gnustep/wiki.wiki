@@ -1,3 +1,7 @@
+=== November 5, 2006 ===
+* '''[[Price.app]]''' version 0.8.1 released
+: Bugfixes, Mac OS X and GUstep version now share the same codebase and color equalization is now possible on the luminance channel, in addition to RGB.
+
 === September 30, 2006 ===
 * '''[[Adun]]''' version 0.6 released
 : See http://diana.imim.es/Adun/versions/adunversion0.6/ ([http://download.gna.org/adun/Adun0.6.tar.gz Download])

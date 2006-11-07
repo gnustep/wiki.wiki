@@ -1,3 +1,7 @@
+=== November 6, 2006 ===
+* ''' [http://www.linuks.mine.nu/gnustep/ GNUstep Live CD] has hit version 1.0'''
+: Many bugfixes, built on top of Debian, includes Emacs.app and Mac OS X .nib compatibility.
+
 === November 5, 2006 ===
 * '''[[Price.app]]''' version 0.8.1 released
 : Bugfixes, Mac OS X and GUstep version now share the same codebase and color equalization is now possible on the luminance channel, in addition to RGB.

@@ -1,0 +1,22 @@
+{{stub}}
+
+{{Application|
+
+shortdescription = Jishyo is an English -> Japanese dictionary. |
+
+currentversion = < ... > |
+
+releasedate = < ... > |
+
+license = < ... > |
+
+overview = < ... > |
+
+features = < ... > |
+
+maintainer = < ... > |
+
+relatedlinks = http://www.eskimo.com/~pburns/Dictionaries/ |
+
+category = [[Category:TextProcessing Applications]]
+}}

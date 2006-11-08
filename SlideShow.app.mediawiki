@@ -1,0 +1,22 @@
+{{stub}}
+
+{{Application|
+
+shortdescription = A slideshow viewer. |
+
+currentversion = < ... > |
+
+releasedate = < ... > |
+
+license = < ... > |
+
+overview = < ... > |
+
+features = < ... > |
+
+maintainer = < ... > |
+
+relatedlinks = http://home.gna.org/gsimageapps/ |
+
+category = [[Category:Graphics Applications]]
+}}

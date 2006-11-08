@@ -1,0 +1,22 @@
+{{stub}}
+
+{{Application|
+
+shortdescription = GSPdf is a Postscript and Pdf Viewer for GNUstep. |
+
+currentversion = < ... > |
+
+releasedate = < ... > |
+
+license = < ... > |
+
+overview = < ... > |
+
+features = < ... > |
+
+maintainer = < ... > |
+
+relatedlinks = http://www.gnustep.it/enrico/gspdf/ |
+
+category = [[Category:TextProcessing Applications]]
+}}

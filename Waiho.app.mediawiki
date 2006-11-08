@@ -1,0 +1,21 @@
+{{stub}}
+
+{{Application|
+shortdescription = Waiho is a simple FTP client for GNUstep, designed to be easy to use. |
+
+currentversion = < ... > |
+
+releasedate = < ... > |
+
+license = < ... > |
+
+overview = < ... > |
+
+features = < ... > |
+
+maintainer = < ... > |
+
+relatedlinks = http://www.roard.com/waiho/ |
+
+category = [[Category:Network Applications]]
+}}

@@ -1,0 +1,24 @@
+{{stub}}
+
+{{Application|
+
+shortdescription = A CD player with CDDB support. |
+
+currentversion = < ... > |
+
+releasedate = < ... > |
+
+license = < ... > |
+
+overview = < ... > |
+
+features = < ... > |
+
+maintainer = < ... > |
+
+relatedlinks =
+* http://www.andreasheppel.de/en/software.html
+* http://gsburn.cvs.sourceforge.net/gsburn/CDPlayer/ |
+
+category = [[Category:Audio Applications]]
+}}

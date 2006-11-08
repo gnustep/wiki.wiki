@@ -1,0 +1,27 @@
+{{stub}}
+
+{{Application|
+shortdescription=This is a port of the MacBill, which is based on xbill, source to GNUstep. |
+
+currentversion=[http://www.linuks.mine.nu/stepbill/ 2.4] |
+
+releasedate=August 1, 2005 (?) |
+
+license=GPL 2.0 (?) |
+
+overview= Ever get the feeling that nothing is going right?  You're a sysadmin, and someone's trying to destroy your computers.  The little people running around the screen are trying to infect your computers with Wingdows [TM], a virus cleverly designed to resemble a popular operating system.  Your objective is to click the mouse on them, ending their potential threat.
+
+If one of the people reaches a computer, it will attempt to replace your operating system with the virus it carries. It will then attempt to run off the screen with your vital software. |
+
+features=|
+
+maintainer=
+* [mailto:gurkan@linuks.mine.nu Gürkan Sengün]|
+
+relatedlinks=
+* [http://www.linuks.mine.nu/stepbill/ Official Page]
+* [http://www.geocities.co.jp/SiliconValley-PaloAlto/8861/mac/#macbill MacBill]
+* [http://www.xbill.org/ XBill] |
+
+category=[[Category:Games Applications]]
+}}

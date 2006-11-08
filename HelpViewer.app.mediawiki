@@ -16,5 +16,5 @@ maintainer = * [mailto:nicolas@roard.com Nicolas Roard] |
 
 relatedlinks = * [http://www.roard.com/helpviewer/ HelpViewer Official Web Site] |
 
-category = [[Category:Development_Applications]]
+category = [[Category:Workspace Applications]]
 }}

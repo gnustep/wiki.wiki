@@ -1,0 +1,22 @@
+{{stub}}
+
+{{Application|
+
+shortdescription = TextEdit is a relatively basic text editor. It handles plain text or RTF, has a nice "Wrap to Page" mode, has search/replace functionality, and can display any file as text. |
+
+currentversion = < ... > |
+
+releasedate = < ... > |
+
+license = < ... > |
+
+overview = < ... > |
+
+features = < ... > |
+
+maintainer = < ... > |
+
+relatedlinks = http://www.nongnu.org/backbone/apps.html |
+
+category = [[Category:TextProcessing Applications]]
+}}

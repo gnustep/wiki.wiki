@@ -1,0 +1,22 @@
+{{stub}}
+
+{{Application|
+
+shortdescription =  Stepulator is a scientific calculator implementing the RPN notation.|
+
+currentversion = < ... > |
+
+releasedate = < ... > |
+
+license = < ... > |
+
+overview = < ... > |
+
+features = < ... > |
+
+maintainer = < ... > |
+
+relatedlinks = http://www.linuks.mine.nu/stepulator/ |
+
+category = [[Category:Science Applications]]
+}}

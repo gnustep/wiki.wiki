@@ -1,0 +1,22 @@
+{{stub}}
+
+{{Application|
+
+shortdescription = ImageViewer is a small application which display images. |
+
+currentversion = < ... > |
+
+releasedate = < ... > |
+
+license = < ... > |
+
+overview = < ... > |
+
+features = < ... > |
+
+maintainer = < ... > |
+
+relatedlinks = http://www.nice.ch/~phip/softcorner.html#img |
+
+category = [[Category:Graphics Applications]]
+}}

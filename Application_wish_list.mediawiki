@@ -255,9 +255,7 @@ That won't be easily portable, as different OSs use a different cron setup. Eg. 
 
 === PfaEdit - A font editor ===
 
-(This is now called FontForge)
-
-http://pfaedit.sourceforge.net
+PfaEdit has its name changed to [http://fontforge.sourceforge.net/ FontForge].
 
 Actually, Cenon (see above) is able to do some limited font editing. Not to knock pfaedit, I use it a lot and think it's a way cool program. Wonder if the two could be merged somehow.
 

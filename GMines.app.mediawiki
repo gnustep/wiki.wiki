@@ -1,0 +1,22 @@
+{{stub}}
+
+{{Application|
+
+shortdescription = The well-known minesweeper game. |
+
+currentversion = < ... > |
+
+releasedate = < ... > |
+
+license = < ... > |
+
+overview = < ... > |
+
+features = < ... > |
+
+maintainer = < ... > |
+
+relatedlinks = http://www.gnustep.it/marko/GMines/ |
+
+category = [[Category:Games Applications]]
+}}

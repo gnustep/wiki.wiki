@@ -6,71 +6,92 @@ The following is the current (as of July 18, 2006) list of ''direct'' dependenci
 * the given names may not accurately reflect the actual package name as provided by your system
 
 
-= GNUstep-make =
-=== Required ===
+= GNUstep-make =   
+
+''' Required '''
 * GCC with ObjC support -- preferably version 4.x
 * GNU make -- called ''gmake'' or ''gnumake'' on some systems
-=== Optional ===
+
+''' Optional '''
 * gdb -- for debugging
 * Window Maker -- this would install a lot of dependencies beforehand
 
 
+
 = GNUstep-base =
-=== Required ===
-* GNUstep-make
+
+''' Required '''
+* GNUstep-make  
 * ffcall '''or''' libffi -- stack-frame handling
-=== Recommended ===
+
+''' Recommended '''
 * libxml2 -- for XML-based property-lists
 * libxslt -- for stylesheet support for use with XML
 * openssl -- for https connections in NSURL
-=== Optional ===
+
+''' Optional '''
 * libiconv -- unicode support, only install if not provided by your system / glibc
 * libgmp4 -- arbitrary precision arithmetic
 * libbfd -- universal "Binary File Descriptor" library
 
 
+
 = GNUstep-gui =
-=== Required ===
-* GNUstep-base
+
+''' Required '''
+* GNUstep-base  
 * tiff -- TIFF support
-=== Recommended ===
+
+''' Recommended '''   
 * jpeg -- JPEG support
-* png -- PNG support
-=== Optional ===
-* libungif -- for reading and writing gif images
+* png -- PNG support  
+
+''' Optional '''
+* libungif -- for reading and writing GIF images
 * aspell -- spell checking
-* cups-base -- printing
-* libaudiofile -- sound
+* cups-base -- printing   
+* libaudiofile -- sound   
 * portaudio -- sound, needs at least portaudio-v19
 
 
+
 = GNUstep-back XLIB =
-=== Required ===
-* GNUstep-gui
-=== Recommended ===
+
+''' Required '''
+* GNUstep-gui   
+
+''' Recommended '''
 * libXft -- font API
+
 
 
 = GNUstep-back ART =
-=== Required ===
-* GNUstep-gui
+
+''' Required '''
+* GNUstep-gui   
 * freetype2 -- TrueType font rendering engine
 * libart_lgpl2 -- 2D graphics supporting
-=== Recommended ===
+
+''' Recommended '''
 * libXft -- font API
+
 
 
 = GNUstep-back CAIRO =
-=== Required ===
-* GNUstep-gui
+
+''' Required '''
+* GNUstep-gui   
 * libart_lgpl2 -- 2D graphics supporting
 * glitz -- OpenGL image compositing library
 * cairo -- PDF 1.4 imaging model
-=== Recommended ===
+
+''' Recommended '''
 * libXft -- font API
 
 
+
 = Documentation =
+
 * tetex -- if you want to create the API documentation
 
 

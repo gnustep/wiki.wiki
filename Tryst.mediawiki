@@ -14,7 +14,7 @@ overview = Bonjour allows you to register a network service, such as a printer o
 Using Tryst, applications can discover what services are available on the network, along with all necessary access information such as name, IP address, and port number for a given service. |
 
 features = 
-* Adheres to Apple's specification
+* Adheres to Apple's specification, therefor fully source-compatible
 * Supports IPv6 (where available)
 * Full support for monitoring TXT record data updates
 * Thread-Safe

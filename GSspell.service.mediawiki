@@ -7,7 +7,7 @@ releasedate = See GNUstep-gui. |
 
 license = GPL |
 
-overview = Let's you spell check your text.  |
+overview = Lets you spell check your text.  |
 
 features = * Requires [http://aspell.sourceforge.net/ aspell]. |
 

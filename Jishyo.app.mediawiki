@@ -1,20 +1,19 @@
-{{stub}}
-
 {{Application|
 
-shortdescription = Jishyo is an English -> Japanese dictionary. |
+shortdescription = Jishyo is an English to Japanese dictionary. |
 
-currentversion = < ... > |
+currentversion = 0.1 |
 
-releasedate = < ... > |
+releasedate = Jun 7, 2005 |
 
-license = < ... > |
+license = GPL |
 
-overview = < ... > |
+overview = Jishyo is an English to Japanese dictionary. Currently it only supports English queries. Jishyo is based in large part on code from Jim Breen's xjdic. It also uses the dictionary data from the same software. |
 
-features = < ... > |
+features = * exact', 'similar', and 'related' queries, that return successively greater number of results.
+* Localized for Thai and Japanese. |
 
-maintainer = < ... > |
+maintainer = [mailto:rburns@paiges.net Rob Burns] |
 
 relatedlinks = http://www.eskimo.com/~pburns/Dictionaries/ |
 

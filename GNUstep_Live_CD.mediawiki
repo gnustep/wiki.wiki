@@ -1,0 +1,12 @@
+There are several efforts to create Live CDs of GNUstep
+
+=GNUSTEP Live CD=
+of Gürkan Sengün, [http://www.linuks.mine.nu/gnustep/ Version 1.0] released on November 6, 2006
+
+===Bugs===
+* Some Apps can't be started from [[GWorkspace]], instead openapp <MyApplication> is required
+* Some windows (for instance in DBModeler.app) can't be accessed since the title bar is offscreen (a seasoned gnustepper knows how to fix this but what about the newbees?)
+* Some menus behave oddly
+
+===Feature Requests===
+* it should be obvious how to install GNUSTEP on HD from within the Live CD (ideally by employing a GUI based wizard)

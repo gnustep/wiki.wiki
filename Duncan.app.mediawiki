@@ -2,19 +2,19 @@
 
 {{Application|
 
-shortdescription =  Duncan is an English-Thai dictionary.|
+shortdescription =  Duncan is an English to Thai dictionary.|
 
-currentversion = < ... > |
+currentversion = 0.1 |
 
-releasedate = < ... > |
+releasedate = Jun 7, 2005 |
 
-license = < ... > |
+license = GPL2 |
 
-overview = < ... > |
+overview = Duncan is an English to Thai dictionary, that was developed on Mac OS X, using the Cocoa libraries and then ported to GNUstep. |
 
-features = < ... > |
+features = * Localized for Thai|
 
-maintainer = < ... > |
+maintainer = [mailto:rburns@paiges.net Rob Burns] |
 
 relatedlinks = http://www.eskimo.com/~pburns/Dictionaries/ |
 

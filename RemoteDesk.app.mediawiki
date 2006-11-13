@@ -14,7 +14,7 @@ overview = |
 
 features = RemoteDesk relies on [http://www.rdesktop.org/ rdesktop]. Be sure to have it installed and accessible. |
 
-maintainer = [mailto:multix@ngi.it Riccardo] |
+maintainer = [mailto:multix@ngi.it Riccardo Mottola] |
 
 relatedlinks = [http://gap.nongnu.org/remotedesk/index.html Official Page] |
 

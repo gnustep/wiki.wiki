@@ -1,0 +1,1 @@
+menu display bug on http://gnustep.ethz.ch/mirror/gnustep/GNUSTEP-i486-1.0.iso

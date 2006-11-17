@@ -3,9 +3,9 @@ shortdescription = [[Image:Tryst.jpg|right|thumbnail|Example screenshot of a net
 
 '''Tryst''' is a ''proof of concept'' implementation of [http://www.apple.com/ Apple]'s [http://www.apple.com/macosx/features/bonjour/ Bonjour] (formerly known as Rendezvous) for GNUstep. |
 
-currentversion = 108.pl1 |
+currentversion = 108.pl3 |
 
-releasedate = September 11, 2006 |
+releasedate = November 17, 2006 |
 
 license = Dual BSD/LGPL |
 

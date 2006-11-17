@@ -1,3 +1,8 @@
+=== November 17, 2006 ===
+
+* '''[[Tryst]] version 1.0.8.pl3'''
+: Minor fixes and code clean-up, added missing method documentation.
+
 === November 10, 2006 ===
 
 * [http://www.informit.com/ Informit.com] runs [http://www.informit.com/articles/article.asp?p=665129&rl=1 an article] about GNUstep written by [http://www.informit.com/authors/bio.asp?a=79c6e6ec-5bc6-49a8-8d5d-0fccd04b1a7b&rl=1 David Chisnall].

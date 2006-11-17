@@ -18,7 +18,7 @@ ToDo:
 {| border="1"
 ! Merchandise !! Price !! Number !! Responsible !! Comment
 |-
-| T-Shirt || x EUR || 20 L, 20 XL || tbd || what is a fair price? http://www.cafepress.com/buy/gnustep/
+| T-Shirt || x EUR || 20 L, 20 XL || tbd || what is a fair price? http://www.cafepress.com/buy/gnustep/ http://www.cafepress.com/GNUSTEPU
 |-
 | Mouse Pad || x EUR || tbd|| tbd || what is a fair price?
 |-

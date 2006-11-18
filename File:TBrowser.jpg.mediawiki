@@ -1,0 +1,1 @@
+Example screenshot of a net service browser (TBrowser.app)

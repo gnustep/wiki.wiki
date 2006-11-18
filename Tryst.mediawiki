@@ -1,5 +1,5 @@
 {{Framework|
-shortdescription = [[Image:Tryst.jpg|right|thumbnail|Example screenshot of a net service browser (TBrowser.app).]]
+shortdescription = [[Image:TBrowser.jpg|right|thumbnail|Example screenshot of a net service browser (TBrowser.app).]]
 
 '''Tryst''' is a ''proof of concept'' implementation of [http://www.apple.com/ Apple]'s [http://www.apple.com/macosx/features/bonjour/ Bonjour] (formerly known as Rendezvous) for GNUstep. |
 
@@ -20,7 +20,7 @@ features =
 * Thread-Safe
 * Works with Apple's [http://developer.apple.com/networking/bonjour/download/ mDNSResponder] and (probably, it's untested) [http://avahi.org/ Avahi] |
 
-maintainer = * [mailto:cbv@gmx.net Chris Vetter] |
+maintainer = Contact [mailto:cbv@gmx.net Chris Vetter] for a current version. |
 
 relatedlinks =
 * [https://savannah.gnu.org/patch/download.php?file_id=10793 Tryst 1.0.8.pl1]

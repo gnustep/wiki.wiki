@@ -9,5 +9,5 @@ Optimized to be cross-compiled for ARM processors (e.g. Sharp Zaurus) |
 maintainer = [mailto:hns@quantum-step.com H. N. Schaller]  |
 relatedlinks = [http://www.quantum-step.com/download/sources/ Download sources]
 [http://www.quantum-step.com/download/sources/mySTEP/ Browse sources directly] |
-category = Embedded
+category = [[Category:Embedded]]
 }}

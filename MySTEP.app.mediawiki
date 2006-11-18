@@ -1,0 +1,13 @@
+{{Application|
+shortdescription = This is a derivative work from the mainstream GNUstep and is optimized for embeded systems. |
+currentversion = 2.1B121 |
+releasedate = 20061111 |
+license = LGPL |
+overview = mySTEP is based on mGStep which was forked from GNUstep in approx. 1998. mySTEP development started in 2003. |
+features = all major Frameworks (AppKit, Foundation, PreferencePanes, AddressBook, ...).
+Optimized to be cross-compiled for ARM processors (e.g. Sharp Zaurus) |
+maintainer = [mailto:hns@quantum-step.com H. N. Schaller]  |
+relatedlinks = [http://www.quantum-step.com/download/sources/ Download sources]
+[http://www.quantum-step.com/download/sources/mySTEP/ Browse sources directly] |
+category = [[Category:Embedded]]
+}}

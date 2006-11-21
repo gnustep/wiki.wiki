@@ -1,3 +1,8 @@
+=== November 20, 2006 ===
+
+* '''[[Grouch.app]]''' version 20061120 released
+: This release fixes interoperability issues with unicode encoded messages.
+
 === November 17, 2006 ===
 
 * '''[[Tryst]] version 1.0.8.pl3'''

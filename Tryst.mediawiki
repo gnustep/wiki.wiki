@@ -23,7 +23,7 @@ features =
 maintainer = Contact [mailto:cbv@gmx.net Chris Vetter] for a current version. |
 
 relatedlinks =
-* [https://savannah.gnu.org/patch/download.php?file_id=10793 Tryst 1.0.8.pl1]
+* [http://gnustep.dyndns.org/Downloads/ Tryst 1.0.8.pl3]
 * [http://www.apple.com/macosx/features/bonjour/ Bonjour Overview]
 * [http://developer.apple.com/networking/bonjour/download/ Bonjour Downloads]
 * [http://avahi.org/ Avahi Page] |

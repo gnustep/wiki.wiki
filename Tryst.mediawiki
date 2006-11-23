@@ -3,7 +3,7 @@ shortdescription = [[Image:TBrowser.jpg|right|thumbnail|Example screenshot of a 
 
 '''Tryst''' is a ''proof of concept'' implementation of [http://www.apple.com/ Apple]'s [http://www.apple.com/macosx/features/bonjour/ Bonjour] (formerly known as Rendezvous) for GNUstep. |
 
-currentversion = 108.pl3 |
+currentversion = [http://gnustep.dyndns.org/Downloads/ 1.0.8.pl3] |
 
 releasedate = November 17, 2006 |
 
@@ -20,10 +20,9 @@ features =
 * Thread-Safe
 * Works with Apple's [http://developer.apple.com/networking/bonjour/download/ mDNSResponder] and (probably, it's untested) [http://avahi.org/ Avahi] |
 
-maintainer = Contact [mailto:cbv@gmx.net Chris Vetter] for a current version. |
+maintainer = * [[User:Cbv|cbv]] |
 
 relatedlinks =
-* [http://gnustep.dyndns.org/Downloads/ Tryst 1.0.8.pl3]
 * [http://www.apple.com/macosx/features/bonjour/ Bonjour Overview]
 * [http://developer.apple.com/networking/bonjour/download/ Bonjour Downloads]
 * [http://avahi.org/ Avahi Page] |

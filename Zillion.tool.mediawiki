@@ -1,5 +1,5 @@
 {{Tool|
-shortdescription = Zillion s a distributed computing project reminiscent of the good old Zilla.app of NeXTstep days. |
+shortdescription = Zillion is a distributed computing project reminiscent of the good old Zilla.app of NeXTstep days. |
 
 currentversion = [http://sourceforge.net/project/showfiles.php?group_id=71502 v0.1] |
 

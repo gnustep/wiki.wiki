@@ -1,0 +1,26 @@
+{{Tool|
+shortdescription = Zillion s a distributed computing project reminiscent of the good old Zilla.app of NeXTstep days. |
+
+currentversion = [http://sourceforge.net/project/showfiles.php?group_id=71502 v0.1] |
+
+releasedate = January 22, 2003 |
+
+license = Unknown |
+
+overview = Jobs can be created from simple template projects and can be submitted with a single command to the Zillion Server which in turn will distribute the job amongst the registered clients. No other network resources than the distributed objects (DO) port of the server machine has to be available. |
+
+features =
+* Rapid turn around cycles for job submission
+* Dynamic addition/removal of client nodes
+* Full OO-design
+* No need for shared network resources
+* Real-time capabilities
+* Lean and clean
+* Open and free |
+
+maintainer = [mailto:zillion@s-boehringer.de] |
+
+relatedlinks = [http://zillion.sourceforge.net/ Official Page] |
+
+category = [[Category:Networking Tools]]
+}}

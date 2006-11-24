@@ -18,5 +18,5 @@ relatedlinks =
 * [http://giesler.biz/bjoern/en/sw_addr.html Official Page]
 * [[Addresses]] |
 
-category = [[Category:PIM Applications]]
+category = [[Category:Mail Applications]]
 }}

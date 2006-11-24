@@ -19,5 +19,5 @@ relatedlinks =
 * [http://www.unix-ag.uni-kl.de/~guenther/gnustep/dictionaryreader.html Official Page]
 * [http://www.etoile-project.org/etoile/mediawiki/index.php?title=DictionaryReader DictionaryReader on Étoilé] |
 
-category = [[Category:Network Applications]] [[Category:TextProcessing Applications]] 
+category = [[Category:Network Applications]] 
 }}

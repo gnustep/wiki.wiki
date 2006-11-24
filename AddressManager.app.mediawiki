@@ -1,0 +1,22 @@
+{{stub}}
+{{Application|
+shortdescription = AddressManager is a versatile address book application for managing contact information. |
+
+currentversion = [http://giesler.biz/bjoern/en/sw_addr_body.html#downloads_0.4.6 0.4.6] |
+
+releasedate = July 29, 2004 |
+
+license = LGPL |
+
+overview = It stores addresses, phone numbers, pictures, instant messaging information, email, homepages and whatever. |
+
+features =  |
+
+maintainer = * [mailto:bjoern@PLEASE.DELETE.ME.giesler.de Bjoern Giesler] |
+
+relatedlinks =
+* [http://giesler.biz/bjoern/en/sw_addr.html Official Page]
+* [[Addresses]] |
+
+category = [[Category:PIM Applications]]
+}}

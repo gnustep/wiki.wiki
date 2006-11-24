@@ -18,5 +18,5 @@ maintainer = < ... > |
 
 relatedlinks = http://www.nongnu.org/backbone/apps.html |
 
-category = [[Category:TextProcessing Applications]]
+category = [[Category:Editor Applications]]
 }}

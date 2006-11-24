@@ -19,5 +19,5 @@ maintainer = < ... > |
 
 relatedlinks = http://emacs-app.sourceforge.net/ |
 
-category = [[Category:TextProcessing Applications]]
+category = [[Category:Editor Applications]]
 }}

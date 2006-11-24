@@ -50,4 +50,4 @@ GNUstep is blessed with a number of unit test frameworks:
 See also:
 * [http://ide.roard.com/wakka.php?wiki=Main GNUstep IDE (idea)]
 * [[Frameworks#Development|Official Development Frameworks]]
-* [[Frameworks#Development_2|Development Frameworks]]
+* [[:Category:Development Frameworks|Development Frameworks]]

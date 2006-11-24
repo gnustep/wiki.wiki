@@ -19,5 +19,5 @@ relatedlinks =
 * [http://www.collaboration-world.com/gnumail/ GNUMail's Official Web Site]
 * [[Pantomime]] |
 
-category = [[Category:Network_Applications]]
+category = [[Category:Mail Applications]]
 }}

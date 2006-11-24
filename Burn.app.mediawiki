@@ -19,5 +19,5 @@ maintainer = Andreas Heppel |
 relatedlinks =
 * http://gsburn.sourceforge.net/ |
 
-category =
+category = [[Category:Workspace Applications]]
 }}

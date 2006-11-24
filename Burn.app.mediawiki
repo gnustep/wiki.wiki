@@ -1,0 +1,23 @@
+{{stub}}
+
+{{Application|
+
+shortdescription = Burn ist a front-end for Jörg Schilling's [http://www.fokus.gmd.de/usr/schilling/cdrecord.html cdrtools], [http://cdrdao.sourceforge.net/ cdrdao], and [http://www.xiph.org/paranoia cdparanoia]. |
+
+currentversion = < ... > |
+
+releasedate = < ... > |
+
+license = < ... > |
+
+overview = < ... > |
+
+features = < ... > |
+
+maintainer = Andreas Heppel |
+
+relatedlinks =
+* http://gsburn.sourceforge.net/ |
+
+category =
+}}

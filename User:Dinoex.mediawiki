@@ -1,0 +1,7 @@
+Hello.  My name is Dirk Meyer. 
+
+Things I have done with GNUstep:
+* keeping GNUStep in FreeBSD ports up to date
+* making a few patches to extend portability
+* created Makefile bsd.gnustep.mk to make adding applications to FreeBSD easier.
+* creating serveral ports to bring more applications around.

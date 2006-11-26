@@ -4,11 +4,11 @@
 
 shortdescription =  Stepulator is a scientific calculator implementing the RPN notation.|
 
-currentversion = < ... > |
+currentversion = [http://www.linuks.mine.nu/stepulator/stepulator-gs-1.0.tar.Z 1.0] |
 
-releasedate = < ... > |
+releasedate = May 27, 2004 |
 
-license = < ... > |
+license = BSD |
 
 overview = < ... > |
 

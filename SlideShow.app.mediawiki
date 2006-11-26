@@ -8,7 +8,7 @@ currentversion = [http://download.gna.org/gsimageapps/SlideShow-0.3.tar.bz2 0.3]
 
 releasedate = Dec 15, 2004 |
 
-license = GPl2 |
+license = GPL2 |
 
 overview = < ... > |
 

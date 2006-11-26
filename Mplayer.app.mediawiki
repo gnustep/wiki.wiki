@@ -4,7 +4,7 @@ shortdescription = MPlayer is a GNUstep port of [http://mplayerosx.sourceforge.n
 
 currentversion = [http://www.sonappart.net/gnustep/mplayer/Mplayer-0.4-1.tar.gz 0.4.1] |
 
-releasedate = Unknown |
+releasedate = May 2, 2005 |
 
 license = GPL2 |
 

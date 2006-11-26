@@ -5,9 +5,9 @@
 shortdescription = This is GNU Emacs ported to OS X and GNUstep, based on the earlier
 Rhapsody, OPENSTEP, and NeXTSTEP versions. |
 
-currentversion = < ... > |
+currentversion = 9.0 |
 
-releasedate = < ... > |
+releasedate = Sep 27, 2006 |
 
 license = < ... > |
 

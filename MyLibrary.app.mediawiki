@@ -4,7 +4,7 @@ shortdescription = MyLibrary is a data management application using wiki-style l
 
 currentversion = 0.4.5 |
 
-releasedate = Unknown |
+releasedate = Aug 10, 2004 |
 
 license = GPL |
 

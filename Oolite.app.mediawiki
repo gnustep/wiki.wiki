@@ -3,7 +3,7 @@ shortdescription = Oolite is a space sim game, inspired by Elite |
 
 currentversion = [http://oolite.aegidian.org/download.shtml 1.65] |
 
-releasedate = Unknown |
+releasedate = Aug 31, 2006 |
 
 license = [http://creativecommons.org/licenses/by-nc-sa/2.0/ Creative Commons License] |
 

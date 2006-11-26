@@ -2,7 +2,7 @@
 {{Application|
 shortdescription = Character map. |
 currentversion = [http://www.nongnu.org/charmap/charmap-0.2.tar.gz 0.2] |
-releasedate =  June 7, 2002 |
+releasedate =  May 31, 2004 |
 license = GPL2 |
 overview = < ... > |
 features = < ... > |

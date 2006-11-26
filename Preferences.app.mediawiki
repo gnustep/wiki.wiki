@@ -2,7 +2,7 @@
 
 {{Application|
 
-shortdescription = Workspace manager. |
+shortdescription = Preferences is the program with which you define your own personal user experience. |
 
 currentversion = [http://easynews.dl.sourceforge.net/sourceforge/prefsapp/Preferences-1.2.0.tar.bz2 1.2.0] |
 
@@ -10,9 +10,9 @@ releasedate =  June 7, 2002 |
 
 license = GPL2 / LGPL2 |
 
-overview = < ... > |
+overview = Preferences allows you to control your keyboard settings, your fonts, your colors, your time zone, and more. To give you something useful to look at, while it's running it displays a handy clock and calendar in its icon. |
 
-features = < ... > |
+features = |
 
 maintainer = Jeff Teunissen |
 

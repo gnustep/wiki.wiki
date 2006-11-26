@@ -1,0 +1,13 @@
+{{stub}}
+{{Application|
+shortdescription = A clone of the Apple OS X System Preferences. |
+currentversion = [http://www.gnustep.it/enrico/system-preferences/systempreferences-1.0.1.tar.gz 1.0.1] |
+releasedate =  Feb 23, 2006 |
+license = GPL2 |
+overview = < ... > |
+features = < ... > |
+maintainer = Enrico Sersale |
+relatedlinks =
+* http://www.gnustep.it/enrico/system-preferences/ |
+category = [[Category:Workspace Applications]]
+}}

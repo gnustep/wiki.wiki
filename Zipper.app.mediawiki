@@ -1,0 +1,23 @@
+{{stub}}
+
+{{Application|
+
+shortdescription = Tool for inspecting the contents of a compressed archive. |
+
+currentversion = [http://xanthippe.dyndns.org/Zipper/Zipper-1.1.tar.gz 1.1] |
+
+releasedate = Nov 27, 2005 |
+
+license = GPL |
+
+overview = < ... > |
+
+features = < ... > |
+
+maintainer = Dirk Olmes |
+
+relatedlinks =
+* http://xanthippe.dyndns.org/Zipper/ |
+
+category = [[Category:Workspace Applications]]
+}}

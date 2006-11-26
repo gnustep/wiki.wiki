@@ -1,0 +1,13 @@
+{{stub}}
+{{Application|
+shortdescription = Terminal emulation. |
+currentversion = [ftp://ftp.it.debian.org/debian/pool/main/t/terminal.app/terminal.app_0.9.4+cvs20051125.orig.tar.gz 0.9.4] |
+releasedate =  Nov 11, 2005 |
+license = GPL2 |
+overview = < ... > |
+features = < ... > |
+maintainer = Alexander Malmberg |
+relatedlinks =
+* http://www.nongnu.org/backbone/ |
+category = [[Category:Workspace Applications]]
+}}

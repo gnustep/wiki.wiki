@@ -1,0 +1,13 @@
+{{stub}}
+{{Application|
+shortdescription = CPU time usage monitor. |
+currentversion = [http://download.savannah.nongnu.org/releases/gap/TimeMon-gnustep.tgz 4.0] |
+releasedate =  Feb 20, 2006 |
+license = unknown |
+overview = < ... > |
+features = < ... > |
+maintainer =  Gregory John Casamento |
+relatedlinks =
+* http://www.nongnu.org/gap/timemon/index.html |
+category = [[Category:Workspace Applications]]
+}}

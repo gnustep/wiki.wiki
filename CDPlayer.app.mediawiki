@@ -4,11 +4,11 @@
 
 shortdescription = A CD player with CDDB support. |
 
-currentversion = < ... > |
+currentversion = [http://easynews.dl.sourceforge.net/sourceforge/gsburn/cdplayer-0.4.2.tar.gz 0.4.2] |
 
-releasedate = < ... > |
+releasedate = Nov 9, 2004 |
 
-license = < ... > |
+license = GPL |
 
 overview = < ... > |
 

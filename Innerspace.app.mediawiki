@@ -1,7 +1,7 @@
 {{Application|
 shortdescription = Innerspace is a screensaver |
 currentversion = [http://savannah.nongnu.org/download/gap/InnerSpace-0.2.tar.gz 0.2] |
-releasedate = Unknown |
+releasedate = Sep 18, 2005 |
 license = GPL |
 overview = http://gap.nongnu.org/innerspace/innerspace-scrshot1-prev.jpg |
 features = 

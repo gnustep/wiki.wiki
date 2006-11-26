@@ -1,0 +1,23 @@
+{{stub}}
+
+{{Application|
+
+shortdescription = Unix command monitor. |
+
+currentversion = [http://www.nice.ch/~phip/GSCommander-0.1.tar.gz 0.1] |
+
+releasedate = Dec 30, 2001 |
+
+license = GPL2 |
+
+overview = < ... > |
+
+features = < ... > |
+
+maintainer = Philippe C.D. Robert |
+
+relatedlinks =
+* http://www.nice.ch/~phip/softcorner.html#cmdr |
+
+category = [[Category:Workspace Applications]]
+}}

@@ -4,11 +4,11 @@
 
 shortdescription = Preview is a very simple Image Viewer. |
 
-currentversion = < ... > |
+currentversion = [http://download.gna.org/gsimageapps/Preview-0.8.5.tar.gz 0.8.5] |
 
-releasedate = < ... > |
+releasedate = Jun 28, 2005 |
 
-license = < ... > |
+license = GPL2 |
 
 overview = < ... > |
 

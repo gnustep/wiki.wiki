@@ -4,11 +4,11 @@
 
 shortdescription = Camera downloads files from your digital camera. |
 
-currentversion = < ... > |
+currentversion = [http://download.gna.org/gsimageapps/Camera-0.8.tar.bz2 0.8] |
 
-releasedate = < ... > |
+releasedate = Okt 11, 2004 |
 
-license = < ... > |
+license = GPL v2 |
 
 overview = < ... > |
 

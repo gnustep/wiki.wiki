@@ -4,11 +4,11 @@
 
 shortdescription = VolumeControl is a GNUstep program for adjusting the audio mixer on systems that use the OSS API. |
 
-currentversion = < ... > |
+currentversion = [http://www.linuks.mine.nu/volumecontrol/volumecontrol-0.5.tar.gz 0.5] |
 
-releasedate = < ... > |
+releasedate = Jul 31, 2005 |
 
-license = < ... > |
+license = GPL2 |
 
 overview = < ... > |
 

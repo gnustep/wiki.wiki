@@ -4,11 +4,11 @@
 
 shortdescription = TextEdit is a relatively basic text editor. It handles plain text or RTF, has a nice "Wrap to Page" mode, has search/replace functionality, and can display any file as text. |
 
-currentversion = < ... > |
+currentversion = [http://www.gtlib.cc.gatech.edu/pub/debian/pool/main/t/textedit.app/textedit.app_4.0.orig.tar.gz 4.0] |
 
-releasedate = < ... > |
+releasedate = Nov 29, 2004 |
 
-license = < ... > |
+license = unknown |
 
 overview = < ... > |
 

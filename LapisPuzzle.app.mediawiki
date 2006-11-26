@@ -4,7 +4,7 @@ shortdescription=LapisPuzzle is a [http://en.wikipedia.org/wiki/Tetris Tetris]-l
 
 currentversion=[http://savannah.nongnu.org/download/gap/LapisPuzzle-1.0.tar.gz 1.0]|
 
-releasedate=Unknown|
+releasedate= Sep 16, 2005 |
 
 license=GPL 2.0|
 

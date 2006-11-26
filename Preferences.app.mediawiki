@@ -1,0 +1,23 @@
+{{stub}}
+
+{{Application|
+
+shortdescription = Workspace manager. |
+
+currentversion = [http://easynews.dl.sourceforge.net/sourceforge/prefsapp/Preferences-1.2.0.tar.bz2 1.2.0] |
+
+releasedate =  June 7, 2002 |
+
+license = GPL2 / LGPL2 |
+
+overview = < ... > |
+
+features = < ... > |
+
+maintainer = Jeff Teunissen |
+
+relatedlinks =
+* http://www.nongnu.org/backbone/ |
+
+category = [[Category:Workspace Applications]]
+}}

@@ -4,9 +4,9 @@
 
 shortdescription = ImageViewer is a small application which display images. |
 
-currentversion = < ... > |
+currentversion = [http://www.nice.ch/~phip/ImageViewer-0.6.3.tar.gz 0.6.3] |
 
-releasedate = < ... > |
+releasedate = Aug 1, 2003 |
 
 license = < ... > |
 

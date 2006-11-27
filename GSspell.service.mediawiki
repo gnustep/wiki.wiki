@@ -1,19 +1,20 @@
 {{Service|
-shortdescription = A spell checking service. |
+shortdescription = This is a service that allows speech output from applications. |
 
-currentversion = ''GSspell is part of GNUstep-gui'' |
+currentversion = Unknown |
 
-releasedate = See GNUstep-gui. |
+releasedate = December 05, 2003 |
 
-license = GPL |
+license = Unknown |
 
-overview = Lets you spell check your text.  |
+overview = Simply highlight and copy the text you wish to speak to the pasteboard and then select 'Speech Output' from the services menu. |
 
-features = * Requires [http://aspell.sourceforge.net/ aspell]. |
+features = Rhe Festival speech synthesis system  |
 
-maintainer = * [mailto:greg_casamento@yahoo.com Greg Casamento] |
+maintainer = Ian Jones |
 
-relatedlinks = Has no web site, since it's part of GNUstep-gui |
+relatedlinks =
+* http://digital-bushido.org/opensource/ |
 
-category = [[Category:TextProcessing Services]]
+category = [[Category:Audio Services]] [[Category:TextProcessing Services]]
 }}

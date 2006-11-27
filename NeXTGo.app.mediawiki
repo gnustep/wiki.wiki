@@ -5,7 +5,7 @@ shortdescription = NeXTGo is the classic Go game |
 
 currentversion = 3.0 |
 
-releasedate = Unknown  |
+releasedate = Nov 5, 2005  |
 
 license = Unknown |
 

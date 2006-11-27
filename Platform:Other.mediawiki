@@ -1,8 +1,8 @@
 == LiveCD for Intel ==
 
-Current version is 0.9.4.2
+Current version is 1.0
 
-Find the instructions to install and the CD itself [http://livecd.gnustep.org/ here]
+Find the instructions to install and the CD itself at [http://livecd.gnustep.org/ GNUSTEP LiveCD Homepage]
 
 == Embedded GNUstep: mySTEP ==
 

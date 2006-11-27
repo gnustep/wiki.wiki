@@ -1,0 +1,23 @@
+{{stub}}
+
+{{Application|
+
+shortdescription = An RSS monitor for RSS and Atom feeds that lets you monitor many feeds at once and supports feed access through a web (HTTP) proxy. |
+
+currentversion = 0.1 |
+
+releasedate = < ... > |
+
+license = < ... > |
+
+overview = < ... > |
+
+features = < ... > |
+
+maintainer = [mailto:markoriedelde@yahoo.de Marko Riedel] |
+
+relatedlinks = 
+* [http://www.gnustep.it/marko/Ticker/index.html Official Page] |
+
+category = [[Category:Network Applications]]
+}}

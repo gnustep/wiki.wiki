@@ -1,0 +1,23 @@
+{{stub}}
+
+{{Application|
+
+shortdescription = TAR archiver |
+
+currentversion = 1.1.1 |
+
+releasedate = September 2002 |
+
+license = GPL |
+
+overview = |
+
+features = |
+
+maintainer = Fabien Vallon |
+
+relatedlinks =
+* https://gna.org/projects/freetar/ |
+
+category = [[Category:Archiver Applications]]
+}}

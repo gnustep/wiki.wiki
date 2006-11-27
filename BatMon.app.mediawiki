@@ -1,0 +1,24 @@
+{{stub}}
+
+{{Application|
+shortdescription = Battery Monitor is a battery monitor for laptops. |
+
+currentversion = [http://savannah.nongnu.org/download/gap/batmon-0.2.tar.gz 0.2] |
+
+releasedate =  Unknown |
+
+license = Unknown |
+
+overview = It displays the current status of the battery (charge/discharge and energy level) as well as some information about the general health of the cell. |
+
+features = Due to the way Battery Monitor is implemented it currently works only on linux 2.6 kernels with ACPI and that too reliably only on some acpi/bios combination (it is being worked on: the /proc file system is very inconsistent.)
+
+A user-contributed patch to make it work on FreeBSD has been merged in. |
+
+maintainer =  Gregory John Casamento |
+
+relatedlinks =
+* [http://www.nongnu.org/gap/Batmon/index.html Official Page] |
+
+category = [[Category:Workspace Applications]]
+}}

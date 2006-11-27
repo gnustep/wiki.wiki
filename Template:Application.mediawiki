@@ -18,6 +18,8 @@ __NOTOC__ <includeonly> __NOEDITSECTION__
 {{{relatedlinks}}}
 
 {{{category}}}
+
+[[Category:Applications]]
 </includeonly>
 <noinclude>
 This template should be used whenever an application is added to the GNUstep Wiki.
@@ -67,5 +69,3 @@ This section is reserved to listing links related to the particular application,
 === category ===
 All applications automatically fall under a subcategory of ''[[:Category:Applications]]''.<br/>Use this entry to specify a specific category, like ''[[:Category:Games Applications]]'' or ''[[:Category:Science Applications]]''.
 </noinclude>
-
-[[Category:Applications]]

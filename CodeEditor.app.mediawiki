@@ -26,7 +26,8 @@ features =
 
 maintainer = Yen-Ju Chen |
 
-relatedlinks = Ink is part of GNUstep. |
+relatedlinks = 
+* http://www.nongnu.org/codeeditor/ |
 
 category = [[Category:Development Applications]] [[Category:Editor Applications]]
 }}

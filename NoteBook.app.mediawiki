@@ -1,0 +1,26 @@
+{{stub}}
+
+{{Application|
+
+shortdescription = NoteBook is an application to store and organize your notes |
+
+currentversion = [http://notebook.cowgar.com/NoteBook/releases/NoteBook-0.3.tar.gz 0.3] |
+
+releasedate = February 5, 2006 |
+
+license = GPL |
+
+overview =  |
+
+features = 
+* Uses a document interface to open multiple Notebooks.
+* Each notebook has it's own tree interface navigable via a NSBrowser control. Both branch pages and leaf pages can contain note information.
+* Stores note pages in Rich Text Format allowing you to format the note with different fonts, styles, weights, etc... |
+
+maintainer = Jeremy Cowgar |
+
+relatedlinks =
+* [http://notebook.cowgar.com/ Official Page] |
+
+category = [[Category:PIM Applications]]
+}}

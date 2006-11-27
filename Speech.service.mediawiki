@@ -1,0 +1,20 @@
+{{Service|
+shortdescription = This is a service that allows speech output from applications. |
+
+currentversion = Unknown |
+
+releasedate = December 05, 2003 |
+
+license = Unknown |
+
+overview = Simply highlight and copy the text you wish to speak to the pasteboard and then select 'Speech Output' from the services menu. |
+
+features = Rhe Festival speech synthesis system  |
+
+maintainer = Ian Jones |
+
+relatedlinks =
+* http://digital-bushido.org/opensource/ |
+
+category = [[Category:Audio Services]] [[Category:TextProcessing Services]]
+}}

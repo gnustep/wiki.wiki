@@ -1,8 +1,8 @@
 {{stub}}
 
 
-= Debian =
-Since Debian "Sarge" (3.1) you can use '''apt-get''' to obtain GNUstep packages.
+== Debian ==
+Since Debian ''Sarge'' (3.1) you can use '''apt-get''' to obtain GNUstep packages.
 
  # apt-get install x-window-system-core wmaker gnustep gnustep-devel gnustep-games
 
@@ -12,25 +12,7 @@ The best way to get up-to-date GNUstep packages is to upgrade from ''stable'' or
  # apt-get install -t unstable gnumail.app
 This method might upgrade some other packages to satisfy dependencies, but will have a much smaller impact on the system since only the packages on which GNUstep depends will be upgraded.
 
-=== PowerPC ===
-In addition to methods describe above, an additional repository is available for Debian PPC by tarzeau; he packages a huge ammount of GNUstep packages for PowerPC. Just add this to your sources.list:
- deb http://www.linuks.mine.nu/debian/ ./
- deb-src http://www.linuks.mine.nu/debian/ ./
-
-This repository contains packages made in unstable, so it's possible that the dependencies only are satisfied in unstable systems.
-
-= RedHat =
-''To be provided.''
-
-===== Advance Server 3.0 =====
-* GNUstep-core-1.0, please see http://en.wikibooks.org/wiki/CPAM_with_TWW#GNUstep_and_TWW_HPMS. look for the gnustep-core-1.0.sb and gnustep-core-1.0.pb file for building and packaging information.
-
-===== Fedora Core =====
-''To be provided.''
-
-
-
-= Slackware =
+== Slackware ==
 
 === Version 10.2 ===
 Libraries and accompanying applications will build with no modifications. Slackware 10.2 ships with GCC 3.3.6, so mixed Objective-C and C++ code is not supported, meaning additional frameworks/libraries may not be supported.
@@ -41,9 +23,4 @@ This version of Slackware works the same as the previous (10.2).  Libraries and 
 :'''Packages'''
 :Slackware packages have been created and can be found in:
 :* [ftp://ftp.gnustep.org/pub/gnustep/binaries/slackware/ GNUstep FTP] (Please read gnustep.README before installing)
-
-= SuSE =
-''To be provided.''
-
-
 [[Category:Development]]

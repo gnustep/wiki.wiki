@@ -3,3 +3,5 @@ Services are used to provide some functionality -- usually from an application -
 This category lists services that are independent of a specific application.
 
 You may also want to take a look at the list of [[:Category:Applications|Applications]], [[:Category:Bundles|Bundles]] and [[:Category:Frameworks|Frameworks]].
+
+If you want to add a new or missing application, please [[:Template:Service|read this article first]].

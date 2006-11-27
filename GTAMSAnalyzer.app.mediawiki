@@ -6,7 +6,7 @@ shortdescription = GTAMS Analyzer is a complete coding and analysis package.  |
 
 currentversion = 0.42 |
 
-releasedate = Unknown |
+releasedate = Jul 30, 2004 |
 
 license = GPL |
 

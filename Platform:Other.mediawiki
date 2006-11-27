@@ -1,9 +1,3 @@
-== LiveCD for Intel ==
-
-Current version is 1.0
-
-Find the instructions to install and the CD itself at [http://livecd.gnustep.org/ GNUSTEP LiveCD Homepage]
-
 == Embedded GNUstep: mySTEP ==
 
 There is a "fork" of GNUstep with optimizations for embedded systems. It is called "mySTEP" - my being the German pronunciation of the greek letter mu (for micro). More information can be found at http://www.quantum-step.com/wiki.php?page=mySTEP and the source file tree at http://www.quantum-step.com/download/sources/
@@ -131,5 +125,10 @@ You can now use the Objective-C enabled GCC to compile the GNUstep core packages
 
 References: http://lists.gnu.org/archive/html/discuss-gnustep/2005-02/msg00124.html
 
+== LiveCD for Intel ==
+
+Current version is 1.0
+
+Find the instructions to install and the CD itself at [http://livecd.gnustep.org/ GNUSTEP LiveCD Homepage]
 
 [[Category:Development]]

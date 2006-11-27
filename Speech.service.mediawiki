@@ -9,7 +9,7 @@ license = Unknown |
 
 overview = Simply highlight and copy the text you wish to speak to the pasteboard and then select 'Speech Output' from the services menu. |
 
-features = Rhe Festival speech synthesis system  |
+features = The [http://www.cstr.ed.ac.uk/projects/festival/ Festival] speech synthesis system  |
 
 maintainer = Ian Jones |
 

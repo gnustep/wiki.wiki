@@ -5,7 +5,7 @@ shortdescription = Battery Monitor is a battery monitor for laptops. |
 
 currentversion = [http://savannah.nongnu.org/download/gap/batmon-0.2.tar.gz 0.2] |
 
-releasedate =  Unknown |
+releasedate =  Nov 5, 2005 |
 
 license = Unknown |
 

@@ -6,7 +6,7 @@ shortdescription = An RSS monitor for RSS and Atom feeds that lets you monitor m
 
 currentversion = 0.1 |
 
-releasedate = < ... > |
+releasedate = Apr 7, 2006 |
 
 license = < ... > |
 

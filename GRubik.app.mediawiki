@@ -1,0 +1,25 @@
+{{stub}}
+
+{{Application|
+
+shortdescription = GRubik is a virtual 3D Rubik's cube for you to solve. |
+
+currentversion = [http://debian.uni-essen.de/misc/GNUstep/Apps/Recreational/GRubik.tgz 0.1] |
+
+releasedate = July 2002 |
+
+license = GPL2 |
+
+overview = |
+
+features =
+* simple but functional and fast 3D
+* a smart scramble that ensures you get a solvable cube
+* interesting code that you might enjoy reading and which uses a variety of programming techniques.|
+
+maintainer = Marko Riedel |
+
+relatedlinks = |
+
+category = [[Category:Games Applications]]
+}}

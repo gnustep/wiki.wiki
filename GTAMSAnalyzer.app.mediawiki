@@ -1,0 +1,23 @@
+{{stub}}
+
+{{Application|
+
+shortdescription = GTAMS Analyzer is a complete coding and analysis package.  |
+
+currentversion = 0.42 |
+
+releasedate = Unknown |
+
+license = GPL |
+
+overview = |
+
+features = See the [http://tamsys.sourceforge.net/gtams/features.html list of features] |
+
+maintainer = Matthew Weinstein |
+
+relatedlinks =
+* [http://tamsys.sourceforge.net/gtams/ Official Page] |
+
+category = [[Category:Science Applications]]
+}}

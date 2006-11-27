@@ -18,6 +18,9 @@ __NOTOC__ <includeonly> __NOEDITSECTION__
 {{{relatedlinks}}}
 
 {{{category}}}
+
+[[Category:Frameworks]]
+
 </includeonly>
 <noinclude>
 This template should be used whenever a framework is added to the GNUstep Wiki.
@@ -67,5 +70,3 @@ This section is reserved to listing links related to the particular framework, p
 === category ===
 All frameworks automatically fall under a subcategory of ''[[:Category:Frameworks]]''.<br/>Use this entry to specify a specific category, like ''[[:Category:Development Frameworks]]'' or ''[[:Category:Networking Frameworks]]''.
 </noinclude>
-
-[[Category:Frameworks]]

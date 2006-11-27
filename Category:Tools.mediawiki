@@ -1,3 +1,5 @@
 GNUstep tools!
 
 You may also want to take a look at the list of [[:Category:Applications|Applications]], [[:Category:Bundles|Bundles]], [[:Category:Frameworks|Frameworks]] and [[:Category:Services|Services]].
+
+If you want to add a new or missing tool, please [[:Template:Tool|read this article first]].

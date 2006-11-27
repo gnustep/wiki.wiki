@@ -1,0 +1,23 @@
+{{stub}}
+
+{{Application|
+
+shortdescription = The GNUstep GPS Navigator |
+
+currentversion = [http://www.gnustep.it/enrico/position/position-0.3.tar.gz 0.3] |
+
+releasedate = August 20, 2003 |
+
+license = Unknown |
+
+overview = |
+
+features = |
+
+maintainer = Enrico Sersales |
+
+relatedlinks =
+* http://www.gnustep.it/enrico/position/ |
+
+category = [[Category:Workspace Applications]]
+}}

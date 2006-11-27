@@ -2,7 +2,7 @@ A framework, sometimes also called a "kit", is a way to package a logically rela
 
 GNUstep provides the [[Foundation]] and [[AppKit|Application Kit]] frameworks.
 
-Add your extension, framework or library to one of the subcategories. If a subcategory doesn't yet exist, choose a new name as a short description (eg. "Math" or "Science" or "Games"). Simply calling it "Library" is not a good description ;-)
+If you want to add a new or missing extension, framework or library, please [[:Template:Framework|read this article first]].
 
 See also:
 * List of available [[:Category:Bundles | bundles]]

@@ -18,6 +18,8 @@ __NOTOC__ <includeonly> __NOEDITSECTION__
 {{{relatedlinks}}}
 
 {{{category}}}
+
+[[Category:Services]]
 </includeonly>
 <noinclude>
 This template should be used whenever a service is added to the GNUstep Wiki.
@@ -67,5 +69,3 @@ This section is reserved to listing links related to the particular service, ple
 === category ===
 All services automatically fall under a subcategory of ''[[:Category:Services]]''.<br/>Use this entry to specify a specific category, like ''[[:Category:TextProcessing Services]]'' or ''[[:Category:Audio Services]]''.
 </noinclude>
-
-[[Category:Services]]

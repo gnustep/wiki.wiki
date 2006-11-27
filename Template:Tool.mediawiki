@@ -18,6 +18,8 @@ __NOTOC__ <includeonly> __NOEDITSECTION__
 {{{relatedlinks}}}
 
 {{{category}}}
+
+[[Category:Tools]]
 </includeonly>
 <noinclude>
 This template should be used whenever an application is added to the GNUstep Wiki.
@@ -67,5 +69,3 @@ This section is reserved to listing links related to the particular tool, please
 === category ===
 All tools automatically fall under a subcategory of ''[[:Category:Tools]]''.<br/>Use this entry to specify a specific category, like ''[[:Category:Development Tools]]'' or ''[[:Category:Networking Tools]]''.
 </noinclude>
-
-[[Category:Tools]]

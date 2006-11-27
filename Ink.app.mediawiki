@@ -1,0 +1,22 @@
+{{stub}}
+
+{{Application|
+
+shortdescription = Ink is the GNUstep editor. |
+
+currentversion = 0.1 |
+
+releasedate = Unknown, 2000 |
+
+license = GPL |
+
+overview = < ... > |
+
+features = < ... > |
+
+maintainer = < ... > |
+
+relatedlinks = Ink is part of GNUstep. |
+
+category = [[Category:Editor Applications]]
+}}

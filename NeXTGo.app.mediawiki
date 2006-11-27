@@ -1,0 +1,22 @@
+{{stub}}
+
+{{Application|
+shortdescription = NeXTGo is the classic Go game |
+
+currentversion = 3.0 |
+
+releasedate = Unknown  |
+
+license = Unknown |
+
+overview = < ... > |
+
+features = < ... > |
+
+maintainer = Gregory John Casamento |
+
+relatedlinks =
+* [http://www.nongnu.org/gap/nextgo/index.html Official Page] |
+
+category = [[Category:Games Applications]]
+}}

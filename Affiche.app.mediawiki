@@ -1,0 +1,22 @@
+{{stub}}
+
+{{Application|
+shortdescription = Affiche is a little application that allows people to "stick" little notes on their computer desktop. |
+
+currentversion = 0.6.0 |
+
+releasedate = April 15 2002 |
+
+license = GPL |
+
+overview = The goal of this little application is to provide a good example on how to develop cross-platform applications between GNUstep and Apple Mac OS X while providing a useful application at the same time. |
+
+features = |
+
+maintainer = Ludovic Marcotte |
+
+relatedlinks =
+* [http://www.collaboration-world.com/cgi-bin/project/news.cgi?pid=5 Official Page] |
+
+category = [[Category:PIM Applications]]
+}}

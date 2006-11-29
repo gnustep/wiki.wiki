@@ -1,0 +1,22 @@
+{{Framework|
+shortdescription = GNUstep interface to the GUILE scheme interpreter |
+
+currentversion = [ftp://ftp.gnustep.org/pub/gnustep/libs/gnustep-guile-1.1.4.tar.gz 1.1.4] |
+
+releasedate = Unknown |
+
+license = LGPL (?) |
+
+overview = The gnustep_guile library lets you use (and extend) the GNUstep
+libraries from within Guile.  This effectively provides you with
+scripting language for GNUstep and an interactive system for developing
+GNUstep applications. |
+
+features = |
+
+maintainer = |
+
+relatedlinks = |
+
+category = [[Category:Scripting_Frameworks]]
+}}

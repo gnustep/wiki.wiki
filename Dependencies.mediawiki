@@ -9,12 +9,12 @@ The following is the current (as of July 18, 2006) list of ''direct'' dependenci
 = GNUstep-make =   
 
 ''' Required '''
-* GCC with ObjC support -- preferably version 4.x
-* GNU make -- called ''gmake'' or ''gnumake'' on some systems
+* [http://gcc.gnu.org/ GCC with ObjC support] -- preferably version 4.x
+* [http://www.gnu.org/software/make/make.html GNU make] -- called ''gmake'' or ''gnumake'' on some systems
 
 ''' Optional '''
 * gdb -- for debugging
-* Window Maker -- this would install a lot of dependencies beforehand
+* [http://www.windowmaker.info/ Window Maker] -- this would install a lot of dependencies beforehand
 
 
 
@@ -22,16 +22,16 @@ The following is the current (as of July 18, 2006) list of ''direct'' dependenci
 
 ''' Required '''
 * GNUstep-make  
-* ffcall '''or''' libffi -- stack-frame handling
+* [http://www.haible.de/bruno/packages-ffcall.html ffcall] '''or''' [http://sources.redhat.com/libffi/ libffi] -- stack-frame handling
 
 ''' Recommended '''
-* libxml2 -- for XML-based property-lists
-* libxslt -- for stylesheet support for use with XML
-* openssl -- for https connections in NSURL
+* [http://xmlsoft.org/ libxml2] -- for XML-based property-lists
+* [http://xmlsoft.org/XSLT/ libxslt] -- for stylesheet support for use with XML
+* [http://www.openssl.org/ openssl] -- for HTTPS connections in [[NSURL|urls]]
 
 ''' Optional '''
-* libiconv -- unicode support, only install if not provided by your system / glibc
-* libgmp4 -- arbitrary precision arithmetic
+* [http://www.gnu.org/software/libiconv/ libiconv] -- unicode support, only install if not provided by your system / glibc
+* [http://www.swox.com/gmp/ libgmp4] -- arbitrary precision arithmetic
 * libbfd -- universal "Binary File Descriptor" library
 
 
@@ -40,53 +40,51 @@ The following is the current (as of July 18, 2006) list of ''direct'' dependenci
 
 ''' Required '''
 * GNUstep-base  
-* tiff -- TIFF support
+* [http://www.remotesensing.org/libtiff/ tiff] -- TIFF support
 
 ''' Recommended '''   
-* jpeg -- JPEG support
-* png -- PNG support  
+* [http://www.ijg.org/ jpeg] -- JPEG support
+* [http://www.libpng.org/pub/png/libpng.html png] -- PNG support  
 
 ''' Optional '''
-* libungif -- for reading and writing GIF images
-* aspell -- spell checking
-* cups-base -- printing   
-* libaudiofile -- sound   
-* portaudio -- sound, needs at least portaudio-v19
+* [http://sourceforge.net/projects/libungif/ libungif] -- for reading and writing GIF images
+* [http://aspell.sourceforge.net/ aspell] -- spell checking
+* [http://www.cups.org/ cups-base] -- printing   
+* [http://www.68k.org/~michael/audiofile/ libaudiofile] -- sound   
+* [http://www.portaudio.com/ portaudio] -- sound, needs at least portaudio-v19
 
 
 
-= GNUstep-back XLIB =
+= GNUstep-back =
+
+== XLIB ==
 
 ''' Required '''
 * GNUstep-gui   
 
 ''' Recommended '''
-* libXft -- font API
+* [http://fontconfig.org/ libXft] -- font API
 
-
-
-= GNUstep-back ART =
+== ART ==
 
 ''' Required '''
 * GNUstep-gui   
-* freetype2 -- TrueType font rendering engine
-* libart_lgpl2 -- 2D graphics supporting
+* [http://freetype.sourceforge.net/freetype1/projects.html freetype2] -- TrueType font rendering engine
+* [http://www.levien.com/libart/ libart_lgpl2] -- 2D graphics supporting
 
 ''' Recommended '''
-* libXft -- font API
+* [http://fontconfig.org/ libXft] -- font API
 
-
-
-= GNUstep-back CAIRO =
+== CAIRO ==
 
 ''' Required '''
 * GNUstep-gui   
-* libart_lgpl2 -- 2D graphics supporting
-* glitz -- OpenGL image compositing library
-* cairo -- PDF 1.4 imaging model
+* [http://www.levien.com/libart/ libart_lgpl2] -- 2D graphics supporting
+* [http://freedesktop.org/Software/glitz glitz] -- OpenGL image compositing library
+* [http://www.cairographics.org/ cairo] -- PDF 1.4 imaging model
 
 ''' Recommended '''
-* libXft -- font API
+* [http://fontconfig.org/ libXft] -- font API
 
 
 

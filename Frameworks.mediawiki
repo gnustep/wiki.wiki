@@ -1,12 +1,6 @@
 {{category redirect|Frameworks}}
 
 
-== Extension frameworks (official parts of GNUstep project) ==
-
-=== Scripting and Binding ===
-
-* [ftp://ftp.gnustep.org/pub/gnustep/libs/ GNUstep Guile] - Extension to make use of the GUILE scripting language.
-
 == Other frameworks (not official parts of GNUstep project) ==
 
 === Audio ===

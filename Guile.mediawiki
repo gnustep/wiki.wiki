@@ -3,7 +3,7 @@ shortdescription = GNUstep interface to the GUILE scheme interpreter |
 
 currentversion = [ftp://ftp.gnustep.org/pub/gnustep/libs/gnustep-guile-1.1.4.tar.gz 1.1.4] |
 
-releasedate = Unknown |
+releasedate = Feb 18,  2004 |
 
 license = LGPL (?) |
 

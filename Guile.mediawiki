@@ -5,7 +5,7 @@ currentversion = [ftp://ftp.gnustep.org/pub/gnustep/libs/gnustep-guile-1.1.4.tar
 
 releasedate = Feb 18,  2004 |
 
-license = LGPL (?) |
+license = GPL2 |
 
 overview = The gnustep_guile library lets you use (and extend) the GNUstep
 libraries from within Guile.  This effectively provides you with

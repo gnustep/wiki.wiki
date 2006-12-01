@@ -3,9 +3,9 @@ shortdescription = [[Image:TBrowser.jpg|right|thumbnail|Example screenshot of a 
 
 '''Tryst''' is a ''proof of concept'' implementation of [http://www.apple.com/ Apple]'s [http://www.apple.com/macosx/features/bonjour/ Bonjour] (formerly known as Rendezvous) for GNUstep. |
 
-currentversion = [http://gnustep.dyndns.org/Downloads/ 1.0.8.pl3] |
+currentversion = [http://gnustep.dyndns.org/Downloads/ 1.0.8.pl4] |
 
-releasedate = November 17, 2006 |
+releasedate = December 1st, 2006 |
 
 license = Dual BSD/LGPL |
 
@@ -23,6 +23,7 @@ features =
 maintainer = * [[User:Cbv|cbv]] |
 
 relatedlinks =
+* [http://gnustep.dyndns.org/ Official Page]
 * [http://www.apple.com/macosx/features/bonjour/ Bonjour Overview]
 * [http://developer.apple.com/networking/bonjour/download/ Bonjour Downloads]
 * [http://avahi.org/ Avahi Page] |

@@ -1,3 +1,8 @@
+=== December 1st, 2006 ===
+
+* '''[[Tryst]] version 1.0.8.pl4'''
+: Fixed a bug that would report addresses multiple times; TBrowser now correctly displays all addresses.
+
 === November 20, 2006 ===
 
 * '''[[Grouch.app]]''' version 20061120 released

@@ -8,7 +8,7 @@ currentversion = [http://www.gnustep.it/enrico/position/position-0.3.tar.gz 0.3]
 
 releasedate = August 20, 2003 |
 
-license = Unknown |
+license = GPL2 |
 
 overview = |
 

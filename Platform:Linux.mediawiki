@@ -8,7 +8,7 @@ Since Debian ''Sarge'' (3.1) you can use '''apt-get''' to obtain GNUstep package
 
 to install GNUstep, X11 and Window Maker.
 
-The best way to get up-to-date GNUstep packages is to upgrade from ''stable'' or ''testing'' to ''unstable'', as this is where the most recent packages will be available.  If upgrading to Debian ''unstable'' is not desirable it is possible to simply add the unstable apt lines to the sources.list and specify the distribution when installing the packages, e.g.
+The best way to get up-to-date GNUstep packages is to upgrade from ''stable'' to ''testing'' or ''unstable''.  If upgrading to Debian ''unstable'' is not desirable it is possible to simply add the unstable apt lines to the sources.list and specify the distribution when installing the packages, e.g.
  # apt-get install -t unstable gnumail.app
 This method might upgrade some other packages to satisfy dependencies, but will have a much smaller impact on the system since only the packages on which GNUstep depends will be upgraded.
 

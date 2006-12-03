@@ -1,0 +1,12 @@
+{{stub}}
+{{Application|
+shortdescription = Create GNUstep app-wrappers of non-GNUstep applications. |
+currentversion = [ftp://ftp.raffael.ch/software/GNUstepWrapper/GNUstepWrapper-0.1.0.tar.gz 0.1.0] |
+releasedate = Aug 20, 2004 |
+license = GPL2 |
+overview = < ... > |
+features = < ... > |
+maintainer = Raffael Herzog |
+relatedlinks = < ... > |
+category = [[Category:Workspace Applications]]
+}}

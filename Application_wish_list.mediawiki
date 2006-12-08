@@ -272,3 +272,5 @@ An application/framework for managing printers, printer properties and print que
 [http://growl.info/ Growl!] uses distributed notification center to display a graphic message on screen. Every application can send messages to it, for example, when new emails arrive, buddies sign in the instant messager, a task end, etc. It is very easy to implement.
 
 ''Parts require CoreFoundation and/or WebKit'' -- cbv
+
+Perhaps the CoreFoundation bits could be handled by [http://developer.apple.com/opensource/cflite.html CF-Lite].

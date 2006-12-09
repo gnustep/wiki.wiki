@@ -276,3 +276,5 @@ An application/framework for managing printers, printer properties and print que
 ''Parts require CoreFoundation and/or WebKit'' -- cbv
 
 Perhaps the CoreFoundation bits could be handled by [http://developer.apple.com/opensource/cflite.html CF-Lite].
+
+''Since about version 299 CoreFoundation doesn't compile properly anymore on systems other than Darwin.'' -- [[User:Cbv|cbv]]

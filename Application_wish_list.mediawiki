@@ -251,7 +251,7 @@ See [http://www.levenez.com/NeXTSTEP/meApps.html this side (in French)] for a li
 
 === CronniX - A cron front end ===
 
-http://www.koch-schmidt.de/cronnix/
+http://www.abstracture.de/projects-en/cronnix
 
 That won't be easily portable, as different OSs use a different cron setup. Eg. BSD has (and uses) both, /etc/crontab __and__ /var/cron/tabs/<username> ...
 

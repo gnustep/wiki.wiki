@@ -1,0 +1,13 @@
+{{stub}}
+{{Framework|
+shortdescription = Framework for a GNUstep to act as HTTP or HTTPS server. |
+currentversion = [http://downloads.planetmirror.com/pub/gnustep/gnustep/libs/WebServer-1.1.0.tar.gz 1.1.0] |
+releasedate = Mar 15, 2006 |
+license = unknown |
+overview = < ... > |
+features = < ... > |
+maintainer = unknown |
+relatedlinks =
+*  |
+category = [[Category:Networking Frameworks]]
+}}

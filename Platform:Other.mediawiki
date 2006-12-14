@@ -131,4 +131,6 @@ Current version is 1.0
 
 Find the instructions to install and the CD itself at [http://livecd.gnustep.org/ GNUSTEP LiveCD Homepage]
 
+[[Image:GNUstepCDandCover.jpg]]
+
 [[Category:Development]]

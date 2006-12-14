@@ -1,0 +1,13 @@
+{{stub}}
+{{Framework|
+shortdescription = Framework needed by Project Manager. |
+currentversion = [http://download.gna.org/pmanager/0.2/WizardKit-0.1.tar.bz2 0.1] |
+releasedate = Jul 16, 2006 |
+license = MIT / FDL |
+overview = < ... > |
+features = < ... > |
+maintainer = S. Kiselkov |
+relatedlinks =
+* http://home.gna.org/pmanager/ |
+category = [[Category:Development Frameworks]]
+}}

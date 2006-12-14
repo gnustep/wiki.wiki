@@ -1,0 +1,13 @@
+{{stub}}
+{{Application|
+shortdescription = Benchmarking tool for GNUstep. |
+currentversion = [http://www.nice.ch/~phip/GSBench-0.5.1.tar.gz 0.5.1] |
+releasedate = Jan 07, 2002 |
+license = GPL2 |
+overview = < ... > |
+features = < ... > |
+maintainer = Philippe C.D. Robert |
+relatedlinks =
+* http://www.nice.ch/~phip/softcorner.html |
+category = [[Category:Development Applications]]
+}}

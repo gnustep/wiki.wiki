@@ -1,0 +1,13 @@
+{{stub}}
+{{Framework|
+shortdescription = GNUstep Keyboard Grabber. |
+currentversion = [http://organact.mine.nu/~wolfgang/gskrab/GSKrab-0.0.1.tar.gz 0.0.1] |
+releasedate = Apr 21, 2006 |
+license = GPL2 |
+overview = < ... > |
+features = < ... > |
+maintainer = Wolfgang Sourdeau |
+relatedlinks =
+*  |
+category = [[Category:Development Frameworks]]
+}}

@@ -141,6 +141,8 @@ We should have teams of 2 plus one volunteer for fallback if someone can't atten
 |  || 15:00 - 16:00 || ||
 |}
 
+Note: Does anyone has a projector for the talks ? The Fosdem organisation will gives us one if needed, but having ours would be more convenient (if only to have a good one, remember last year)
+
 == Questions / ToDo List ==
 
 * How to Secure valuable devices?

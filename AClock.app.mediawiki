@@ -1,0 +1,13 @@
+{{stub}}
+{{Application|
+shortdescription = Analog Clock for GNUstep. |
+currentversion = [http://www.linuks.mine.nu/aclock/aclock-0.2.3.tar.gz 0.2.3] |
+releasedate = Nov 22, 2004 |
+license = GPL2 |
+overview = < ... > |
+features = < ... > |
+maintainer = Gürkan Sengün |
+relatedlinks =
+* http://www.linuks.mine.nu/aclock/ |
+category = [[Category:Workspace Applications]]
+}}

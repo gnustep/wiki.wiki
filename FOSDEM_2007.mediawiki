@@ -22,7 +22,7 @@ ToDo:
 |-
 | Mouse Pad || x EUR || tbd|| tbd || what is a fair price?
 |-
-| [[GNUstep Live CD|Live CD]] || 5 EUR || 100? || tbd || which version? http://www.linuks.mine.nu/gnustep/ http://xlivecd.indiana.edu/
+| [[GNUstep Live CD|Live CD]] [http://wiki.gnustep.org/index.php/Platform:Other#LiveCD_for_Intel Photo] || 5 EUR || 100? || tbd || which version? http://www.linuks.mine.nu/gnustep/ http://xlivecd.indiana.edu/
 |-
 | GNUstep stickers || free || 1000 || tbd || tbd
 |-

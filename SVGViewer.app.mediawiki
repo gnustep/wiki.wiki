@@ -1,0 +1,13 @@
+{{stub}}
+{{Application|
+shortdescription = SVG Viewer for GNUstep. |
+currentversion = [http://web.telia.com/~u42308495/alex/SVGViewer-0.2.0.tar.gz 0.2.0] |
+releasedate = May 23, 2005 |
+license = unknown |
+overview = < ... > |
+features = < ... > |
+maintainer = Alexander Malmberg |
+relatedlinks =
+*  |
+category = [[Category:Graphics Applications]]
+}}

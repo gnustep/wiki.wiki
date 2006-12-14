@@ -1,0 +1,13 @@
+{{stub}}
+{{Application|
+shortdescription = Free clone of KlipFolio for GNUstep. |
+currentversion = [http://downloads.planetmirror.com/pub/gnustep/gnustep/usr-apps/plopfolio-0.1.0.tar.gz 0.1.0] |
+releasedate = Jun 06, 2004 |
+license = GPL2 |
+overview = < ... > |
+features = < ... > |
+maintainer = Ludovic Marcotte |
+relatedlinks =
+* http://www.collaboration-world.com/cgi-bin/project/index.cgi?pid=7 |
+category = [[Category:PIM Applications]]
+}}

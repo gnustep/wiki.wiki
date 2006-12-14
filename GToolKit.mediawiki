@@ -1,0 +1,13 @@
+{{stub}}
+{{Framework|
+shortdescription = Obj-C wrapper for gtk, a x11 graphics library. |
+currentversion = [ftp://ftp.inf.uos.de/pub/elmar/gtk/objc-gtoolkit/gtoolkit-0.9.5.tar.gz 0.9.5] |
+releasedate = Mar 08, 2002 |
+license = LGPL 2.1 |
+overview = < ... > |
+features = < ... > |
+maintainer = Elmar Ludwig |
+relatedlinks =
+* http://www.informatik.uni-osnabrueck.de/elmar/projects/gtoolkit/ |
+category = [[Category:Graphics Frameworks]]
+}}

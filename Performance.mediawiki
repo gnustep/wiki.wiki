@@ -1,0 +1,14 @@
+
+{{stub}}
+{{Framework|
+shortdescription = Help improve the performance of GNUstep applications. |
+currentversion = [http://downloads.planetmirror.com/pub/gnustep/gnustep/libs/Performance-0.1.0.tar.gz 0.1.0] |
+releasedate = Feb 23, 2006 |
+license = unknown |
+overview = < ... > |
+features = < ... > |
+maintainer = Richard Frith-Macdonald |
+relatedlinks =
+*  |
+category = [[Category:Database Frameworks]]
+}}

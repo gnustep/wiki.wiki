@@ -1,0 +1,13 @@
+{{stub}}
+{{Application|
+shortdescription = Configurable GNUstep timer application. |
+currentversion = [http://www.gtlib.cc.gatech.edu/pub/debian/pool/main/g/gnuwash.app/gnuwash.app_0.1.orig.tar.gz 0.1] |
+releasedate = Nov 28, 2004 |
+license = unknown |
+overview = < ... > |
+features = < ... > |
+maintainer =  |
+relatedlinks =
+*  |
+category = [[Category:Workspace Applications]]
+}}

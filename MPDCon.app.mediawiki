@@ -9,5 +9,5 @@ features = < ... > |
 maintainer = Daniel Luederwald |
 relatedlinks =
 * http://www.musicpd.org/MPDCon.shtml |
-category = [[Category:Workspace Applications]]
+category = [[Category:Audio Applications]]
 }}

@@ -1,0 +1,13 @@
+{{stub}}
+{{Framework|
+shortdescription = GNUstep GUI Development Framework. |
+currentversion = [http://www.gnustep.it/Renaissance/Renaissance-0.8.0.tar.gz 0.8.0] |
+releasedate = Sep 07, 2006 |
+license = LGPL 2.1 |
+overview = < ... > |
+features = < ... > |
+maintainer = Nicola Pero |
+relatedlinks =
+* http://www.gnustep.it/Renaissance/ |
+category = [[Category:Graphics Frameworks]]
+}}

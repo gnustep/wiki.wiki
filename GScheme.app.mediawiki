@@ -1,0 +1,13 @@
+{{stub}}
+{{Application|
+shortdescription = GNUstep-aware scheme interpreter. |
+currentversion = [http://www.gnustep.it/marko/GScheme/GScheme.tgz 0.5] |
+releasedate = Feb 13, 2006 |
+license = unknown |
+overview = < ... > |
+features = < ... > |
+maintainer = Marko Riedel |
+relatedlinks =
+* http://www.gnustep.it/marko/GScheme/index.html |
+category = [[Category:Development Applications]]
+}}

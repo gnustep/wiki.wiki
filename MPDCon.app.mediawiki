@@ -1,0 +1,13 @@
+{{stub}}
+{{Application|
+shortdescription = A GNUstep MPD client. |
+currentversion = [http://heanet.dl.sourceforge.net/sourceforge/mpdcon/MPDCon-1.1.99.tar.gz 1.1.99] |
+releasedate = Mar 13, 2006 |
+license = GPL2 |
+overview = < ... > |
+features = < ... > |
+maintainer = Daniel Luederwald |
+relatedlinks =
+* http://www.musicpd.org/MPDCon.shtml |
+category = [[Category:Workspace Applications]]
+}}

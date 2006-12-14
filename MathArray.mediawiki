@@ -1,0 +1,13 @@
+{{stub}}
+{{Framework|
+shortdescription = Class library for mathematical manipulation of matrices. |
+currentversion = [http://downloads.planetmirror.com/pub/gnustep/gnustep/contrib/MathArray-1.0.tar.gz 1.0] |
+releasedate = Jun 07, 2005 |
+license = LGPL 2 |
+overview = < ... > |
+features = < ... > |
+maintainer = Adam Fedor |
+relatedlinks =
+*  |
+category = [[Category:Development Frameworks]]
+}}

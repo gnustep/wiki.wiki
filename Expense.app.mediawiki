@@ -1,4 +1,3 @@
-
 {{stub}}
 {{Application|
 shortdescription = Application to track your expense. |
@@ -10,5 +9,5 @@ features = < ... > |
 maintainer = Rob Burns |
 relatedlinks =
 * http://www.eskimo.com/~pburns/Expense/ |
-category = [[Category:Workspace Applications]]
+category = [[Category:PIM Applications]]
 }}

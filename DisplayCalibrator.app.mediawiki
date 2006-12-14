@@ -1,0 +1,13 @@
+{{stub}}
+{{Application|
+shortdescription = DisplayCalibrator - Frontend to xgamma. |
+currentversion = [http://www.linuks.mine.nu/displaycalibrator/displaycalibrator-0.7.tar.gz 0.7] |
+releasedate = Nov 28, 2004 |
+license = unknown |
+overview = < ... > |
+features = < ... > |
+maintainer = unknown |
+relatedlinks =
+* http://www.linuks.mine.nu/displaycalibrator/ |
+category = [[Category:Workspace Applications]]
+}}

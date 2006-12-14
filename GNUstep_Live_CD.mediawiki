@@ -4,7 +4,7 @@ There are several efforts to create Live CDs of GNUstep
 of Gürkan Sengün, [http://www.linuks.mine.nu/gnustep/ Version 1.0] released on November 6, 2006
 
 ====Bugs====
-* Some Apps can't be started from [[GWorkspace]], instead openapp <MyApplication> is required
+* Some Apps can't be started from [[GWorkspace]], instead openapp <MyApplication> is required -- Which?
 * Some windows (for instance in DBModeler.app) can't be accessed since the title bar is offscreen (a seasoned gnustepper knows how to fix this but what about the newbees?)
 * Some menus behave oddly 
 

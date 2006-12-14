@@ -1,0 +1,13 @@
+{{stub}}
+{{Framework|
+shortdescription = ObjcUnit frammework for GNUstep. |
+currentversion = [http://xanthippe.dyndns.org/Zipper/ObjcUnit-1.2-GNUstep.tar.gz 1.2] |
+releasedate = Jan 23, 2004 |
+license = IBM Public License Version 1.0 |
+overview = < ... > |
+features = < ... > |
+maintainer = unknown |
+relatedlinks =
+* http://xanthippe.dyndns.org/Zipper/ |
+category = [[Category:Development Frameworks]]
+}}

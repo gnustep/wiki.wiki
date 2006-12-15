@@ -1,0 +1,13 @@
+{{stub}}
+{{Framework|
+shortdescription = Bridge between the Python and Objective-C. |
+currentversion = [http://pyobjc.sourceforge.net/software/pyobjc-1.4.tar.gz 1.4] |
+releasedate = Jun 17, 2006 |
+license = MIT |
+overview = < ... > |
+features = < ... > |
+maintainer = Bill Bumgarner, Ronald Oussoren, Steve Majewski, Lele Gaifax |
+relatedlinks =
+* http://pyobjc.sourceforge.net/ |
+category = [[Category:Scripting Frameworks]]
+}}

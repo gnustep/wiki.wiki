@@ -1,0 +1,13 @@
+{{stub}}
+{{Application|
+shortdescription = GNUstep application wrapper. |
+currentversion = [http://heanet.dl.sourceforge.net/sourceforge/appwrapper/AppWrapper.0.1.tar.gz 0.1] |
+releasedate = Jun 21, 2002 |
+license = GPL |
+overview = < ... > |
+features = < ... > |
+maintainer = Jason Lincoln |
+relatedlinks =
+* http://appwrapper.sourceforge.net/ |
+category = [[Category:Workspace Applications]]
+}}

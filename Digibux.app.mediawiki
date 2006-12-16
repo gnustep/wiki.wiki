@@ -1,0 +1,13 @@
+{{stub}}
+{{Application|
+shortdescription = Reader for editions of Digitale Bibliothek. |
+currentversion = [http://gnu.ethz.ch/repository/digibux/digibux_1.0.4+CVS20060118.orig.tar.gz 1.0.4] |
+releasedate = Oct 23, 2006 |
+license = GPL2 |
+overview = < ... > |
+features = < ... > |
+maintainer = Karsten Fuhrmann |
+relatedlinks =
+* http://savannah.nongnu.org/projects/digibux/ |
+category = [[Category:Workspace Applications]]
+}}

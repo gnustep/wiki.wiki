@@ -1,0 +1,13 @@
+{{stub}}
+{{Application|
+shortdescription = Personal wiki on GNUstep. |
+currentversion = [http://debian.uni-essen.de/misc/GNUstep/Apps/MyLibrary/MyWiki-0.9.tar.gz 0.9] |
+releasedate = Apr 11, 2004 |
+license = GPL2 |
+overview = MyWiki is a Wiki without server. All the pages are in a single non-standard XML document. Files can be dragged and dropped so that documents can be moved around without losing connections between the pages and files within. |
+features = < ... > |
+maintainer = Yen-Ju Chen |
+relatedlinks =
+*  |
+category = [[Category:PIM Applications]]
+}}

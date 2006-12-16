@@ -1,0 +1,13 @@
+{{stub}}
+{{Application|
+shortdescription = Managing notes on small cards. |
+currentversion = [http://stefan.agentfarms.net/Download/GNUstep/Prototypes/Cartotheque-0.1.tar.gz 0.1] |
+releasedate = Mar 13, 2005 |
+license = GPL |
+overview = An application for managing notes on small cards (like punch cards :).The application uses a directory based repository for cards with various contents. Currently only one contents is supported, and that is RTF contents (NSAttributedString) editable by a text view. |
+features = < ... > |
+maintainer = Stefan Urbanek |
+relatedlinks =
+* http://stefan.agentfarms.net/Download/GNUstep/Shots/cartotheque-2.png |
+category = [[Category:PIM Applications]]
+}}

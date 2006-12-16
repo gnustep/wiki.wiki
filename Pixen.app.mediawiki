@@ -1,0 +1,14 @@
+{{stub}}
+{{Application|
+shortdescription = Graphics editing software for small-scale pictures for GNUstep. |
+currentversion = [http://download.gna.org/gsimageapps/Pixen-0.1.tar.bz2 0.1] |
+releasedate = Dec 15, 2004 |
+license = MIT |
+overview = < ... > |
+features = < ... > |
+maintainer = Andy Matushak, Fabien Vallon |
+relatedlinks =
+* http://home.gna.org/gsimageapps/
+* http://www.opensword.org/Pixen/ |
+category = [[Category:Graphics Applications]]
+}}

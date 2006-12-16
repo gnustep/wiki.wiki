@@ -9,5 +9,5 @@ features = < ... > |
 maintainer = Karsten Fuhrmann |
 relatedlinks =
 * http://savannah.nongnu.org/projects/digibux/ |
-category = [[Category:Workspace Applications]]
+category = [[Category:TextProcessing Applications]]
 }}

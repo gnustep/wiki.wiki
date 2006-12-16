@@ -1,0 +1,13 @@
+{{stub}}
+{{Application|
+shortdescription = Programm for executing applications. |
+currentversion = [http://heanet.dl.sourceforge.net/sourceforge/stepmaker/Launch.app-1.0pre1.tar.gz 1.0] |
+releasedate = Mar 07, 2003 |
+license = GPl2 |
+overview = < ... > |
+features = < ... > |
+maintainer = Serg Stoyan |
+relatedlinks =
+* http://stepmaker.sourceforge.net/launch.html |
+category = [[Category:Workspace Applications]]
+}}

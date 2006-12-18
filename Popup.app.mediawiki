@@ -1,0 +1,13 @@
+{{stub}}
+{{Application|
+shortdescription = Interactive learning aid for pairs of words. |
+currentversion = [http://heanet.dl.sourceforge.net/sourceforge/popup/Popup-0.5pre1.tar.gz 0.5] |
+releasedate = Oct 28, 2004 |
+license = GPL2 |
+overview = < ... > |
+features = < ... > |
+maintainer = Bjorn Ghola, Rob Burns |
+relatedlinks =
+* http://popup.sourceforge.net/ |
+category = [[Category:TextProcessing Applications]]
+}}

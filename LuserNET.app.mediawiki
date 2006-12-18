@@ -1,0 +1,13 @@
+{{stub}}
+{{Application|
+shortdescription = GNUstep news reader. |
+currentversion = [http://web.telia.com/~u42308495/alex/LuserNET/LuserNET-0.4.2.tar.gz 0.4.2] |
+releasedate = Jun 30, 2005 |
+license = GPL |
+overview = < ... > |
+features = < ... > |
+maintainer = Alexander Malmberg |
+relatedlinks =
+* http://web.telia.com/~u42308495/alex/LuserNET/LuserNET.html |
+category = [[Category:Network Applications]]
+}}

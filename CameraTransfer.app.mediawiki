@@ -1,0 +1,13 @@
+{{stub}}
+{{Application|
+shortdescription = Get pictures from a digital camera. |
+currentversion = [http://heanet.dl.sourceforge.net/sourceforge/cameratransfer/CameraTransfer-0.3.tar.gz 0.3] |
+releasedate = Feb 02, 2004 |
+license = GPL |
+overview = < ... > |
+features = < ... > |
+maintainer =  Nicolas Sanchez |
+relatedlinks =
+* http://cameratransfer.sourceforge.net/ |
+category = [[Category:Graphics Applications]]
+}}

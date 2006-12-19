@@ -5,7 +5,7 @@ shortdescription = Connect is a frontend to [http://ppp.samba.org/ pppd]. |
 
 currentversion = [http://sourceforge.net/projects/stepmaker Connect v0.1] |
 
-releasedate = Unknown |
+releasedate = March 6, 2003 |
 
 license = Unknown |
 

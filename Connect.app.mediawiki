@@ -1,0 +1,27 @@
+{{stub}}
+
+{{Application|
+shortdescription = Connect is a frontend to [http://ppp.samba.org/ pppd]. |
+
+currentversion = [http://sourceforge.net/projects/stepmaker Connect v0.1] |
+
+releasedate = Unknown |
+
+license = Unknown |
+
+overview = |
+
+features =
+* visual configuration of PPP sessions;
+* displaying of connecting process;
+* redialing on connection drop (planned);
+* do not drop connection until "On connect" scripts finished or ask user (planned);
+* load graph in application icon (planned);
+* gathering statistics on connection time, speed (planed) |
+
+maintainer = Serg Stoyan |
+
+relatedlinks = * [http://stepmaker.sourceforge.net/connect.html Official Page] |
+
+category = [[Category:Network Applications]]
+}}

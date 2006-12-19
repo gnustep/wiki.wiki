@@ -33,7 +33,6 @@
 === Scripting and Binding ===
 
 * [http://camelbones.sourceforge.net/index.php CamelBones] - GNUstep/Cocoa Perl bridge
-* [http://pyobjc.sourceforge.net/ Pyobjc] - GNUstep/Cocoa Python bridge
 
 === Text Processing ===
 

@@ -1,0 +1,21 @@
+{{stub}}
+
+{{Service|
+shortdescription = Enqueue/Play in XMMS Service |
+
+currentversion = [http://debian.uni-essen.de/misc/GNUstep/Apps/XMMSServices/ v0.1.2] |
+
+releasedate = April 19, 2003 |
+
+license = GPL2 |
+
+overview = This small service lets you easily enqueue or play selected files or folders in your XMMS playlist from within GWorkspace.app. |
+
+features = |
+
+maintainer = Martin Brecher |
+
+relatedlinks = http://debian.uni-essen.de/misc/GNUstep/Apps/XMMSServices/ |
+
+category = [[Category:Audio Services]]
+}}

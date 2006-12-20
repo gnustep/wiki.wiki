@@ -1,13 +1,6 @@
 {{stub}}
-
-
-'''Note''': Anyone know how to convert [http://www.gnustep.org/resources/documentation/User/GNUstep/gnustep-howto_toc.html Platform Compatibility HowTO] source into wiki language, so we can work on others' effort?
-
-Following are procedures for installing GNUstep on different Operating Systems.<br>You may also want to take a look at the [[Dependencies|dependencies]].
-
-
-= AIX =
-''To be provided.''
+Following are procedures for installing GNUstep on different Operating Systems.
+* You may also want to take a look at the [[Dependencies]].
 
 
 = BSD-based systems =
@@ -20,10 +13,6 @@ GNUstep also runs on GNU/Hurd on the GNUMach kernel.
 
 = HP/UX  =
 * GNUstep-core-1.0, please see http://en.wikibooks.org/wiki/CPAM_with_TWW/References_Manual#GNUstep_and_CPAM. look for the gnustep-core-1.0.sb and gnustep-core-1.0.pb file for building and packaging information.
-
-
-= Irix =
-''To be provided.''
 
 
 = Linux-based systems =
@@ -49,15 +38,9 @@ The information about Window Maker found there basically also applies if you pla
 
 = Windows =
 
-=== Cygwin ===
-''To be provided.''
-
 === MingW ===
 
 See [[Installation on Windows]] for details on MingW setup. Also look at precompiled binary installer, available from GNUstep's ftp site.
-
-=== SFU ===
-Microsoft's Service For Unix.
 
 
 = Others =

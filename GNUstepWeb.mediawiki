@@ -1,7 +1,7 @@
-GNUstepWeb is a library which was designed to be compatible with [[WebObjects]] 4.x (developed by NeXT (now Apple) Inc.).
+GNUstepWeb is a development framework for web applications which is designed to be source-code compatible with [[WebObjects]] 4.5 - a product originally developed by NeXT Inc. Newer versions of Apple's WebObjects are Java-based.
 
-This library is a logic extension of the [[GNUstep]] project. I hope it can help [[Objective-C]], [[OpenStep]] and [[WebObjects]] to become standards.
+This library is a component of the [[GNUstep]] project in the dev-libs section and is available in the standard ways - such as [[SVN]] and ftp://ftp.gnustep.org/pub/daily-snapshots/dev-libs.current.tar.bz2
 
-See: http://www.gnustepweb.org/
+The official site is http://www.gnustepweb.org/ but is somewhat out of date.
 
 [[Category:Networking_Frameworks]]

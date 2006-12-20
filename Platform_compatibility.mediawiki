@@ -1,6 +1,6 @@
 {{stub}}
 Following are procedures for installing GNUstep on different Operating Systems.
-* You may also want to take a look at the [[Dependencies]].
+* You may also want to take a look at the [[dependencies]].
 
 
 = BSD-based systems =

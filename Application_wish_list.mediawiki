@@ -24,6 +24,9 @@ I want;but I heard it is so hard to implementation. :-(
 
 Port CVL.
 
+=== F-Script ===
+[http://www.fscript.org/ F-Script] is useful for examining applications' properties and various Objective-C objects. It's FOSS, but I don't think there's a GNUstep port yet.
+
 == Graphics ==
 
 === Blender ===

@@ -100,10 +100,13 @@ The following is a list of people of GNUstep fame (in alphabetical order) who ha
 | Helge Hess ||  yes || OpenGroupware.org
 |-
 | Lars S.-Helldorf || yes || -
+|-
+| Nicola Pero ||  yes || gnustep-make
+|-
+| Richard Frith-Macdonald ||  yes || gnustep-base
 |}
 
 If you plan to join us at the meeting, please let us know here in the wiki. Knowing how many people will attend will help in organizing the event, and will encourage other people to join.
-
 
 == Who is at the booth ==
 We should have teams of 2 plus one volunteer for fallback if someone can't attend at all. And, please be there!

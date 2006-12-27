@@ -86,6 +86,25 @@ Someone should take care of
 * collecting the PDF files from the authors and,
 * have them printed in same quality at a local copy shop.
 
+== Who will attend the meeting ==
+
+One of the main reasons people attend the meeting is that you can meet, and talk directly to, other developers, whom you would otherwise meet only virtually (on mailing lists, emails, newsgroups, irc etc). We expect many lead developers and contributors to be present, so if you have never met them, you can't miss this occasion!
+
+The following is a list of people of GNUstep fame (in alphabetical order) who have confirmed (or denied) that they will be able to join us at the GNUstep meeting at FOSDEM 2007:
+
+{| border="1"
+! Name
+! Presence
+! Special comments
+|-
+| Helge Hess ||  yes || OpenGroupware.org
+|-
+| Lars S.-Helldorf || yes || -
+|}
+
+If you plan to join us at the meeting, please let us know here in the wiki. Knowing how many people will attend will help in organizing the event, and will encourage other people to join.
+
+
 == Who is at the booth ==
 We should have teams of 2 plus one volunteer for fallback if someone can't attend at all. And, please be there!
 

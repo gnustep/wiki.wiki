@@ -11,23 +11,27 @@ The minor version number is changed (and therefore the library version) when we 
 We advertise a 'stable' release ''every'' time we break backward compatibility.  Doing this requires making two releases pretty much at the same time and bumping the minor version number for each.  Eg. if the last release was 1.3.24 then we release 1.4.0 as 'stable' and 1.5.0 as 'unstable', each with the appropriate change in the SONAME.  All releases (if any) in the 1.4 family would be bugfix releases. The vast majority of people would probably just use the 'unstable' releases (largely defeating the point of having 'stable' ones), but the overhead of doing a 'stable' release is very low. 'stable' releases will be those with even subminor version numbers.
 
 '''Standard release procedure (backward compatible with previous version)''' 
-* tag the version for release using the name_major_minor_subminor convention. 
+* tag the version for release using the name_major_minor_subminor convention.
+* rename the old 'stable' branch to use the name_major_minor convention.
+* copy the version for release to frm a new 'stable' branch
 * make tarballs and installation packages 
 * bump the subminor version number in trunk 
 * put release on ftp site and publicise
 
 '''Standard release procedure (NOT backward compatible with previous version)''' 
 * bump the minor version number and SONAME and reset the subminor number to zero 
-* tag the version for release as 'stable' using the name_major_minor_subminor convention. 
+* tag the version for release using the name_major_minor_subminor convention.
+* rename the old 'stable' branch to use the name_major_minor convention.
+* copy the version for release to frm a new 'stable' branch
 * make tarballs and installation packages 
 * bump the minor version number and SONAME and reset the subminor number to zero 
 * tag the version for release as 'unstable' using the name_major_minor_subminor convention. 
 * put releases on ftp site and publicise
 
 '''Bugfix release procedure''' 
-* if this is the first bugfix release of a package version, make a branch from the tagged release using the tag name as the branch name eg. if the release was tagged in svn as foo/tags/foo_1_2_0 then the branch is foo/branches/foo_1_2_0 
-* apply bugfixes to the branch 
-* tag the branch as foo_1_2_0-1 
+* apply bugfixes to the 'stable' branch 
+* bump the subminor version number (in the 'stable' branch) 
+* tag the version for release using the name_major_minor_subminor convention.
 * make tarballs and installation packages 
 * put on ftp site and publicise 
 'bugfix' releases are only made in 'stable' release families, and these are the only sort of releases we make in those families.

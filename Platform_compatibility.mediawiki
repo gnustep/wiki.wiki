@@ -7,8 +7,6 @@ Following are procedures for installing GNUstep on different Operating Systems.
 To keep this list as brief as possible, information about these systems can [[Platform:BSD|be found here]].
 
 
-= GNU/Hurd =
-GNUstep also runs on GNU/Hurd on the GNUMach kernel.
 
 
 = HP/UX  =

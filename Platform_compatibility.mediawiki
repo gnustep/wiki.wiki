@@ -40,7 +40,7 @@ There are many Unix Environment solutions for windows. Currently GNUstep is usin
 
 === MingW ===
 
-See [[Installation on Windows]] for details on MingW setup. Also look at precompiled binary installer, available from GNUstep's ftp site.
+See [[Installation on Windows]] for details on MingW setup. Also look at precompiled binary installer, available from [ ftp://ftp.gnustep.org/pub/gnustep/binaries/windows/ GNUstep's ftp site].
 
 = Others =
 To keep this list as brief as possible, information about these systems can [[Platform:Other|be found here]].

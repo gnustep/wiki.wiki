@@ -55,6 +55,9 @@ Nicolas Roard created a [http://gnustep.org/experience/DevelopmentDemonstration.
 One of the most common use-patterns of applications on modern platforms is that of document-based applications --- applications which can have several active user-controlled contexts. Some familar examples might be a word processor where the user may have multiple document windows concurrently, or a web browser which allows a user to have a number of different browser windows open at the same time. This guide provides information and tips on how to code this style of application.
 
 
+== Web Applications ==
+
+Please have a look at [[Creating A Simple GSWeb Application]] to learn how to create a [[GNUstepWeb|GNUstep Web]] application.
 
 == Other Information ==
 

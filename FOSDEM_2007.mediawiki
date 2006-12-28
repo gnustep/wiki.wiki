@@ -171,15 +171,15 @@ Note: Does anyone has a projector for the talks ? The Fosdem organisation will g
 
 * How to Secure valuable devices?
 * How to collect payments? Who is treasurer?
-* Request a Devroom
-* Request additional Presentation to the main audience
+* Request a Devroom - done
+* Request additional Presentation to the main audience - done (not avilable)
 * Clarify Size of Booth tables, posters with FOSDEM organizers
 * Clarify number and price of Merchandize to create
 * Define Demos
 * Define Posters to show and confirmation
 * who collects Poster's PDFs and takes care of printing them?
 * Define Presentations and get Presenter's confirmations
-* post a Call for Presentations/Demos/Posters/Volunteers to news:gnu.gnustep.discuss
+* post a Call for Presentations/Demos/Posters/Volunteers to news:gnu.gnustep.discuss - done
 
 == Organizing Committee ==
 

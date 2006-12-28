@@ -34,6 +34,12 @@ The information about Window Maker found there basically also applies if you pla
 * GNUstep-core-1.0, please see http://en.wikibooks.org/wiki/CPAM_with_TWW#GNUstep_and_TWW_HPMS. look for the gnustep-core-1.0.sb and gnustep-core-1.0.pb file for building and packaging information.
 
 
+= OpenSolaris =
+
+This will be an add-on packages to OpenSolaris distributions using TWW tools to create sparc/intel packages in SVR4 formats. "pkg-inst gnustep-user-1.0 gnustep-developer-1.0 gnustep-apps-1.0" will install GNUstep user,developer and gnustep native applications. pkg-rm will perform the reverse of installation.
+
+It will have a nice name like GNUstep O.S. (OpenSolaris).
+
 = Windows =
 
 There are many Unix Environment solutions for windows. Currently GNUstep is using [http://www.mingw.org/ MingW] as its unix environment foundation for Windows.

@@ -324,18 +324,7 @@ Copyright (C) Microsoft Corporation 2003. All rights reserved.
    -v<N>    sets the level of verbose output (0: most output, 3: none)
    -?       this help information
 
-Common extensions:
-   .wxs    - Windows installer Xml Source file
-   .wxi    - Windows installer Xml Include file
-   .wxl    - Windows installer Xml Localization file
-   .wixobj - Windows installer Xml Object file (in XML format)
-   .wixlib - Windows installer Xml Library file (in XML format)
-   .wixout - Windows installer Xml Output file (in XML format)
-
-   .msm - Windows installer Merge Module
-   .msi - Windows installer Product Database
-   .mst - Windows installer Transform
-   .pcp - Windows installer Patch Creation Package
+<snip>
 
 For more information see: http://wix.sourceforge.net
 
@@ -393,23 +382,7 @@ blies
    -v         verbose output (same as -v2)
    -v<N>      sets the level of verbose output (0: most output, 3: none)
    -?         this help information
-
-Environment variables:
-   WIX_TEMP   overrides the temporary directory used for cab creation, msm expl
-ding, ...
-
-Common extensions:
-   .wxs    - Windows installer Xml Source file
-   .wxi    - Windows installer Xml Include file
-   .wxl    - Windows installer Xml Localization file
-   .wixobj - Windows installer Xml Object file (in XML format)
-   .wixlib - Windows installer Xml Library file (in XML format)
-   .wixout - Windows installer Xml Output file (in XML format)
-
-   .msm - Windows installer Merge Module
-   .msi - Windows installer Product Database
-   .mst - Windows installer Transform
-   .pcp - Windows installer Patch Creation Package
+<snip>
 
 For more information see: http://wix.sourceforge.net
 

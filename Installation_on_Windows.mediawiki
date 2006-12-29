@@ -343,6 +343,7 @@ For more information see: http://wix.sourceforge.net
 
 C:\tmp>
 </pre>
+* makefile for nmake.
 * gcc win32 compiler from MingW.
 
 === Checkout gnustep.wxs ===

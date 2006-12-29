@@ -272,3 +272,7 @@ go in back, and type:
 go in a simple gui application (examples/gui a very good starting point), compile and run it. :-)
 
 ''based on a mail from Nicola Pero''
+
+= Install Windows GNUstep installer created  by Nullsoft's NSIS =
+
+= Install Windows GNUstep installer created  by [http://wix.sourceforge.net/ WiX]  =

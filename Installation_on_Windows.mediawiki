@@ -287,6 +287,12 @@ There are three versions of exe installer for gnustep.
 * "openapp GSTest.app" will bring up a screen with GNUstep interface.
 
 = GNUstep MSI installer created  by [http://wix.sourceforge.net/ WiX]  =
+
+There are three sub packages 
+* user : To minimize the footprint of gnustep system on Windows machines.
+* developer : include WiX,gcc and package sources.
+* gnustep applications : include a broad suite of GNUstep applications.
+
 == Overview of gnustep WiX package Source ==
 
 

@@ -276,9 +276,15 @@ go in a simple gui application (examples/gui a very good starting point), compil
 = GNUstep .exe installer created  by Nullsoft's [http://nsis.sourceforge.net/Main_Page NSIS] =
 
 == install instruction ==
+There are three versions of exe installer for gnustep.
 
 * Download [ftp://ftp.gnustep.org/pub/gnustep/binaries/windows gnustep NSIS installer ].
 ** select copy the binaries.
+
+
+* Download and compile gnustep examples tar ball.
+
+* "openapp GSTest.app" will bring up a screen with GNUstep interface.
 
 = GNUstep MSI installer created  by [http://wix.sourceforge.net/ WiX]  =
 == Overview of gnustep WiX package Source ==

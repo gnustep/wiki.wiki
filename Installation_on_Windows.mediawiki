@@ -273,7 +273,11 @@ go in a simple gui application (examples/gui a very good starting point), compil
 
 ''based on a mail from Nicola Pero''
 
-= Install Windows GNUstep .exe installer created  by Nullsoft's NSIS =
+= GNUstep .exe installer created  by Nullsoft's [http://nsis.sourceforge.net/Main_Page NSIS] =
+
+== install instruction ==
+
+* Download [ftp://ftp.gnustep.org/pub/gnustep/binaries/windows gnustep NSIS installer ].
 
 = Install Windows GNUstep MSI installer created  by [http://wix.sourceforge.net/ WiX]  =
 == Overview of gnustep WiX package Source ==

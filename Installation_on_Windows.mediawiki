@@ -276,3 +276,7 @@ go in a simple gui application (examples/gui a very good starting point), compil
 = Install Windows GNUstep .exe installer created  by Nullsoft's NSIS =
 
 = Install Windows GNUstep MSI installer created  by [http://wix.sourceforge.net/ WiX]  =
+== Overview of gnustep WiX package Source ==
+
+
+=== gnustep.wxs ===

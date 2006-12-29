@@ -279,7 +279,7 @@ go in a simple gui application (examples/gui a very good starting point), compil
 
 * Download [ftp://ftp.gnustep.org/pub/gnustep/binaries/windows gnustep NSIS installer ].
 
-= Install Windows GNUstep MSI installer created  by [http://wix.sourceforge.net/ WiX]  =
+= GNUstep MSI installer created  by [http://wix.sourceforge.net/ WiX]  =
 == Overview of gnustep WiX package Source ==
 
 

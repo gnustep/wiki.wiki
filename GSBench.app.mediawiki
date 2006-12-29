@@ -1,8 +1,8 @@
 {{stub}}
 {{Application|
 shortdescription = Benchmarking tool for GNUstep. |
-currentversion = [http://www.nice.ch/~phip/GSBench-0.5.1.tar.gz 0.5.1] |
-releasedate = Jan 07, 2002 |
+currentversion = [http://www.nice.ch/~phip/GSBench-0.5.2.tar.gz 0.5.2] |
+releasedate = Jul 04, 2003 |
 license = GPL2 |
 overview = < ... > |
 features = < ... > |

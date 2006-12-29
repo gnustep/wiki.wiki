@@ -292,7 +292,10 @@ There are three sub packages
 * user : To minimize the footprint of gnustep system on Windows machines.
 * developer : include WiX,gcc and package sources.
 * gnustep applications : include a broad suite of GNUstep applications.
-
+== Install GNUstep MSI installer ==
+* Download the msi from here.
+* answer following questions.
+* Test the installation.
 == Prepare your gnustep win32 development environment ==
 === List of depended software ===
 * WiX Win32 PMS.

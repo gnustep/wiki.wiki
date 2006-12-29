@@ -314,18 +314,6 @@ Copyright (C) Microsoft Corporation 2003. All rights reserved.
    -nologo  skip printing candle logo information
    -out     specify output file (default: write to current directory)
    -pedantic:<level>  pedantic checks (levels: easy, heroic, legendary)
-   -ss      suppress schema validation of documents (performance boost)
-   -ust     use small table definitions (for backwards compatiblity)
-   -trace   show source trace for errors, warnings, and verbose messages
-   -ext     extension (class, assembly), should extend CompilerExtension
-   -zs      only do validation of documents (no output)
-   -wx      treat warnings as errors
-   -w<N>    set the warning level (0: show all, 3: show none)
-   -sw      suppress all warnings (same as -w3)
-   -sw<N>   suppress warning with specific message ID
-   -v       verbose output (same as -v2)
-   -v<N>    sets the level of verbose output (0: most output, 3: none)
-   -?       this help information
 
 <snip>
 
@@ -347,44 +335,7 @@ jectFile ...]
 d output
    -b         base path to locate all files (default: current directory)
    -cc        path to cache built cabinets (will not be deleted after linking)
-   -ext       extension (class, assembly), should extend SchemaExtension or Bin
-erExtension
-   -fv        add a 'fileVersion' entry to the MsiAssemblyName table (rarely ne
-ded)
-   -i         specify the base output path for uncompressed images (default: -o
-t parameter)
-   -loc       read localization string sfrom .wxl file
-   -nologo    skip printing light logo information
-   -notidy    do not delete temporary files (useful for debugging)
-   -reusecab  reuse cabinets from cabinet cache
-   -out       specify output file (default: write to current directory)
-   -xo        output xml instead of MSI format
-   -pedantic:<level>  pedantic checks (levels: easy, heroic, legendary)
-   -reusecab  reuse cabinets from cabinet cache
-   -sa        suppress assemblies: do not get assembly name information for ass
-mblies
-   -sacl      suppress resetting ACLs (useful when laying out image to a networ
- share)
-   -sadmin    suppress default admin sequence actions
-   -sadv      suppress default adv sequence actions
-   -sa        suppress assemblys: do not get assembly name information for asse
-blies
-   -sf        suppress files: do not get any file information (equivalent to -s
- and -sh)
-   -sh        suppress file info: do not get hash, version, language, etc
-   -sl        suppress layout
-   -ss        suppress schema validation of documents (performance boost)
-   -sui       suppress default UI sequence actions
-   -sv        suppress intermediate file version mismatch checking
-   -ts        tag sectionId attribute on tuples (ignored if not used with -xo)
-   -ust       use small table definitions (for backwards compatiblity)
-   -wx        treat warnings as errors
-   -w<N>      set the warning level (0: show all, 3: show none)
-   -sw        suppress all warnings (same as -w3)
-   -sw<N>     suppress warning with specific message ID
-   -v         verbose output (same as -v2)
-   -v<N>      sets the level of verbose output (0: most output, 3: none)
-   -?         this help information
+
 <snip>
 
 For more information see: http://wix.sourceforge.net

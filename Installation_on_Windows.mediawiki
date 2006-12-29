@@ -321,6 +321,7 @@ For more information see: http://wix.sourceforge.net
 
 C:\tmp>
 </pre>
+
 ** light.exe
 <pre>
 C:\tmp>light

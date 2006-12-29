@@ -8,7 +8,9 @@
 
 == Companies which use and/or support GNUstep ==
 
-* [http://www.ivt.baug.ethz.ch/oev/RailMLEditor_d.html Institut f&uml;r Verkehrsplanung und Transportsysteme]
+* [http://www.turbocat.de/ Turbocat's Development]
+* [http://www.intars.at/ Ayers Application Design & Development]
+* [http://www.ivt.baug.ethz.ch/oev/RailMLEditor_d.html Institut für Verkehrsplanung und Transportsysteme]
 * [http://www.cyberdvdfilms.com Microcom]<br>uses [http://www.eCommStep.com eCommStep], an eCommerce engine based on [http://www.gnustep.org GNUstep], [http://www.gnustepweb.org GNUstepWeb] and [[GDL2]] to run its shop since may 2003.
 * Orillion
 * [http://www.seat-1.com seat-1 Software GmbH ], business software for small to medium-sized production, trading and service companies. The software product IntarS is powered by [[GNUstepWeb]] on GNU based operating systems.

@@ -298,7 +298,7 @@ There are three sub packages
 * Test the installation.
 == Prepare your gnustep win32 development environment ==
 === List of depended software ===
-* WiX Win32 PMS.
+* WiX Win32 MSI package creation tool.
 ** candle.exe 
 <pre>
 C:\tmp>candle

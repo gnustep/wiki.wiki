@@ -1,9 +1,9 @@
 {{stub}}
 {{Framework|
 shortdescription = Lightweight database abstraction layer. |
-currentversion = [http://downloads.planetmirror.com/pub/gnustep/gnustep/libs/SQLClient-1.2.0.tar.gz 1.2.0] |
-releasedate = Feb 24, 2006 |
-license = GPL 2.1 |
+currentversion = [http://downloads.planetmirror.com/pub/gnustep/gnustep/libs/SQLClient-1.3.0.tar.gz 1.3.0] |
+releasedate = Dec 24, 2006 |
+license = LGPL |
 overview = The SQLClient library is designed to provide a simple interface to SQL
 databases for GNUstep applications. It does not attempt the sort of
 abstraction provided by the much more sophisticated GDL2 library
@@ -18,8 +18,10 @@ features =
 * Supports multiple sumultaneous named connections to a database server in a thread-safe manner.
 * Supports multiple simultaneous connections to different database servers with backend driver bundles loaded for different database engines. Clear, simple subclassing of the abstract base class to enable easy implementation of new backend bundles.
 * Configuration for all connections held in one place and referenced by connection name for ease of configuration control. Changes via NSUserDefaults can even allow reconfiguration of client instances within a running application.
-* Thread safe operation... The base class supports locking such that a single instance can be shared between multiple threads. |
-maintainer = unknown |
+* Thread safe operation... The base class supports locking such that a single instance can be shared between multiple threads. 
+* Supports batching of statements into ma signle transaction to minimise client-server interaction overheads.
+* Has backends for postgresql, mysql, sqlite and jdbc (the latter allowing you to use any database for which jdbc drivers exist , but suffering from the performance overhead of going through java). |
+maintainer = Richard frith-Macdonald |
 relatedlinks =
 *  |
 category = [[Category:Database Frameworks]]

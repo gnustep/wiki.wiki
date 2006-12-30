@@ -1,4 +1,4 @@
-= Install Windows GNUstep manually =
+= Install Windows GNUstep Manually =
 
 == Install MinGW ==
 Download MinGW-3.2.0-rc-3 or later from http://sourceforge.net/projects/mingw Install it into

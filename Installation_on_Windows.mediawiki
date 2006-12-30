@@ -273,7 +273,7 @@ go in a simple gui application (examples/gui a very good starting point), compil
 
 ''based on a mail from Nicola Pero''
 
-= GNUstep .exe installer created  by Nullsoft's [http://nsis.sourceforge.net/Main_Page NSIS] =
+= GNUstep .exe installer using Nullsoft's [http://nsis.sourceforge.net/Main_Page NSIS] =
 
 == install instruction ==
 There are three versions of exe installer for gnustep.

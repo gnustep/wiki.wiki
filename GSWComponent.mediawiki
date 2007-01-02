@@ -92,7 +92,11 @@ Note that this file is also important. GSWeb uses the encoding information here 
     encoding = NSUTF8StringEncoding; 
   }
 
+== The component in a web browser ==
 
+After the page is being transferred to the web browser, it looks like that.
+
+[[Component_in_browser.jpg]]
 
 ----
 

@@ -37,6 +37,63 @@ If we use the WO Name syntax (Tags Named WEBOBJECT) we have the advantage of Web
  &lt;/webobject&gt;
  &lt;!-- END LoginComponent --&gt;
 </code>
+
+== wod file ==
+
+  EmailField: WOTextField {
+          value = email;
+          size = 16;
+          name = "email";
+  }
+  
+  ErrorCond: WOConditional {
+          condition = loginError;
+  }
+  
+  LoggedInCon: WOConditional {
+          condition = session.client;
+          negate = true;
+  }
+  
+  LoggedInCon2: WOConditional {
+          condition = session.client;
+  }
+  
+  LoginButton: WOSubmitButton {
+          value = "Login";
+          directActionName = "login";
+  }
+  
+  LoginForm: WOForm {
+  actionClass = "";
+  }
+  
+  PasswordField: WOPasswordField {
+          value = password;
+          size = 16;
+          name = "password";
+  }
+  
+  emailString: WOString {
+          value = session.client.eMail;
+          valueWhenEmpty = "me@example.com";
+  }
+  
+  logoutLink: WOHyperlink {
+          action = logout;
+  }
+
+== woo file ==
+
+Note that this file is also important. GSWeb uses the encoding information here to load the component. Older versions (DW: trunk still in Jan 2007) do not use this file. If this file is not present, GSWeb will not find the component.
+
+  {
+    "WebObjects Release" = "WebObjects 5.0"; 
+    encoding = NSUTF8StringEncoding; 
+  }
+
+
+
 ----
 
 [[Category:GNUstepWeb]]

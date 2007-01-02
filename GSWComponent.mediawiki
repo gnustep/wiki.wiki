@@ -94,9 +94,9 @@ Note that this file is also important. GSWeb uses the encoding information here 
 
 == The component in a web browser ==
 
-After the page is being transferred to the web browser, it looks like that.
+After the page is being transferred to the web browser, it looks like that. (Note that the background image comes from a different component.)
 
-[[Component_in_browser.jpg]]
+[[Image:Component_in_browser.jpg]]
 
 ----
 

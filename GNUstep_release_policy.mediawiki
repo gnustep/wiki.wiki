@@ -13,7 +13,7 @@ We advertise a 'stable' release ''every'' time we break backward compatibility. 
 '''Standard release procedure (backward compatible with previous version)''' 
 * tag the version for release using the name_major_minor_subminor convention.
 * rename the old 'stable' branch to use the name_major_minor convention.
-* copy the version for release to frm a new 'stable' branch
+* copy the version for release to form a new 'stable' branch
 * make tarballs and installation packages 
 * bump the subminor version number in trunk 
 * put release on ftp site and publicise

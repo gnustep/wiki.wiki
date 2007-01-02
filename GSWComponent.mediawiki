@@ -10,8 +10,33 @@ If we use the WO Name syntax (Tags Named WEBOBJECT) we have the advantage of Web
 
 [[Image:Wobuilder.jpg]]
 
-== Contents of a WO File Wrapper==
+== Contents of a WO File Wrapper ==
 
+ user@host>ls LoginComponent.wo/
+ LoginComponent.html  LoginComponent.wod   LoginComponent.woo
+
+== html file ==
+<code>
+<!-- "$Id: LoginComponent.html 337 2006-01-25 15:30:46Z dave $" --> 
+ <webobject name=LoggedInCon><webobject name=LoginForm>
+        <div class="logbar">
+                <p class="center">Login to see your calls and account.</p>
+                <p class="right">Email:
+                        <webobject name=EmailField></webobject></p>
+                <p class="right">Password:
+                        <webobject name=PasswordField></webobject></p>
+                <p class="center">
+                        <webobject name="LoginButton"></webobject><webobject name=ErrorCond>Error</webobject></p>
+        </div>
+ </webobject></webobject><webobject name=LoggedInCon2>
+        <div class="logbar">
+                <h2>My Account</h2>
+                <p class="center"><webobject name=emailString></webobject></p>
+                <p class="center"><webobject name=logoutLink>Log out</webobject></p>
+        </div>
+ </webobject>
+ <!-- END LoginComponent -->
+</code>
 ----
 
 [[Category:GNUstepWeb]]

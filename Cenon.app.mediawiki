@@ -1,12 +1,17 @@
 {{stub}}
 {{Application|
 shortdescription = Cenon is a vector graphics tool for GNUstep. It is built upon a modular graphical core, and offers a variety of applications beyond desktop publishing. |
+
 currentversion = [http://www.vhf-group.com/vhfInterservice/download/source/Cenon-3.82.tar.bz2 3.82] |
+
 releasedate = Dec 18, 2006 |
+
 license = Unknown |
+
 overview =  |
+
 features = 
-The Cenon Library is required in order to build Cenon and is distributed seperately ([[#Related Links|see below]]). 
+The Cenon Library is required in order to build Cenon and is distributed separately ([[#Related Links|see below]]). 
 
 * Import of vector data (DXF, HPGL, PostScript, PDF, Gerber...)
 * Export of vector data (DXF, HPGL, PostScript, Gerber...)
@@ -16,10 +21,13 @@ The Cenon Library is required in order to build Cenon and is distributed seperat
 * Vectorisation
 
 For an up-to-date list of features please go to [http://www.cenon.info/ Cenon's web site]. |
+
 maintainer = * [mailto:info@vhf.de Georg & Ilonka Fleischmann] |
+
 relatedlinks = 
 * [http://www.cenon.info/ Official Cenon Web Site]
 * Cenon FAQ: [http://www.cenon.info/support_faq_gb.html English], [http://www.cenon.info/support_faq_de.html Deutsch]
 * [http://www.vhf-group.com/vhfInterservice/download/source/CenonLibrary-3.82-1.tar.bz2 Cenon Library 3.82-1] |
+
 category = [[Category:Graphics_Applications]]
 }}

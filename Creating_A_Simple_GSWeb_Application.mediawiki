@@ -19,7 +19,7 @@ For more information as to customising this file, as well as setting up compiler
 === Components ===
 
 GSWeb uses a directory for every component. A component can represent a whole web page or just a part of it. It is easy to re-use pieces needed multiple times.
-A component contains thee files they contain the HTML, the connections or bindings of your objects and additional information like the used encoding. Those files are suffixed .html, .wod and .woo.
+A component contains three files they contain the HTML, the connections or bindings of your objects and additional information like the used encoding. Those files are suffixed .html, .wod and .woo.
 A more in-depth description of [[GSWComponent|Components]] is available.
 
 ===The application dictionary===

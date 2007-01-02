@@ -1,3 +1,8 @@
+=== January 1st, 2007 ===
+
+* '''[[Cenon]] version 3.82'''
+: Bugfixes and improvements.
+
 === December 11th, 2006 ===
 
 * Gregory Casamento has [http://lists.gnu.org/archive/html/discuss-gnustep/2006-12/msg00035.html accepted] the position of GNUstep Maintainer. He has [http://heronsperch.blogspot.com/2006/12/plans-for-change.html detailed] his plans for change as well.

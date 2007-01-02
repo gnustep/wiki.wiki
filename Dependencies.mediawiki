@@ -1,7 +1,7 @@
 The following is the current (as of July 18, 2006) list of ''direct'' dependencies for GNUstep.
 
 '''Note''' :
-* some of these dependencies are dependent of each other (eg. ''tiff'' requires ''jpeg'', and ''libungif'' requires ''freetype2'')
+* some of these dependencies are dependent of each other (e.g. ''tiff'' requires ''jpeg'', and ''libungif'' requires ''freetype2'')
 * each of these dependencies may require additional libraries, which are not listed here
 * the given names may not accurately reflect the actual package name as provided by your system
 
@@ -13,7 +13,7 @@ The following is the current (as of July 18, 2006) list of ''direct'' dependenci
 * [http://www.gnu.org/software/make/make.html GNU make] -- called ''gmake'' or ''gnumake'' on some systems
 
 ''' Optional '''
-* gdb -- for debugging
+* [http://www.gnu.org/software/gdb/ gdb] -- for debugging
 * [http://www.windowmaker.info/ Window Maker] -- this would install a lot of dependencies beforehand
 
 
@@ -26,13 +26,13 @@ The following is the current (as of July 18, 2006) list of ''direct'' dependenci
 
 ''' Recommended '''
 * [http://xmlsoft.org/ libxml2] -- for XML-based property-lists
-* [http://xmlsoft.org/XSLT/ libxslt] -- for stylesheet support for use with XML
-* [http://www.openssl.org/ openssl] -- for HTTPS connections in [[NSURL|urls]]
+* [http://xmlsoft.org/XSLT/ libxslt] -- for style sheet support for use with XML
+* [http://www.openssl.org/ openssl] -- for HTTPS connections in [[NSURL]]
 
 ''' Optional '''
-* [http://www.gnu.org/software/libiconv/ libiconv] -- unicode support, only install if not provided by your system / glibc
+* [http://www.gnu.org/software/libiconv/ libiconv] -- Unicode support, only install if not provided by your system / glibc
 * [http://www.swox.com/gmp/ libgmp4] -- arbitrary precision arithmetic
-* libbfd -- universal "Binary File Descriptor" library
+* libbfd -- universal "Binary File Descriptor" library, part of [http://www.gnu.org/software/binutils/ GNU binutils]
 
 
 
@@ -90,7 +90,7 @@ The following is the current (as of July 18, 2006) list of ''direct'' dependenci
 
 = Documentation =
 
-* tetex -- if you want to create the API documentation
+* [http://www.tug.org/teTeX/ TeTeX] -- if you want to create the API documentation
 
 
 [[Category:Development]]

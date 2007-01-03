@@ -152,6 +152,8 @@ I want a better Keychain. I need an architecture and app to securely store not j
 
 Apple indicates that their KeyChain is derived from the open-source Common Data Security Architecture, so such a project would not have to start from scratch. I'm unsure how useful the third-party open-source [http://sourceforge.net/projects/keychain Keychain Framework] would be.
 
+''The above mentioned keychain on SourceForge depends on Apple's own 'Security' framework. I'm not sure how much of it is publicly available (and if so, portable)'' -- cbv
+
 == Text Processing / Office ==
 
 === Abiword (Word Processor) ===

@@ -53,28 +53,19 @@ You can use #if wrappers like:
 
 Chris Vetter shared a tip on the use of your GNUmakefile.preamble with the following line:
 
-<pre>
-ADDITIONAL_OBJCFLAGS += -D$(GNUSTEP_HOST_OS)
-</pre>
+ ADDITIONAL_CPPFLAGS += -D$(GNUSTEP_HOST_OS)
 
 and then the #if wrappers will look like:
 
-<pre>
-#if defined (freebsd)
-...
-#elif defined (netbsdelf)
-...
-#else
-...
-#endif
-</pre>
+ #if defined( freebsd )
+ ...
+ #elif defined( netbsdelf )
+ ...
+ #else
+ ...
+ #endif
 
-In case you're mixing Objective C and plain C files, do not forget to add the CFLAGS:
-
- ADDITIONAL_OBJCFLAGS += -D$(GNUSTEP_HOST_OS)
- ADDITIONAL_CFLAGS += -D$(GNUSTEP_HOST_OS)
-
-To be on the safe side, you may then want to mix the compiler defaults and GNUsteps definitions. It's also good style to add an error or at least a warning in case a particular platform is not (yet) supported.
+To be on the safe side, you may then want to mix the compiler defaults and GNUstep's definitions. It's also good style to add an error or at least a warning in case a particular platform is not (yet) supported.
 
  #if defined( freebsd ) || defined( __FreeBSD__ )
  ...
@@ -86,6 +77,6 @@ To be on the safe side, you may then want to mix the compiler defaults and GNUst
 
 Always keep in mind that not everyone is using your preferred platform and that implementations may vary. This is especially true with respect to the implementation and usage of ''/proc'' on Linux as compared to other systems.
 
-It's much better generating an error (as above) than just assuming you code will work on a different platform. The former will most likely get someone involved in your pet project and have them send in patches for their particular system. The latter will probably just annoy people, especially if your code screws up (on) their system due to differences...
+It's much better generating an error (as mentioned above) than just assuming your code will work on a different platform. The former will most likely get someone involved in your pet project and have them send in patches for their particular system. The latter will probably just annoy people, especially if your code screws up (on) their system due to differences...
 
 [[Category:Snippets]]

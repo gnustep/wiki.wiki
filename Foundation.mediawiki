@@ -90,6 +90,7 @@ You can find the automatically generated API documentation [http://www.gnustep.o
 * [[NSNull]]
 * [[NSNumber]]
 * [[NSNumberFormatter]]
+* [[NSObject]]
 * [[NSOutputStream]]
 * [[NSPipe]]
 * [[NSPort]]

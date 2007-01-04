@@ -101,6 +101,7 @@ You can find the automatically generated API documentation [http://www.gnustep.o
 * [[NSProcessInfo]]
 * [[NSPropertyListSerialization]]
 * [[NSProtocolChecker]]
+* [[NSProxy]]
 * [[NSRecursiveLock]]
 * [[NSRunLoop]]
 * [[NSScanner]]

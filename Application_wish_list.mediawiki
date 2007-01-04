@@ -97,6 +97,8 @@ I see that there was at least an attempt to port mplayer at one point but it see
 
 ''Looks cool, but requires CoreFoundation'' -- cbv
 
+: I'd like to see [http://www.dtek.chalmers.se/groups/dvd/ Ogle] (a DVD player) ported. [[User:Martin|Martin]]
+
 == Networking ==
 
 === ICQ ===

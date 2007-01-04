@@ -24,6 +24,7 @@ You can find the automatically generated API documentation [http://www.gnustep.o
 |-
 |
 
+* [[NSAffineTransform]]
 * [[NSArchiver]]
 * [[NSArray]]
 * [[NSAssertionHandler]]
@@ -81,13 +82,14 @@ You can find the automatically generated API documentation [http://www.gnustep.o
 * [[NSMutableSet]]
 * [[NSMutableString]]
 * [[NSMutableURLRequest]]
+* [[NSNetService]]
+* [[NSNetServiceBrowser]]
 * [[NSNotification]]
 * [[NSNotificationCenter]]
 * [[NSNotificationQueue]]
 * [[NSNull]]
 * [[NSNumber]]
 * [[NSNumberFormatter]]
-* [[NSObject]]
 * [[NSOutputStream]]
 * [[NSPipe]]
 * [[NSPort]]
@@ -98,7 +100,6 @@ You can find the automatically generated API documentation [http://www.gnustep.o
 * [[NSProcessInfo]]
 * [[NSPropertyListSerialization]]
 * [[NSProtocolChecker]]
-* [[NSProxy]]
 * [[NSRecursiveLock]]
 * [[NSRunLoop]]
 * [[NSScanner]]
@@ -130,6 +131,7 @@ You can find the automatically generated API documentation [http://www.gnustep.o
 * [[NSUndoManager]]
 * [[NSUserDefaults]]
 * [[NSValue]]
+* [[NSValueTransformer]]
 * [[NSXMLParser]]
 * [[NXConstantString]]
 

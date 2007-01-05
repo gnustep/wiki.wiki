@@ -95,9 +95,11 @@ It would be nice to see a music or video player with real music/media management
 
 I see that there was at least an attempt to port mplayer at one point but it seems to be dead. Maybe [http://www.videolan.org/ VLC] which does have an OSX version, could be ported.
 
-''Looks cool, but requires CoreFoundation'' -- cbv
+: ''Looks cool, but requires CoreFoundation'' -- cbv
 
-: I'd like to see [http://www.dtek.chalmers.se/groups/dvd/ Ogle] (a DVD player) ported. [[User:Martin|Martin]]
+I'd like to see [http://www.dtek.chalmers.se/groups/dvd/ Ogle] (a DVD player) ported. [[User:Martin|Martin]]
+
+: ''As far as I can see, Ogle (the actual player) doesn't really need porting, only Ogle-gui (the user interface add-on), which is GTK2 based'' -- cbv
 
 == Networking ==
 

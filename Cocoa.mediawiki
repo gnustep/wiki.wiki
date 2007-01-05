@@ -6,7 +6,7 @@ The Predcessor to Cocoa was [[OpenStep]].
 
 ===Cocoa/GNUstep API Compatiblity map===
 
-TBW - to be written - please contribute. What is envisioned for this section is a color-coded compatibility matrix listing all Cocoa API elements, with green for 'should be fully fully compatible', yellow for partially compatible, grey for 'currently incompatible', and red for 'not within the scope of GNUstep, with no current or future plans to implement'
+EnterTheMatrix ( AppKit )
 
 ===Cocoa/GNUstep relationship===
 

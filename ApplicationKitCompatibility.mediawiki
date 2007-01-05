@@ -1,8 +1,8 @@
 {|border="1"
-| Class / method
-| MacOS X version
-| State
-| Comments
+| '''Class / method'''
+| '''MacOS X version'''
+| '''State'''
+| '''Comments'''
 |-
 | CIColor Additions 
 | 10.4 

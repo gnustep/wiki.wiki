@@ -5,7 +5,8 @@ More detailed information can be found at http://developer.apple.com/cocoa/
 The Predcessor to Cocoa was [[OpenStep]].
 
 ===Cocoa/GNUstep API Compatiblity map===
-[ApplicationKitCompatibility|ApplicationKitCompatibility]
+
+[[ApplicationKitCompatibility|Application Kit compatibility]]
 
 ===Cocoa/GNUstep relationship===
 

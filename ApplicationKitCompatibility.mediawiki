@@ -3,11 +3,11 @@
 | '''MacOS X version'''
 | '''State'''
 | '''Comments'''
-|-
+|- style="color:orange;"
 | CIColor Additions 
 | 10.4 
 | not implemented 
-| 
+|
 |}
 
 

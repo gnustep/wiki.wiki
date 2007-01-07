@@ -1,0 +1,7 @@
+{{stub}}
+
+'''NSNetServiceBrowser''' asynchronously lets you discover network domains and, additionally, search for a type of [[NSNetService|network service]]. It sends its delegate a message whenever it discovers a new network service, and whenever a network service goes away.
+
+Each '''NSNetServiceBrowser''' performs one search at a time. So in order to perform multiple searches simultaneously, create multiple instances.
+
+[[Category:Foundation]]

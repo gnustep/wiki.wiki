@@ -1,0 +1,5 @@
+{{stub}}
+
+'''NSNetService''' lets you publish a network service in a domain using multicast DNS. Additionally, it lets you resolve a network service that was discovered by [[NSNetServiceBrowser]].
+
+[[Category:Foundation]]

@@ -4,4 +4,17 @@
 
 Each '''NSNetServiceBrowser''' performs one search at a time. So in order to perform multiple searches simultaneously, create multiple instances.
 
+== How to discover all service types in all domains ==
+
+To discover all service types in all domains use
+
+ NSNetServiceBrowser *browser = [[NSNetServiceBrowser alloc] init];
+ 
+ [browser setDelegate: self];
+ [browser searchForServicesOfType: @"_services._dns-sd._udp."
+                         inDomain: @""];
+
+If you want a specific domain then set domain appropriately.
+
 [[Category:Foundation]]
+[[Category:Snippets]]

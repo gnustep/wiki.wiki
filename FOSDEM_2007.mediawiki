@@ -13,7 +13,7 @@ ToDo:
 * update the plan
 * determine final size and number of posters we can place
 
-== Merchandise and Give-Aways ==
+== Merchandise and Give-Away ==
 
 {| border="1"
 ! Merchandise !! Price !! Number !! Responsible !! Comment
@@ -31,7 +31,7 @@ ToDo:
 | GNUstep booklet || free || 200? || tbd || see download on [[Introduction_to_GNUstep]]
 |}
 
-ToDo:
+To-Do:
 * We have to define how many units of each we have produced and define a reasonable price.
 * We could ask someone who already sells CDs and T-Shirts to give us some - and we return those that have not been sold.
 
@@ -43,15 +43,15 @@ eyes at the booth.
 {| border="1"
 ! System !! Device !! Responsible !! Requirements !! Comments
 |-
-| GNU/Linux || PC wih Linux || tbd || space for PC+Screen || 2xpower, Kensington locker
+| GNU/Linux || PC with Linux || tbd || space for PC+Screen || 2xpower, Kensington locker
 |-
-| BSD || PC wih xBSD || tbd || space for PC+Screen || 2xpower, Kensington locker
+| BSD || PC with BSD || tbd || space for PC+Screen || 2xpower, Kensington locker
 |-
-| Windows|| PC wih Windows || tbd || space for PC+Screen || 2xpower, Kensington locker
+| Windows|| PC with Windows || tbd || space for PC+Screen || 2xpower, Kensington locker
 |-
-| MacOS X || Mac mini ? || tbd || space for Mac+Screen || 2xpower, Kensington locker
+| Mac OS X || Mac mini ? || tbd || space for Mac+Screen || 2xpower, Kensington locker
 |-
-| Linux PDA || Sharp Zaurus || N. Schaller || space for device, 1xpower outlet || confirmed
+| Linux PDA || Sharp Zaurus || N. Schaller || space for device, 1xpower outlet || confirmed
 |}
 
 == Books to Show ==
@@ -66,14 +66,14 @@ We should have some Cocoa and Objective-C training books.
 
 == Posters ==
 
-Posters shoud have size DIN A0 in color.
+Posters should have size DIN A0 in colour.
 
 {| border="1"
 ! Topic !! Size !! Responsible !! Comments
 |-
-| GNUstep banner|| 2m x 30cm? || tbd || 
+| GNUstep banner || 2m x 30cm? || tbd || 
 |-
-| GORM|| DIN A0 || tbd || 
+| [[Gorm]] || DIN A0 || tbd || 
 |-
 | Cross Platform Development || DIN A0 || tbd ||  
 |-
@@ -88,7 +88,7 @@ Someone should take care of
 
 == Who will attend the meeting ==
 
-One of the main reasons people attend the meeting is that you can meet, and talk directly to, other developers, whom you would otherwise meet only virtually (on mailing lists, emails, newsgroups, irc etc). We expect many lead developers and contributors to be present, so if you have never met them, you can't miss this occasion!
+One of the main reasons people attend the meeting is that you can meet, and talk directly to, other developers, whom you would otherwise meet only virtually (on mailing lists, emails, newsgroups, IRC etc.). We expect many lead developers and contributors to be present, so if you have never met them, you shouldn't miss this occasion!
 
 The following is a list of people of GNUstep fame (in alphabetical order of first name) who have confirmed (or denied) that they will be able to join us at the GNUstep meeting at FOSDEM 2007:
 
@@ -101,22 +101,22 @@ The following is a list of people of GNUstep fame (in alphabetical order of firs
 |-
 | Lars S.-Helldorf || yes || -
 |-
-| Nicola Pero ||  yes || gnustep-make
+| Nicola Pero ||  yes || GNUstep-make
 |-
 | Nikolaus Schaller ||  yes || mySTEP
 |-
-| Richard Frith-Macdonald ||  yes || gnustep-base
+| Richard Frith-Macdonald ||  yes || GNUstep-base
 |}
 
 If you plan to join us at the meeting, please let us know here in the wiki. Knowing how many people will attend will help in organizing the event, and will encourage other people to join.
 
 == Who is at the booth ==
-We should have teams of 2 plus one volunteer for fallback if someone can't attend at all. And, please be there!
+We should have teams of 2 plus one volunteer for fall-back if someone can't attend at all. And, please be there!
 
 {| border="1"
-! Day !! Time Slot !! First Name !! Second Name || Fallback
+! Day !! Time Slot !! First Name !! Second Name || Fall-back
 |-
-| Sa 24 Feb 2007 || 09:00 - 10:00 || setup by all responsibles || || 
+| Sa. Feb 24, 2007 || 09:00 - 10:00 || set-up by all responsible || || 
 |-
 |  || 10:00 - 12:00 || N.N. || N.N. || N.N.
 |-
@@ -128,7 +128,7 @@ We should have teams of 2 plus one volunteer for fallback if someone can't atten
 |-
 |  || 18:00 - 18:30 || tear down || ||
 |-
-| Su 25 Feb 2007 || 09:00 - 10:00 || Setup by all responsibles || || 
+| So. Feb 25, 2007 || 09:00 - 10:00 || Set-up by all responsible || || 
 |-
 |  || 10:00 - 12:00 || N.N. || N.N. || N.N.
 |-
@@ -141,12 +141,12 @@ We should have teams of 2 plus one volunteer for fallback if someone can't atten
 |  || 18:00 - 18:30 || tear down || ||
 |}
 
-== Devroom Presentations ==
+== Dev-Room Presentations ==
 
 {| border="1"
 ! Day !! Time Slot !! Author !! Title
 |-
-| Sa 24 Feb 2007 || 13:00 - 14:00 ||  N.N. || History and Future of GNUstep (should be made part of the general FOSDEM presentation track!)
+| Sa. Feb 24, 2007 || 13:00 - 14:00 ||  N.N. || History and Future of GNUstep (should be made part of the general FOSDEM presentation track!)
 |-
 |  || 14:00 - 15:00 || || 
 |-
@@ -156,7 +156,7 @@ We should have teams of 2 plus one volunteer for fallback if someone can't atten
 |-
 |  || 17:00 - 18:00 || moderator? || GNUstep Roadmap, User and Developer Meeting
 |-
-| Sa 24 Feb 2007 || 12:00 - 13:00 ||  || 
+| Sa. Feb 24, 2007 || 12:00 - 13:00 ||  || 
 |-
 |  || 13:00 - 14:00 || || 
 |-
@@ -165,21 +165,21 @@ We should have teams of 2 plus one volunteer for fallback if someone can't atten
 |  || 15:00 - 16:00 || ||
 |}
 
-Note: Does anyone has a projector for the talks ? The Fosdem organisation will gives us one if needed, but having ours would be more convenient (if only to have a good one, remember last year)
+Note: Does anyone have a projector for the talks? The FOSDEM organisation will gives us one if needed, but having our own would be more convenient (if only to have a good one, remember last year)
 
-== Questions / ToDo List ==
+== Questions / To-Do List ==
 
-* How to Secure valuable devices?
+* How to secure valuable devices?
 * How to collect payments? Who is treasurer?
-* Request a Devroom - done
-* Request additional Presentation to the main audience - done (not avilable)
-* Clarify Size of Booth tables, posters with FOSDEM organizers
-* Clarify number and price of Merchandize to create
-* Define Demos
-* Define Posters to show and confirmation
-* who collects Poster's PDFs and takes care of printing them?
-* Define Presentations and get Presenter's confirmations
-* post a Call for Presentations/Demos/Posters/Volunteers to news:gnu.gnustep.discuss - http://groups.google.de/group/gnu.gnustep.discuss/browse_frm/thread/72edf3ed1ab86119/?hl=de#
+* Request a Dev-Room - done
+* Request additional presentation to the main audience - done (not avilable)
+* Clarify size of booth tables, posters with FOSDEM organizers
+* Clarify number and price of merchandise to create
+* Define demonstrations
+* Define posters to show and confirmation
+* Who collects poster's PDFs and takes care of printing them?
+* Define presentations and get presenters' confirmations
+* Post a ''Call for Presentations/Demos/Posters/Volunteers''' to news:gnu.gnustep.discuss - http://groups.google.de/group/gnu.gnustep.discuss/browse_frm/thread/72edf3ed1ab86119/?hl=de#
 
 == Organizing Committee ==
 
@@ -192,21 +192,18 @@ Note: Does anyone has a projector for the talks ? The Fosdem organisation will g
 == Older Material/Thoughts (to be deleted when worked in) ==
 
 === Few ideas ===
-* http://groups.google.com/group/gnu.gnustep.discuss/browse_thread/thread/9580d4fb865bfa4c/f6edba0f74411dec?q=fosdem&rnum=1#f6edba0f74411dec
+* [http://groups.google.com/group/gnu.gnustep.discuss/browse_thread/thread/9580d4fb865bfa4c/f6edba0f74411dec?q=fosdem&rnum=1#f6edba0f74411dec by Sašo Kiselkov]
 
 === Extract ===
-* use Live CD - even rereleased last version
-* Perhaps some GNUstep merchandize, like GNUstep T-shirts, GNUstep mouse pads,
-GNUstep stickers, etc. Though I'm not sure we could so easily afford these yet.
-Quickly lurking through the Internet, I calculated that 20 T-shirts come to
-around 60 EUR, 30 T-shirts to ~85 EUR, and 50 T-shirts around ~130 EUR.
+* use Live CD - even re-released last version
+* Perhaps some GNUstep merchandise, like GNUstep T-shirts, GNUstep mouse pads, GNUstep stickers, etc. Though I'm not sure we could easily afford these yet. Quickly lurking through the Internet, I calculated that 20 T-shirts come to around 60 EUR, 30 T-shirts to ~85 EUR, and 50 T-shirts around ~130 EUR.
 * perform a [Survey]
 
 === Portability demonstration ===
 
 Use several machines side-by side with:
 * GNUstep with Camaelon, and perhaps the Etoile system
-* some Apple hardware for showing that the same apps can run on GNUstep and OSX
+* some Apple hardware for showing that the same applications can run on GNUstep and OSX
 * some Linux machine
 * some BSD machine
 * some x86 hardware to show that GNUstep is even available on Windows

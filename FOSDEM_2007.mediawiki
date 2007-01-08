@@ -179,7 +179,7 @@ Note: Does anyone has a projector for the talks ? The Fosdem organisation will g
 * Define Posters to show and confirmation
 * who collects Poster's PDFs and takes care of printing them?
 * Define Presentations and get Presenter's confirmations
-* post a Call for Presentations/Demos/Posters/Volunteers to news:gnu.gnustep.discuss - done
+* post a Call for Presentations/Demos/Posters/Volunteers to news:gnu.gnustep.discuss - http://groups.google.de/group/gnu.gnustep.discuss/browse_frm/thread/72edf3ed1ab86119/?hl=de#
 
 == Organizing Committee ==
 

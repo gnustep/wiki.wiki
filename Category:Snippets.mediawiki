@@ -2,5 +2,7 @@ This page links to sample code and snippets with tips & tricks.
 
 == Objective-C and OOP Concepts ==
 
+* [http://www.tenon.com/products/codebuilder/Objective-C.shtml Objective-C overview] 
 * [http://www.gmonline.demon.co.uk/cscene/CS7/CS7-05.html A first look at Objective-C] by Noah Roberts
 * [http://www.gmonline.demon.co.uk/cscene/CS8/CS8-03.html Objective-C is fun!] by Adam Fedor
+* [http://objc.toodarkpark.net/ Object-Oriented Programming And The Objective-C Language]

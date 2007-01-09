@@ -4,7 +4,9 @@
 
 Each '''NSNetServiceBrowser''' performs one search at a time. So in order to perform multiple searches simultaneously, create multiple instances.
 
-== How to discover all service types in all domains ==
+== Code chunks ==
+
+=== How to discover all service types in all domains ===
 
 To discover all service types in all domains use
 

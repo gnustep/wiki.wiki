@@ -107,7 +107,7 @@ The following is a list of people of GNUstep fame (in alphabetical order of firs
 |-
 | Richard Frith-Macdonald ||  yes || GNUstep-base
 |-
-| Gürkan Sengün || maybe || http://livecd.gnustep.org
+| Gürkan Sengün || hopefully || http://livecd.gnustep.org
 |}
 
 If you plan to join us at the meeting, please let us know here in the wiki. Knowing how many people will attend will help in organizing the event, and will encourage other people to join.

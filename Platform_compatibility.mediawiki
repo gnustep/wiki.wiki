@@ -32,7 +32,15 @@ The information about Window Maker found there basically also applies if you pla
 * http://www.linuks.mine.nu/gnustep/solaris is one of package sources to create solaris packages for GNUstep.
 * GNUstep-core-1.0, please see http://en.wikibooks.org/wiki/CPAM_with_TWW#GNUstep_and_TWW_HPMS. look for the gnustep-core-1.0.sb and gnustep-core-1.0.pb file for building and packaging information.
 
-=== GNUstep Solaris 10 U3 vmware appliance ===
+=== GNUstep Solaris 10 U2 vmware appliance ===
+
+* [http://developers.sun.com/solaris/downloads/solaris_apps/index.jsp Download sol u2 image], you need to have a Sun site account.
+* You can run this image in VMware server  or vmware player 1.0.3.
+* Install Sun Studio 11 with latest patches.
+* Objective Compiler
+** compile your own
+** get it from blastwave using pkg-get.
+* download all the gnustep tar balls  and follow build instruction.
 
 = OpenSolaris =
 

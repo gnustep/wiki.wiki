@@ -18,7 +18,6 @@ To keep this list as brief as possible, information about these systems can [[Pl
 
 
 = Solaris =
-
 === Intel ===
 
 Move over to http://www.blastwave.org/ or http://www.sunfreeware.com/ to download and install all required [[dependencies]]. (Personally, I recommend the packages from BlastWave which usually are quite up-to-date. Interestingly, they already offer GNUstep-make as a package.)
@@ -33,6 +32,7 @@ The information about Window Maker found there basically also applies if you pla
 * http://www.linuks.mine.nu/gnustep/solaris is one of package sources to create solaris packages for GNUstep.
 * GNUstep-core-1.0, please see http://en.wikibooks.org/wiki/CPAM_with_TWW#GNUstep_and_TWW_HPMS. look for the gnustep-core-1.0.sb and gnustep-core-1.0.pb file for building and packaging information.
 
+=== GNUstep Solaris 10 U3 vmware appliance ===
 
 = OpenSolaris =
 

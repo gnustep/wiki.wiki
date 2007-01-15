@@ -1,6 +1,6 @@
 Steps for releasing the GNUstep core libraries (as well as others):
 
-1. Make sure news.texi and ReleaseNotes.gsdoc files are updated (or NEWS, ANNOUNCE, etc if it is a simple package).
+1. Make sure news.texi and ReleaseNotes.gsdoc files are updated (or NEWS, ANNOUNCE, etc if it is a simple package). If the release is on a stable branch, also update these on the main branch so they are available to read in future releases.
 
 2. Update the 'Version' file with the new version or make sure the top-level GNUmakefile has VERSION set if there is not a separate Version file.
 
@@ -25,14 +25,12 @@ and commit the changed files.
 
 7. Administrative stuff (Note: Admin-only scripts that I use to make this easier are in brackets):
 
-* Sign the packages [gstep-sign] or just use gpg --detach-sign package.tar.gz
-* Upload packages to ftp.gnustep.org [gstep-update, gstep-upload]
-* Install the documentation and copy it to the web repository [update_documentation]
+* Sign the packages. Use gpg --detach-sign package.tar.gz [gstep-sign]
+* Upload packages to ftp.gnustep.org, into the incoming directory [gstep-update].
+* Install the documentation and copy it to the web repository [update_documentation].
 * Update the index.html and resources/downloads.php pages with the news.
 * Commit the web repository.
 * Make an announcement on info-gnustep@gnu.org, etc
-
-''Note: gstep-distribute, gstep-update: must be run as root/sudo''
 
 If the packages are used by the GNUstep umbrella package (runtime or development environment), then the ubrella package should be released too.
 

@@ -1,12 +1,11 @@
 {{stub}}
+
 Following are procedures for installing GNUstep on different Operating Systems.
 * You may also want to take a look at the [[dependencies]].
 
 
 = BSD-based systems =
 To keep this list as brief as possible, information about these systems can [[Platform:BSD|be found here]].
-
-
 
 
 = HP/UX  =
@@ -18,9 +17,10 @@ To keep this list as brief as possible, information about these systems can [[Pl
 
 
 = Solaris =
+
 === Intel ===
 
-Move over to http://www.blastwave.org/ or http://www.sunfreeware.com/ to download and install all required [[dependencies]]. (Personally, I recommend the packages from BlastWave which usually are quite up-to-date. Interestingly, they already offer GNUstep-make as a package.)
+Move over to [http://www.blastwave.org/ BlastWave] or [http://www.sunfreeware.com/ Sun Freeware] to download and install all required [[dependencies]]. (Personally, I recommend the packages from [http://www.blastwave.org/ BlastWave] which usually are quite up-to-date. Interestingly, they already offer GNUstep-make as a package.)
 
 If you follow the installation instructions for GNUstep, you should not run into any problems.
 
@@ -29,32 +29,35 @@ The information about Window Maker found there basically also applies if you pla
 
 === Sparc ===
 
-* http://www.linuks.mine.nu/gnustep/solaris is one of package sources to create solaris packages for GNUstep.
+* http://www.linuks.mine.nu/gnustep/solaris is one of package sources to create Solaris packages for GNUstep.
 * GNUstep-core-1.0, please see http://en.wikibooks.org/wiki/CPAM_with_TWW#GNUstep_and_TWW_HPMS. look for the gnustep-core-1.0.sb and gnustep-core-1.0.pb file for building and packaging information.
 
 === GNUstep Solaris 10 U2 vmware appliance ===
 
 * [http://developers.sun.com/solaris/downloads/solaris_apps/index.jsp Download sol u2 image], you need to have a Sun site account.
-* You can run this image in VMware server  or vmware player 1.0.3.
+* You can run this image in VMware server or VMware player 1.0.3.
 * Install Sun Studio 11 with latest patches.
 * Objective Compiler
 ** compile your own
-** get it from blastwave using pkg-get.
-* download all the gnustep tar balls  and follow build instruction.
+** get it from [http://www.blastwave.org/ BlastWave] using pkg-get.
+* download all the GNUstep tar balls and follow build instruction.
+
 
 = OpenSolaris =
 
-This will be an add-on packages to OpenSolaris distributions using TWW tools to create sparc/intel packages in SVR4 formats. "pkg-inst gnustep-user-1.0 gnustep-developer-1.0 gnustep-apps-1.0" will install GNUstep user,developer and gnustep native applications. pkg-rm will perform the reverse of installation.
+This will be an add-on packages to OpenSolaris distributions using TWW tools to create SPARC/Intel packages in SVR4 formats. "pkg-inst gnustep-user-1.0 gnustep-developer-1.0 gnustep-apps-1.0" will install GNUstep user,developer and GNUstep native applications. pkg-rm will perform the reverse of installation.
 
 It will have a nice name like GNUstep O.S. (OpenSolaris).
 
+
 = Windows =
 
-There are many Unix Environment solutions for windows. Currently GNUstep is using [http://www.mingw.org/ MingW] as its unix environment foundation for Windows.
+There are many Unix Environment solutions for windows. Currently GNUstep is using [http://www.mingw.org/ MingW] as its UNIX environment foundation for Windows.
 
 === MingW ===
 
 See [[Installation on Windows]] for details on MingW setup. Also look at precompiled binary installer, available from [ftp://ftp.gnustep.org/pub/gnustep/binaries/windows/ GNUstep's ftp site].
+
 
 = Others =
 To keep this list as brief as possible, information about these systems can [[Platform:Other|be found here]].

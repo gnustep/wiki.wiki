@@ -19,6 +19,8 @@ and commit the changed files.
 
  make svn-tag
 
+(or 'make svn-tag-stable' if you are making a bugfix release from a stable branch rather than a main release from trunk).
+
 6. Make a source distribution
 
  make svn-dist

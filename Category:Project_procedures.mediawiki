@@ -1,1 +1,3 @@
 Procedures for the GNUstep project development.
+
+[[Category:Development]]

@@ -79,4 +79,4 @@ Always keep in mind that not everyone is using your preferred platform and that 
 
 It's much better generating an error (as mentioned above) than just assuming your code will work on a different platform. The former will most likely get someone involved in your pet project and have them send in patches for their particular system. The latter will probably just annoy people, especially if your code screws up (on) their system due to differences...
 
-[[Category:Snippets]]
+[[Category:Development]]

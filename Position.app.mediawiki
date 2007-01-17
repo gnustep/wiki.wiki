@@ -19,5 +19,5 @@ maintainer = Enrico Sersales |
 relatedlinks =
 * http://www.gnustep.it/enrico/position/ |
 
-category = [[Category:Cartographic Applications]]
+category = [[Category:Science Applications]]
 }}

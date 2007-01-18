@@ -106,6 +106,8 @@ The following is a list of people of GNUstep fame (in alphabetical order of firs
 |-
 | Nicola Pero ||  yes || || || || GNUstep-make
 |-
+| Saso Kiselkov ||  yes || || x || x || ProjectManager
+|-
 | Nikolaus Schaller ||  yes || || x || x || mySTEP
 |-
 | Richard Frith-Macdonald ||  yes || || || || GNUstep-base

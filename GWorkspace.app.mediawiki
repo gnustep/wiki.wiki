@@ -3,7 +3,7 @@ shortdescription = GWorkspace is the official GNUstep workspace manager. |
 
 currentversion = [http://www.gnustep.it/enrico/gworkspace/gworkspace-0.8.4.tar.gz 0.8.4] |
 
-releasedate = January 17, 2006 |
+releasedate = January 17, 2007 |
 
 license = GPL 2.0|
 
@@ -20,7 +20,7 @@ graphics formats not supported by NSImage utilizing Image Magick. The
 following graphics formats are currently supported: art, bmp, cgm, 
 eps, fig, fpx, hpgl, ico, miff, mng, mvg, pbm, pcd, pcl, pcx, pgm, 
 pict, pix, pnm, ppm, psd, rla, rle, svg, tga, wmf, wpg, xbm, xcf, xpm, 
-and xwd. It can also be used to preview Type 1 and Truetype fonts.
+and xwd. It can also be used to preview Type 1 and TrueType fonts.
 * [http://www.gnustep.it/enrico/gworkspace/inspectors/IMImageViewer.tar.gz Download IMImage]
 
 ===== SGContentViewer =====

@@ -1,6 +1,6 @@
 {{Application|
 
-shortdescription = [[Image:EmacsApp.png|thumbnail|Emacs.app browsing the manual]]
+shortdescription = [[Image:EmacsApp.png|frame|Emacs.app browsing the manual]]
 '''Emacs.app''' is a port of GNU Emacs, the ''"extensible, customizable, self-documenting, real-time display editor"'' to OS X and GNUstep. |
 
 currentversion = [http://downloads.sourceforge.net/emacs-app/emacs-23.0.0_NS-9.0rc1.tar.bz2 9.0-rc1]|

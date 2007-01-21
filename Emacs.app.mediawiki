@@ -1,7 +1,7 @@
 {{Application|
 
-shortdescription = [[Image:EmacsApp.png|thumbnail|Emacs.app browsing the manual]]This is GNU Emacs ported to OS X and GNUstep, based on the earlier
-Rhapsody, OPENSTEP, and NeXTSTEP versions. |
+shortdescription = [[Image:EmacsApp.png|thumbnail|Emacs.app browsing the manual]]
+'''Emacs.app''' is a port of GNU Emacs, the ''"extensible, customizable, self-documenting, real-time display editor"'' OS X and GNUstep. |
 
 currentversion = [http://downloads.sourceforge.net/emacs-app/emacs-23.0.0_NS-9.0rc1.tar.bz2 9.0-rc1]|
 
@@ -25,7 +25,9 @@ normal GNUstep or MacOS X application to users.
 
 maintainer = Adrian Robert |
 
-relatedlinks = http://emacs-app.sourceforge.net/ |
+relatedlinks = *[http://emacs-app.sourceforge.net Emacs.app website]
+*[http://www.gnu.org/software/emacs GNU Emacs website]
+*[http://en.wikipedia.org/wiki/Emacs Emacs wikipedia entry]|
 
 category = [[Category:Editor Applications]]
 }}

@@ -2,11 +2,12 @@
 {{Application|
 shortdescription = See the differences between two text files! |
 
-currentversion = 0.3.0 |
+currentversion = [http://ftp.debian.org/debian/pool/main/e/easydiff.app/easydiff.app_0.3.0.orig.tar.gz 0.3.0] |
 
 releasedate = Unknown |
 
-license = GPL2 |
+license = GPL2 
+(EasyDiff is also in the GNUstep svn repository.)|
 
 overview = EasyDiff lets you easily see the differences betweem two text files. |
 

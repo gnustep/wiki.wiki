@@ -3,7 +3,7 @@ shortdescription = Gomoku.app is an extended TicTacToe game for GNUstep.|
 
 currentversion = [http://www.gnustep.it/nicola/Applications/Gomoku/Gomoku-1.2.7.tar.gz 1.2.7]|
 
-releasedate = Unknown|
+releasedate = Apr 21, 2004 (?)|
 
 license = GPL 2.0|
 
@@ -15,7 +15,7 @@ maintainer =
 * [mailto:n.pero@mi.flashnet.it Nicola Pero]|
 
 relatedlinks =
-* http://www.gnustep.it/nicola/Applications/Gomoku/|
+* [http://www.gnustep.it/nicola/Applications/Gomoku Gomoku Website]|
 
 category = [[Category:Games_Applications]]
 }}

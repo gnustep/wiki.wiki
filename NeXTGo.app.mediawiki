@@ -1,13 +1,13 @@
 {{stub}}
 
 {{Application|
-shortdescription = NeXTGo is the classic Go game |
+shortdescription = '''NeXTGo''' is the classic Go game |
 
-currentversion = 3.0 |
+currentversion = [http://savannah.nongnu.org/download/gap/NeXTGo-3.0.tar.gz 3.0] |
 
 releasedate = Nov 5, 2005  |
 
-license = Unknown |
+license = GPL 2 |
 
 overview = < ... > |
 
@@ -16,7 +16,8 @@ features = < ... > |
 maintainer = Gregory John Casamento |
 
 relatedlinks =
-* [http://www.nongnu.org/gap/nextgo/index.html Official Page] |
+* [http://www.nongnu.org/gap/nextgo/index.html Official NeXTGo Page] 
+* [http://www.nongnu.org/gap/index.html GNUstep Application Project]|
 
 category = [[Category:Games Applications]]
 }}

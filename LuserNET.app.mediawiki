@@ -4,10 +4,17 @@ shortdescription = GNUstep news reader. |
 currentversion = [http://web.telia.com/~u42308495/alex/LuserNET/LuserNET-0.4.2.tar.gz 0.4.2] |
 releasedate = Jun 30, 2005 |
 license = GPL |
-overview = < ... > |
-features = < ... > |
+overview = LuserNET is an NNTP-based news reader for GNUstep. |
+features = From the website:
+* Coloring of messages based on quoting depth.
+* Background read-ahead.
+* Intelligent scrolling.
+* Handles multiple servers.
+* Completely asynchronous.
+* Good MIME conformance and handling.
+* Unicode clean. (though the set of supported character sets is somewhat limited)|
 maintainer = Alexander Malmberg |
 relatedlinks =
-* http://web.telia.com/~u42308495/alex/LuserNET/LuserNET.html |
+* [http://web.telia.com/~u42308495/alex/LuserNET/LuserNET.html LuserNET website|
 category = [[Category:Network Applications]]
 }}

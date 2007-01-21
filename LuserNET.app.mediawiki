@@ -15,6 +15,6 @@ features = From the website:
 * Unicode clean. (though the set of supported character sets is somewhat limited)|
 maintainer = Alexander Malmberg |
 relatedlinks =
-* [http://web.telia.com/~u42308495/alex/LuserNET/LuserNET.html LuserNET website|
+* [http://web.telia.com/~u42308495/alex/LuserNET/LuserNET.html LuserNET website]|
 category = [[Category:Network Applications]]
 }}

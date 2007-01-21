@@ -4,7 +4,7 @@ shortdescription = See the differences between two text files! |
 
 currentversion = [http://ftp.debian.org/debian/pool/main/e/easydiff.app/easydiff.app_0.3.0.orig.tar.gz 0.3.0] |
 
-releasedate = Unknown |
+releasedate = Jul 07, 2003 (?) |
 
 license = GPL2 
 (EasyDiff is also in the GNUstep svn repository.)|

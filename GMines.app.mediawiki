@@ -4,17 +4,17 @@
 
 shortdescription = The well-known minesweeper game. |
 
-currentversion = < ... > |
+currentversion = [http://www.gnustep.it/marko/GMines/GMines.tgz ?]|
 
-releasedate = < ... > |
+releasedate = App states release 0.1, July 2002, whilst some source files have ctime Feb 13, 2006 |
 
-license = < ... > |
+license = GPL 2 |
 
-overview = < ... > |
+overview = Minimal implementation of 8x8 minesweeper game. |
 
-features = < ... > |
+features =  |
 
-maintainer = < ... > |
+maintainer = Marko Riedel|
 
 relatedlinks = http://www.gnustep.it/marko/GMines/ |
 

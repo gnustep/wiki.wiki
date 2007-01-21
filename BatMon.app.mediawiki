@@ -7,7 +7,7 @@ currentversion = [http://savannah.nongnu.org/download/gap/batmon-0.2.tar.gz 0.2]
 
 releasedate =  Nov 5, 2005 |
 
-license = Unknown |
+license = GPL 2 |
 
 overview = It displays the current status of the battery (charge/discharge and energy level) as well as some information about the general health of the cell. |
 
@@ -18,7 +18,7 @@ A user-contributed patch to make it work on FreeBSD has been merged in. |
 maintainer =  Gregory John Casamento |
 
 relatedlinks =
-* [http://www.nongnu.org/gap/Batmon/index.html Official Page] |
-
+* [http://www.nongnu.org/gap/Batmon/index.html Official Page] 
+*[http://www.nongnu.org/gap GNUstep Application Project] |
 category = [[Category:Workspace Applications]]
 }}

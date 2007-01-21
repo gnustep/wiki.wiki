@@ -1,21 +1,29 @@
-{{stub}}
-
 {{Application|
 
 shortdescription = This is GNU Emacs ported to OS X and GNUstep, based on the earlier
 Rhapsody, OPENSTEP, and NeXTSTEP versions. |
 
-currentversion = 9.0 |
+currentversion = [http://downloads.sourceforge.net/emacs-app/emacs-23.0.0_NS-9.0rc1.tar.bz2 9.0-rc1]|
 
-releasedate = Sep 27, 2006 |
+releasedate = Dec 24, 2006 |
 
-license = < ... > |
+license = [[GPL]] 2 |
 
-overview = < ... > |
+overview = Emacs for GNUstep and MacOS X is a version of
+GNU Emacs CVS unicode-2 branch (currently planned to be released as
+Emacs 23) which adds support for the GNUstep and MacOS X systems via
+the OpenStep APIs (referred to as "Cocoa" under OS X).
+<font color="#808080">&ndash; From the manual.</font> |
 
-features = < ... > |
+features = This port leaves most of the core functions of Emacs unchanged and is
+fully-compatible with all Emacs Lisp packages, however it has a number
+of step-ish features which do not have any equivalent in Emacs's X11
+interface.  The design aim was to make it look as similar as possible
+to an X application to Emacs Lisp programs and to make it look like a
+normal GNUstep or MacOS X application to users.
+<font color="#808080">&ndash; From the manual.</font> |
 
-maintainer = < ... > |
+maintainer = Adrian Robert |
 
 relatedlinks = http://emacs-app.sourceforge.net/ |
 

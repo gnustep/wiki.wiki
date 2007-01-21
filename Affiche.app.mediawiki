@@ -3,7 +3,7 @@
 {{Application|
 shortdescription = Affiche is a little application that allows people to "stick" little notes on their computer desktop. |
 
-currentversion = 0.6.0 |
+currentversion = [http://www.collaboration-world.com/cgi-bin/project/download.cgi/Affiche-0.6.0.tar.gz?rid=52 0.6.0] |
 
 releasedate = April 15 2002 |
 

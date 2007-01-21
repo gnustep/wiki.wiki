@@ -1,6 +1,6 @@
 {{Application|
 
-shortdescription = This is GNU Emacs ported to OS X and GNUstep, based on the earlier
+shortdescription = [[Image:EmacsApp.png|thumbnail|Emacs.app browsing the manual]]This is GNU Emacs ported to OS X and GNUstep, based on the earlier
 Rhapsody, OPENSTEP, and NeXTSTEP versions. |
 
 currentversion = [http://downloads.sourceforge.net/emacs-app/emacs-23.0.0_NS-9.0rc1.tar.bz2 9.0-rc1]|

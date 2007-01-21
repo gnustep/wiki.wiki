@@ -4,8 +4,11 @@ shortdescription=Cynthiune is the first free and romantic music player for GNUst
 currentversion=[http://organact.mine.nu/~wolfgang/cynthiune/Cynthiune-0.9.5.tar.gz 0.9.5]|
 releasedate=March 31, 2006|
 license=GPL 2.0|
-overview=|
-features=Support for MP3 and OGG files.|
+overview= From the README file:<br/>
+Cynthiune is a free software and romantic music player for GNUstep and MacOSX. [...] For the moment, it looks pretty much like XMMS, Winamp and similar software.
+Even though it has far less features than those, the essential components of a
+usable and user-friendly program are there in my opinion.|
+features= Cynthiune supports mp3, ogg, mod, xm, wav, au, flac, wma, asf ... |
 maintainer=
 * Wolfgang Sourdeau|
 relatedlinks=

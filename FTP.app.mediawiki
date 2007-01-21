@@ -9,7 +9,7 @@ currentversion = [http://download.savannah.gnu.org/releases/gap/FTP-0.1.tar.gz 0
 
 releasedate = Nov 5, 2005 |
 
-license = < ... > |
+license = GPL 2 |
 
 overview = < ... > |
 
@@ -17,7 +17,8 @@ features = < ... > |
 
 maintainer = < ... > |
 
-relatedlinks = http://www.nongnu.org/gap/ftp/index.html |
+relatedlinks = *[http://www.nongnu.org/gap/ftp/index.html FTP.app Website]
+*[http://www.nongnu.org/gap/index.html GNUstep Application Project]|
 
 category = [[Category:Network Applications]]
 }}

@@ -5,7 +5,7 @@ currentversion = [http://sourceforge.net/project/showfiles.php?group_id=71502 v0
 
 releasedate = January 22, 2003 |
 
-license = Unknown |
+license = BSD |
 
 overview = Jobs can be created from simple template projects and can be submitted with a single command to the Zillion Server which in turn will distribute the job amongst the registered clients. No other network resources than the distributed objects (DO) port of the server machine has to be available. |
 

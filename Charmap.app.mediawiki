@@ -8,6 +8,7 @@ overview = < ... > |
 features = < ... > |
 maintainer = Christopher Culver |
 relatedlinks =
-* http://www.nongnu.org/charmap/ |
+* [http://www.nongnu.org/charmap/ Website]
+* [http://savannah.nongnu.org/projects/charmap Savannah project site]|
 category = [[Category:Workspace Applications]]
 }}

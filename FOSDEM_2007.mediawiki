@@ -8,7 +8,7 @@ From Top:
 [[Image:FOSDEM_2007_TOP.png|350px]]
 
 ToDo:
-* request a Stand at FOSDEM organizers
+* request a Stand at FOSDEM organizers - done
 * find out exact dimensions
 * update the plan
 * determine final size and number of posters we can place

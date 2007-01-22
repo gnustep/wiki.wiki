@@ -6,7 +6,7 @@ releasedate = Nov 28, 2004 |
 license = unknown |
 overview = < ... > |
 features = < ... > |
-maintainer = unknown |
+maintainer = Gürkan Sengün |
 relatedlinks =
 * http://www.linuks.mine.nu/displaycalibrator/ |
 category = [[Category:Workspace Applications]]

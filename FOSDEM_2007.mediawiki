@@ -146,15 +146,11 @@ We should have teams of 2 plus one volunteer for fall-back if someone can't atte
 {| border="1"
 ! Day !! Time Slot !! Author !! Title
 |-
-| Sa. Feb 24, 2007 || 13:00 - 14:00 ||  N.N. || History and Future of GNUstep (should be made part of the general FOSDEM presentation track!)
-|-
-|  || 14:00 - 15:00 || || 
+| Sa. Feb 24, 2007 || 14:15 - 15:00 ||  N.N. || History and Future of GNUstep
 |-
 |  || 15:00 - 16:00 || ||
 |-
-|  || 16:00 - 17:00 || ||
-|-
-|  || 17:00 - 18:00 || moderator? || GNUstep Roadmap, User and Developer Meeting
+|  || 16:00 - 18:00 || moderator? || GNUstep Roadmap, User and Developer Meeting
 |-
 | Sa. Feb 24, 2007 || 12:00 - 13:00 ||  || 
 |-

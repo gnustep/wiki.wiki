@@ -1,5 +1,3 @@
-{{stub}}
-
 {{Application|
 shortdescription = Battery Monitor is a battery monitor for laptops. |
 
@@ -18,7 +16,8 @@ A user-contributed patch to make it work on FreeBSD has been merged in. |
 maintainer =  Gregory John Casamento |
 
 relatedlinks =
-* [http://www.nongnu.org/gap/Batmon/index.html Official Page] 
-*[http://www.nongnu.org/gap GNUstep Application Project] |
+* [http://www.nongnu.org/gap/batmon/index.html Official Page] 
+* [http://www.nongnu.org/gap GNUstep Application Project] |
+
 category = [[Category:Workspace Applications]]
 }}

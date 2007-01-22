@@ -8,13 +8,13 @@ currentversion = [http://www.nice.ch/~phip/ImageViewer-0.6.3.tar.gz 0.6.3] |
 
 releasedate = Aug 1, 2003 |
 
-license = < ... > |
+license = GPL 2 |
 
 overview = < ... > |
 
 features = < ... > |
 
-maintainer = < ... > |
+maintainer = Philippe Robert |
 
 relatedlinks = http://www.nice.ch/~phip/softcorner.html#img |
 

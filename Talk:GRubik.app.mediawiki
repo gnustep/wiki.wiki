@@ -1,3 +1,4 @@
 Can it be that the feature list was pasted from a debian page referring to GRubik 1.16 -- the GTK applikation? -- [[User:Pingi|Pingi]] 02:30, 22 January 2007 (CET)
 
 ''Could be, I got them from http://www.freshports.org/games/grubik'' -- cbv
+:O sorry. I seem to have mixed up things yesterday (technically today) -- it was obviously too late for me. This list seems to be original work of Dirk Meyer for this port description. -- [[User:Pingi|Pingi]] 13:33, 22 January 2007 (CET)

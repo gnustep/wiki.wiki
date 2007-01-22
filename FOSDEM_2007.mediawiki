@@ -82,7 +82,6 @@ Posters should have size DIN A0 in colour.
 | ... || DIN A0 || tbd || please propose!
 |}
 Someone should take care of 
-* setting a deadline, 
 * collecting the PDF files from the authors and,
 * have them printed in same quality at a local copy shop.
 

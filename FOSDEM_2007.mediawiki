@@ -116,6 +116,8 @@ The following is a list of people of GNUstep fame (in alphabetical order of firs
 
 If you plan to join us at the meeting, please let us know here in the wiki. Knowing how many people will attend will help in organizing the event, and will encourage other people to join.
 
+If you don't have write access: "If you want to participate, you need to create an account and send a mail with your user name to webmasters [AT] gnustep.org to request write-access"
+
 == Who is at the booth ==
 We should have teams of 2 plus one volunteer for fall-back if someone can't attend at all. And, please be there!
 

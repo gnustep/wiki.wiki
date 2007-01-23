@@ -2,7 +2,7 @@
 
 shortdescription = CodeEditor is a text and code editor. |
 
-currentversion = [http://savannah.nongnu.org/projects/codeeditor/ 0.4.9] |
+currentversion = [http://savannah.nongnu.org/projects/codeeditor/ 0.4.4] |
 
 releasedate = April 08, 2004 |
 

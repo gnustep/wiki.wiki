@@ -8,7 +8,7 @@ currentversion =  [http://www.gnustep.it/enrico/gspdf/gspdf-0.1.tar.gz 0.1]|
 
 releasedate = Jun 30, 2002 (?) |
 
-license = GPL |
+license = GPL 2.0 |
 
 overview = < ... > |
 

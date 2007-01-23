@@ -89,7 +89,8 @@ The following is the current (as of December 27, 2006) list of ''direct'' depend
 
 = Documentation =
 
-* [http://www.tug.org/teTeX/ TeTeX] -- if you want to create the API documentation
+* [http://www.tug.org/teTeX/ TeTeX / texi2pdf] -- if you want to create the API documentation
+* [http://texi2html.cvshome.org/ texi2html]
 
 
 [[Category:Development]]

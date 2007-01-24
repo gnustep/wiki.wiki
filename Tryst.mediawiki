@@ -3,15 +3,15 @@ shortdescription = [[Image:TBrowser.jpg|right|thumbnail|Example screenshot of a 
 
 '''Tryst''' is a ''proof of concept'' implementation of [http://www.apple.com/ Apple]'s [http://www.apple.com/macosx/features/bonjour/ Bonjour] (formerly known as Rendezvous) for GNUstep. |
 
-currentversion = [http://gnustep.dyndns.org/Downloads/ 1.0.8.pl5] |
+currentversion = [http://gnustep.dyndns.org/Downloads/ 1.0.8.pl6] |
 
-releasedate = January 9, 2007 |
+releasedate = January 24, 2007 |
 
 license = Dual BSD/LGPL |
 
 overview = Bonjour allows you to register a network service, such as a printer or file server, so that it can be found by name or browsed for by service type and domain.
 
-Using Tryst, applications can discover what services are available on the network, along with all necessary access information such as name, IP address, and port number for a given service. |
+Using Tryst, applications can publish their own service and discover what services are available on the network, along with all necessary access information such as name, IP address, and port number for a given service. |
 
 features = 
 * Adheres to Apple's specification, therefore fully source-compatible

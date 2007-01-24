@@ -16,7 +16,7 @@ Sounds interesting? Have a look at the more in-depth [[Introduction to GNUstep|i
 
 == Older News ==
 
-[[Application_News|2006]],
+[[Application_News_2006|2006]],
 [[Application_News_2005|2005]],
 [[Application_News_2004|2004]],
 [[Application_News_2003|2003]],

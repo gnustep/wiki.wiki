@@ -157,7 +157,7 @@ The room at out disposal will be AW1.115 (capacity is 31 seats),
 
 Note that on Saturday, it is not possible to use the room before 14:00
 as university courses are being held in all rooms until then.
-For that reason the schedule starts at 14:15, an we'll end at 19:00 on Saturday (instead of 18:00)
+For that reason the schedule starts at 14:15, and will end at 19:00 on Saturday (instead of 18:00)
 
 {| border="1"
 ! Day !! Time Slot !! Author !! Title

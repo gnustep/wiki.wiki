@@ -151,6 +151,14 @@ We should have teams of 2 plus one volunteer for fall-back if someone can't atte
 
 == Dev-Room Presentations ==
 
+The room at out disposal will be AW1.115 (capacity is 31 seats),
+- - Saturday: 14:00 -> 19:00
+- - Sunday:   09:00 -> 18:00
+
+Note that on Saturday, it is not possible to use the room before 14:00
+as university courses are being held in all rooms until then.
+For that reason the schedule starts at 14:15, an we'll end at 19:00 on Saturday (instead of 18:00)
+
 {| border="1"
 ! Day !! Time Slot !! Author !! Title
 |-
@@ -160,7 +168,7 @@ We should have teams of 2 plus one volunteer for fall-back if someone can't atte
 |-
 |  || 16:00 - 18:00 || moderator? || GNUstep Roadmap, User and Developer Meeting
 |-
-| Sa. Feb 24, 2007 || 12:00 - 13:00 ||  || 
+| Sun. Feb 25, 2007 || 12:00 - 13:00 ||  || 
 |-
 |  || 13:00 - 14:00 || || 
 |-

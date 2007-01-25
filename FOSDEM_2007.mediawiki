@@ -40,33 +40,20 @@ To-Do:
 Showing something and let people touch. We need permanently 2 persons to keep some
 eyes at the booth.
 
-{| border="1"
-! System !! Device !! Responsible !! Requirements !! Comments
-|-
-| GNU/Linux || PC with Linux || tbd || space for PC+Screen || 2xpower, Kensington locker
-|-
-| BSD || PC with BSD || tbd || space for PC+Screen || 2xpower, Kensington locker
-|-
-| Windows|| PC with Windows || tbd || space for PC+Screen || 2xpower, Kensington locker
-|-
-| Mac OS X || Mac mini ? || tbd || space for Mac+Screen || 2xpower, Kensington locker
-|-
-| Linux PDA || Sharp Zaurus || N. Schaller || space for device, 1xpower outlet || confirmed
-|}
-
-
 Currently available hardware for the demos:
 
 {| border="1"
-! System !! Device !! Responsible !! Availability !! Comments
+! System !! Device !! Responsible !! Availability !! Requirements !! Comments
 |-
-| GNU/Linux || 533Mhz/256Mb transmeta laptop || Saso Kiselkov || all the time ||
+| Linux PDA || Sharp Zaurus || N. Schaller || all the time || 1xpower || confirmed
+|-
+| GNU/Linux || 533Mhz/256Mb transmeta laptop || Saso Kiselkov || 1xpower || all the time ||
 |- 
-| GNU/Linux || 1.5Ghz laptop || Saso Kiselkov || not all the time || personal laptop 
+| GNU/Linux / Windows || 1.5Ghz laptop || Saso Kiselkov || not all the time || 1xpower || personal laptop 
 |-
-| MacOS X / Linux || ibook g3 600/384Mb || Nicolas Roard || all the time || not sure I can bring it :-/
+| MacOS X / Linux || ibook g3 600/384Mb || Nicolas Roard || all the time || 1xpower || not sure I can bring it :-/
 |-
-| MacOS X / FreeBSD / Linux / Windows || macbook pro 2ghz/2Gb || Nicolas Roard || not all the time || personal laptop
+| MacOS X / FreeBSD / Linux / Windows || macbook pro 2ghz/2Gb || Nicolas Roard || not all the time || 1xpower || personal laptop
 |}
 
 == Books to Show ==

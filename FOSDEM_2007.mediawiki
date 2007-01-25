@@ -105,15 +105,15 @@ The following is a list of people of GNUstep fame (in alphabetical order of firs
 |-
 | Lars S.-Helldorf || yes || || || || -
 |-
-| Saso Kiselkov ||  yes || || x || x || ProjectManager
+| Saso Kiselkov ||  yes || x || x || x || ProjectManager
 |-
-| Quentin Mathé ||  yes || || x || x || Étoilé
+| Quentin Mathé ||  yes || x || x || x || Étoilé
 |-
 | Nicola Pero ||  yes || || || || GNUstep-make
 |-
-| Nicolas Roard ||  yes || || x || x || Étoilé
+| Nicolas Roard ||  yes || x || x || x || Étoilé
 |-
-| Jesse Ross ||  yes || || x || x || Étoilé
+| Jesse Ross ||  yes || x || x || x || Étoilé
 |-
 | Nikolaus Schaller ||  yes || || x || x || mySTEP
 |-

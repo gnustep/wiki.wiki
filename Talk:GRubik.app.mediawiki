@@ -2,3 +2,6 @@ Can it be that the feature list was pasted from a debian page referring to GRubi
 
 ''Could be, I got them from http://www.freshports.org/games/grubik'' -- cbv
 :O sorry. I seem to have mixed up things yesterday (technically today) -- it was obviously too late for me. This list seems to be original work of Dirk Meyer for this port description. -- [[User:Pingi|Pingi]] 13:33, 22 January 2007 (CET)
+
+Not my original work, I took it from the post in the mailing list
+[http://groups.google.com/group/gnu.gnustep.discuss/browse_thread/thread/eabab0a033691747/1468fc971a4ce18d?lnk=st&q=grubik Annoucement]. --[[User:Dinoex|Dinoex]] 21:19, 25 January 2007 (CET)

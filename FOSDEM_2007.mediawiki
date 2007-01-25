@@ -99,17 +99,23 @@ The following is a list of people of GNUstep fame (in alphabetical order of firs
 ! Sunday
 ! Special comments
 |-
+| Richard Frith-Macdonald ||  yes || || || || GNUstep-base
+|-
 | Helge Hess ||  yes || || || || OpenGroupware.org
 |-
 | Lars S.-Helldorf || yes || || || || -
 |-
-| Nicola Pero ||  yes || || || || GNUstep-make
-|-
 | Saso Kiselkov ||  yes || || x || x || ProjectManager
 |-
-| Nikolaus Schaller ||  yes || || x || x || mySTEP
+| Quentin Mathé ||  yes || || x || x || Étoilé
 |-
-| Richard Frith-Macdonald ||  yes || || || || GNUstep-base
+| Nicola Pero ||  yes || || || || GNUstep-make
+|-
+| Nicolas Roard ||  yes || || x || x || Étoilé
+|-
+| Jesse Ross ||  yes || || x || x || Étoilé
+|-
+| Nikolaus Schaller ||  yes || || x || x || mySTEP
 |-
 | Gürkan Sengün || hopefully || || || || http://livecd.gnustep.org
 |}

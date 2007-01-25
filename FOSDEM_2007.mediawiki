@@ -73,11 +73,11 @@ We should have some Cocoa and Objective-C training books.
 |-
 | The NeXT book || Bruce F. Webser || Nicolas Roard
 |-
-| PostScript Language Reference || note: anybody interested ? else I won't take it :) || Nicolas Roard
+| PostScript Language Reference || Adobe Inc., note: anybody interested ? else I might not take it :) || Nicolas Roard
 |-
-| Programming the Display PostScript System with NeXTstep || note: anybody interested ? else I won't take it :) || Nicolas Roard
+| Programming the Display PostScript System with NeXTstep || Adobe Inc.,  note: anybody interested ? else I might not take it :) || Nicolas Roard
 |-
-| OpenStep for Enterprises || note: anybody interested ? else I won't take it :) || Nicolas Roard
+| OpenStep for Enterprises || Nancy Craighill, note: anybody interested ? else I might not take it :) || Nicolas Roard
 |}
 
 == Posters ==

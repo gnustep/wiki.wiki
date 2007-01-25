@@ -115,6 +115,8 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 ! Sunday
 ! Special comments
 |-
+| David Chisnall ||  maybe || || || || Étoilé
+|-
 | Richard Frith-Macdonald ||  yes || || || || GNUstep-base
 |-
 | Helge Hess ||  yes || || || || OpenGroupware.org

@@ -61,7 +61,19 @@ We should have some Cocoa and Objective-C training books.
 {| border="1"
 ! Title !! Author !! Responsible
 |-
-| tbd || tbd || tbd
+| Cocoa in a nutshell || Michael Beam and James Duncan Davidson || Graham Lee
+|-
+| Programming in Objective-C || Stephen Kochan || Graham Lee
+|-
+| Objective-C, précis & Concis (french edition) || Andrew M. Duncan || Nicolas Roard
+|-
+| Cocoa Programming for MacOS X (1st edition) || Aaron Hillegass || Nicolas Roard
+|-
+| NeXTSTEP Programming || Simson L. Garfinkel and Michael K. Mahoney || Nicolas Roard
+|-
+| The NeXT book || Bruce F. Webser || Nicolas Roard
+|-
+| PostScript Language Reference || note: anybody interested ? else I won't take it :) || Nicolas Roard
 |}
 
 == Posters ==

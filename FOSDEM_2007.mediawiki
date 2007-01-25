@@ -58,15 +58,15 @@ eyes at the booth.
 Currently available hardware for the demos:
 
 {| border="1"
-! System !! Device !! Responsible !! Requirements !! Comments
+! System !! Device !! Responsible !! Availability !! Comments
 |-
-| GNU/Linux || 533Mhz/256Mb transmeta laptop || Saso Kiselkov || || could be use all the time
+| GNU/Linux || 533Mhz/256Mb transmeta laptop || Saso Kiselkov || all the time ||
 |- 
-| GNU/Linux || 1.5Ghz laptop || Saso Kiselkov || || personal laptop (not available all the time)
+| GNU/Linux || 1.5Ghz laptop || Saso Kiselkov || not all the time || personal laptop 
 |-
-| MacOS X / Linux || ibook g3600 || Nicolas Roard || || not sure I can bring it; if I can, it will be available all the time
+| MacOS X / Linux || ibook g3600 || Nicolas Roard || all the time || not sure I can bring it :-/
 |-
-| MacOS X / FreeBSD / Linux / Windows || macbook pro 2ghz || Nicolas Roard || || personal laptop (not available all the time)
+| MacOS X / FreeBSD / Linux / Windows || macbook pro 2ghz || Nicolas Roard || not all the time || personal laptop
 |}
 
 == Books to Show ==

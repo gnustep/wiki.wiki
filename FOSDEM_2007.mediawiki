@@ -89,7 +89,7 @@ Someone should take care of
 
 One of the main reasons people attend the meeting is that you can meet, and talk directly to, other developers, whom you would otherwise meet only virtually (on mailing lists, emails, newsgroups, IRC etc.). We expect many lead developers and contributors to be present, so if you have never met them, you shouldn't miss this occasion!
 
-The following is a list of people of GNUstep fame (in alphabetical order of first name) who have confirmed (or denied) that they will be able to join us at the GNUstep meeting at FOSDEM 2007:
+The following is a list of people of GNUstep fame who have confirmed (or denied) that they will be able to join us at the GNUstep meeting at FOSDEM 2007:
 
 {| border="1"
 ! Name

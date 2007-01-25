@@ -35,7 +35,7 @@ To-Do:
 * We have to define how many units of each we have produced and define a reasonable price.
 * We could ask someone who already sells CDs and T-Shirts to give us some - and we return those that have not been sold.
 
-== Demos / Hardware ==
+== Demos ==
 
 Showing something and let people touch. We need permanently 2 persons to keep some
 eyes at the booth.

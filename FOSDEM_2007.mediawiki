@@ -137,6 +137,8 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 |-
 | Jesse Ross ||  yes || x || x || x || Étoilé
 |-
+| Gerold Rupprecht || yes || || x || x || Sponsor Saturday dinner
+|-
 | Nikolaus Schaller ||  yes || || x || x || mySTEP
 |-
 | Gürkan Sengün || hopefully || || || || http://livecd.gnustep.org

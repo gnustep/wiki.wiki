@@ -63,6 +63,8 @@ We should have some Cocoa and Objective-C training books.
 {| border="1"
 ! Title !! Author !! Responsible
 |-
+| Cocoa Programming || Anuish, Buck and Yacktman || Fred Kiefer
+|-
 | Cocoa in a nutshell || Michael Beam and James Duncan Davidson || Graham Lee
 |-
 | Programming in Objective-C || Stephen Kochan || Graham Lee

@@ -198,14 +198,14 @@ Note: Does anyone have a projector for the talks? The FOSDEM organisation will g
 * How to collect payments? Who is treasurer?
 * Request a Dev-Room - done
 * Request additional presentation to the main audience - done (not avilable)
-* Clarify size of booth tables, posters with FOSDEM organizers
-* Clarify number and price of merchandise to create
-* Define demonstrations
-* Define posters to show and confirmation
-* Who collects poster's PDFs and takes care of printing them?
-* Define presentations and get presenters' confirmations
-* Post a ''Call for Presentations/Demos/Posters/Volunteers''' to news:gnu.gnustep.discuss - http://groups.google.de/group/gnu.gnustep.discuss/browse_frm/thread/72edf3ed1ab86119/?hl=de#
-* Collect presentations - done partially
+* Clarify size of booth tables, posters with FOSDEM organizers - same as last year
+* Clarify number and price of merchandise to create - none
+* Define demonstrations - see above
+* Define posters to show and confirmation - same as last year
+* Who collects poster's PDFs and takes care of printing them? - not required
+* Post a ''Call for Presentations/Demos/Posters/Volunteers''' to news:gnu.gnustep.discuss - done: http://groups.google.de/group/gnu.gnustep.discuss/browse_frm/thread/72edf3ed1ab86119/?hl=de#
+* Collect presentations - done
+* Define presentations and get presenters' confirmations - done
 
 == Organizing Committee ==
 

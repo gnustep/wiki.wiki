@@ -9,9 +9,9 @@ From Top:
 
 ToDo:
 * request a Stand at FOSDEM organizers - done
-* find out exact dimensions
-* update the plan
-* determine final size and number of posters we can place
+* find out exact dimensions - same as last year
+* update the plan - one half is GNUstep, the other one is Ogo
+* determine final size and number of posters we can place - no posters
 
 == Merchandise and Give-Away ==
 

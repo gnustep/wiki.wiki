@@ -1,3 +1,9 @@
+=== January 27, 2006 ===
+
+* '''GNUstep [[Foundation|Base]]  1.13.1 released'''
+: One important fix for a possible buffer overrun attack when initialising NSDate objects from strings.  One fix for a serious (crash) bug when initialising the bundles system in an application which has a lot of frameworks linked to it.
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-base-1.13.1.tar.gz Download Base], [http://www.gnustep.org/resources/documentation/Developer/Base/ReleaseNotes/ReleaseNotes.html Base release notes])
+
 === January 27, 2007 ===
 
 * '''[[FOSDEM 2007]] '''

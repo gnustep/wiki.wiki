@@ -183,13 +183,23 @@ For that reason the schedule starts at 14:15, and will end at 19:00 on Saturday 
 |-
 |  || 18:00 - 19:00 || ||
 |-
-| Sun. Feb 25, 2007 || 12:00 - 13:00 ||  Nikolaus Schaller || GNUstep on embedded Devices e.g. Zaurus or Mobile Phones
+| Sun. Feb 25, 2007 || 09:00 - 10:00 ||  || 
+|-
+|  || 10:00 - 11:00 || ||
+|-
+|  || 11:00 - 12:00 || Nikolaus Schaller || GNUstep on embedded Devices e.g. Zaurus or Mobile Phones
+|-
+|  || 12:00 - 13:00 || ||
 |-
 |  || 13:00 - 14:00 || Helge Hess, Marcus Müller || Open Groupware: OGo / JOPE / SOPE
 |-
 |  || 14:00 - 15:00 || Nicolas Roard (Quentin Mathé) || Étoilé: a Desktop Environment
 |-
 |  || 15:00 - 16:00 || Matt Rice (tbc.) || GNUstep Database Library 2
+|-
+|  || 16:00 - 17:00 || ||
+|-
+|  || 17:00 - 18:00 || ||
 |}
 
 Note: Does anyone have a projector for the talks? The FOSDEM organisation will gives us one if needed, but having our own would be more convenient (if only to have a good one, remember last year)

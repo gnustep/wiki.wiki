@@ -14,6 +14,7 @@ ToDo:
 * determine final size and number of posters we can place - no posters
 
 == Merchandise and Give-Away ==
+Plans for merchanidize have been given up. There may be some Give-Aways (brochures).
 
 {| border="1"
 ! Merchandise !! Price !! Number !! Responsible !! Comment

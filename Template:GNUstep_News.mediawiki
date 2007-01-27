@@ -1,3 +1,11 @@
+=== January 27, 2007 ===
+
+* '''[[FOSDEM 2007]] '''
+: Please add your participation status
+: Please add materials and demos you can bring
+: Please look at the Devrom schedule
+: Please spread word that we will be there
+
 === January 24, 2007 ===
 
 * '''[[Tryst]] version 1.0.8.pl6'''

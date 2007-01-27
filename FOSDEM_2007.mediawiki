@@ -175,19 +175,21 @@ For that reason the schedule starts at 14:15, and will end at 19:00 on Saturday 
 {| border="1"
 ! Day !! Time Slot !! Author !! Title
 |-
-| Sa. Feb 24, 2007 || 14:15 - 15:00 ||  N.N. || History and Future of GNUstep
+| Sa. Feb 24, 2007 || 14:15 - 15:00 ||  Nicola Pero || GNUstep development tools: GNUstep-make
 |-
-|  || 15:00 - 16:00 || ||
+|  || 15:00 - 16:00 || Sašo Kiselkov || GNUstep development tools: Project Manager IDE
 |-
-|  || 16:00 - 18:00 || moderator? || GNUstep Roadmap, User and Developer Meeting
+|  || 16:00 - 18:00 || Oliver Langer, Helge Hess || Developer Workshop: What to do with 3rd Party Solutions within the GNUstep Community?
 |-
-| Sun. Feb 25, 2007 || 12:00 - 13:00 ||  || 
+|  || 18:00 - 19:00 || ||
 |-
-|  || 13:00 - 14:00 || || 
+| Sun. Feb 25, 2007 || 12:00 - 13:00 ||  Nikolaus Schaller || GNUstep on embedded Devices e.g. Zaurus or Mobile Phones
 |-
-|  || 14:00 - 15:00 || ||
+|  || 13:00 - 14:00 || Helge Hess, Marcus Müller || Open Groupware: OGo / JOPE / SOPE
 |-
-|  || 15:00 - 16:00 || ||
+|  || 14:00 - 15:00 || Nicolas Roard (Quentin Mathé) || Étoilé: a Desktop Environment
+|-
+|  || 15:00 - 16:00 || Matt Rice (tbc.) || GNUstep Database Library 2
 |}
 
 Note: Does anyone have a projector for the talks? The FOSDEM organisation will gives us one if needed, but having our own would be more convenient (if only to have a good one, remember last year)

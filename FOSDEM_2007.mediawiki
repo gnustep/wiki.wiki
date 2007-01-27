@@ -87,24 +87,12 @@ We should have some Cocoa and Objective-C training books.
 
 == Posters ==
 
-Posters should have size DIN A0 in colour.
-
 {| border="1"
 ! Topic !! Size !! Responsible !! Comments
 |-
-| GNUstep banner || 2m x 30cm? || tbd || 
+| GNUstep banner || 2m x 30cm? || tbd || Resued from last year
 |-
-| [[Gorm]] || DIN A0 || tbd || 
-|-
-| Cross Platform Development || DIN A0 || tbd ||  
-|-
-| embedded GNUstep (mySTEP) || DIN A0 || N. Schaller || confirmed
-|-
-| ... || DIN A0 || tbd || please propose!
 |}
-Someone should take care of 
-* collecting the PDF files from the authors and,
-* have them printed in same quality at a local copy shop.
 
 == Who will attend the meeting ==
 

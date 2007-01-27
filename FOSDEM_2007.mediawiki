@@ -185,7 +185,7 @@ For that reason the schedule starts at 14:15, and will end at 19:00 on Saturday 
 |-
 | Sun. Feb 25, 2007 || 09:00 - 10:00 ||  || 
 |-
-|  || 10:00 - 11:00 || Oliver Langer || FortyTwo – Towards a Semistructured Database System
+|  || 10:00 - 11:00 || Oliver Langer || [[http://www.sourceforge.net/projects/fortytwo FortyTwo]]– Towards a Semistructured Database System
 |-
 |  || 11:00 - 12:00 || Nikolaus Schaller || GNUstep for Embedded Devices e.g. Zaurus or Mobile Phones
 |-

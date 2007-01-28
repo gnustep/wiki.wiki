@@ -193,6 +193,20 @@ Since this session is meant as a workshop, the abstract presented hereby should 
 | Sun. Feb 25, 2007 || 09:00 - 10:00 ||  || 
 |-
 |  || 10:00 - 11:00 || Oliver Langer || [http://www.sourceforge.net/projects/fortytwo FortyTwo] – Towards a Semistructured Database System
+Agenda 
+* About the Project
+  + Motivation
+  + Theoretical Background
+* Architecture
+  + Data- and Servicemodel
+  + Architectural Overview of FortyTwo
+* Positioning
+  + Comparison with other semistructured database systems, with Coredata etc.
+* Showtime
+  + Demonstration
+  + Current State
+* Summary and future Directions
+
 |-
 |  || 11:00 - 12:00 || Nikolaus Schaller || GNUstep for Embedded Devices e.g. Zaurus or Mobile Phones
 The recent announcement of the Apple iPhone which is reported to use Cocoa for the GUI, has again shown that Objective-C and the OpenSTEP system can really be used in embedded devices. Topics to cover in this presentation:

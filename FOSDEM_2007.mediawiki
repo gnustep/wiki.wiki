@@ -59,6 +59,8 @@ Currently available hardware for the demos:
 | tbd || Flatscreen || Gerold Ruprecht ||  || 1xpower || 
 |-
 | MacOS X || macbook || Quentin Mathé || || 1xpower ||
+|-
+| GNU/Linux, WindowsXP, MacOS X || macbook || Richard Frith-Macdonald ||not all the time || 1xpower || personal laptop
 |}
 
 == Books to Show ==

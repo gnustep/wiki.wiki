@@ -195,16 +195,16 @@ Since this session is meant as a workshop, the abstract presented hereby should 
 |  || 10:00 - 11:00 || Oliver Langer || [http://www.sourceforge.net/projects/fortytwo FortyTwo] – Towards a Semistructured Database System
 Agenda 
 * About the Project
-  + Motivation
-  + Theoretical Background
+** Motivation
+** Theoretical Background
 * Architecture
-  + Data- and Servicemodel
-  + Architectural Overview of FortyTwo
+** Data- and Servicemodel
+** Architectural Overview of FortyTwo
 * Positioning
-  + Comparison with other semistructured database systems, with Coredata etc.
+** Comparison with other semistructured database systems, with Coredata etc.
 * Showtime
-  + Demonstration
-  + Current State
+** Demonstration
+** Current State
 * Summary and future Directions
 
 |-

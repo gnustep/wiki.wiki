@@ -188,7 +188,7 @@ The goal of this workshop is to discuss questions dealing with 3rd party solutio
 By starting to identify reasons for “duplicating” code we may shift the discussion to a different perspective and ask ourself, what GNUstep brings to the application programmer? Especially we may work out the requirements of the “typical” GNUstep application programmer.  Collecting all information, thus bringing the potential reasons for “duplicated” codes, plus the capabilities of and the requirements for GNUstep altogether, we may then find out approaches for the handling of 3rd party solutions within the GNUstep community.
 Since this session is meant as a workshop, the abstract presented hereby should be regarded as a collection of hints and all developers are warmly invited to actively participate in the discussion. The session will be moderated and organized by Helge Hess and Oliver Langer.
 |-
-|  || 18:00 - 19:00 || ||
+|  || 18:00 - 19:00 || tba. || to be announced
 |-
 | Sun. Feb 25, 2007 || 09:00 - 10:00 ||  || 
 |-
@@ -216,7 +216,7 @@ The recent announcement of the Apple iPhone which is reported to use Cocoa for t
 * why is it currently run as a separate project (mySTEP)?
 * examples: Sharp Zaurus, Acer n30, Nokia N770, OpenMoko, ...
 |-
-|  || 12:00 - 13:00 || ||
+|  || 12:00 - 13:00 ||  tba. || to be announced
 |-
 |  || 13:00 - 14:00 || Helge Hess, Marcus Müller || Open Groupware: OGo / JOPE / SOPE
 |-
@@ -224,9 +224,9 @@ The recent announcement of the Apple iPhone which is reported to use Cocoa for t
 |-
 |  || 15:00 - 16:00 || Matt Rice (tbc.) || GNUstep Database Library 2
 |-
-|  || 16:00 - 17:00 || ||
+|  || 16:00 - 17:00 ||  tba. || to be announced
 |-
-|  || 17:00 - 18:00 || ||
+|  || 17:00 - 18:00 ||  tba. || to be announced
 |}
 
 Note: Does anyone have a projector for the talks? The FOSDEM organisation will gives us one if needed, but having our own would be more convenient (if only to have a good one, remember last year)

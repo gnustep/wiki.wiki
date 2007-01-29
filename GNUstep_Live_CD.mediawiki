@@ -13,12 +13,9 @@ of Gürkan Sengün, [http://www.linuks.mine.nu/gnustep/ Version 1.0] released on
 
 Bugs reported by Fred Kiefer:
 
-* It took a long time to start up, during this it tried to get a network
-connection via DHCP and also prepared the nfonts. I think the first
-should be switched off and the fonts preprepared.
-* There were no names on the dock icons, making it hard to realise what
-they were standing for.
-* The fonts didn#t display white space.
+* It took a long time to start up, during this it tried to get a network connection via DHCP and also prepared the nfonts. I think the first should be switched off and the fonts preprepared.
+* There were no names on the dock icons, making it hard to realise what they were standing for.
+* The fonts didn't display white space.
 * There were no colour schemas predefined.
 
 ====Feature Requests====

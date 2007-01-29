@@ -11,5 +11,15 @@ of Gürkan Sengün, [http://www.linuks.mine.nu/gnustep/ Version 1.0] released on
 [[Image:menu-bug.png]]
 * Sometimes a PS/2 mouse isn't recognized (differs from boot time to boot time on the same hardware)
 
+Bugs reported by Fred Kiefer:
+
+* It took a long time to start up, during this it tried to get a network
+connection via DHCP and also prepared the nfonts. I think the first
+should be switched off and the fonts preprepared.
+* There were no names on the dock icons, making it hard to realise what
+they were standing for.
+* The fonts didn#t display white space.
+* There were no colour schemas predefined.
+
 ====Feature Requests====
 * it should be obvious how to install GNUSTEP on HD from within the Live CD (ideally by employing a GUI based wizard)

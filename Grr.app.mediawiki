@@ -1,22 +1,30 @@
-{{stub}}
-
 {{Application|
 
 shortdescription = Grr is a RSS Reader application |
 
-currentversion = 0.1 |
+currentversion = [http://www.unix-ag.uni-kl.de/~guenther/downloads/Grr-0.6.2.tar.gz 0.6.2]|
 
-releasedate = < ... > |
+releasedate = Mar 9 2006 |
 
-license = < ... > |
+license = GPL |
 
-overview = < ... > |
+overview = Grr is a reader for RSS news feeds. It is part of the Étoilé project. |
 
-features = < ... > |
+features = From the website:
+* Parsing RSS Feeds
+* Fetching feeds from the web
+* Showing headlines
+* Showing the article's descriptions
+* Serializing obtained feed-information to hard-disk
+* Managing (Adding, removing) feeds
+* Parsing ATOM feeds. (I heard rumours that RSS readers need this feature now.)
+|
 
-maintainer = Guenther Noack |
+maintainer = Günther Noack |
 
-relatedlinks =  http://www.etoile-project.org/ |
+relatedlinks = *[http://www.unix-ag.uni-kl.de/~guenther/rssreader.html Grr website]
+* [http://www.etoile-project.org/etoile/mediawiki/index.php?title=Grr Grr at Étoilé]
+* [http://www.etoile-project.org/ Étoilé project]|
 
 category = [[Category:Network Applications]]
 }}

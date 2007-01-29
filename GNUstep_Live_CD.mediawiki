@@ -13,10 +13,10 @@ of Gürkan Sengün, [http://www.linuks.mine.nu/gnustep/ Version 1.0] released on
 
 Bugs reported by Fred Kiefer:
 
-* It took a long time to start up, during this it tried to get a network connection via DHCP and also prepared the nfonts. I think the first should be switched off and the fonts preprepared.
-* There were no names on the dock icons, making it hard to realise what they were standing for.
-* The fonts didn't display white space.
-* There were no colour schemas predefined.
+* It took a long time to start up, during this it tried to get a network connection via DHCP and also prepared the nfonts. I think the first should be switched off and the fonts preprepared. (Your computer is very slow? Run a DHCP server in the network? Hm yeah maybe the prepreparation is a good idea, wonder how...)
+* There were no names on the dock icons, making it hard to realise what they were standing for. (I can fix that, exit wmaker, and it writes different WMState)
+* The fonts didn't display white space. (Can you provide a screenshot for this?)
+* There were no colour schemas predefined. (Can you provide the schemas and tell where they get on the filesystem?)
 
 ====Feature Requests====
 * it should be obvious how to install GNUSTEP on HD from within the Live CD (ideally by employing a GUI based wizard)

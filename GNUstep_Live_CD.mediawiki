@@ -11,6 +11,7 @@ of Gürkan Sengün, [http://www.linuks.mine.nu/gnustep/ Version 1.0] released on
 * Some menus behave oddly 
 * Some Apps have obvious bugs: 
 ** Cenon: on startup: "NSRangeException Index 0 is out of range 0 (in 'objectAtIndex:')"
+** DBModeler: Inspector Window is offscreen (the titlebar)
 
 [[Image:menu-bug.png]]
 * Sometimes a PS/2 mouse isn't recognized (differs from boot time to boot time on the same hardware)

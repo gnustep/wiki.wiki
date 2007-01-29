@@ -9,6 +9,7 @@ of Gürkan Sengün, [http://www.linuks.mine.nu/gnustep/ Version 1.0] released on
 :: Cynthiune.app, DBModeler.app, Gorm.app, Lynkeos.app, ProjectCenter.app, Scheme.app, UL.app
 * Some windows (for instance in DBModeler.app) can't be accessed since the title bar is offscreen (a seasoned gnustepper knows how to fix this but what about the newbees?)
 * Some menus behave oddly 
+* Some Apps have obvious bugs: Cenon: on startup: "NSRangeException Index 0 is out of range 0 (in 'objectAtIndex:')"
 
 [[Image:menu-bug.png]]
 * Sometimes a PS/2 mouse isn't recognized (differs from boot time to boot time on the same hardware)

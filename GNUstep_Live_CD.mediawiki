@@ -19,4 +19,4 @@ Bugs reported by Fred Kiefer:
 * There were no colour schemas predefined. (Can you provide the schemas and tell where they get on the filesystem?)
 
 ====Feature Requests====
-* it should be obvious how to install GNUSTEP on HD from within the Live CD (ideally by employing a GUI based wizard)
+* it should be obvious how to install GNUSTEP on HD from within the Live CD (ideally by employing a GUI based wizard) (I've got a text file on how to do it, what about you write an installer?)

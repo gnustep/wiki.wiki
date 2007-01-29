@@ -4,19 +4,19 @@
 
 shortdescription = Ink is the GNUstep editor. |
 
-currentversion = 0.1 |
+currentversion = [ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-examples-1.1.0.tar.gz GNUStep Examples 1.1.0]|
 
-releasedate = Unknown, 2000 |
+releasedate = Sep 11, 2006 |
 
-license = GPL |
+license = GPL 2 |
 
-overview = < ... > |
+overview = Ink is a basic editor for rtf(d) and plain text. Its main purpose is to demonstrate how to build a document-centered application by subclassing [[NSDocument]]. |
 
-features = < ... > |
+features = |
 
-maintainer = < ... > |
+maintainer = Fred Kiefer |
 
-relatedlinks = Ink is part of GNUstep. |
+relatedlinks = [http://www.gnustep.org/experience/examples.html GNUStep Examples page]|
 
 category = [[Category:Editor Applications]]
 }}

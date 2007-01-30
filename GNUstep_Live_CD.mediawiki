@@ -35,3 +35,5 @@ Bugs reported by Fred Kiefer:
 : I've got a text file on how to do it, what about you write an installer?
 :: Can you mail me that file? How much is the effort needed to build such an installer (roundabout)?
 ::: Feel free to put it up on a server some where, cause I'd be interested too!  If the procedures aren't too intensive, it could probably be done by FOSDEM with sh scripts.
+
+The file is online and linked to from http://livecd.gnustep.org/ at the Installing part: http://www.linuks.mine.nu/gnustep/install.txt (the only quirk is the CD doesn't have rsync, so apt-get install rsync before you run any of the rsync commands)

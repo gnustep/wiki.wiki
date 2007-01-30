@@ -15,7 +15,7 @@ of Gürkan Sengün, [http://www.linuks.mine.nu/gnustep/ Version 1.0] released on
 * Some Apps have obvious bugs: 
 ** Cenon: on startup: "NSRangeException Index 0 is out of range 0 (in 'objectAtIndex:')"
 ** DBModeler: Inspector Window is offscreen (the titlebar)
-:::I actually think this is fairly normal with GNUstep apps (at least it happens to me all the time).  With most WM all you have to do is hit ATL with the mouse inside the window to move it.
+::I actually think this is fairly normal with GNUstep apps (at least it happens to me all the time).  With most WM all you have to do is hit ATL with the mouse inside the window to move it.
 
 
 Bugs reported by Fred Kiefer:

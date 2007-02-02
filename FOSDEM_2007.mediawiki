@@ -134,7 +134,7 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 |-
 | Nikolaus Schaller ||  yes || || x || x || mySTEP
 |-
-| Gürkan Sengün || hopefully || || || || http://livecd.gnustep.org
+| Gürkan Sengün || yes || || x || x || http://livecd.gnustep.org
 |}
 
 If you plan to join us at the meeting, please let us know here in the wiki (or send a mail to nicolas [at] roard com, I will add you). Knowing how many people will attend will help in organizing the event, and will encourage other people to join.

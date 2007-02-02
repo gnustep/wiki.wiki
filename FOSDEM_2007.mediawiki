@@ -96,7 +96,7 @@ We should have some Cocoa and Objective-C training books.
 {| border="1"
 ! Topic !! Size !! Responsible !! Comments
 |-
-| GNUstep banner || 2m x 30cm? || tbd || Resued from last year
+| GNUstep banner || 2m x 30cm? || tbd || Reused from last year
 |-
 |}
 

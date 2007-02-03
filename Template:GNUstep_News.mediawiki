@@ -1,3 +1,9 @@
+=== February 3, 2006 ===
+
+* '''GNUstep Startup 0.16.1 released'''
+: Incorporates GNUstep Base 1.13.1
+: ([http://www.gnustep.org/resources/Startup.html Startup Page])
+
 === January 27, 2006 ===
 
 * '''GNUstep [[Foundation|Base]]  1.13.1 released'''

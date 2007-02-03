@@ -12,8 +12,9 @@ Can you start them by commandline or the Window Maker menu? Why can they not be 
 * most dock icons show a generic icon at startup and reveal their true nature not before starting the associated application
   Yes this was my fault due to the WMState file of Window Maker is different when it's running or not (pretty sucky, but it's like that).
 * Some menus behave oddly 
-Is this related to GNUstep? Window Maker? Or the versions of them on the CD? This happens a lot more when I have GWorkspace running (which I
+:Is this related to GNUstep? Window Maker? Or the versions of them on the CD? This happens a lot more when I have GWorkspace running (which I
 avoid for this and several other bugs)
+::This is a GNUstep issue!  Happens to me all the time, specially if the application is opened by GWorkspace, which has a while bunch of problems when handling applications (not sure how much of it is due to WindowMaker and how much is GWorkspace's fault).
 ** [[Image:menu-bug.png]]
 * Sometimes a PS/2 mouse isn't recognized (differs from boot time to boot time on the same hardware)
 * Some Apps have obvious bugs: 

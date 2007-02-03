@@ -3,7 +3,11 @@ There are several efforts to create Live CDs of GNUstep
 ==GNUSTEP Live CD==
 of Gürkan Sengün, [http://www.linuks.mine.nu/gnustep/ Version 1.0] released on November 6, 2006
 
+===Notes===
+I think a lot of the bugs listed bellow are caused by GNUstep and WindowMaker, and not the LiveCD itself.  The reason I say this is because I experience some of these issues with my GNUstep installation, and most times I build it from scratch from SVN or stable releases.
+
 ====Bugs====
+
 * Some Apps can't be started from [[GWorkspace]], instead openapp <MyApplication> is required 
 : Which?
 :: Cynthiune.app, DBModeler.app, Gorm.app, Lynkeos.app, ProjectCenter.app, Scheme.app, UL.app
@@ -37,7 +41,7 @@ Bugs reported by Fred Kiefer:
 :::Is it possible that these are not installed? Where should I find those if I have /usr/lib/GNUstep as GNUstep root?
 :::: As far as I know, there's no SystemPreferences package under Debian, which might be why you can't find it.  For some reason Debian packages Preferences (the Backbone program) and not SystemPreferences (the GNUstep program).  SystemPreferences seems to do a little more than Preferences as it's development is active, and I'm not sure if Backbone is.  In my opinion, the only Backbone program worth using is Terminal.app, because Ink can replace TextEdit and SystemPreferences can replace Preferences.
 
-====Feature Requests====
+===Feature Requests===
 * it should be obvious how to install GNUstep on HD from within the Live CD (ideally by employing a GUI based wizard) 
 : I've got a text file on how to do it, what about you write an installer?
 :: Can you mail me that file? How much is the effort needed to build such an installer (roundabout)?

@@ -1,3 +1,8 @@
+=== February 4, 2007 ===
+
+* '''[[Yap.app]] version 0.2'''
+: Rename of GPSText.app to Yap.app (Yet another previewer).
+
 === February 3, 2006 ===
 
 * '''GNUstep Startup 0.16.1 released'''

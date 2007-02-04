@@ -1,0 +1,33 @@
+{{stub}}
+
+{{Application|
+
+shortdescription = A PostScript/PDF previewer and front end to the a2ps text formatting tool. |
+
+currentversion = [http://www.gnustep.it/marko/GPSText/Yap.tgz 0.2] |
+
+releasedate = February 4, 2007 |
+
+license = GPL 2 |
+
+overview = |
+
+features =
+*  extensive use of OOP programming techniques
+* preview PostScript files
+* format text files with a2ps
+* opens files that are listed on the command line for easy previewing
+* set
+** paper size
+** pretty print style
+** prologue
+** encoding 
+: double click on any of these to read a description of the respective feature
+* set a2ps options via an easy-to-use GUI |
+
+maintainer = [mailto:markoriedelde@yahoo.de Marko Riedel] |
+
+relatedlinks = * [http://www.gnustep.it/marko/GPSText/index.html Official Page] |
+
+category = [[Category:TextProcessing Applications]]
+}}

@@ -40,6 +40,7 @@ Bugs reported by Fred Kiefer:
 :: There's some under the Modules/ColorSchemes directory of SystemPreferences in svn.  I'm not 100% sure, but I think they go under $GNUSTEP_SYSTEM_ROOT/Library/Colors.
 :::Is it possible that these are not installed? Where should I find those if I have /usr/lib/GNUstep as GNUstep root?
 :::: As far as I know, there's no SystemPreferences package under Debian, which might be why you can't find it.  For some reason Debian packages Preferences (the Backbone program) and not SystemPreferences (the GNUstep program).  SystemPreferences seems to do a little more than Preferences as it's development is active, and I'm not sure if Backbone is.  In my opinion, the only Backbone program worth using is Terminal.app, because Ink can replace TextEdit and SystemPreferences can replace Preferences.
+::::: I really like the tool "open". TextEdit has several features more that Ink doesn't have. Does Ink handle RTFD, Font ligatures and kerning, Preferences?
 
 ===Feature Requests===
 * it should be obvious how to install GNUstep on HD from within the Live CD (ideally by employing a GUI based wizard) 

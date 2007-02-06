@@ -2,7 +2,7 @@
 {{Application|
 shortdescription = GNUMail is the official GNUstep mail application and a clone of NeXT's Mail.app. |
 
-currentversion = [http://www.collaboration-world.com/cgi-bin/project/download.cgi/GNUMail-1.2.0pre2.tar.gz?rid=103 1.2.0pre3] |
+currentversion = [http://www.collaboration-world.com/cgi-bin/project/download.cgi/GNUMail-1.2.0pre3.tar.gz?rid=103 1.2.0pre3] |
 
 releasedate = February 06, 2007 |
 

@@ -1,3 +1,8 @@
+=== February 6, 2007 ===
+
+* '''[[GNUMail.app]] updated to version 1.2.0pre3'''
+: Lots of new features, bug fixes, refactorings, speed and usability improvements.
+
 === February 4, 2007 ===
 
 * '''[[Yap.app]] version 0.2'''

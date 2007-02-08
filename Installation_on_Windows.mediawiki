@@ -29,7 +29,7 @@ The MINGW32 window appears.
 Type the following:
  mkdir install
  cd install
- svn co svn://svn.gna.org/svn/gnustep/devmodules/core
+ svn co svn://svn.gna.org/svn/gnustep/modules/core
 
 This will download the core GNUstep libraries (make, base, gui and back). You will need to have a copy of SVN installed somewhere on your system.
 

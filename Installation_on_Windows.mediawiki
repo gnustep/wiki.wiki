@@ -20,7 +20,7 @@ Download msysDTK-1.0.1 or later from the same site.  Install it into
 
 Now your MSYS/MinGW system should be setup!  Go around and make sure you know how to use the Unix-like shell.  Log into it and work in it.
 
-== Download gnustep using cvs ==
+== Download gnustep using SVN ==
 
 In windows, go to 
  Start -> All Programs -> mingw -> MSYS ->Msys
@@ -29,19 +29,11 @@ The MINGW32 window appears.
 Type the following:
  mkdir install
  cd install
- export CVS_RSH="ssh"
- cvs -z3 -d:ext:anoncvs@savanah.gnu.org:/cvsroot/gnustep co gnustep
+ svn co svn://svn.gna.org/svn/gnustep/devmodules/core
 
-The following message appears:
-    The authenticity of host 'savanah.gnu.org (199.232.41.3)' can't be established.
-    RSA key fingerprint is 80:5a:b0:0c:ec:93:66:29:49:7e:04:2b:fd:ba:2c:d5.
-    Are you sure you want to continue connecting (yes/no)? 
+This will download the core GNUstep libraries (make, base, gui and back). You will need to have a copy of SVN installed somewhere on your system.
 
-Type the following:
- yes
-
-The latest and greatest gnustep library will download into your home directory/installs/gnustep.
-It took about 10 minutes with a cable modem connection.
+Alternatively, you could download the GNUstep Startup package the main site http://www.gnustep.org. It contains a copy of the core libraries as well (and can be used to automate the installation of an SVN copy as well).
 
 == Install GNUstep make ==
 

@@ -22,5 +22,5 @@ This version of Slackware works the same as the previous (10.2).  Libraries and 
 
 :'''Packages'''
 :Slackware packages have been created and can be found in:
-:* [ftp://ftp.gnustep.org/pub/gnustep/binaries/slackware/ GNUstep FTP] (Please read gnustep.README before installing)
+:* [ftp://ftp.gnustep.org/pub/gnustep/binaries/slackware/ GNUstep FTP] (Please read gnustep-core.README before installing)
 [[Category:Development]]

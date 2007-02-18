@@ -52,8 +52,6 @@ Currently available hardware for the demos:
 |- 
 | GNU/Linux / Windows || 1.5Ghz laptop || Saso Kiselkov || not all the time || 1xpower || personal laptop 
 |-
-| MacOS X / Linux || ibook g3 600/384Mb || Nicolas Roard || all the time || 1xpower || not sure I can bring it :-/
-|-
 | MacOS X / FreeBSD / Linux / Windows || macbook pro 2ghz/2Gb || Nicolas Roard || not all the time || 1xpower || personal laptop
 |-
 | tbd || Flatscreen || Gerold Ruprecht ||  || 1xpower || 

@@ -233,7 +233,7 @@ Note: Does anyone have a projector for the talks? The FOSDEM organisation will g
 
 == Questions / To-Do List ==
 
-* How to secure valuable devices? - there is a hadrware equipment insurance by FOSDEM - BUT ON REGISTRATION ONLY!
+* How to secure valuable devices? - there is a hardware equipment insurance by FOSDEM - BUT ON REGISTRATION ONLY!
 * How to collect payments? Who is treasurer? - not required
 * Request a Dev-Room - done
 * Request additional presentation to the main audience - done (not avilable)

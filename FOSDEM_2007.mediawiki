@@ -116,7 +116,7 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 |-
 | Helge Hess ||  yes || || || || OpenGroupware.org
 |-
-| Lars S.-Helldorf || yes || x || x || x || -
+| Lars S.-Helldorf || yes || x || x || x || 
 -
 | Graham Lee ||  yes || || x || x ||
 |-

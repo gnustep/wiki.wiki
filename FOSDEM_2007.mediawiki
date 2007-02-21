@@ -190,7 +190,7 @@ Since this session is meant as a workshop, the abstract presented hereby should 
 |-
 |  || 18:00 - 19:00 || tba. || to be announced
 |-
-| Sun. Feb 25, 2007 || 09:00 - 10:00 ||  || 
+| Sun. Feb 25, 2007 || 09:00 - 10:00 || Richard Frith-Macdonald || Discussion of base library priorities
 |-
 |  || 10:00 - 11:00 || Oliver Langer || [http://www.sourceforge.net/projects/fortytwo FortyTwo] – Towards a Semistructured Database System
 Agenda 
@@ -224,7 +224,7 @@ The recent announcement of the Apple iPhone which is reported to use Cocoa for t
 |-
 |  || 15:00 - 16:00 || Matt Rice (tbc.) || GNUstep Database Library 2
 |-
-|  || 16:00 - 17:00 ||  tba. || to be announced
+|  || 16:00 - 17:00 ||  Richard Frith-Macdonald. || Discussion of theming integration in the gui
 |-
 |  || 17:00 - 18:00 ||  tba. || to be announced
 |}

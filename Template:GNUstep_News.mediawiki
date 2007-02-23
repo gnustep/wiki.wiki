@@ -1,3 +1,8 @@
+=== February 23, 2007 ===
+
+* '''[[GWorkspace]] version 0.8.5'''
+: Bugfixes and improvements.
+
 === February 6, 2007 ===
 
 * '''[[GNUMail.app]] updated to version 1.2.0pre3'''

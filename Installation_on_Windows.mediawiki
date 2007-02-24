@@ -72,10 +72,13 @@ First make sure to delete the old libobjc files
 
  find /C/xxx/GNUstep/ -iname "libobjc*" -exec rm -i {} \;
 
-Then cd to dev-libs/libobjc in your cvs checkout directory and install it. 
- cd ~/install/gnustep/dev-libs/libobjc 
+Then get GNUstep's libobjc and install it.
+ svn co svn://svn.gna.org/svn/gnustep/modules/dev-libs/libobjc
+ cd libobjc 
  make
  make install
+
+If you don't use SVN, download gnustep-libobjc from ftp://ftp.gnustep.org/pub/gnustep/libs/
 
 == Reinstall GNUstep make (with ObjC this time) ==
 

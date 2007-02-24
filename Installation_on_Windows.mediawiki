@@ -20,7 +20,9 @@ Download msysDTK-1.0.1 or later from the same site.  Install it into
 
 Now your MSYS/MinGW system should be setup!  Go around and make sure you know how to use the Unix-like shell.  Log into it and work in it.
 
-== Download gnustep using SVN ==
+== Download gnustep ==
+=== Via subversion ===
+If you have a copy of SVN (http://subversion.tigris.org/) installed on your system and want to have the most up-to-date version just being worked on, do the following.
 
 In windows, go to 
  Start -> All Programs -> mingw -> MSYS ->Msys
@@ -31,9 +33,14 @@ Type the following:
  cd install
  svn co svn://svn.gna.org/svn/gnustep/modules/core
 
-This will download the core GNUstep libraries (make, base, gui and back). You will need to have a copy of SVN installed somewhere on your system.
+This will download the core GNUstep libraries (make, base, gui and back).
 
-Alternatively, you could download the GNUstep Startup package the main site http://www.gnustep.org. It contains a copy of the core libraries as well (and can be used to automate the installation of an SVN copy as well).
+=== Release tarball ===
+
+Otherwise download from the main site http://www.gnustep.org (or ftp://ftp.gnustep.org/pub/gnustep/core/) the file gnustep-startup-x.yy.z.tar.gz. It contains the core libraries.
+
+To unpack the file type the following into the MSYS window
+ tar zxf gnustep-startup-0.16.1.tar.gz
 
 == Install GNUstep make ==
 

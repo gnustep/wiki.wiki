@@ -96,36 +96,32 @@ gnustep-make should have detected your custom libobjc.
 Download ffcall from the GNUstep website into c:/xxx/msys/1.0/home/Nicola/install
 or from here: ftp://ftp.santafe.edu/pub/gnu/ffcall-1.10.tar.gz,
 and type:
-
  cd ~/install
  tar -zxvf ffcall-1.10.tar.gz
  cd ffcall-1.10
  ./configure --prefix=$GNUSTEP_SYSTEM_ROOT
-    A windows prompt will appear stating that conftest.exe has encountered a problem and needs to close.
 
+A windows prompt will appear stating that conftest.exe has encountered a problem and needs to close.
 Click the [Don't Send] button.
 
-    A second windows prompt will appear stating that conftest.exe has encountered a problem and needs to close.
-
+A second windows prompt will appear stating that conftest.exe has encountered a problem and needs to close.
 Click the [Don't Send] button.
 
-    A third windows prompt will appear stating that conftest.exe has encountered a problem and needs to close.
-
+A third windows prompt will appear stating that conftest.exe has encountered a problem and needs to close.
 Click the [Don't Send] button.
     
-    After much output,  the following will be displayed:
-    
-    configure: creating ./config.status
-    config.status: creating Makefile
-    config.status: creating config.h
+After much output,  the following will be displayed:
+ configure: creating ./config.status
+ config.status: creating Makefile
+ config.status: creating config.h
 
 Type the following:
-
  make
  make install
 
 Note: The configure script of ffcall-1.10 is broken for Windows 2000. You have to apply a patch: http://lists.gnu.org/archive/html/discuss-gnustep/2005-03/msg00258.html
 
+==== Precompiled library ====
 
 Alternatively, a zip containing a precompiled copy of ffcall-1.9 is availabe here: ftp://ftp.gnustep.org/pub/gnustep/binaries/windows/mingw-libs/ffcall-1.9-gnustep.zip
 

@@ -1,6 +1,6 @@
 === February 27, 2007 ===
 
-* '''[[FOSDEM 2007 report]] version 0.8.5'''
+* '''[[FOSDEM 2007 report]]'''
 : What happened with GNUstep at FOSDEM.
 
 === February 23, 2007 ===

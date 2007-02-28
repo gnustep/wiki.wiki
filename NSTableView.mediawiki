@@ -1,4 +1,4 @@
-NSTableView is located within the AppKit (gnustep-gui library) and is used to display tables. It uses a delegate model for getting it's data i.e. you give it an object that provides it with the data it should display.
+NSTableView is located within the AppKit (gnustep-gui library) and is used to display tables. It uses a delegate model for getting its data i.e. you give it an object that provides it with the data it should display.
 
 == Code chunks ==
 

@@ -1,3 +1,5 @@
+GNUstep is a development framework in the first place, not a desktop. There are however some related projects to provide desktop applications based on GNUstep.
+
 * [http://www.nongnu.org/backbone/ Backbone]
 Backbone is an attempt at creating a Really Good Desktop.
 
@@ -6,3 +8,5 @@ Backbone is an attempt at creating a Really Good Desktop.
 
 * [http://www.nongnu.org/gap/  GNUstep Application Project]
 The GNUstep Application Project seeks to develop a comprehensive set of administration and user level tools to make using the GNUstep environment a very pleasant experience.
+
+(See also [[GWorkspace]], and [[:Category:Applications]])

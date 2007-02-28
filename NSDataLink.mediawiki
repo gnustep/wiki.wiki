@@ -3,3 +3,5 @@
 This functionality is ''not'' present in [[Cocoa]], though the open source [http://www.linkbackproject.org/ LinkBack] mimics that behavior.
 
 [http://www.gnustep.org/resources/OpenStepSpec/ApplicationKit/Classes/NSDataLink.html OpenStep specification of NSDataLink]
+
+[[Category:AppKit]]

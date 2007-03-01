@@ -209,26 +209,21 @@ If you didn't install libxml,
 for the gui, download and install the following packages:
 
 [http://sourceforge.net/project/showfiles.php?group_id=23617&package_id=16348&release_id=218220 Download jpeg]
-
-  jpeg-6b-3-bin.zip
-  jpeg-6b-3-dep.zip
-  jpeg-6b-3-lib.zip
+:jpeg-6b-3-bin.zip
+:jpeg-6b-3-dep.zip
+:jpeg-6b-3-lib.zip
 
 [http://sourceforge.net/project/showfiles.php?group_id=23617&package_id=16351 Download tiff]
-
-  tiff-3.7.1-bin.zip
-  tiff-3.7.1-dep.zip
-  tiff-3.7.1-lib.zip
+:tiff-3.7.1-bin.zip
+:tiff-3.7.1-dep.zip
+:tiff-3.7.1-lib.zip
 
 [http://sourceforge.net/project/showfiles.php?group_id=23617&package_id=16183 Download libpng]
+:libpng-1.2.8-bin.zip
+:libpng-1.2.8-dep.zip
+:libpng-1.2.8-lib.zip
 
-  libpng-1.2.8-bin.zip
-  libpng-1.2.8-dep.zip
-  libpng-1.2.8-lib.zip
-
-The process is always the same: download the zip file from the gnuwin32 website, then unzip them into
-
- /C/xxx/msys/1.0/mingw.
+The process is always the same: download the zip file from the gnuwin32 website, then unzip them into '/C/xxx/msys/1.0/mingw'.
 
 == Install GNUstep gui ==
 

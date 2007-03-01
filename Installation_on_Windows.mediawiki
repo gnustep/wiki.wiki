@@ -94,7 +94,7 @@ and type:
  cd ~/install
  tar -zxvf ffcall-1.10.tar.gz
  cd ffcall-1.10
- ./configure --prefix=$GNUSTEP_SYSTEM_ROOT
+ ./configure
 
 A windows prompt will appear stating that conftest.exe has encountered a problem and needs to close.
 Click the [Don't Send] button.

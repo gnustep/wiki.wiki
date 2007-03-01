@@ -12,9 +12,7 @@ The postinstall script should ask you for the mingw location, then detect it and
 
 == Install msys developer toolkit ==
 
-Download msysDTK-1.0.1 or later from the same site.  Install it into
-
- C:/xxx/msys/1.0
+Download msysDTK-1.0.1 or later from the same site.  Install it into 'C:/xxx/msys/1.0'
 
 Now your MSYS/MinGW system should be setup!  Go around and make sure you know how to use the Unix-like shell.  Log into it and work in it.
 

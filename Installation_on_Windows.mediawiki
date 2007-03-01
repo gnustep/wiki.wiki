@@ -61,7 +61,7 @@ Also, set HOMEPATH, HOMEDRIVE and HOME ... add the following lines to your ~/.pr
 
 == Install the ObjC runtime  ==
 
-Actually, recent versions of gcc (3.2+) have a working libobjc on Windows. Nevertheless this step is necessary (at least on Windows 2000) unless you want some strange errors concerning NSAutoreleasePool etc.
+Actually, recent versions of gcc (3.2+) have a working libobjc on Windows. Nevertheless this step is necessary unless you want some strange errors concerning NSAutoreleasePool etc.
 
 First make sure to delete the old libobjc files
 

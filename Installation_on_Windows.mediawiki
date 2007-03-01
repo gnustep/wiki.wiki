@@ -37,7 +37,7 @@ This will download the core GNUstep libraries (make, base, gui and back).
 
 === Release tarball ===
 
-Otherwise download from the main site http://www.gnustep.org (or ftp://ftp.gnustep.org/pub/gnustep/core/) the file gnustep-startup-x.yy.z.tar.gz. It contains the core libraries.
+Otherwise download from the main site http://www.gnustep.org (or ftp://ftp.gnustep.org/pub/gnustep/core/) the file gnustep-startup-x.yy.z.tar.gz. It contains the core libraries. Put it somewhere in your MSYS home folder, i.e. under C:\xxx\msys\1.0\home\yourname\
 
 To unpack the file type the following into the MSYS window
  tar zxf gnustep-startup-0.16.1.tar.gz

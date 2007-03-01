@@ -3,7 +3,7 @@
 == Install MinGW ==
 Download MinGW-3.2.0-rc-3 or later from http://sourceforge.net/projects/mingw Install it into 'C:\xxx\msys\1.0\mingw'
 
-(where /xxx/ is the top-level path you want to use, I use Nicola/GNUstep so I install it into C:\Nicola\GNUstep\msys\1.0\mingw) (earlier versions of MinGW won't work)
+(where xxx is the top-level path you want to use, I use Nicola/GNUstep so I install it into C:\Nicola\GNUstep\msys\1.0\mingw) (earlier versions of MinGW won't work)
 
 == Install msys ==
 

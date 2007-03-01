@@ -231,7 +231,7 @@ Type the following:
 
 == Install GNUstep back ==
 
-go in back, and type:
+cd to core/back and type:
 
   ./configure
   make

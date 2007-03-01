@@ -96,15 +96,8 @@ and type:
  cd ffcall-1.10
  ./configure
 
-A windows prompt will appear stating that conftest.exe has encountered a problem and needs to close.
-Click the [Don't Send] button.
+A windows prompt may appear (several times) stating that conftest.exe has encountered a problem and needs to close. Click the [Don't Send] button.
 
-A second windows prompt will appear stating that conftest.exe has encountered a problem and needs to close.
-Click the [Don't Send] button.
-
-A third windows prompt will appear stating that conftest.exe has encountered a problem and needs to close.
-Click the [Don't Send] button.
-    
 After much output,  the following will be displayed:
  configure: creating ./config.status
  config.status: creating Makefile

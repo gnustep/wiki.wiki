@@ -127,23 +127,18 @@ Unzip it into $GNUSTEP_SYSTEM_ROOT/Library.
 Download the following packages:
 
 [http://sourceforge.net/project/showfiles.php?group_id=23617&package_id=73290 Download libintl]
-
- libintl-0.11.5-2-bin.zip
- libintl-0.11.5-2-lib.zip
+:libintl-0.11.5-2-bin.zip
+:libintl-0.11.5-2-lib.zip
 
 [http://sourceforge.net/project/showfiles.php?group_id=23617&package_id=17090 Download libiconv]
-
- libiconv-1.9.2-1-bin.zip 
- libiconv-1.9.2-1-lib.zip 
+:libiconv-1.9.2-1-bin.zip 
+:libiconv-1.9.2-1-lib.zip 
 
 [http://sourceforge.net/project/showfiles.php?group_id=23617&package_id=16861 Download zlib]
+:zlib-1.2.2-bin.zip
+:zlib-1.2.2-lib.zip
 
- zlib-1.2.2-bin.zip
- zlib-1.2.2-lib.zip
-
-from http://gnuwin32.sourceforge.net, and install them.  To install them, simply unzip them into
-
- /C/xxx/msys/1.0/mingw.
+from http://gnuwin32.sourceforge.net, and install them.  To install them, simply unzip them into '/C/xxx/msys/1.0/mingw'.
 
 == Install XML support ==
 

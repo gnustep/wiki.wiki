@@ -152,7 +152,7 @@ from http://gnuwin32.sourceforge.net, and install them.  To install them, simply
 
 == Install XML support ==
 
-You will have to make some changes to libiconv for libxml to work properly.
+<!---You will have to make some changes to libiconv for libxml to work properly.
 
  cd /mingw/lib
  mkdir backup-libiconv
@@ -165,9 +165,10 @@ If there are no errors:
  rm -r backup-libiconv
 
 I had to compile libiconv from source for this to work (the binaries didn't work with my computer for some reason, and I'm not sure if it normally works.)
+--->
 
 Download the latest version of libxml from [[ftp://xmlsoft.org/libxml2/]].
-
+<!---
  cd libxml2-...
  vim include/libxml/xmlexports.h
 
@@ -201,12 +202,13 @@ in the code. Replace the code below it up to the comment about Cygwin:
  #endif
 
 Save the file, then quit. Then compile normally.
+--->
 
  ./configure
  make
  make install
 
-I never installed to the end with this method (halfway through I just decided to use the installer) but it worked well for me.
+<!---I never installed to the end with this method (halfway through I just decided to use the installer) but it worked well for me.--->
 
 == Install GNUstep base ==
 

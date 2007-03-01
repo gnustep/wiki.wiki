@@ -51,16 +51,11 @@ To unpack the file type the following into the MSYS window
 
 == Setup your GNUstep environment ==
 
-(you will need to do the same every time you start up your MSYS shell to do development)
-
- . /C/xxx/GNUstep/System/Library/Makefiles/GNUstep.sh
-
 Also, set HOMEPATH, HOMEDRIVE and HOME ... add the following lines to your ~/.profile:
 
  export HOMEDRIVE=C:
  export HOMEPATH=/home/Nicola
  export HOME=/C/xxx/msys/1.0/home/Nicola
- . /C/xxx/GNUstep/System/Library/Makefiles/GNUstep.sh
 
 (obviously replacing 'Nicola' with your Login name) (not sure if this setting of HOMEDRIVE etc is really required, will investigate)
 

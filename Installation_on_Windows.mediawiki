@@ -241,6 +241,10 @@ cd to core/back and type:
 
 go in a simple gui application (examples/gui a very good starting point), compile and run it. :-)
 
+Some older makefiles may require that you type
+ . /usr/local/share/GNUstep/Makefiles/GNUstep.sh
+before compiling.
+
 ''based on a mail from Nicola Pero''
 
 = GNUstep .exe installer using Nullsoft's [http://nsis.sourceforge.net/Main_Page NSIS] =

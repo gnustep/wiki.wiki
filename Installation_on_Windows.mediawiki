@@ -45,7 +45,7 @@ To unpack the file type the following into the MSYS window
 == Install GNUstep make ==
 
  cd gnustep/core/make
- ./configure --prefix=/C/xxx/GNUstep
+ ./configure --with-layout=mingw
  make
  make install
 

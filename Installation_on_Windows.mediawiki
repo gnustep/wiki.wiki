@@ -223,7 +223,7 @@ for the gui, download and install the following packages:
 :libpng-1.2.8-dep.zip
 :libpng-1.2.8-lib.zip
 
-The process is always the same: download the zip file from the gnuwin32 website, then unzip them into '/C/xxx/msys/1.0/mingw'.
+The process is always the same: download the zip file from the gnuwin32 website, then unzip them into <tt>C:''xxx''\msys\1.0\mingw</tt>.
 
 == Install GNUstep gui ==
 

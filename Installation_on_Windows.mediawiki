@@ -7,7 +7,7 @@ Download [http://sourceforge.net/project/showfiles.php?group_id=2435&package_id=
 
 == Install msys ==
 
-Download MSYS-1.0.10 or later from the same site.  Install it into C:/xxx/msys/1.0
+Download MSYS-1.0.10 or later from the same site.  Install it into <tt>C:/''xxx''/msys/1.0</tt>
 The postinstall script should ask you for the mingw location, then detect it and be happy that it's there and all is setup properly.
 
 == Install msys developer toolkit ==

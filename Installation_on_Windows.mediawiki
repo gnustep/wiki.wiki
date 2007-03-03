@@ -38,6 +38,8 @@ To unpack the file type the following into the MSYS window
  cd ~/install   #or where you put it
  tar zxf gnustep-startup-0.16.1.tar.gz
 
+<p style="color:red; background-color:yellow;">After these steps you have the most recent installation instructions in the file 'core/make/Documentation/README.MinGW'</p>
+
 == Install GNUstep make ==
 
  cd gnustep/core/make

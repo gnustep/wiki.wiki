@@ -252,17 +252,14 @@ before compiling.
 ''based on a mail from Nicola Pero''
 
 = GNUstep .exe installer using Nullsoft's [http://nsis.sourceforge.net/Main_Page NSIS] =
+Using the binary installer is the easiest way to the GNUstep developement libraries to your PC. Unfortunately the releases are very sporadic.
 
 == install instruction ==
-There are three versions of exe installer for gnustep.
+* Download [ftp://ftp.gnustep.org/pub/gnustep/binaries/windows gnustep installer] and run it.
+* select install binaries
+Now you have an MSYS environment (minimal GNU with shell and basic programs). You can start the shell via Start &rarr; Programs &rarr; GNUstep Developement and begin programming. To start you could download the gnustep examples package.
 
-* Download [ftp://ftp.gnustep.org/pub/gnustep/binaries/windows gnustep NSIS installer ].
-** select copy the binaries.
-
-
-* Download and compile gnustep examples tar ball.
-
-* "openapp GSTest.app" will bring up a screen with GNUstep interface.
+ "openapp GSTest.app" will bring up a screen with GNUstep interface.
 
 = GNUstep MSI installer created  by [http://wix.sourceforge.net/ WiX]  =
 

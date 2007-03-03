@@ -257,9 +257,15 @@ Using the binary installer is the easiest way to the GNUstep developement librar
 == install instruction ==
 * Download [ftp://ftp.gnustep.org/pub/gnustep/binaries/windows gnustep installer] and run it.
 * select install binaries
-Now you have an MSYS environment (minimal GNU with shell and basic programs). You can start the shell via Start &rarr; Programs &rarr; GNUstep Developement and begin programming. To start you could download the gnustep examples package.
+Now you have an MSYS environment (minimal GNU with shell and basic programs). You can start the shell via "Start &rarr; Programs &rarr; GNUstep Developement &rarr; MSYS for GNUstep" and begin programming.
 
- "openapp GSTest.app" will bring up a screen with GNUstep interface.
+To start you could download the gnustep examples package:
+ svn co svn://svn.gna.org/svn/gnustep/modules/usr-apps/examples
+ cd examples/gui/GSTest
+ make
+ openapp ./GSTest.app
+
+Have much fun!
 
 = GNUstep MSI installer created  by [http://wix.sourceforge.net/ WiX]  =
 

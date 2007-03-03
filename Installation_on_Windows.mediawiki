@@ -60,8 +60,9 @@ Also, set HOMEPATH, HOMEDRIVE and HOME ... add the following lines to your ~/.pr
 Actually, recent versions of gcc (3.2+) have a working libobjc on Windows. Nevertheless this step is necessary unless you want some strange errors concerning NSAutoreleasePool etc.
 
 First make sure to delete the old libobjc files
-
- find /C/xxx/GNUstep/ -iname "libobjc*" -exec rm -i {} \;
+ rm -Rf /mingw/lib/gcc/mingw32/3.4.2/include/objc
+ rm -Rf /mingw/lib/libobjc.a
+ rm -Rf /mingw/lib/libobjc.la
 
 Then get GNUstep's libobjc and install it.
  svn co svn://svn.gna.org/svn/gnustep/modules/dev-libs/libobjc

@@ -131,7 +131,7 @@ Download the following packages:
 :zlib-1.2.2-bin.zip
 :zlib-1.2.2-lib.zip
 
-from http://gnuwin32.sourceforge.net, and install them.  To install them, simply unzip them into '/C/xxx/msys/1.0/mingw'.
+from http://gnuwin32.sourceforge.net, and install them.  To install them, simply unzip them into <tt>C:\''xxx''\msys\1.0\mingw</tt>.
 
 == Install XML support ==
 <!---You will have to make some changes to libiconv for libxml to work properly.

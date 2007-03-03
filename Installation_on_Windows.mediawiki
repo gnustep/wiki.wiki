@@ -20,7 +20,7 @@ Now your MSYS/MinGW system should be setup!  Go around and make sure you know ho
 === Via subversion ===
 If you have a copy of SVN (http://subversion.tigris.org/) installed on your system and want to have the most up-to-date version just being worked on, do the following.
 
-In windows, go to 'Start -> All Programs -> mingw -> MSYS ->Msys'.
+In windows, go to 'Start &rarr; All Programs &rarr; mingw &rarr; MSYS &rarr; Msys'.
 The MINGW32 window appears.
 
 Type the following:

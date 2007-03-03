@@ -43,7 +43,7 @@ To unpack the file type the following into the MSYS window
 == Install GNUstep make ==
 
  cd gnustep/core/make
- ./configure
+ ./configure --with-layout=fhs
  make
  make install
 

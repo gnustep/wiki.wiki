@@ -47,7 +47,7 @@ To unpack the file type the following into the MSYS window
  make
  make install
 
-== Setup your GNUstep environment ==
+<!---== Setup your GNUstep environment ==
 
 Also, set HOMEPATH, HOMEDRIVE and HOME ... add the following lines to your ~/.profile:
 
@@ -56,6 +56,7 @@ Also, set HOMEPATH, HOMEDRIVE and HOME ... add the following lines to your ~/.pr
  export HOME=/C/xxx/msys/1.0/home/Nicola
 
 (obviously replacing 'Nicola' with your Login name) (not sure if this setting of HOMEDRIVE etc is really required, will investigate)
+---->
 
 == Install the ObjC runtime  ==
 

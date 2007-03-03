@@ -193,13 +193,13 @@ Save the file, then quit. Then compile normally.
 go in gnustep-base, and type 
 
  cd ~/install/gnustep/core/base
- ./configure --with-layout=fhs
+ ./configure
  make
  make install
 
 If you didn't install libxml,
 
- ./configure --disable-xml --with-layout=fhs
+ ./configure --disable-xml
  make
  make install
 

@@ -76,7 +76,7 @@ If you don't use SVN, download gnustep-libobjc from ftp://ftp.gnustep.org/pub/gn
 go in core/make and reconfigure/recompile again so that gnustep-objc is detected:
  cd ~/install/gnustep/core/make
  make distclean
- ./configure --with-layout=mingw
+ ./configure
  make 
  make install
 

@@ -1,3 +1,20 @@
+= GNUstep .exe installer using Nullsoft's [http://nsis.sourceforge.net/Main_Page NSIS] =
+Using the binary installer is the easiest way to get the GNUstep developement libraries to your PC. Unfortunately the releases are very sporadic.
+
+== Install instructions ==
+* Download [ftp://ftp.gnustep.org/pub/gnustep/binaries/windows gnustep installer] and run it.
+* select install binaries
+Now you have an MSYS environment (minimal GNU with shell and basic programs). You can start the shell via "Start &rarr; Programs &rarr; GNUstep Developement &rarr; MSYS for GNUstep" and begin programming.
+
+<small>To start you could download the gnustep examples package:
+ svn co svn://svn.gna.org/svn/gnustep/modules/usr-apps/examples 
+alternatively download the gnustep-example package from [ftp://ftp.gnustep.org/pub/gnustep/core/ here] and unpack with <code>tar zxf gnustep-examples-1.1.0.tar.gz</code>. To compile/run an example type:
+ cd examples/gui/GSTest
+ make
+ openapp ./GSTest.app
+</small>
+Have much fun!
+
 = Install Windows GNUstep Manually =
 
 == Install MinGW ==
@@ -134,72 +151,21 @@ Download the following packages:
 from http://gnuwin32.sourceforge.net, and install them.  To install them, simply unzip them into <tt>C:\''xxx''\msys\1.0\mingw</tt>.
 
 == Install XML support ==
-<!---You will have to make some changes to libiconv for libxml to work properly.
-
- cd /mingw/lib
- mkdir backup-libiconv
- mv libiconv.la backup-libiconv
- mv libiconv.lib backup-libiconv
- dlltool -D libiconv-2.dll -C -l libiconvlib --export-all-symbols -A ../bin/libiconv-2.dll
-
-If there are no errors:
-
- rm -r backup-libiconv
-
-I had to compile libiconv from source for this to work (the binaries didn't work with my computer for some reason, and I'm not sure if it normally works.)
---->
 Download the latest version of libxml from [ftp://xmlsoft.org/libxml2/].
-<!---
- cd libxml2-...
- vim include/libxml/xmlexports.h
 
-There is a chunk of code in this file you will have to change.
-
-Search for:
-
- Windows platform with GNU compiler
-
-in the code. Replace the code below it up to the comment about Cygwin:
-
- #if defined(_WIN32) && defined(__MINGW32__)
-   #undef XMLPUBFUN
-   #undef XMLPUBVAR
-   #undef XMLCALL
-   #if !defined(LIBXML_STATIC)
-     #define XMLPUBFUN __declspec(dllexport)
-     #define XMLPUBVAR __declspec(dllexport) extern
-   #else
-     #define XMLPUBFUN
-     #if !defined(LIBXML_STATIC)
-       #define XMLPUBVAR __declspec(dllimport) extern
-     #else
-       #define XMLPUBVAR extern
-     #endif
-   #endif
-   #define XMLCALL __cdecl
-   #if !defined _REENTRANT
-     #define _REENTRANT
-   #endif
- #endif
-
-Save the file, then quit. Then compile normally.
---->
  ./configure
  make
  make install
-<!---I never installed to the end with this method (halfway through I just decided to use the installer) but it worked well for me.--->
 
 == Install GNUstep base ==
 
 go in gnustep-base, and type 
-
  cd ~/install/gnustep/core/base
  ./configure
  make
  make install
 
 If you didn't install libxml,
-
  ./configure --disable-xml
  make
  make install
@@ -250,22 +216,6 @@ Some older makefiles may require that you type
 before compiling.
 
 ''based on a mail from Nicola Pero''
-
-= GNUstep .exe installer using Nullsoft's [http://nsis.sourceforge.net/Main_Page NSIS] =
-Using the binary installer is the easiest way to get the GNUstep developement libraries to your PC. Unfortunately the releases are very sporadic.
-
-== install instruction ==
-* Download [ftp://ftp.gnustep.org/pub/gnustep/binaries/windows gnustep installer] and run it.
-* select install binaries
-Now you have an MSYS environment (minimal GNU with shell and basic programs). You can start the shell via "Start &rarr; Programs &rarr; GNUstep Developement &rarr; MSYS for GNUstep" and begin programming.
-
-To start you could download the gnustep examples package:
- svn co svn://svn.gna.org/svn/gnustep/modules/usr-apps/examples
- cd examples/gui/GSTest
- make
- openapp ./GSTest.app
-
-Have much fun!
 
 = GNUstep MSI installer created  by [http://wix.sourceforge.net/ WiX]  =
 

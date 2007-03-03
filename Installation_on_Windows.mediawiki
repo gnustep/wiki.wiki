@@ -252,7 +252,7 @@ before compiling.
 ''based on a mail from Nicola Pero''
 
 = GNUstep .exe installer using Nullsoft's [http://nsis.sourceforge.net/Main_Page NSIS] =
-Using the binary installer is the easiest way to the GNUstep developement libraries to your PC. Unfortunately the releases are very sporadic.
+Using the binary installer is the easiest way to get the GNUstep developement libraries to your PC. Unfortunately the releases are very sporadic.
 
 == install instruction ==
 * Download [ftp://ftp.gnustep.org/pub/gnustep/binaries/windows gnustep installer] and run it.

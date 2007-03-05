@@ -18,10 +18,11 @@ make install
 </pre>
 
 Extra configuration needed every time you use "GNUstep" from a command-line:
+<pre>
 . /usr/GNUstep/System/Library/Makefiles/GNUstep.sh
 or
-source /usr/GNUstep/System/Library/Makefiles/GNUstep.csh
-
+. /usr/GNUstep/System/Library/Makefiles/GNUstep.csh
+</pre>
 
 == Building Library ==
 <pre>

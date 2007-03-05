@@ -18,3 +18,7 @@ relatedlinks = [http://lynkeos.sourceforge.net/ Official Page] |
 
 category = [[Category:Science Applications]]
 }}
+
+Lynkeos is a Mac/Cocoa application.
+ 
+A port under Linux/GNUStep has been done but only for the version 1.2.

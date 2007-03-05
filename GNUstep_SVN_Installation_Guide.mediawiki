@@ -51,4 +51,4 @@ make install
 defaults write NSGlobalDomain GSBackend libgnustep-cairo
 </pre>
 
-You may also need to install package to use default font used by GNUstep. On Debian Etch, install ttf-bitstream-vera package.
+You may also need to install package to use default font used by GNUstep. On Debian Etch, install <tt>ttf-bitstream-vera</tt> package.

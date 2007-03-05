@@ -1,5 +1,5 @@
 === March 5, 2007 ===
-* '''[[FOSDEM 2007 Developer Workshop]]'''
+* '''[[FOSDEM 2007 Results of the Developer Workshop]]'''
 : Results of the developer workshop "3rd Party Solutions within the GNUstep Community" at FOSDEM.
 
 === February 27, 2007 ===

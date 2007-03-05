@@ -9,7 +9,7 @@ Three step are needed to build and install GNUstep from scratch :
 * Minimal configuration.
 
 
-== Building Makefile package: ==
+== Building Makefile package ==
 <pre>
 svn co http://svn.gna.org/svn/gnustep/tools/make/trunk/ gnustep-make
 ./configure --prefix=/usr/GNUstep
@@ -23,7 +23,7 @@ or
 source /usr/GNUstep/System/Library/Makefiles/GNUstep.csh
 
 
-== Building Library: ==
+== Building Library ==
 <pre>
 svn co http://svn.gna.org/svn/gnustep/libs/base/trunk/ gnustep-base
 ./configure
@@ -45,7 +45,7 @@ make
 make install
 </pre>
 
-== Minimal configuration: ==
+== Minimal configuration ==
 <pre>
 defaults write NSGlobalDomain GSBackend libgnustep-cairo
 </pre>

@@ -1,0 +1,22 @@
+{{stub}}
+
+{{Application|
+shortdescription = SimpleAgenda is a simple calender and agenda application. |
+
+currentversion = [http://coyote.octets.fr/pub/gnustep/SimpleAgenda-0.13.tar.gz 0.13] |
+
+releasedate = Mar 03, 2007 |
+
+license = Unknown |
+
+overview = |
+
+features = |
+
+maintainer = Philippe Roussel |
+
+relatedlinks =
+* [http://coyote.octets.fr/pub/gnustep/ Official page] |
+
+category = [[Category:PIM Applications]]
+}}

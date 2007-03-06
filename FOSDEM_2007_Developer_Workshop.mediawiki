@@ -47,7 +47,7 @@ Find below the list of duplicates, issues and solutions. As expected, we were fa
 
 We identified the following reasons:
 * License
-* NIH
+* [http://en.wikipedia.org/wiki/Not_Invented_Here NIH]
 * Historical not available
 * Quality
 * Code sucks

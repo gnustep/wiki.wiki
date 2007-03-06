@@ -23,7 +23,7 @@ For Bourne compatible shells, or
 <pre>
 . /usr/GNUstep/System/Library/Makefiles/GNUstep.csh
 </pre>
-For shells csh or tcsh.
+For csh or tcsh.
 
 == Core Libraries ==
 You will need at least the core libraries in order to run most GNUstep tools and/or applications.

@@ -97,3 +97,5 @@ Additional solutions we worked out:
 * Write the goals of GS and the differences to other projects for the public
 
 = Additional Resources =
+
+The mind map taken during the workshop can be find here: [[Media:2007-fosdem-workshop-3rdparty-solutions-in-gs-results.png]]. Source of this mind map:[[2007-fosdem-workshop-3rdparty-solutions-in-gs-results.mm]]. This mind map can be viewed using FreeMind.

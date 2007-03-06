@@ -1,15 +1,13 @@
-This page is a step-by-step "Howto compile the last svn version of GNUstep".
-It's mainly a short summary of different documents available (and for some too out-of-date).
-Wiki based, I hope this document will be the up-to-date installation guide.
+This page is a step-by-step "How-to compile the latest svn version of GNUstep".  It's mainly a short summary of different documents available.  Wiki based, I hope this document will be the up-to-date installation guide.
 
 == Introduction ==
-Three step are needed to build and install GNUstep from scratch :
-* Building the Makefile package: this set up an environement to build everything else.
-* Building library.
+Three step are needed to build and install GNUstep:
+* Build the Makefile package: sets up an environment for GNUstep;
+* Build core libraries;
 * Minimal configuration.
 
 
-== Building Makefile package ==
+== Makefile Package ==
 <pre>
 svn co http://svn.gna.org/svn/gnustep/tools/make/trunk/ gnustep-make
 ./configure --prefix=/usr/GNUstep
@@ -20,11 +18,16 @@ make install
 Extra configuration needed every time you use "GNUstep" from a command-line:
 <pre>
 . /usr/GNUstep/System/Library/Makefiles/GNUstep.sh
-or
+</pre>
+For Bourne compatible shells, or
+<pre>
 . /usr/GNUstep/System/Library/Makefiles/GNUstep.csh
 </pre>
 
-== Building Library ==
+== Core Libraries ==
+You will need at least the core libraries in order to run most GNUstep tools and/or applications.
+
+=== Base/Foundation Library ===
 <pre>
 svn co http://svn.gna.org/svn/gnustep/libs/base/trunk/ gnustep-base
 ./configure
@@ -32,6 +35,7 @@ make
 make install
 </pre>
 
+=== GUI/AppKit Library ===
 <pre>
 svn co http://svn.gna.org/svn/gnustep/libs/gui/trunk/ gnustep-gui
 ./configure
@@ -39,16 +43,14 @@ make
 make install
 </pre>
 
+=== Backend Library ===
+The most stable GNUstep backend currently is the one dependent on libart, but is no longer actively developed.  The libcairo has become the official backend but is still unstable.
 <pre>
 svn co http://svn.gna.org/svn/gnustep/libs/back/trunk/ gnustep-back
-./configure --enable-graphics=cairo --with-name=cairo --disable-glitz
+./configure --enable-graphics=cairo --disable-glitz
 make
 make install
 </pre>
 
 == Minimal configuration ==
-<pre>
-defaults write NSGlobalDomain GSBackend libgnustep-cairo
-</pre>
-
 You may also need to install package to use default font used by GNUstep. On Debian Etch, install <tt>ttf-bitstream-vera</tt> package.

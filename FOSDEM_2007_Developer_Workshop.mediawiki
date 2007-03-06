@@ -92,6 +92,6 @@ Additional solutions we worked out:
 * Use common repositories for similar projects and migrate step by step
 * Steps/Approaches (project plans, issues with existing software et cetera) should be communicated
 * Use Wiki as a central point for announcements and discussions
-* Wiki of CocoDev works fine and may be a good reference
+* Wiki of [http://www.cocoadev.com/ CocoaDev] works fine and may be a good reference
 * Push more and more to the Wiki and only the musts on the GS web site
 * Write the goals of GS and the differences to other projects for the public

@@ -1,4 +1,6 @@
-This page is a step-by-step "How-to compile the latest svn version of GNUstep".  It's mainly a short summary of different documents available.  Wiki based, I hope this document will be the up-to-date installation guide.
+This page is a step-by-step "How-to compile the latest svn version of GNUstep".  It's mainly a short summary of different documents available.
+
+<b>NOTE:</b> Instruction on installing GNUstep on Windows are available at [[Installation on Windows]].
 
 == Introduction ==
 Three step are needed to build and install GNUstep:
@@ -54,4 +56,4 @@ make install
 </pre>
 
 == Minimal configuration ==
-You may also need to install package to use default font used by GNUstep. On Debian Etch, install <tt>ttf-bitstream-vera</tt> package.
+You may need to install package to use default font used by GNUstep. On Debian Etch, install <tt>ttf-bitstream-vera</tt> package.

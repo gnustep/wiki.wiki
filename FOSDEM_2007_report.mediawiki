@@ -11,8 +11,11 @@ I wasn't able to attend all the presentations, but I can do a summary of what I 
 On saturday, regular university classes were taking place in the developer rooms until 14:15, so the morning was spent manning the booth in the main corridor ... trying to look interesting and suck poor innocent newbie programmers into partaking of the addictive drug which is GNUstep.  Actually, it's quite interesting to answer the questions and instructive to find out that the general conception is still that GNUstep is a desktop or operating system.  A common question is 'is that still going?', so we definitely need more publicity and a clear message.
 
 Nicola's talk on gnustep-make 2.0 was well received.  It took the form of an overview of the history of the make package, Starting with the initial design decisions taken in order to support the objectives of:
+
 1. Supporting the custom, user-friendly filesystem layout pioneered by NeXT and continued by Apple with MacOS-X.
+
 2. Providing an exceptionally simple and fast mechanism to build projects.
+
 Then describing how this has evolved to the current situation where those two functions are cleanly separated and the package is now capable of providing (2) on systems where (1) is not required/desirable.
 As I have tracked the progress of gnustep-make quite closely, I can't really tell which parts will have been new to most people, but the explanation was certainly clear and coherent.
 

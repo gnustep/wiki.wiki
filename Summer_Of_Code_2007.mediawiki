@@ -18,7 +18,7 @@ Here are some ideas -- Feel free to add more
 * '''General Improvements'''
 ** Printing Support (better postcript generation, etc. see [https://savannah.gnu.org/bugs/?16262 bug #16262])
 ** Windows support
-** GNUstepWeb (add script language support, etc)
+** [[GNUstepWeb]] (add script language support, etc)
 ** Finish input server [http://svn.gna.org/viewcvs/gnustep/libs/gui/branches/kazunobu_input_management/ support]
 ** Compare current API with Tiger's API, indicate which classes are missing, and summarize the current status of the existing ones, then work to complete them... ;) The best would be to have a tool which parses all headers (both from Cocoa and GNUstep) and outputs differences in HTML (XML probably too by the way). This would summarize missing classes, missing or partially implemented methods in existing classes and GNUstep-specific extensions. Eventually we should include links to the related documentation on both GNUstep and Cocoa web sites.
 *** That is being done here on the wiki, see [[ApplicationKitCompatibility]] [[User:Martin|Martin]] 08:47, 7 March 2007 (CET)

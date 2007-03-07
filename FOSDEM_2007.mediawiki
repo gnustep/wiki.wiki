@@ -235,6 +235,8 @@ The recent announcement of the Apple iPhone which is reported to use Cocoa for t
 
 Note: Does anyone have a projector for the talks? The FOSDEM organisation will gives us one if needed, but having our own would be more convenient (if only to have a good one, remember last year)
 
+For next year: how it finally took place [[FOSDEM_2007_report]]
+
 == Questions / To-Do List ==
 
 * How to secure valuable devices? - there is a hardware equipment insurance by FOSDEM - BUT ON REGISTRATION ONLY!

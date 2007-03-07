@@ -183,7 +183,7 @@ The agenda as distributed by FOSDEM is here: http://www.fosdem.org/2007/schedule
 {| border="1"
 ! Day !! Time Slot !! Author !! Title
 |-
-| Sa. Feb 24, 2007 || 14:15 - 15:00 ||  Nicola Pero || GNUstep development tools: GNUstep-make
+| Sa. Feb 24, 2007 || 14:15 - 15:00 ||  Nicola Pero || GNUstep development tools: GNUstep-make || [[Media:FOSDEM2007Make-2.0.pdf]]
 |-
 |  || 15:00 - 16:00 || Sašo Kiselkov || GNUstep development tools: Project Manager IDE
 |-
@@ -194,7 +194,7 @@ Since this session is meant as a workshop, the abstract presented hereby should 
 |-
 |  || 18:00 - 19:00 || tba. || to be announced
 |-
-| Sun. Feb 25, 2007 || 09:00 - 10:00 || Richard Frith-Macdonald || Discussion of base library priorities
+| Sun. Feb 25, 2007 || 09:00 - 10:00 || Richard Frith-Macdonald || Discussion of base library priorities ||[[Media:FOSDEM2007BasePriorities.pdf]]
 |-
 |  || 10:00 - 11:00 || Oliver Langer || [http://www.sourceforge.net/projects/fortytwo FortyTwo] – Towards a Semistructured Database System
 Agenda 

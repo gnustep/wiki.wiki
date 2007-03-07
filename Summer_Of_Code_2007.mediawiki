@@ -1,8 +1,6 @@
-== Summer Of Code 2007 ==
-
 The [http://code.google.com/soc/ Summer Of Code] is a Google program that offers student developers stipends to create new freely available programs or to help currently established projects. It would be an excellent opportunity for GNUstep to fund some developments.
 
-
+== Ideas ==
 Here are some ideas -- Feel free to add more
 
 

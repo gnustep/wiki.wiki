@@ -188,7 +188,21 @@
 | 10.4
 | Not Implemented
 | 
-
+|- style="background-color:orange;"
+| <tt>NSBox</tt> / <tt>boxType</tt>
+| 10.0
+| Not Implemented
+| 
+|- style="background-color:orange;"
+| <tt>NSBox</tt> / <tt>setBoxType</tt>
+| 10.0
+| Not Implemented
+| 
+|- style="background-color:orange;"
+| <tt>NSBox</tt> / <tt>setTitle</tt>
+| 10.0
+| Not Implemented
+| 
 |}
 
 

@@ -54,5 +54,5 @@ We need [http://code.google.com/soc/mentorfaq.html mentor(s)] to manage the volu
 
 === Students ===
 
-- Daniel J Farell
-- Fabio Andreoz.
+* Daniel J Farrell
+* Fabio Andreoz.

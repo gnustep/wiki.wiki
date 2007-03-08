@@ -21,10 +21,10 @@ The GNUstep Roadmap represents where the team sees GNUstep going in future relea
     popup/pulldown menu operation ... sometimes (often) popup menus 
        seem to fail to track the mouse, so you can't select their buttons.
     cursor bug?
-    #5871 (Cursor rect handling) 
-    #6152 (Focus problem) 
-    #10825 
-    #10856
+    [https://savannah.gnu.org/bugs/?5871 Cursor rect handling] 
+    [https://savannah.gnu.org/bugs/?6152 Focus problem] 
+    [https://savannah.gnu.org/bugs/?10825 Support for NSColor] 
+    [https://savannah.gnu.org/bugs/?10856 text fields]
 
 
 * Back

@@ -11,6 +11,14 @@ to install GNUstep, X11 and Window Maker.
 The best way to get up-to-date GNUstep packages is to upgrade from ''stable'' to ''testing'' or ''unstable''.  If upgrading to Debian ''unstable'' is not desirable it is possible to simply add the unstable apt lines to the sources.list and specify the distribution when installing the packages, e.g.
  # apt-get install -t unstable gnumail.app
 This method might upgrade some other packages to satisfy dependencies, but will have a much smaller impact on the system since only the packages on which GNUstep depends will be upgraded.
+=== Ubuntu ===
+As Ubuntu is Debian-based you can likewise install gnustep libraries (and their dependencies) via
+ apt-get install gnustep gnustep-devel
+apt will also suggest a lot of apps to install.
+
+==== Install from source: Dependencies ====
+If you want to compile from source install the following packages:
+<tt>gobjc, libx11-dev, libx11-xft, libxmu-dev, libtiff4-dev, libpng12-dev, libungif4-dev, libart-2.0-dev, libxml2-dev, libxslt1-dev, libssl-dev, libgmp3-dev, libffcall1-dev</tt> (universe), and <tt>svn</tt> if you want to download the svn version.
 
 == Slackware ==
 

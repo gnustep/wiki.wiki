@@ -1,1 +1,8 @@
-[http://de.wikipedia.org/wiki/Benutzer:Pingi German Wikipedia account], [http://eo.wikipedia.org/wiki/Vikipediisto:Ingolf Esperanto Wikipedia account]
+Ingolf Jandt. Student of physics. Passion: Singing.
+* [http://de.wikipedia.org/wiki/Benutzer:Pingi German Wikipedia account] ''(German)''
+* [http://eo.wikipedia.org/wiki/Vikipediisto:Ingolf Esperanto Wikipedia account] ''(Esperanto)''
+* [http://www.omm.de/veranstaltungen/musiktheater20062007/W-victoria-und-ihr-husar.html Review of the operetta I currently play, sing and dance in] ''(German)''
+* [http://www.omm.de/veranstaltungen/musiktheater20062007/W-pique-dame.html Review of the opera I last sang in (in choir)] ''(German)''
+* [http://nrw-buehnen.de/spielplan/detailansicht.php?id_event_date=364927&PHPSESSID=3dc98f439db7a6ed866ba73dd6fa9260 Announcement of the opera I'll sing in next (in choir)] ''(German)''
+
+Ok, this all has nothing to do with GNUstep ...

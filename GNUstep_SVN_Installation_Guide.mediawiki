@@ -2,20 +2,20 @@ This page is a step-by-step "How-to compile the latest svn version of GNUstep". 
 
 <b>NOTE:</b> Instruction on installing GNUstep on Windows are available at [[Installation on Windows]].
 
-== Introduction ==
-Three step are needed to build and install GNUstep:
-* Build the Makefile package: sets up an environment for GNUstep;
-* Build core libraries;
-* Minimal configuration.
+== Prerequisits ==
+Make sure to have the libraries mentioned as [[Dependencies]] installed &ndash; from their specific web sites or using your packaging system. (Note that some distris/flavours put header files into separate *-dev or *-devel packages. In this case these must be installed, too!) You may also want to have a look at the article [[Platform compatibility]] for notes on your platform.
 
-
+==Download==
+  svn co http://svn.gna.org/svn/gnustep/modules/core
+See also [[using subversion]].
 == Makefile Package ==
 <pre>
-svn co http://svn.gna.org/svn/gnustep/tools/make/trunk/ gnustep-make
-./configure --prefix=/usr/GNUstep
+cd core/make
+./configure
 make
 make install
 </pre>
+For configurations options see <code>./configure --help</code>. For example <code>./configure --with-layout=fhs</code> enables a more FHS-conformable filesystem layout.
 
 Extra configuration needed every time you use "GNUstep" from a command-line:
 <pre>
@@ -27,33 +27,30 @@ For Bourne compatible shells, or
 </pre>
 For csh or tcsh.
 
-== Core Libraries ==
-You will need at least the core libraries in order to run most GNUstep tools and/or applications.
-
-=== Base/Foundation Library ===
+== Base/Foundation Library ==
 <pre>
-svn co http://svn.gna.org/svn/gnustep/libs/base/trunk/ gnustep-base
+cd core/base
 ./configure
 make
 make install
 </pre>
 
-=== GUI/AppKit Library ===
+== GUI/AppKit Library ==
 <pre>
-svn co http://svn.gna.org/svn/gnustep/libs/gui/trunk/ gnustep-gui
+cd core/gui
 ./configure
 make
 make install
 </pre>
 
-=== Backend Library ===
-The most stable GNUstep backend currently is the one dependent on libart, but is no longer actively developed.  The libcairo has become the official backend but is still unstable.
+== Backend Library ==
+The most stable GNUstep [[backend]] currently is the one dependent on libart, but is no longer actively developed.  The libcairo has become the official backend but is still unstable.
 <pre>
-svn co http://svn.gna.org/svn/gnustep/libs/back/trunk/ gnustep-back
-./configure --enable-graphics=cairo --disable-glitz
+cd core/back
+./configure --enable-graphics=cairo   #for standard backend leave this line out
 make
 make install
 </pre>
 
-== Minimal configuration ==
-You may need to install package to use default font used by GNUstep. On Debian Etch, install <tt>ttf-bitstream-vera</tt> package.
+<!-- put this into platform:linux or sth! == Minimal configuration ==
+You may need to install package to use default font used by GNUstep. On Debian Etch, install <tt>ttf-bitstream-vera</tt> package. -->

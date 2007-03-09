@@ -1,8 +1,8 @@
 These instructions are based on a mail from Lloyd Dupont. You find more recent instructions from Nicola Pero in the file <tt>core/make/Documentation/README.MinGW</tt>. Keep in mind that either ones are experimental. You may have to try out yourself which files you need to ship. The medium-term goal is to provide a separate runtime package that puts libs to a standard place so that it will suffice to zip&deploy the .app directory.
 
-==Preparation of your MinGW GNUstep environment==
+These directions seem to work but have been tested only on Lloyd Dupont's development machine so far &ndash; this has yet to be tested on a test machine without anything installed. (Please update this once someone's tested this!)
 
-These directions seem to work but have been tested only on Lloyd Dupont's development machine so far - this has yet to be tested on a test machine without anything installed. (Please update this once someone's tested this!)
+==Preparation of your MinGW GNUstep environment==
 
 First-off, it is recommended you build GNUstep from SVN yourself using [http://www.gnustep.org/resources/documentation/User/GNUstep/README.MinGW the MinGW README] or following the instructions for [[Installation on Windows]].
 

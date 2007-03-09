@@ -1,4 +1,4 @@
-These instructions are based on a mail from Lloyd Dupont.
+These instructions are based on a mail from Lloyd Dupont. You find more recent instructions from Nicola Pero in the file <tt>core/make/Documentation/README.MinGW</tt>. Keep in mind that either ones are experimental. You may have to try out yourself which files you need to ship. The medium-term goal is to provide a separate runtime package that puts libs to a standard place so that it will suffice to zip&deploy the .app directory.
 
 ==Preparation of your MinGW GNUstep environment==
 

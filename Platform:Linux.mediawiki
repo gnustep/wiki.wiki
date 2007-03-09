@@ -32,3 +32,9 @@ This version of Slackware works the same as the previous (10.2).  Libraries and 
 :Slackware packages have been created and can be found in:
 :* [ftp://ftp.gnustep.org/pub/gnustep/binaries/slackware/ GNUstep FTP] (Please read gnustep-core.README before installing)
 [[Category:Development]]
+
+== Gentoo ==
+To install GNUstep libs and scripts, do
+ emerge gnustep-env
+for more packages related to GNUstep, see [http://packages.gentoo.org/search/?sstring=gnustep here]. 
+For the most recent packages, type <code>ACCEPT_KEYWORDS="~x86" emerge <i>package-name</i></code> (or analogically for your cpu family: <tt>"~sparc"</tt>, <tt>"~ppc"</tt> ...)

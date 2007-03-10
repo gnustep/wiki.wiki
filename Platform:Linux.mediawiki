@@ -40,4 +40,4 @@ This version of Slackware works the same as the previous (10.2).  Libraries and 
 [[Category:Development]]
 
 == SuSE ==
-GNUstep can be installed via YaST. However the packages provided by Richard Stonehouse [http://www.rstonehouse.co.uk/extras/gnustep-general/index.html here] (including installation instructions) may be more recent.
+Packages provided by Richard Stonehouse [http://www.rstonehouse.co.uk/extras/gnustep-general/index.html here] (including installation instructions).

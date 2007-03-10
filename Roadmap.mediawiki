@@ -9,47 +9,37 @@ The GNUstep Roadmap represents where the team sees GNUstep going in future relea
 * Make
 ** Improvements for Windows (''see [[Roadmap to Windows#Make|Make on Windows]]'')
 
-
 * Base
 **  Improvements for Windows (''see [[Roadmap to Windows#Base|Base on Windows]]'')
-
 
 * GUI
 ** Improve printing support.
 ** Stable interface
 ** Correct any severe bugs.
-    popup/pulldown menu operation ... sometimes (often) popup menus 
-       seem to fail to track the mouse, so you can't select their buttons.
-    cursor bug?
-    [https://savannah.gnu.org/bugs/?5871 Cursor rect handling] 
-    [https://savannah.gnu.org/bugs/?6152 Focus problem] 
-    [https://savannah.gnu.org/bugs/?10825 Support for NSColor] 
-    [https://savannah.gnu.org/bugs/?10856 text fields]
-
+** popup/pulldown menu operation ... sometimes (often) popup menus seem to fail to track the mouse, so you can't select their buttons. cursor bug?
+*** [https://savannah.gnu.org/bugs/?5871 Cursor rect handling] 
+*** [https://savannah.gnu.org/bugs/?6152 Focus problem] 
+*** [https://savannah.gnu.org/bugs/?10825 Support for NSColor] 
+*** [https://savannah.gnu.org/bugs/?10856 text fields]
 
 * Back
 **  Better Windows Support (''see [[Roadmap to Windows#Gui|Gui on Windows]]'')
 **  Focus issues
-**    Reliable window manager/desktop interaction: several target WM?
-      1. window manager interaction ... I want clicking on windows to 
-         work *reliably*, so that when I click on any GNUstep window
-        a. The application activates (shows its menu and panels, and raises the window clicked on).
-        b. The clicked window starts accepting keyboard input
-        c. any other GNUstep application deactivates (hides its menu and panels)
-
+**    Reliable window manager/desktop interaction: several target WM? -- window manager interaction ... I want clicking on windows to work <i>reliably</i>, so that when I click on any GNUstep window:
+*# The application activates (shows its menu and panels, and raises the window clicked on).
+*# The clicked window starts accepting keyboard input
+*# any other GNUstep application deactivates (hides its menu and panels)
 
 * Development Environment:
 **  Gorm 1.1.x
 **  ProjectCenter 0.4.x
 
-
 * User apps
 **  GWorkspace 0.8.x
 **  Need more basic user apps
-    GNUMail, GWorkspace, Terminal, Preferences, TextEdit, others?
-      Contribute as subprojects for more accessibility or at least mirror?
-      Common data formats and DnD.
-
+*** GNUMail, GWorkspace, Terminal, Preferences, TextEdit, others?
+*** Contribute as subprojects for more accessibility or at least mirror?
+*** Common data formats and DnD.
 
 * Packaging
 **  Package name, like GNUstep 1.0 for everything...

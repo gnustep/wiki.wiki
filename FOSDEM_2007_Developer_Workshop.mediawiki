@@ -79,7 +79,7 @@ Due to limited time we were not able to work out the reasons for the other dupli
 == Solutions ==
 
 Solutions being stated:
-* libFoundation team is willing to merge their project with gnustep
+* OGo will use gnustep-base
 * myStep team is putting efforts in merging/exchanging (at least partially)  with gnustep
 
 Ideas mentioned for handling such merges:

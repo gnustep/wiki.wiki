@@ -13,7 +13,7 @@ The best way to get up-to-date GNUstep packages is to upgrade from ''stable'' to
 This method might upgrade some other packages to satisfy dependencies, but will have a much smaller impact on the system since only the packages on which GNUstep depends will be upgraded.
 === Ubuntu ===
 As Ubuntu is Debian-based you can likewise install gnustep libraries (and their dependencies) via
- apt-get install gnustep gnustep-devel
+ sudo apt-get install gnustep gnustep-devel
 apt will also suggest a lot of apps to install.
 
 ==== Install from source: Dependencies ====

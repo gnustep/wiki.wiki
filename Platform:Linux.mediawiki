@@ -20,6 +20,12 @@ apt will also suggest a lot of apps to install.
 If you want to compile from source install the following packages:
 <tt>gobjc, libx11-dev, libx11-xft, libxmu-dev, libtiff4-dev, libpng12-dev, libungif4-dev, libart-2.0-dev, libxml2-dev, libxslt1-dev, libssl-dev, libgmp3-dev, libffcall1-dev</tt> (universe), and <tt>svn</tt> if you want to download the svn version.
 
+== Gentoo ==
+To install GNUstep libs and scripts, do
+ emerge gnustep-env
+for more packages related to GNUstep, see [http://packages.gentoo.org/search/?sstring=gnustep here]. 
+For the most recent packages, type <code>ACCEPT_KEYWORDS="~x86" emerge <i>package-name</i></code> (or analogically for your cpu family: <tt>"~sparc"</tt>, <tt>"~ppc"</tt> ...)
+
 == Slackware ==
 
 === Version 10.2 ===
@@ -33,8 +39,5 @@ This version of Slackware works the same as the previous (10.2).  Libraries and 
 :* [ftp://ftp.gnustep.org/pub/gnustep/binaries/slackware/ GNUstep FTP] (Please read gnustep-core.README before installing)
 [[Category:Development]]
 
-== Gentoo ==
-To install GNUstep libs and scripts, do
- emerge gnustep-env
-for more packages related to GNUstep, see [http://packages.gentoo.org/search/?sstring=gnustep here]. 
-For the most recent packages, type <code>ACCEPT_KEYWORDS="~x86" emerge <i>package-name</i></code> (or analogically for your cpu family: <tt>"~sparc"</tt>, <tt>"~ppc"</tt> ...)
+== SuSE ==
+GNUstep can be installed via YaST. However the packages provided by Richard Stonehouse [http://www.rstonehouse.co.uk/extras/gnustep-general/index.html here] (including installation instructions) may be more recent.

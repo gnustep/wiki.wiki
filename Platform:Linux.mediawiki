@@ -23,7 +23,7 @@ If you want to compile from source install the following packages:
 == Gentoo ==
 To install GNUstep libs and scripts, do
  emerge gnustep-env
-For a list of GNUstep-related ebuilds, see [http://packages.gentoo.org/search/?sstring=gnustep here]. 
+For a list of GNUstep-related ebuilds, see the [http://packages.gentoo.org/search/?sstring=gnustep Online Package Database]. 
 For the most recent packages, type <code>ACCEPT_KEYWORDS="~x86" emerge <i>package-name</i></code> (or analogically for your cpu family: <tt>"~sparc"</tt>, <tt>"~ppc"</tt> ...)
 
 == Slackware ==

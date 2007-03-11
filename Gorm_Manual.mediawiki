@@ -21,7 +21,7 @@ Documentation authors:
 
 == Overview ==
 
-[[Image:GormFull.png|right|thumbnail|Gorm 0.10.2 running on Linux showing the main windows and the inspector.]]
+[[Image:GormFull.png|right|frame|Gorm 0.10.2 running on Linux showing the main windows and the inspector.]]
 
 Gorm is an application for creating the user interface (and possibly entire
 applications) for a GNUstep application.  Initially a close clone of the old

@@ -62,7 +62,7 @@ This manual is ment to cover basic operation of the Gorm application.  More abou
 
 To launch the Gorm application, select it in the workspace's file viewer or from the dock. If you are using terminal, then type following on the command line:
 
-    gopen Gorm.app
+ openapp Gorm
 
 === Menu ===
 
@@ -144,7 +144,6 @@ Controls whether the palettes window shows when Gorm is started.
 
 *  BackupFile:
 Determines if the old .gorm is moved to .gorm~ when the modified version is saved.
-
 
 == Basic Concepts ==
 

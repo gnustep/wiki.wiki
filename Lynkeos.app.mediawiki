@@ -2,21 +2,21 @@
 {{Application|
 shortdescription = Lynkeos is an application dedicated to the processing of astronomical (mainly planetary) images taken with a webcam through a telescope. |
 
-currentversion = [http://lynkeos.sourceforge.net/english/download.html 1.4] |
+currentversion = [http://christophe.jalady.free.fr/lynkeos/archive/Lynkeos-Linux-1.2.tgz 1.2] (MacOS only: [http://lynkeos.sourceforge.net/english/download.html 1.4])|
 
-releasedate = Sep 02, 2006 |
+releasedate = April 17, 2005  (1.4: Sep 02, 2006) |
 
 license = GPL |
 
-overview = You might want to take a look at the [http://lynkeos.sourceforge.net/english/help.html tutorial].
-
-Lynkeos is a Mac/Cocoa application. A port to GNUStep has been done but only for the version 1.2. |
+overview = You might want to take a look at the [http://lynkeos.sourceforge.net/english/help.html tutorial]. |
 
 features =  |
 
-maintainer = [mailto:j-etienne@users.sourceforge.net Jean-Etienne Lamiaud] |
+maintainer = Cristophe Jalady
+(MacOS version: Jean-Etienne Lamiaud) |
 
-relatedlinks = [http://lynkeos.sourceforge.net/ Official Page] |
+relatedlinks = *[http://christophe.jalady.free.fr/lynkeos GNUstep port]
+*[http://lynkeos.sourceforge.net/ MacOS/Cocoa version] |
 
 category = [[Category:Science Applications]]
 }}

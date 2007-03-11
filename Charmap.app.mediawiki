@@ -1,11 +1,10 @@
-{{stub}}
 {{Application|
 shortdescription = Character map. |
 currentversion = [http://www.nongnu.org/charmap/charmap-0.2.tar.gz 0.2] ([http://download.savannah.gnu.org/releases/charmap/charmap-0.3rc1.tar.gz 0.3rc1], unofficial)|
 releasedate =  May 31, 2004 (Jan 10, 2007)|
 license = GPL2 |
 overview = Charmap displays unicode and CJK information about glyphs and lets you input characters that are not on the keyboard.|
-features =  |
+features =  It uses Unicode.org's Unicode standard data to display a wide range of information on each character, including CJK proununciation, cross-references, Unicode decomposition, and UTF-8 and decimal representations. <i>(From the Website)</i> |
 maintainer = Christopher Culver |
 relatedlinks =
 * [http://www.nongnu.org/charmap/ Website]

@@ -12,7 +12,7 @@ overview = You might want to take a look at the [http://lynkeos.sourceforge.net/
 
 features =  |
 
-maintainer = Cristophe Jalady
+maintainer = Christophe Jalady
 (MacOS version: Jean-Etienne Lamiaud) |
 
 relatedlinks = *[http://christophe.jalady.free.fr/lynkeos GNUstep port]

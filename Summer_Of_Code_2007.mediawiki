@@ -44,8 +44,7 @@ Here are some ideas -- Feel free to add more
 
 == Note ==
 
-We need [http://code.google.com/soc/mentorfaq.html mentor(s)] to manage the volunteers and a backup administrator.
-
+We need [http://code.google.com/soc/mentorfaq.html mentor(s)] to manage the volunteers and a backup administrator. In addition to putting your name here make sure you also sign up at the [http://code.google.com/soc/mentor_step1.html Google Mentors] page.
 
 === Mentors ===
 

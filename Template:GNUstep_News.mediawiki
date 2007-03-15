@@ -1,3 +1,7 @@
+=== March 15, 2007 ===
+* '''Google [[Summer_of_Code_2007]] '''
+: GNUstep was accepted as an organization for 2007. Be sure to visit the wiki page to add project ideas and sign up as mentor or student.
+
 === March 5, 2007 ===
 * '''[[FOSDEM 2007 Developer Workshop]]'''
 : Results of the developer workshop "3rd Party Solutions within the GNUstep Community" at FOSDEM.

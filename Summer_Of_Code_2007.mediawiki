@@ -50,7 +50,7 @@ We need [http://code.google.com/soc/mentorfaq.html mentor(s)] to manage the volu
 === Mentors ===
 
 - Adam Fedor (Also main administrator)
-
+- Nicolas Roard
 
 === Students ===
 

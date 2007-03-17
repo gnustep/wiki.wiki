@@ -208,6 +208,17 @@
 | 10.0
 | ?
 | FIXME: why the following? Are we displaying now, or marking for <em>later display</em>?? Given the name, I think we are displaying <em>now</em>.
+|-
+| <tt>NSBrowser</tt> / <tt>titleheight</tt>
+| 10.0
+| ?
+| Nextish look requires 21 here ( hardcode )
+|-
+| <tt>NSBrowser</tt> / <tt>frameOfInsideOfColumn</tt>
+| 10.0
+| ?
+| xxx what does this one do?
+
 |}
 
 

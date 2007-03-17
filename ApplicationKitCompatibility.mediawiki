@@ -249,7 +249,7 @@
 | Not Implemented
 | 
 |- style="background-color:orange;"
-| <tt>NSBrowser</tt> / <tt>setWith ofColumn</tt>
+| <tt>NSBrowser</tt> / <tt>setWidth ofColumn</tt>
 | 10.3
 | Not Implemented
 | 

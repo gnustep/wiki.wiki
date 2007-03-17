@@ -203,6 +203,11 @@
 | 10.0
 | Not Implemented
 | 
+|- 
+| <tt>NSBrowser</tt> / <tt>displayColumn</tt>
+| 10.0
+| ?
+| FIXME: why the following? Are we displaying now, or marking for <em>later display</em>?? Given the name, I think we are displaying <em>now</em>.
 |}
 
 

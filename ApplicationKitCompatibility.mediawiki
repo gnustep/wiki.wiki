@@ -92,7 +92,7 @@
 | <tt>NSApplication</tt> / <tt>orderedWindows</tt>
 | 10.0
 | Behaves Differently
-| OS X scripting method to return windows in front-to-back on-screen order for scriptable windows. The GNUstep implementation returns all the windows excluding NSPanels. some backends may return an array in an unspecified order.
+| OS X scripting method to return windows in front-to-back on-screen order for scriptable windows. The GNUstep implementation returns all the windows excluding <tt>NSPanel</tt>s. some backends may return an array in an unspecified order.
 |- style="background-color:orange;"
 | <tt>NSApplication</tt> / <tt>cancelUserAttentionRequest</tt>
 | 10.1
@@ -223,7 +223,21 @@
 | 10.3
 | Not Implemented
 | 
-
+|- style="background-color:orange;"
+| <tt>NSBrowser</tt> / <tt>columnWidthForColumnContentWidth</tt>
+| 10.3
+| Not Implemented
+| 
+|- style="background-color:orange;"
+| <tt>NSBrowser</tt> / <tt>setColumnResizing</tt>
+| 10.3
+| Not Implemented
+| 
+|- style="background-color:orange;"
+| <tt>NSBrowser</tt> / <tt>columnResizingType</tt>
+| 10.3
+| Not Implemented
+| 
 |}
 
 

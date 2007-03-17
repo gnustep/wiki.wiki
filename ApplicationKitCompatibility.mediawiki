@@ -263,6 +263,11 @@
 | 10.3
 | Not Implemented
 | I cannot find <tt>setColumnsAutoSave</tt> at [http://developer.apple.com/documentation/Cocoa/Reference/ApplicationKit/Classes/NSBrowser_Class/Reference/Reference.html Apple's docs], but I can find <tt>setColumnsAutoSaveName</tt>. [[User:Martin|Martin]] 06:59, 17 March 2007 (CET)
+|- style="background-color:orange;"
+| <tt>NSBrowser</tt> / <tt>columnAutoSaveName</tt>
+| 10.3
+| Not Implemented
+| 
 |}
 
 

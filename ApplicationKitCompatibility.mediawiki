@@ -268,6 +268,11 @@
 | 10.3
 | Not Implemented
 | 
+|- style="background-color:orange;"
+| <tt>NSBrowser</tt> / <tt>removeSavedColumnsWithAutosaveName</tt>
+| 10.3
+| Not Implemented
+| 
 |}
 
 

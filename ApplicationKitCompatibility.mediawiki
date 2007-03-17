@@ -218,6 +218,11 @@
 | 10.0
 | ?
 | xxx what does this one do?
+|- style="background-color:orange;"
+| <tt>NSBrowser</tt> / <tt>columnContentWidthForColumnWidth</tt>
+| 10.3
+| Not Implemented
+| 
 
 |}
 

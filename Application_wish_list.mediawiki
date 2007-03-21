@@ -2,9 +2,7 @@ What applications do you want for GNUstep? Please check the [[:Category:Applicat
 
 == Database ==
 
-=== DatabaseModeller.app ===
 
-See [[DBModeler]], currently a work in progress.
 
 === Database management ===
 

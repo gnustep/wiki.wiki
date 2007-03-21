@@ -159,25 +159,6 @@ Maybe port [http://www.w3.org/People/Berners-Lee/WorldWideWeb.html Nexus] for th
 
 ''This might actually be feasible, however, Nexus is based on [http://www.w3.org/Library/ libwww] and its source is, well, very NeXTSTEP'ish...'' -- cbv
 
-=== A text editor ===
-
-A simple text editor that can read and write plain or rich text, including both simple word processing functionality (nothing too splashy, like frames) and optional programming features (like syntax highlighting -- not just coloring; controllable tabs; tab v. space indentation, multiple language support). Programming features could be provided by a bundle, but it would be good to for the app to be designed with that bundle in mind.
-
-This editor which is to guarantee me world domination includes a split view where the other pane locates and displays the corresponding end-tag/start-tag when programming.
-
-Ink is not that editor. :)
-
-[http://www.softpanorama.org/Editors/index.shtml Softpanorama] seems to give a good overview of editors
-
-''We have to distinguish between a text editor as programming tool (CodeEditor.app) and a text editor as a word processor (WordProcessor.app?). '' They are two different approaches to text editing and text processing.
-
-Source code editing view and associated inspector panels and preferences should be provided as a framework, so the SourceView should be reused in other apps. CodeEditor should be only some default wrapper for that framework.
-
-WordProcessor.app sould be an application that extends NSText system. (With easy-to-use paragraph style editing)
-
-How about interfacing with [http://www.scintilla.org Scintilla]?
--- Hasan --
-
 === A simple DTP application ===
 
 A simple frame-based application for desktop publishing. Something like [http://www.calamus.net/ Calamus] ([http://www.calamus.net/man/index_us.htm here] is the documentation of tools and modules). Nothing fancy, just application that can lay out frames, control text flow, use paragraph styles and master pages.

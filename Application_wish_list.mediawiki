@@ -2,8 +2,6 @@ What applications do you want for GNUstep? Please check the [[:Category:Applicat
 
 == Database ==
 
-
-
 === Database management ===
 
 A desktop software (like [http://www.flex.ro/pgaccess/ PgAccess] for example) to manage database. This program could use the GDL2 (Gnustep Database Library). It could be a good exercice and demonstration of this very good library.

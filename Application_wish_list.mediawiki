@@ -13,8 +13,7 @@ A desktop software (like [http://www.flex.ro/pgaccess/ PgAccess] for example) to
 Something like [http://mrproject.codefactory.se/screenshots.php MrProject]. It has to be simple, not overbloated as MS Project.
 
 === nib2gmodel/nib2gorm without OPENSTEP/MacOSX ===
-
-I want;but I heard it is so hard to implementation. :-(
+GORM can open NIB files created with MacOSX 10.2 and later.  OPENSTEP/MacOSX is still needed for older NIB files.
 
 === CVS app ===
 

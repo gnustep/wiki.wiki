@@ -121,13 +121,6 @@ Update: Gnomemeeting 0.9.6 is supposed to work without Gnome libs (limited funct
 
 == PIM ==
 
-=== Calendar ===
-
-check  SKYRIX libs (Opengroupware).
- http://www.opengroupware.org/cvsweb/cvsweb.cgi/OpenGroupware.org/SOPE/skyrix-core/NGiCal/
-
-[http://www.linuks.mine.nu/agenda/ Agenda.app] is young and could use some work.
-
 === Task management app ===
 
 Chronographer (lobbying by ludovic) + libical

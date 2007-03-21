@@ -157,6 +157,8 @@ Download the latest version of libxml from [ftp://xmlsoft.org/libxml2/].
  make
  make install
 
+<p style="color:red; background-color:yellow;">Do not install libxslt. It is broken on Windows.</p>
+
 == Install GNUstep base ==
 
 go in gnustep-base, and type 

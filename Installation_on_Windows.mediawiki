@@ -64,17 +64,6 @@ To unpack the file type the following into the MSYS window
  make
  make install
 
-<!---== Setup your GNUstep environment ==
-
-Also, set HOMEPATH, HOMEDRIVE and HOME ... add the following lines to your ~/.profile:
-
- export HOMEDRIVE=C:
- export HOMEPATH=/home/Nicola
- export HOME=/C/xxx/msys/1.0/home/Nicola
-
-(obviously replacing 'Nicola' with your Login name) (not sure if this setting of HOMEDRIVE etc is really required, will investigate)
----->
-
 == Install the ObjC runtime  ==
 
 Actually, recent versions of gcc (3.2+) have a working libobjc on Windows. Nevertheless this step is necessary unless you want some strange errors concerning NSAutoreleasePool etc.

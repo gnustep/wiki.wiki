@@ -193,10 +193,7 @@ I would really, really like a Digital Librarian for GNUstep. Basically, imagine 
 It would provide 1) automatic management of the documents by projects/ideas/whatever metadata 2) index your documents to let you search quickly in it 3) handles bibliography
 As a postgrad student I have a LOT of articles in PDF/PS/DVI/html on my hard drive, and such an application would be really nice to help managing that.
 
-A Digital Librarian screenshot: http://www.levenez.com/NeXTSTEP/Librarian.jpg
-A screenshot of Vertex Librarian, a similar program for NeXTSTEP: http://www.levenez.com/NeXTSTEP/VertexLibrarian.jpg
-
-http://unix.freshmeat.net/projects/mylibrary/? [[User:Madleser|Madleser]] 17:19, 2 October 2006 (CEST)
+* How about something like [http://debian.uni-essen.de/misc/GNUstep/Apps/GNUlibrarian/ GNULibrarian]?  I was just browsing the other day and found it! [[User:Stefanbidi|Stefanbidi]]
 
 == Misc ==
 

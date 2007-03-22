@@ -115,9 +115,8 @@ Seems to be a popular request :).
 
 === Video conferencing software ===
 
-There's [http://www.gnomemeeting.org/ Gnomemeeting] (excellent piece of software), but I don't like Gnome too much (all those dependencies).
-
-Update: Gnomemeeting 0.9.6 is supposed to work without Gnome libs (limited functionality).
+There's [http://www.gnomemeeting.org/ Ekiga] (excellent piece of software) which it no longer dependent on the GNOME libraries to work but looses some functionality.
+* Would be nice to have a GNUstep native application that could use the same protocols (SIP and H.323).
 
 == PIM ==
 

@@ -15,10 +15,12 @@ features = From the website:
 * Fetching feeds from the web
 * Showing headlines
 * Showing the article's descriptions
+* Categories for feeds
+* Articles can be rated
+* Simple HTML rendering on GNUstep
 * Serializing obtained feed-information to hard-disk
 * Managing (Adding, removing) feeds
-* Parsing ATOM feeds. (I heard rumours that RSS readers need this feature now.)
-|
+* Parsing ATOM feeds. (I heard rumours that RSS readers need this feature now.)|
 
 maintainer = Günther Noack |
 

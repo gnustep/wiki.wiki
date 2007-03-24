@@ -1,4 +1,4 @@
-'''Étoilé''' is a project creating a desktop environment based on GNUstep. It is intended to be modular, lightweight, document/workflow-centered.
+[[Image:Étoilé screenshot.png|frame]]'''Étoilé''' is a project creating a desktop environment based on GNUstep. It is intended to be modular, lightweight, document/workflow-centered.
 
 ==Weblinks==
 *[http://www.etoile-project.org/etoile/mediawiki/index.php?title=Main_Page Étoilé Website]

@@ -10,7 +10,7 @@ license = GPL2 |
 
 overview = DictionaryReader queries [http://www.dict.org/ dict] servers in the internet to let you look up words. It's aimed to be lightweight and easy to use. 
 
-DictionaryReader is part of the [Étoilé] project.|
+DictionaryReader is part of the [[Étoilé]] project.|
 
 features =  |
 

@@ -2,7 +2,7 @@
 
 shortdescription = Grr is a RSS Reader application |
 
-currentversion = [http://www.unix-ag.uni-kl.de/~guenther/downloads/Grr-0.6.2.tar.gz 0.6.2]|
+currentversion = [http://www.unix-ag.uni-kl.de/~guenther/gnustep/downloads/grr/Grr-0.8-beta-Feb-22-2007.tar.bz2 0.8beta-07-02-22]|
 
 releasedate = Mar 9 2006 |
 

@@ -1,0 +1,1 @@
+don't really get what OPENSTEP has to do with GNUstep. it was just one period in the NeXTstep-NeXTStep-NeXTSTEP-NEXTSTEP-OPENSTEP(_for_MachOS)-OpenStep_for_Solaris-OPENSTEP_for_Windows-history. they were also OpenStep implementations, nice, but that is all.

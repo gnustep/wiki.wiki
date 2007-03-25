@@ -4,11 +4,11 @@
 
 shortdescription = An RSS monitor for RSS and Atom feeds that lets you monitor many feeds at once and supports feed access through a web (HTTP) proxy. |
 
-currentversion = 0.1 |
+currentversion = [http://www.gnustep.it/marko/Ticker/Ticker.tgz 0.1] |
 
 releasedate = Apr 7, 2006 |
 
-license = < ... > |
+license = GPL 2.0 |
 
 overview = < ... > |
 

@@ -1,6 +1,5 @@
-{{stub}}
 {{Application|
-shortdescription=Cynthiune is the first free and romantic music player for GNUstep and Mac OS X.|
+shortdescription='''Cynthiune''' is the first free and romantic music player for GNUstep and Mac OS X.|
 currentversion=[http://organact.mine.nu/~wolfgang/cynthiune/Cynthiune-0.9.5.tar.gz 0.9.5]|
 releasedate=March 31, 2006|
 license=GPL 2.0|

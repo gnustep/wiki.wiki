@@ -4,8 +4,7 @@ currentversion = [http://www.eskimo.com/~pburns/Poe/files/Poe-0.5.1.tar.gz 0.5.1
 releasedate = Nov 7, 2005 |
 license = GPL2.0 |
 overview =
-[[Image:Poe.png]] 
-
+[[Image:Poe.png|left]] 
 Poe tries to follow the vorbis comment header specification (v-comment.html, Field Names, and Implications are the pertinent parts) closely, while being convenient and flexible to use.
 
 Towards that end, it doesn't have a static 'form' style interface. Instead, it has an editable table of comments. The contents of the table change dependent upon preference settings, and what comments are in the ogg file you are editing. |

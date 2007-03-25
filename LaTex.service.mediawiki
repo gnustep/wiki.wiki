@@ -3,9 +3,9 @@ shortdescription = A small service which could convert a LaTeX text into an imag
 
 currentversion = [http://www.roard.com/latexservice/download/LaTeXService-0.1.tgz 0.1] |
 
-releasedate = Unknown |
+releasedate =  Sep 21 2003|
 
-license = Unknown |
+license = GPL 2 |
 
 overview = You just select the text, click on the service item menu, choose "Return the LaTeX rendering" and voila! your text is replaced by its LaTeX rendering.  |
 

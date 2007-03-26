@@ -48,7 +48,7 @@ If you committed none of these portability evils, the rest is relatively straigh
 
 This should be an easy transition since GNUstep implements most of Cocoa, except for the very Apple specific classes such as the scripting extensions. Since Gorm does not yet save .nib files, you will need to create the interfaces using IB.   Also there is a gorm reading/parsing framework for Cocoa in the works as well, so please stay tuned.
 
-Will will need to:
+Will need to:
 
 * Make a Project Builder project for your app or
 * an Xcode project for your app

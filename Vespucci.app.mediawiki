@@ -1,0 +1,29 @@
+{{Application|
+shortdescription = Vespucci is a simple Web Browser using WebKit or SimpleWebKit |
+
+currentversion = [http://nn.nnnn.org/download.shtml 1.65] |
+
+releasedate = Aug 31, 2007 |
+
+license = [http://please add] |
+
+overview =
+Vespucci is....
+
+Originally .... |
+
+features =
+Vespucci features ....
+
+* Lorem ipsum.
+* In dubio pro Reo.
+* De bello gallico.
+* Karthaginem delendam est. |
+
+maintainer = riccardo@nnnnn.org |
+
+relatedlinks = 
+* [http://www.quantum-step.com/ mySTEP project] |
+
+category = [[Category:Web Applications]]
+}}

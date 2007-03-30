@@ -66,3 +66,5 @@ Comments from Yen-Ju Chen: "GNUstep has no such definition and use window level 
 
 =App Icon=
 GNUstep used to have <tt>NSDockWindowLevel</tt>, but it is deprecated. So to know which window is the app icon, you have to first find a GNUstep window, check its <tt>group_leader</tt>, (See <tt>XWMHints</tt> in X protocols), then check its <tt>icon_window</tt> which points to app icon. Again, it will be easier if there is hint (see above).
+
+EWMH defines <tt>_NET_WM_ICON</tt> for app icon image. GNUstep supports it, but I am not sure if it is updated when the app icon image is changed. And if people use app icon as a <tt>NSWindow</tt> and draw directly on it, there is no way the window manager will know. The solution is that if there is a notification that the icon is redrawn, the window manager or GNUstep can copy (or take a screenshot of) the image from that <tt>NSWindow</tt> and put it into <tt>_NET_WM_ICON</tt>. It requires something like <tt>XCopyArea()</tt>.

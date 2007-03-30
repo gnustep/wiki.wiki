@@ -63,3 +63,6 @@ EWMH defines:
   _NET_WM_WINDOW_TYPE_NORMAL, ATOM
 
 Comments from Yen-Ju Chen: "GNUstep has no such definition and use window level for this purpose. Personally, I wish GNUstep had a better way to tell which window is for which functions, like app icon, floating panel, menu, key window, main window. The window level is not that reliable when people want to do some tricks. It may not match EWMH one-to-one, but it will be useful for various reasons."
+
+=App Icon=
+GNUstep used to have <tt>NSDockWindowLevel</tt>, but it is deprecated. So to know which window is the app icon, you have to first find a GNUstep window, check its <tt>group_leader</tt>, (See <tt>XWMHints</tt> in X protocols), then check its <tt>icon_window</tt> which points to app icon. Again, it will be easier if there is hint (see above).

@@ -37,3 +37,10 @@ The rest depends on the function of a window. To obtain good interoperability be
 # windows not belonging in any other layer
 # windows of type <tt>_NET_WM_TYPE_DOCK</tt> (unless they have state <tt>_NET_WM_TYPE_BELOW</tt>) and windows having state <tt>_NET_WM_STATE_ABOVE</tt>
 # focused windows having state <tt>_NET_WM_STATE_FULLSCREEN</tt>
+
+Windows that are transient for another window should be kept above this window.
+
+The window manager may choose to put some windows in different stacking positions, for example to allow the user to bring currently active window to the top and return it back when the window loses focus.
+
+=Window Style=
+Window style is more or less unchanged, except GNUstep want to display edited document: <tt>GSDocumentEditedFlag</tt>

@@ -44,3 +44,20 @@ The window manager may choose to put some windows in different stacking position
 
 =Window Style=
 Window style is more or less unchanged, except GNUstep want to display edited document: <tt>GSDocumentEditedFlag</tt>
+
+=Window Type=
+EWMH defines:
+  _NET_WM_WINDOW_TYPE_DESKTOP, ATOM
+  _NET_WM_WINDOW_TYPE_DOCK, ATOM
+  _NET_WM_WINDOW_TYPE_TOOLBAR, ATOM
+  _NET_WM_WINDOW_TYPE_MENU, ATOM
+  _NET_WM_WINDOW_TYPE_UTILITY, ATOM
+  _NET_WM_WINDOW_TYPE_SPLASH, ATOM
+  _NET_WM_WINDOW_TYPE_DIALOG, ATOM
+  _NET_WM_WINDOW_TYPE_DROPDOWN_MENU, ATOM
+  _NET_WM_WINDOW_TYPE_POPUP_MENU, ATOM
+  _NET_WM_WINDOW_TYPE_TOOLTIP, ATOM
+  _NET_WM_WINDOW_TYPE_NOTIFICATION, ATOM
+  _NET_WM_WINDOW_TYPE_COMBO, ATOM
+  _NET_WM_WINDOW_TYPE_DND, ATOM
+  _NET_WM_WINDOW_TYPE_NORMAL, ATOM

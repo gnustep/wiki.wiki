@@ -13,7 +13,7 @@
 
 Features of the code in SVN trunk:
 * parses (X)HTML into a DOM tree
-* renders approx. 50% of the HTML 4.0 tags in a reasonable way (e.g. < font color="#667788"> works)
+* renders approx. 50% of the HTML 4.0 tags in a reasonable way (e.g. < font color="#667788">, < center>, < h2>, works)
 * makes <a> links clickable and processes them
 * is prepared to load <img>, <script> etc. and already loads them as subresources
 * is prepared to handle <frame>
@@ -23,6 +23,7 @@ Features of the code in SVN trunk:
 Missing:
 * really display <img> tags
 * handle < table>, < ul> etc.
+* really process forms and POST results
 * properly merge <script>
 * completion of ECMAScript engine
 * any CSS and <style> processing

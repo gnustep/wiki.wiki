@@ -25,5 +25,5 @@ maintainer = riccardo@nnnnn.org |
 relatedlinks = 
 * [http://www.quantum-step.com/ mySTEP project] |
 
-category = [[Category:Web Applications]]
+category = [[Category:Network Category:Web Category:Workspace Applications]]
 }}

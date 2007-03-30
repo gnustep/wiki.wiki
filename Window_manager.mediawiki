@@ -71,3 +71,6 @@ EWMH defines <tt>_NET_WM_ICON</tt> for app icon image. GNUstep supports it, but 
 
 =Focus=
 X has focused and unfocused window, GNUstep has key window and main window, plus menu and app icon. I don't know how the chain of focus should go when the window and menu are up and down. But again, if there is a hint for the main window, key window, main menu, etc, it will be easy for the window manager to know where the focus should go. A documentation of how the focus should shift from which to which may help.
+
+=Menu=
+Again, because there are no real hints about which one is the main menu and submenu besides window level, it is hard to find the correct one. So menus are treated as regular windows in most cases.

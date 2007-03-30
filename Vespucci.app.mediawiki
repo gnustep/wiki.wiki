@@ -1,5 +1,5 @@
 {{Application|
-shortdescription = Vespucci is a simple Web Browser using WebKit or SimpleWebKit |
+shortdescription = Vespucci is a simple Web Browser using WebKit or [[SimpleWebKit]] |
 
 currentversion = [http://nn.nnnn.org/download.shtml 1.65] |
 

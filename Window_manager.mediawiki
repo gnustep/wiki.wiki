@@ -61,3 +61,5 @@ EWMH defines:
   _NET_WM_WINDOW_TYPE_COMBO, ATOM
   _NET_WM_WINDOW_TYPE_DND, ATOM
   _NET_WM_WINDOW_TYPE_NORMAL, ATOM
+
+Comments from Yen-Ju Chen: "GNUstep has no such definition and use window level for this purpose. Personally, I wish GNUstep hasa better way to tell which window is for which functions, like app icon, floating panel, menu, key window, main window. The window level is not that reliable when people want to do some tricks. It may not match EWMH one-to-one, but it will be useful for various reasons."

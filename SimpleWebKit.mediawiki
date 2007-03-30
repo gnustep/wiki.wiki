@@ -24,7 +24,7 @@ Missing:
 * handle < table>, < ul> etc.
 * properly merge <script>
 * completion of ECMAScript engine
-* any CSS and <style>
+* any CSS and <style> processing
 
 == Screenshots ==
 

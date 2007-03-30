@@ -8,7 +8,7 @@ Here some first items (for further editing)
 
 Here some features of the current version:
 * parses (X)HTML into a DOM tree
-* renders approx. 50% of the HTML tags in a reasonable way
+* renders approx. 50% of the HTML 4.0 tags in a reasonable way (e.g. <font color="#667788"> works)
 * makes <a> links clickable and processes them
 * is prepared to load <img>, <script> etc. and already loads them as subresources
 * is prepared to handle <frame>
@@ -17,10 +17,11 @@ Here some features of the current version:
 
 Missing:
 * really display <img> tags
+* handle <table>, <ul> etc.
 * properly merge <script>
 * completion of ECMAScript engine
-* CSS
+* any CSS and <style>
 
 Here some first screen shots (made by linking against Apple AppKit&Foundation)
 
-[[Image:SimpleWebKit_Example.jpg]]
+[[Image:SimpleWebKit_Example_1.png]]

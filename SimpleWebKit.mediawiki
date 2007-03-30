@@ -7,7 +7,7 @@
 * aims at providing the most popular documented methods of Full WebKit for the classes WebView, WebFrame, WebDataSource, etc.
 * aims at rendering (X)HTML as good as possible (but not perfectly)
 * is work in heavy progress - so expect larger changes throughout the whole project
-* is used in the [[Vespucci]] Web Browser application for GNUstep
+* is used in the [[Vespucci.app]] Web Browser application for GNUstep
 
 == Status ==
 

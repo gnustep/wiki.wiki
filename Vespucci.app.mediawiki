@@ -18,7 +18,7 @@ Vespucci features ....
 * Lorem ipsum.
 * In dubio pro Reo.
 * De bello gallico.
-* Karthago delenda est. |
+* Karthago delenda est. Ceterum censeo Carthaginem esse delendam... |
 
 maintainer = riccardo@nnnnn.org |
 

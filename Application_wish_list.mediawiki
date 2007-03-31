@@ -212,7 +212,7 @@ See [http://www.levenez.com/NeXTSTEP/meApps.html this side (in French)] for a li
 * Ability to select which Google server (www.google.ca, www.google.co.jp)
 * Google News, Google Groups, Google Images too.
 
-Note: this is more a general WebBrowser than a special Google.app
+Hns: his looks more like a general WebBrowser than a special Google.app
 
 === DMG.app? ===
 

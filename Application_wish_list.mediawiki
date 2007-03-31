@@ -109,7 +109,7 @@ And other instant messengers.
 
 Seems to be a popular request :).
 
-* Work is on the way to bring [[SimpleWebKit]], a small WebKit compatible library up to working condition.  [[SimpleWebKit]] is part of the GNUstep project and can be found in the SVN.  This library will allow the creation of a simple web browser.
+* Work is on the way to bring [[SimpleWebKit]], a small WebKit compatible library up to working condition.  [[SimpleWebKit]] is part of the GNUstep project and can be found in the SVN.  This library will allow the creation of a simple web browser [[Vespucci.app]].
 
 * The WebKit project has also offered their support to anyone who wishes to port WebKit to GNUstep, [http://lists.gnu.org/archive/html/discuss-gnustep/2007-03/msg00290.html see this e-mail].  This framework would allow the creation of a fully function web browser.
 

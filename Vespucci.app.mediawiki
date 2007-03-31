@@ -1,16 +1,15 @@
+{{stub}}
+
 {{Application|
 shortdescription = Vespucci is a simple Web Browser using WebKit or [[SimpleWebKit]] |
 
-currentversion = [http://nn.nnnn.org/download.shtml 1.65] |
+currentversion = 1.65 |
 
 releasedate = Aug 31, 2007 |
 
-license = [http://please add] |
+license =  |
 
-overview =
-Vespucci is....
-
-Originally .... |
+overview = |
 
 features =
 Vespucci features ....
@@ -25,5 +24,5 @@ maintainer = riccardo@nnnnn.org |
 relatedlinks = 
 * [http://www.quantum-step.com/ mySTEP project] |
 
-category = [[Category:Network Category:Web Category:Workspace Applications]]
+category = [[Category:Network Applications]] [[Category:Workspace Applications]]
 }}

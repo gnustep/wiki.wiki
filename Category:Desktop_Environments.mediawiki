@@ -1,0 +1,1 @@
+GNUstep is a development framework in the first place, not a desktop. There are however some related projects to provide desktop applications based on GNUstep.

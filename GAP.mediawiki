@@ -1,0 +1,6 @@
+The '''GNUstep Application Project''' seeks to develop a comprehensive set of administration and user level tools to make using the GNUstep environment a very pleasant experience.
+
+==Weblinks==
+* [http://www.nongnu.org/gap/ GNUstep Application Project Website]
+
+[[Category:Desktop Environments]]

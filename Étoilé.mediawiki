@@ -4,3 +4,5 @@
 *[http://www.etoile-project.org/etoile/mediawiki/index.php?title=Main_Page Étoilé Website]
 *[http://en.wikipedia.org/wiki/%C3%89toil%C3%A9 Wikipedia article]
 *[http://www.etoile-project.org/etoile/blog/ Étoilé News blog]
+
+[[Category:Desktop Environments]]

@@ -1,5 +1,5 @@
 GNUstep applications!
 
-You may also want to take a look at the list of [[:Category:Bundles|Bundles]], [[:Category:Frameworks|Frameworks]], [[:Category:Services|Services]], [[:Category:Tools|Tools]] and the [[application wish list]].
+For an overview of existing (or planned) whole desktop environments take a look at [[:Category:Desktop Environments]]. You may also want to take a look at the list of [[:Category:Bundles|Bundles]], [[:Category:Frameworks|Frameworks]], [[:Category:Services|Services]], [[:Category:Tools|Tools]] and the [[application wish list]].
 
 If you want to add a new or missing application, please [[:Template:Application|read this article first]].

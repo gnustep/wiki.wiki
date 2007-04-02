@@ -1,0 +1,6 @@
+'''Backbone''' is an attempt at creating a Really Good Desktop.
+
+==WebLinks==
+* [http://www.nongnu.org/backbone/ Backbone Website]
+
+[[Category:Desktop Environments]]

@@ -25,9 +25,12 @@ Installation can be easy or complex, depending on the system you use. If you enc
 ** [http://www.gnustep.de/ GNUstep.de] - Alternative GNUstep info site, also in German
 ** [http://freshmeat.net/browse/806/?topic_id=806 Freshmeat]
 * Projects:
-** [http://www.nongnu.org/backbone/ Backbone] - GNUstep Desktop project
-** [http://www.etoile-project.org/ Étoilé] - GNUstep based user environment
-** [http://www.linuks.mine.nu/gnustep/ GNUstep Live CD Project] - based on Morphix
+** [[:Category:Desktop Environments|Desktop Environments]]
+*** [http://www.nongnu.org/backbone/ Backbone] - GNUstep Desktop project
+*** [http://www.etoile-project.org/ Étoilé] - GNUstep based user environment
+*** [http://www.nongnu.org/gap/ GAP] - GNUstep Application Project
+** Live CDs
+*** [http://www.linuks.mine.nu/gnustep/ GNUstep Live CD Project] - based on Morphix
 * Developer sites:
 ** [[For_Developers | Developers]] - List of developers
 ** [http://www.gnustep.it/ GNUstep.it] - Italian developer site

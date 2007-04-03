@@ -26,5 +26,19 @@ or:
 
 Note that using [string cString] is deprecated!
 
+== Reading and Writing Files With String ==
+
+The following example shows how you would use files with NSString:
+
+  // Read in the file.
+  NSString *aString = [NSString stringWithContentsOfFile: @"infile.txt"];
+  // Do something with our new string.
+  aString = ''doSomething''(aString);
+  // And finally save our changes to a file.
+  if([aString writeToFile: @"outfile" atomically: YES])
+    // Success code.
+  else
+    // Error code.
+
 [[Category:Foundation]]
 [[Category:Snippets]]

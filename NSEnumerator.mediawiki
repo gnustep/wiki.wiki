@@ -1,6 +1,4 @@
-http://www.gnustep.org/resources/documentation/Developer/Base/Reference/NSEnumerator.html#class$NSEnumerator
-
-NSEnumerator in gnustep-base allow for iteration over collection.
+[http://www.gnustep.org/resources/documentation/Developer/Base/Reference/NSEnumerator.html#class$NSEnumerator NSEnumerator] in gnustep-base allow for iteration over collection.
 
 == Using NSEnumerator ==
 

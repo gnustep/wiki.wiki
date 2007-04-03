@@ -1,6 +1,4 @@
-http://www.gnustep.org/resources/documentation/Developer/Base/Reference/index.html
-
-Strings in GNUstep use the NSString class in gnustep-base. See the reference manual for gnustep-base for more details about NSString.
+Strings in GNUstep use the [http://www.gnustep.org/resources/documentation/Developer/Base/Reference/NSString.html#class$NSString NSString] class in gnustep-base. See the reference manual for gnustep-base for more details about NSString.
 
 == Constant Strings ==
 

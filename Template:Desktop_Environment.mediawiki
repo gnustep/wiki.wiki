@@ -1,0 +1,68 @@
+__NOTOC__ <includeonly> __NOEDITSECTION__
+{{{shortdescription}}}
+
+==== Current Version: {{{currentversion}}} ====
+* Released: {{{releasedate}}}
+* Licensed: {{{license}}}
+
+=== Overview ===
+{{{overview}}}
+
+=== Features ===
+{{{features}}}
+
+=== Maintainer ===
+{{{maintainer}}}
+
+=== Related Links ===
+{{{relatedlinks}}}
+
+{{{category}}}
+
+[[Category:Desktop Environments]]
+</includeonly>
+<noinclude>
+This template should be used whenever a Desktop Environment is added to the GNUstep Wiki.
+
+== Usage ==
+''All fields are required, if not available, leave blank.''
+<pre>{{Desktop Environment|
+shortdescription = < ... > |
+currentversion = < ... > |
+releasedate = < ... > |
+license = < ... > |
+overview = < ... > |
+features = < ... > |
+maintainer = < ... > |
+relatedlinks = < ... >
+}}</pre>
+
+=== shortdescription ===
+This section is reserved for a brief review of the desktop environment.  No more than a 3-4 sentence paragraph should be used.  At no point in this section should you go into the history of the desktop environment.
+
+=== currentversion ===
+The ''currentversion'' section should contain a link to download the current version of the package titled by the version number.
+
+If the desktop environment is released by date stamps '''yyyymmdd''' format should be used.
+
+=== releasedate ===
+This is were the release date should be entered.  The date will need to be in standard US format:
+ August 29, 2006
+
+=== license ===
+Specify the license the desktop environment is put under, eg.
+  GPL2.0, BSD, ...
+
+=== overview ===
+This is where everything that isn't supposed to be in the ''shortdescription'' section should go, such as development history.
+
+=== features ===
+This section is reserved for list the features, either in paragraphs or by the use of bullets.  If using bullets, please restrict one (1) feature per bullet.
+
+=== maintainer ===
+This is where the project's maintainer name and email address should be located, preferably using a <nowiki>[mailto:developer@domain.org Developer's Name]</nowiki> format.  Bullets should be used to list the developer(s), and if additional information is needed, indented/double bullets (**) below the respective entry.
+
+=== relatedlinks ===
+This section is reserved to listing links related to the desktop environment, please use a bullet for each link.  Most importantly, this section should link the desktop environment's home page.  Links to manuals and how-tos concerning the desktop environment should also be located here.
+
+</noinclude>

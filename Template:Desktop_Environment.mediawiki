@@ -17,8 +17,6 @@ __NOTOC__ <includeonly> __NOEDITSECTION__
 === Related Links ===
 {{{relatedlinks}}}
 
-{{{category}}}
-
 [[Category:Desktop Environments]]
 </includeonly>
 <noinclude>

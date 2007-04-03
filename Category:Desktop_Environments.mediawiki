@@ -1,5 +1,5 @@
-GNUstep is a development framework in the first place, not a desktop. There are however some related projects to provide desktop applications based on GNUstep.
+GNUstep is a development framework in the first place, not a desktop. However, there are projects aimed to providing a complete desktop environment based on GNUstep.
 
-You may also want to take a look at [[GWorkspace]].
+If you want to add a new (or missing) desktop environment, please [[:Template:Desktop Environment|read this article first]].
 
 [[Category:Applications]]

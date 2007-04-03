@@ -45,5 +45,5 @@ relatedlinks =
 * [http://www.gnustep.it/enrico/gworkspace/ GWorkspace's Official Web Site]
 * [http://gnustep.made-it.com/GWorkspace/GWorkspace.html GWorkspace User Guide] |
 
-category = [[Category:Workspace_Applications]]
+category = [[Category:Workspace Applications]] [[Category:Desktop Environments]]
 }}

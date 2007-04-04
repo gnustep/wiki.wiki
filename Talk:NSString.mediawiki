@@ -1,3 +1,4 @@
 I have changed the "Constant Strings" section to the "Constructing Strings" section, and add more ways to create a string object.
 
 --[[User:Kendall|Kendall]] 02:50, 4 April 2007 (CEST)
+:: Nice job. [[User:Martin|Martin]] 21:54, 4 April 2007 (CEST)

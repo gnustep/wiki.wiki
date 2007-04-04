@@ -27,7 +27,7 @@ Headers/x11/XGServerWindow.h defines
   #define WMFHideApplication                  12
 
 =Window Level=
-GNUstep needs arbitrary window levels. EWMH defines these two:
+GNUstep needs arbitrary window levels. [http://standards.freedesktop.org/wm-spec/wm-spec-latest.html Extended Window Manager Hints] defines these two:
   _NET_WM_STATE_ABOVE, ATOM
   _NET_WM_STATE_BELOW, ATOM
 

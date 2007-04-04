@@ -1,6 +1,6 @@
 In Windows and Mac OS X the window manager is tied into the OS. That's not the case for Linux or BSD. [[Window Maker]] is the recommended window manager for GNUstep, but a standard feature-set is needed. GNUstep-based applications have additional needs beyond traditional window managers, like handling the dock icon or the menus. Collecting the requirements here will lead to a specification, so any window manager can clearly state whether or not it is GNUstep-compliant.
 
-=Backend WM Attributes=
+=WM Attributes=
 Headers/x11/XGServerWindow.h defines
   unsigned long flags
   unsigned long window_style
@@ -25,6 +25,11 @@ Headers/x11/XGServerWindow.h defines
   #define GSNoApplicationIconFlag             (1<<5)
   #define WMFHideOtherApplications            10
   #define WMFHideApplication                  12
+
+[http://interfacewm.sourceforge.net/ Interface WM] defines the following, but they might not be necessary:
+  Atom gnustep_wm_attr;
+  Atom gnustep_titlebar_state;
+  Atom gnustep_wm_miniaturizable_window;
 
 =Window Level=
 GNUstep needs arbitrary window levels. [http://standards.freedesktop.org/wm-spec/wm-spec-latest.html Extended Window Manager Hints] defines these two:

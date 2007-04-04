@@ -1,6 +1,6 @@
 Strings in GNUstep use the [http://www.gnustep.org/resources/documentation/Developer/Base/Reference/NSString.html#class$NSString NSString] class in gnustep-base. See the reference manual for gnustep-base for more details about NSString.
 
-== Constant Strings ==
+== Constructing Strings ==
 
 As you can create static instances of char* plain C, you can create strings in GNUstep that automatically flatten out to be static instances of NSString. This is done by preceding the quoted string by an "at" symbol ('@'). For example:
 
@@ -8,6 +8,31 @@ As you can create static instances of char* plain C, you can create strings in G
   NSLog(myString);
 
 myString is now an NSString object, and can have methods called on it like any other string.
+
+----
+
+You can also make a copy of a string as shown in the following example:
+
+  NSString *myString = @"This is an example of a string.";
+  NSString *newString = [NSString stringWithString: myString];
+
+----
+
+Or if you already have a C string you can convert it to a NSString object as follows:
+
+  char *myString = "This is a C string.";
+  ...
+  NSString *NSString newString1 = [NSString stringWithCString: myString encoding: [NSString defaultCStringEncoding]];
+  // Or:
+  NSString *NSString newString2 = [NSString stringWithUTF8String: myString];
+
+Note that using [NSString stringWithCString] is deprecated!
+
+----
+
+A more flexable way of creating a string, using C style format flags follows:
+
+  NSString *myString = [NSString stringWithFormat: @"This is an%@ of a string with %d integer.", @" example", 1];
 
 == Getting a C String ==
 

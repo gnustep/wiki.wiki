@@ -5,6 +5,8 @@ See the reference manual for gnustep-base for more details about NSString.
 
 == Constructing Strings ==
 
+=== Constant Strings ===
+
 As you can create static instances of char* plain C, you can create strings in GNUstep that automatically flatten out to be static instances of NSString. This is done by preceding the quoted string by an "at" symbol ('@'). For example:
 
   NSString * myString = @"This is an example of a string.";
@@ -12,14 +14,14 @@ As you can create static instances of char* plain C, you can create strings in G
 
 myString is now an NSString object, and can have methods called on it like any other string.
 
-----
+=== Copy Strings ===
 
 You can also make a copy of a string as shown in the following example:
 
   NSString *myString = @"This is an example of a string.";
   NSString *newString = [NSString stringWithString: myString];
 
-----
+=== C Strings ===
 
 Or if you already have a C string you can convert it to a NSString object as follows:
 
@@ -31,7 +33,7 @@ Or if you already have a C string you can convert it to a NSString object as fol
 
 Note that using [NSString stringWithCString] is deprecated!
 
-----
+=== Formated Strings ===
 
 A more flexable way of creating a string, using C style format flags follows:
 

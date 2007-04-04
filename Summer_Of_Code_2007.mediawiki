@@ -38,6 +38,10 @@ Here are some ideas -- Feel free to add more
 * Test the NSXMLParser Cocoa class wrapper around GSXML, written by Richard-Frith Macdonald. Once this is thoroughly tested, NSXMLDocument, NSXMLDTD, and NSXMLDTDNode, and NSXMLElement, and NSXMLNode implementations may be useful for compatibility.
 
 
+=== Core Data ===
+* Saso Kiselkov started implementing this [http://gscoredata.nongnu.org/ framework]. However, NSManagedObjectContext & NSPersistentStoreCoordinator have yet to be tackled according to his web page. Presumably NSPersistentDocument also needs to be implemented.
+
+
 === Misc ===
 * Create a AJAX Framework for GNUstepWeb
 * Create Objective-C bindings for DBUS

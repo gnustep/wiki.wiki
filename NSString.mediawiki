@@ -63,5 +63,40 @@ The following example shows how you would use files with NSString:
   else
     // Error code.
 
+== Substrings ==
+
+If you have a delimiter for breaking the string up, the easiest method to use would be the [string componentsSeparatedByString:] method.
+The following example demonstrates this:
+
+  NSString *string = @"John, Bob, Jane";
+  NSArray *strings = [string componentsSeparatedByString: @", "];
+  // give us the array {@"John", @"Bob", @"Jane"}
+
+An array of string can also be joined together with the [array componentsJoinedByString:] method as follows:
+
+  NSArray *strings = [NSArray arrayWithObjects: @"John", @"Bob", @"Jane"];
+  NSString *string = [strings componentsJoinedByString: @", "];
+  // creating the string @"John, Bob, Jane"
+
+If you need something more advanced [[NSScanner]] will be need.
+
+----
+
+One the other hand, if you know the indexes ahead of time one of three substring methods could be used, as demonstrated in the following example:
+
+  NSString *string = @"John, Bob, Jane";
+  
+  NSLog([string substringFromIndex: 6]);
+  // Get the last six characters in the string (", Jane")
+  
+  NSLog([string substringToIndex: 6]);
+  // Get the first six characters in the string ("John, ")
+  
+  NSRange range = {3, 6};
+  NSLog([string substringWithRange: range]);
+  // Starting at index three get a string of length six ("hn, Bo")
+
+[[http://www.gnustep.org/resources/documentation/Developer/Base/Reference/TypesAndConstants.html#type$NSRange NSRange]] is a structure used mainly in string and arrays, defining the beginning index and the offset.
+
 [[Category:Foundation]]
 [[Category:Snippets]]

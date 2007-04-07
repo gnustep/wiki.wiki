@@ -1,0 +1,21 @@
+{{Service|
+shortdescription = A simple service that can convert normal URLs to [http://tinyurl.com/ Tiny URLs]. |
+
+currentversion = [http://gnustep.dyndns.org/ 0.1] |
+
+releasedate =  Apr 07, 2007 |
+
+license = Dual BSD/LGPL |
+
+overview = You just select the url, click on the service item menu, choose "Tiny URL" and voila! your url is replaced by a Tiny URL.  |
+
+features = |
+
+maintainer = * [[User:cbv]] |
+
+relatedlinks =
+* [http://gnustep.dyndns.org/ Official Page]
+* [http://tinyurl.com/ Tiny URL] |
+
+category = [[Category:TextProcessing Services]]
+}}

@@ -11,7 +11,7 @@ overview = You just select the url, click on the service item menu, choose "Tiny
 
 features = |
 
-maintainer = * [[User:cbv]] |
+maintainer = * [[User:cbv|cbv]] |
 
 relatedlinks =
 * [http://gnustep.dyndns.org/ Official Page]

@@ -2,6 +2,6 @@
 
 NSBundle is mostly used to find the executable code for a given bundle (and vice versa), to choose appropriate [[localization]]s, and to locate other resources in a bundle's directory. Currently GNUstep defines two methods in addition to those from OpenStep:  <tt>bundleForLibrary</tt> and <tt>pathForLibraryResource</tt>. However, these two extensions are experimental and might change.
 
-NSBundle inherits from [[NSObject]] and is defined in <tt>Foundation/NSBundle.h</tt>.
+NSBundle inherits from [[NSObject]] and is declared in <tt>Foundation/NSBundle.h</tt>.
 
 [[Category:Foundation]]

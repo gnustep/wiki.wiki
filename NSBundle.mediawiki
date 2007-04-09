@@ -1,0 +1,5 @@
+'''NSBundle''' is a class in Foundation for the manipulation of bundles. Bundles are specialized directories that collect related resources for an application or framework (or even an ordinary file) and present them to a user as a single, opaque file. Common resources are images, NIB or GORM interface files, localizations, and executable binaries.
+
+NSBundle is mostly used to find the executable code for a given bundle (and vice versa), to choose appropriate [[localization]]s, and to locate other resources in a bundle's directory. Currently GNUstep defines two methods in addition to those from OpenStep:  <tt>bundleForLibrary</tt> and <tt>pathForLibraryResource</tt>. However, these two extensions are experimental and might change.
+
+[[Category:Foundation]]

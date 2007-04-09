@@ -77,7 +77,7 @@ Some first screen shots (made by linking against Apple AppKit&Foundation)
 * for HTML, we do a simple trick: the WebDocumentView is an NSTextView and the DOMHTMLTree objects can be traversed to return an attributedString with embedded Tables and NSTextAttachments
 
 7. the JavaScript engine
-* is programmed according to the specificaion of ECMA-262
+* is programmed according to the specificaion of [[http://www.ecma-international.org/publications/standards/Ecma-262.htm] ECMA-262]
 * uses a simple recursive stateless parser (could be optimized in stack useage and speed by a state-table driven approach)
 * parses the script into a Tree representation in a first step
 * then, evaluates the expressions and statements according to the current environement

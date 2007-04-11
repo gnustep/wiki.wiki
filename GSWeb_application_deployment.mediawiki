@@ -1,0 +1,8 @@
+Please extend this doc -- dw
+
+
+You can read about the new [[Apache2Adaptor]] to serve your dynamic pages using Apache 2.
+
+----
+
+[[Category:GNUstepWeb]]

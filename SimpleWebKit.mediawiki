@@ -15,18 +15,17 @@ Features of the code in SVN trunk:
 * parses (X)HTML into a DOM tree
 * renders approx. 50% of the HTML 4.0 tags in a reasonable way (e.g. < font color="#667788">, < center>, < h2>, works)
 * makes <a> links clickable and processes them
-* is prepared to load <img>, <script> etc. and already loads them as subresources
+* loads <img>, is prepared  for<script> etc. i.e. loads them as subresources
 * is prepared to handle <frame>
 * is prepared to handle <form>
 * has a ECMAScript engine that parses 90% of the syntax and evaluates expressions (missing are Statements and the native Objects incl. "document", "window", "event" etc.)
 
 Missing:
-* really display <img> tags
-* handle < table>, < ul> etc.
+* properly handle < table>, < ul> etc.
 * really process forms and POST results
-* properly merge <script>
+* properly compile and run <script>
 * completion of ECMAScript engine
-* any CSS and <style> processing
+* all CSS processing
 
 == Screenshots ==
 

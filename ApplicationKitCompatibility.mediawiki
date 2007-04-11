@@ -278,6 +278,17 @@
 | 10.3
 | Not Implemented
 | 
+|- style="background-color:orange;"
+| <tt>NSBrowser delegate</tt> / <tt>browser sizeToFitWidthOfColumn</tt>
+| 10.3
+| Not Implemented
+| 
+|- style="background-color:orange;"
+| <tt>NSBrowser notification</tt> / <tt>NSBrowserColumnConfigurationDidChangeNotification</tt>
+| 10.3
+| Not Implemented
+| 
+
 |}
 
 

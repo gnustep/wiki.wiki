@@ -26,6 +26,8 @@ The main difference between the older adaptors and the new one for Apache2 is th
 
 If the adaptor receives an request it cannot forward to the requested application, it will list the configured applications if '''ShowApps on''' was configured. Otherwise just a useless page is displayed.
 
+This adaptor was written from scratch, based on Apache2 example code. It does not require any additional libraries or frameworks other than GSWeb and Apache2. It does not need libProplist.
+
 ----
 
 [[Category:GNUstepWeb]]

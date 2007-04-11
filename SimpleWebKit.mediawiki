@@ -31,6 +31,8 @@ Missing:
 
 Some first screen shots (made by linking against Apple AppKit&Foundation)
 
+Download a demo App for MacOS X 10.4: [http://www.quantum-step.com/download/SimpleBrowser.app.zip]
+
 [[Image:SimpleWebKit_Example_1.png]]
 
 == How it Works ==

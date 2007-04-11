@@ -288,6 +288,16 @@
 | 10.3
 | Not Implemented
 | 
+|- style="background-color:orange;"
+| <tt>NSBrowserCell</tt> / <tt>image</tt>
+| 10.2
+| Not Implemented
+| or use NSCell/image??
+|- style="background-color:orange;"
+| <tt>NSBrowserCell</tt> / <tt>setImage</tt>
+| 10.2
+| Not Implemented
+| or use NSCell/setImage??
 
 |}
 

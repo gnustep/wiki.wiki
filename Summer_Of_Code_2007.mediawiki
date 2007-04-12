@@ -59,6 +59,5 @@ We need [http://code.google.com/soc/mentorfaq.html mentor(s)] to manage the volu
 
 === Students ===
 
-* Daniel J Farrell
-* Fabio Andreozzi Godoy
-* Juan Carlos Ortega
+* Christopher Elsmore
+* Christopher Farber

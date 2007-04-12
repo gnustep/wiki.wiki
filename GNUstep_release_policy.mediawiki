@@ -12,19 +12,17 @@ We advertise a 'stable' release ''every'' time we break backward compatibility. 
 
 '''Standard release procedure (backward compatible with previous version)''' 
 * tag the version for release using the name_major_minor_subminor convention.
-* rename the old 'stable' branch to use the name_major_minor convention.
-* copy the version for release to form a new 'stable' branch
 * make tarballs and installation packages 
-* bump the subminor version number in trunk 
+* bump the subminor version number in the stable branch
 * put release on ftp site and publicise
 
 '''Standard release procedure (NOT backward compatible with previous version)''' 
-* bump the minor version number and SONAME and reset the subminor number to zero 
+* bump the minor version number and SONAME and reset the subminor number to zero (minor should be an even number)
 * tag the version for release using the name_major_minor_subminor convention.
-* rename the old 'stable' branch to use the name_major_minor convention.
-* copy the version for release to frm a new 'stable' branch
+* rename the old 'stable' branch to use the stable-major_minor_subminor convention.
+* copy the version for release to form a new 'stable' branch
 * make tarballs and installation packages 
-* bump the minor version number and SONAME and reset the subminor number to zero 
+* bump the minor version number and SONAME and reset the subminor number to zero (minor should be an odd number)
 * tag the version for release as 'unstable' using the name_major_minor_subminor convention. 
 * put releases on ftp site and publicise
 

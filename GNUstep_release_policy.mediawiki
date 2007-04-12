@@ -1,6 +1,6 @@
 '''Release Version Numbering scheme'''
 
-Releases are named by their major.minor.subminor version numbering scheme for releases and for naming tags in svn. eg. when making a release of version 1.2.3 of package foo the svn tag is foo_1_2_3.  The  library (SONAME) versions is changed when the major or minor version number of a release changes, but not the subminor number.  So release 1.2.3 of package foo implies library libfoo.so.1.2 as does release 1.2.4.
+Releases are named by their major.minor.subminor version numbering scheme for releases and for naming tags in svn. eg. when making a release of version 1.2.3 of package foo the svn tag is foo-1_2_3.  The  library (SONAME) versions is changed when the major or minor version number of a release changes, but not the subminor number.  So release 1.2.3 of package foo implies library libfoo.so.1.2 as does release 1.2.4.
 
 '''Policy on changing version numbers''' 
 
@@ -12,7 +12,7 @@ We advertise a 'stable' release ''every'' time we break backward compatibility. 
 
 '''Standard release procedure (NOT backward compatible with previous version - new stable release)''' 
 * bump the minor version number and SONAME and reset the subminor number to zero (minor should be an even number)
-* tag the version for release using the name_major_minor_subminor convention.
+* tag the version for release using the name-major_minor_subminor convention.
 * rename the old 'stable' branch to use the stable-major_minor_subminor convention.
 * copy the version for release to form a new 'stable' branch
 * make tarballs and installation packages 

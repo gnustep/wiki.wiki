@@ -20,7 +20,7 @@ We advertise a 'stable' release ''every'' time we break backward compatibility. 
 * tag the version for release as 'unstable' using the name_major_minor_subminor convention. 
 * put releases on ftp site and publicise
 
-'''Standard release procedure (backward compatible with previous version - bugfix on unstable branch)''' 
+'''Standard release procedure (backward compatible with previous version - bugfix on trunk (unstable))''' 
 * tag the version for release using the name_major_minor_subminor convention.
 * make tarballs and installation packages 
 * bump the subminor version number in the trunk

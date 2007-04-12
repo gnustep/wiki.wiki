@@ -8,15 +8,9 @@ The minor version number is changed (and therefore the library version) when we 
 
 '''Release stability policy''' 
 
-We advertise a 'stable' release ''every'' time we break backward compatibility.  Doing this requires making two releases pretty much at the same time and bumping the minor version number for each.  Eg. if the last release was 1.3.24 then we release 1.4.0 as 'stable' and 1.5.0 as 'unstable', each with the appropriate change in the SONAME.  All releases (if any) in the 1.4 family would be bugfix releases. The vast majority of people would probably just use the 'unstable' releases (largely defeating the point of having 'stable' ones), but the overhead of doing a 'stable' release is very low. 'stable' releases will be those with even subminor version numbers.
+We advertise a 'stable' release ''every'' time we break backward compatibility.  Doing this requires making two releases pretty much at the same time and bumping the minor version number for each.  Eg. if the last release was 1.3.24 then we release 1.4.0 as 'stable' and 1.5.0 as 'unstable', each with the appropriate change in the SONAME.  All releases (if any) in the 1.4 family would be bugfix releases. The vast majority of people would probably just use the 'unstable' releases (largely defeating the point of having 'stable' ones), but the overhead of doing a 'stable' release is very low. 'stable' releases will be those with even minor version numbers.
 
-'''Standard release procedure (backward compatible with previous version)''' 
-* tag the version for release using the name_major_minor_subminor convention.
-* make tarballs and installation packages 
-* bump the subminor version number in the stable branch
-* put release on ftp site and publicise
-
-'''Standard release procedure (NOT backward compatible with previous version)''' 
+'''Standard release procedure (NOT backward compatible with previous version - new stable release)''' 
 * bump the minor version number and SONAME and reset the subminor number to zero (minor should be an even number)
 * tag the version for release using the name_major_minor_subminor convention.
 * rename the old 'stable' branch to use the stable-major_minor_subminor convention.
@@ -26,7 +20,13 @@ We advertise a 'stable' release ''every'' time we break backward compatibility. 
 * tag the version for release as 'unstable' using the name_major_minor_subminor convention. 
 * put releases on ftp site and publicise
 
-'''Bugfix release procedure''' 
+'''Standard release procedure (backward compatible with previous version - bugfix on unstable branch)''' 
+* tag the version for release using the name_major_minor_subminor convention.
+* make tarballs and installation packages 
+* bump the subminor version number in the trunk
+* put release on ftp site and publicise
+
+'''Bugfix release procedure (on stable branch)''' 
 * apply bugfixes to the 'stable' branch 
 * bump the subminor version number (in the 'stable' branch) 
 * tag the version for release using the name_major_minor_subminor convention.

@@ -10,9 +10,11 @@ This project aims to create an updated and profiled text system, with better Coc
 
 == Deliverables ==
 
-Implementations of NSDatePicker, NSLevelIndicator and NSCell classes.
-A cleaned, profiled and improved Text System.
-
+* Implementations of:
+** NSDatePicker
+**  NSLevelIndicator
+** NSCell classes.
+* A cleaned, profiled and improved Text System.
 
 == Milestones ==
 

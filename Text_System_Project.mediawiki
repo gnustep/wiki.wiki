@@ -6,7 +6,13 @@ Mentor: David Chisnall
 
 == Overview ==
 
-This project aims to create an updated and profiled text system, with better Cocoa-compatibility and maintainability, as well as implement some missing NSCell subclasses from AppKit.
+This project aims to create an updated and profiled text system, with better Cocoa-compatibility and maintainability, and to implement missing NSCell subclasses from AppKit.
+
+== Deliverables ==
+
+Implementations of NSDatePicker, NSLevelIndicator and NSCell classes.
+A cleaned, profiled and improved Text System.
+
 
 == Milestones ==
 

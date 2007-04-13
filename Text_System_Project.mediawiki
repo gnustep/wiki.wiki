@@ -1,6 +1,7 @@
 == People ==
 
 Student: Christopher Elsmore
+
 Mentor: David Chisnall
 
 == Overview ==

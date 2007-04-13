@@ -11,10 +11,9 @@ overview =  GNUstepWeb is a development framework for web applications written i
 
 features = This library is a component of the [[GNUstep]] project in the dev-libs section and is available in the standard ways - such as the [ftp://ftp.gnustep.org/pub/daily-snapshots/dev-libs.current.tar.bz2 GNUstep ftp site].
 
-David Wetzel recommends using his recent branch that can be obtained by executing the following [[SVN]] check out in an empty directory
- svn co http://svn.gna.org/svn/gnustep/libs/gsweb/branches/06-02-dwetzel 
+David Wetzel recommends using the current version that can be obtained by executing the following [[SVN]] check out in an empty directory
+ svn co http://svn.gna.org/svn/gnustep/libs/gsweb/trunk 
 
-There is currently (April 2007) a merge in progress. The new experimental Apache2 adaptor is already in trunk.
 |
 
 maintainer = David Wetzel |

@@ -1,1 +1,16 @@
-words!
+== People ==
+
+Student: Christopher Elsmore
+Mentor: David Chisnall
+
+== Overview ==
+
+This project aims to create an updated and profiled text system, with better Cocoa-compatibility and maintainability, as well as implement some missing NSCell subclasses from AppKit.
+
+== Milestones ==
+
+{To be agreed}
+
+== Progress ==
+
+None (project not officially started)

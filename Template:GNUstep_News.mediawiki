@@ -1,5 +1,9 @@
 === April 15, 2007 ===
 
+* '''GNUstep [[AppKit/Gui]]  1.12.0 released'''
+: New Stable Release
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-gui-1.12.0.tar.gz Download Gui], [http://www.gnustep.org/resources/documentation/Developer/Gui/ReleaseNotes/ReleaseNotes.html Gui release notes])
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-back-1.12.0.tar.gz Download Back])
 * '''GNUstep [[Foundation|Base]]  1.14.0 released'''
 : New Stable Release
 : ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-base-1.14.0.tar.gz Download Base], [http://www.gnustep.org/resources/documentation/Developer/Base/ReleaseNotes/ReleaseNotes.html Base release notes])

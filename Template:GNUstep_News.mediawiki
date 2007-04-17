@@ -1,3 +1,12 @@
+=== April 15, 2007 ===
+
+* '''GNUstep [[Foundation|Base]]  1.14.0 released'''
+: New Stable Release
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-base-1.14.0.tar.gz Download Base], [http://www.gnustep.org/resources/documentation/Developer/Base/ReleaseNotes/ReleaseNotes.html Base release notes])
+* '''GNUstep [[Make]]  2.0.0 released'''
+: New filesystem support
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-make-2.0.0.tar.gz Download Make], [http://www.gnustep.org/resources/documentation/Developer/Make/ReleaseNotes/RELEASENOTES Make release notes])
+
 === March 15, 2007 ===
 * '''Google [[Summer Of Code 2007]] '''
 : GNUstep was accepted as an organization for 2007. Be sure to visit the wiki page to add project ideas and sign up as mentor or student.

@@ -33,7 +33,9 @@ The following is the current (as of December 27, 2006) list of ''direct'' depend
 * [http://www.gnu.org/software/libiconv/ libiconv] -- Unicode support, only install if not provided by your system / glibc
 * [http://www.swox.com/gmp/ libgmp4] -- arbitrary precision arithmetic
 * libbfd -- universal "Binary File Descriptor" library, part of [http://www.gnu.org/software/binutils/ GNU binutils]
-* [http://developer.apple.com/opensource/internet/bonjour.html mDNSResponder] -- for Bonjour service discovery
+* [http://developer.apple.com/opensource/internet/bonjour.html mDNSResponder] -- for [http://www.apple.com/macosx/features/bonjour/ Bonjour] service discovery, as implemented by [[NSNetService]] and [[NSNetServiceBrowser]]
+
+
 
 = GNUstep-gui =
 

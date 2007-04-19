@@ -11,11 +11,12 @@ releasedate = Nov 5, 2005 |
 
 license = GPL 2 |
 
-overview = < ... > |
+overview = Two-paned application, having on the left side a browser for the local files and at right a browser for the remote host. |
 
-features = < ... > |
+features = The application offers support for all three different connection modes described in the RFC: active, passive and default (rarely used). |
 
-maintainer = < ... > |
+maintainer = The GNUstep Application Project
+* [mailto:rmottola@users.sourceforge.net Riccardo Mottola] |
 
 relatedlinks = *[http://www.nongnu.org/gap/ftp/index.html FTP.app Website]
 *[http://www.nongnu.org/gap/index.html GNUstep Application Project]|

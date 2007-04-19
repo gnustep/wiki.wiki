@@ -1,4 +1,4 @@
-=== April 15, 2007 ===
+=== April 18, 2007 ===
 
 * '''[[Gorm]] version 1.2.0 released'''
 *: New features and bug fix release.

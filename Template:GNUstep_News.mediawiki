@@ -1,5 +1,10 @@
 === April 15, 2007 ===
 
+* '''[[Gorm]] version 1.2.0 released'''
+*: New features and bug fix release.
+
+=== April 15, 2007 ===
+
 * '''GNUstep [[AppKit|Gui]]  0.12.0 released'''
 : New Stable Release
 : ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-gui-0.12.0.tar.gz Download Gui], [http://www.gnustep.org/resources/documentation/Developer/Gui/ReleaseNotes/ReleaseNotes.html Gui release notes])

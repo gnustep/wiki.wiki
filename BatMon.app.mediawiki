@@ -13,7 +13,8 @@ features = Due to the way Battery Monitor is implemented it currently works only
 
 A user-contributed patch to make it work on FreeBSD has been merged in. |
 
-maintainer =  Gregory John Casamento |
+maintainer =  The GNUstep Application Project
+* [mailto:rmottola@users.sourceforge.net Riccardo Mottola] |
 
 relatedlinks =
 * [http://www.nongnu.org/gap/batmon/index.html Official Page] 

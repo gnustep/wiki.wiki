@@ -303,6 +303,11 @@
 | 10.0
 | Not Implemented
 | [http://developer.apple.com/documentation/Cocoa/Reference/ApplicationKit/Classes/NSBundle_AppKitAdditions/Reference/Reference.html Apple's docs] list the changes
+|- 
+| <tt>NSButton</tt>
+| 10.0
+| Looks Good
+| 
 
 |}
 

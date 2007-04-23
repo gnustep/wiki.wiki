@@ -269,7 +269,7 @@
 | Not Implemented
 | 
 |- style="background-color:orange;"
-| <tt>NSBrowser</tt> / <tt>removeSavedColumnsWithAutosaveName</tt>
+| <tt>NSBrowser</tt> / <tt>removeSavedColumnsWithAutoSaveName</tt>
 | 10.3
 | Not Implemented
 | 
@@ -299,7 +299,7 @@
 | Not Implemented
 | or use NSCell/setImage??
 |- style="background-color:orange;"
-| <tt>NSBundleAdditions</tt> / <tt>contextHelpForKey</tt>
+| <tt>NSBundle</tt> additions / <tt>contextHelpForKey</tt>
 | 10.0
 | Not Implemented
 | [http://developer.apple.com/documentation/Cocoa/Reference/ApplicationKit/Classes/NSBundle_AppKitAdditions/Reference/Reference.html Apple's docs] list the changes

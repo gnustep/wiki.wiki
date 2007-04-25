@@ -1,8 +1,8 @@
 {{stub}}
 {{Framework|
 shortdescription = Object containers and generic algorithms for Objective-C. |
-currentversion = [http://downloads.sourceforge.net/objectivelib/ObjectiveLib-0.10.tar.gz 0.10]|
-releasedate = Jul 13, 2005 |
+currentversion = [http://downloads.sourceforge.net/objectivelib/objectivelib-1.0.0.tar.gz 1.0.0]|
+releasedate = Apr 22, 2007 |
 license = LGPL 2.1 |
 overview = < ... > |
 features = < ... > |

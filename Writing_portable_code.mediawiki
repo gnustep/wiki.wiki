@@ -41,7 +41,9 @@ Second you have all the additional frameworks and libraries programmers on Mac O
 If you committed none of these portability evils, the rest is relatively straightforward:
 
 # [[Writing Makefiles|Write a new GNUstep make file]] for the project (very easy, still there is currently no automatic way to do so).
-# Make sure the Nib files are readable by GNUstep.  Make certain that they are 10.2.x or later nibs so that they can be read by GUI.  Another option is to load them into Gorm and convert them into .gorm files. If they're from OPENSTEP or Mac OS X 10.1 or earlier, see [[#Porting_.nib_files_from_OPENSTEP_or_Mac_OS_X_10.1_and_earlier|below]].
+# Make sure the Nib files are readable by GNUstep.
+## When saving a NIB file in project builder, ensure that "10.2 or later" format is selected. Also, ensure that "Use text archive format" is NOT checked, as this created problems.
+## Another option is to load them into Gorm and convert them into .gorm files. If they're from OPENSTEP or Mac OS X 10.1 or earlier, see [[#Porting_.nib_files_from_OPENSTEP_or_Mac_OS_X_10.1_and_earlier|below]].
 # Provide an Info.plist.
 
 === Porting from GNUstep to Cocoa ===
@@ -72,7 +74,7 @@ It is there to enable pre-compiled headers and speed up compile time thusly. Any
  #import <Foundation/Foundation.h>
  #import <AppKit/AppKit.h>
 
-So you can easily work around this by providing your own or replace your include of <Cocoa/Cocoa.h> with just the above, which will also work on OS-X.
+On older GNUstep systems, you may have to work around this by providing your own or replace your include of <Cocoa/Cocoa.h> with just the above, which will also work on OS-X.
 
 === Distinguishing Between Cocoa and GNUstep ===
 

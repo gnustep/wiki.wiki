@@ -15,8 +15,8 @@ Using Tryst, applications can publish their own service and discover what servic
 
 features = 
 * Adheres to Apple's specification, therefore fully source-compatible
+** Full support for monitoring TXT record data updates
 * Supports IPv6 (where available)
-* Full support for monitoring TXT record data updates
 * Thread-Safe
 * Works with Apple's [http://developer.apple.com/networking/bonjour/download/ mDNSResponder], native support for [http://avahi.org/ Avahi] under development |
 
@@ -24,6 +24,7 @@ maintainer = * [[User:Cbv|cbv]] |
 
 relatedlinks =
 * [http://gnustep.dyndns.org/ Official Page]
+** [ftp://ftp.freebsd.org/pub/FreeBSD/ports/local-distfiles/dinoex/tryst-108pl6.tgz TAR.GZ]
 * [http://www.apple.com/macosx/features/bonjour/ Bonjour Overview]
 * [http://developer.apple.com/networking/bonjour/download/ Bonjour Downloads]
 * [http://avahi.org/ Avahi Page] |

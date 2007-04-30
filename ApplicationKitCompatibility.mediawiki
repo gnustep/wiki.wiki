@@ -308,6 +308,16 @@
 | 10.0
 | Looks Good
 | 
+|- 
+| <tt>NSButtonCell</tt> / <tt>alternateMnemonic</tt>
+| 10.0
+| ?
+| Mnemonics are not supported in Mac OS X.
+|- 
+| <tt>NSButtonCell</tt> / <tt>alternateMnemonicLocation</tt>
+| 10.0
+| ?
+| 
 
 |}
 

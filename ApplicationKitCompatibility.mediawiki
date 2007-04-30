@@ -333,6 +333,11 @@
 | 10.0
 | ?
 | TODO: We should underline this character
+|- 
+| <tt>NSButtonCell</tt> / <tt>setAttributedAlternateTitle</tt>
+| 10.0
+| ?
+| 
 
 |}
 

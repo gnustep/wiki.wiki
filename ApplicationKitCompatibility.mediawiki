@@ -318,6 +318,21 @@
 | 10.0
 | ?
 | 
+|- 
+| <tt>NSButtonCell</tt> / <tt>attributedAlternateTitle</tt>
+| 10.0
+| ?
+| 
+|- 
+| <tt>NSButtonCell</tt> / <tt>setAlternateMnemonicLocation</tt>
+| 10.0
+| ?
+| 
+|- 
+| <tt>NSButtonCell</tt> / <tt>setAlternateTitleWithMnemonic</tt>
+| 10.0
+| ?
+| TODO: We should underline this character
 
 |}
 

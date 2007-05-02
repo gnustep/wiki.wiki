@@ -1,28 +1,20 @@
-{{stub}}
-
 {{Application|
 shortdescription = Vespucci is a simple Web Browser using WebKit or [[SimpleWebKit]] |
 
-currentversion = 1.65 |
+currentversion = 0.1 |
 
-releasedate = Aug 31, 2007 |
+releasedate = not yet released |
 
-license =  |
+license =  GPLv2 or later|
 
-overview = |
+overview = Vespucci is a browser for the World Wide Web. |
 
 features =
-Vespucci features ....
+Vespucci can be built against Apple's WebKit (currently on Macintosh only) and against GNUstep's [[SimpleWebKit]] |
 
-* Lorem ipsum.
-* In dubio pro Reo.
-* De bello gallico.
-* Karthago delenda est. Ceterum censeo Carthaginem esse delendam... |
-
-maintainer = riccardo@nnnnn.org |
+maintainer = riccardo@kaffe.org |
 
 relatedlinks = 
-* [http://www.quantum-step.com/ mySTEP project] |
-
+* [http://gap.nongnu.org/vespucci/index.html Vespucci in GAP] |
 category = [[Category:Network Applications]] [[Category:Workspace Applications]]
 }}

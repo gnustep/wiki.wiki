@@ -10,7 +10,7 @@ The [http://code.google.com/soc/ Summer Of Code] is a Google program that offers
 | Christopher Elsmore
 | David Chisnall
 |-
-| Key Value Observing and Bindings implementation
+| [[KVO Bindings Project|Key Value Observing and Bindings implementation]]
 | Christopher Farber
 | Nicola Pero
 |}

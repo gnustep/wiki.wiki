@@ -1,3 +1,8 @@
+=== May 18, 2007 ===
+
+* '''[[Adun]] version 0.71 released'''
+*: Minor corrections to previous release.
+
 === May 8, 2007 ===
 
 * '''[[Gorm]] version 1.2.1 released'''

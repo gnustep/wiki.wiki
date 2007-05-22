@@ -4,9 +4,9 @@
 
 shortdescription = Tool for inspecting the contents of a compressed archive. |
 
-currentversion = [http://xanthippe.dyndns.org/Zipper/Zipper-1.1.tar.gz 1.1] |
+currentversion = [http://xanthippe.dyndns.org/Zipper/Zipper-1.2.tar.gz 1.2] |
 
-releasedate = Nov 27, 2005 |
+releasedate = May 21, 2007 |
 
 license = GPL |
 

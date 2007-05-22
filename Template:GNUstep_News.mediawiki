@@ -1,6 +1,6 @@
 === May 22, 2007 ===
 
-* '''[[Zipper]] version 1.2 released'''
+* '''[[Zipper.app]] version 1.2 released'''
 *: Bugfix release.
 
 === May 18, 2007 ===

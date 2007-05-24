@@ -1,3 +1,13 @@
+=== May 24, 2007 ===
+
+* '''[http://www.gnustep.org/experience/examples.html GNUstep Examples] version 1.2.0 released'''
+*: Updates installation directories to work with new Make. Added a few more examples programs as well.
+
+=== May 24, 2007 ===
+
+* '''[http://www.gnustep.org/experience/Startup.html Startup] version 1.18.0 released'''
+*: Includes the latest stable versions of make, base, gui, and back
+
 === May 22, 2007 ===
 
 * '''[[Zipper.app]] version 1.2 released'''

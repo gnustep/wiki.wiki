@@ -49,7 +49,7 @@ Everybody who thinks he/she can contribute to the development of GNUstep is welc
 # Nikolaus Schaller
 # Quentin Mathé
 # Riccardo Mottola
-# Richard Frith-Macdonald- most probably not 
+# Richard Frith-Macdonald - interested, but most probably not 
 # Roland Schwingel 
 # Sašo Kiselkov
 

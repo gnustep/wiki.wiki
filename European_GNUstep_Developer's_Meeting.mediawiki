@@ -71,6 +71,7 @@ Topics from the mail discussion:
 * how to attract new developers and users? 
 * organization for FOSDEM 2008 + participation in other OSS / Linux  events? 
 * how to handle ObjC-2.0 and new features of OS X 10.5? 
-If the selected location permits: private extension of the stay for e.g. hiking tours...
 * GAP
 * Hacking session(s)
+
+If the selected location permits: private extension of the stay for e.g. hiking tours...

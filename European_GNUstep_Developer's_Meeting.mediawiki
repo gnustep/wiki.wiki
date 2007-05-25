@@ -1,4 +1,4 @@
-== What it is about == 
+== 1st. GS EDM: What it is about == 
 
 During FOSDEM 2007 it was felt that we need a separate GNUstep developer's meeting so that we all have the time to go through ideas, discuss, present, decide, plan future aspects without being in three places at the same time.
 

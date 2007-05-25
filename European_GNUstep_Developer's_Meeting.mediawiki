@@ -36,6 +36,8 @@ something like Sat 15:00 - Sun 15:00
 
 Everybody who thinks he/she can contribute to the development of GNUstep is welcome!
 
+Note: development is more than coding - it includes bug reporting, documentation, etc.
+
 === Interest indicated ===
 
 (Please add yourself or write a note to gnustep.discuss)

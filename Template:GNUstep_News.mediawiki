@@ -1,4 +1,9 @@
 === May 25, 2007 ===
+* '''GNUstep [[Make]]  2.0.1 released'''
+: Framework and filesystem bug fixes
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-make-2.0.1.tar.gz Download Make], [http://www.gnustep.org/resources/documentation/Developer/Make/ReleaseNotes/RELEASENOTES Make release notes])
+
+=== May 25, 2007 ===
 
 * '''1st [[European GNUstep Developer's Meeting]]'''
 *: Outline defined.

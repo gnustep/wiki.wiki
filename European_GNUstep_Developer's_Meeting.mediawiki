@@ -15,7 +15,7 @@ to be defined
 # near Bergamo - location to be defined by requirements 
 # Sarentino - to be verified 
 # Freiburg area
-# Switzerland (Emmental?)
+# [http://de.wikipedia.org/wiki/Emmental Switzerland (Emmental?)]
 
 === Cost ===
 We hope that we can keep accomodation cost low.

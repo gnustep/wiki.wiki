@@ -44,7 +44,7 @@ Note: development is more than coding - it includes bug reporting, documentation
 
 # Fred Kiefer
 # Gerold Rupprecht
-# Gürkan Sengün
+# [http://livecd.gnustep.org/ Gürkan Sengün]
 # Lars Sonchocky-Helldorf
 # M J Ray
 # Nicolas Roard

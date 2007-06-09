@@ -1,3 +1,8 @@
+=== June 8, 2007 ===
+
+* '''[[GWorkspace]] version 0.8.6'''
+: Bugfixes and improvements.
+
 === May 25, 2007 ===
 * '''GNUstep [[Make]]  2.0.1 released'''
 : Framework and filesystem bug fixes

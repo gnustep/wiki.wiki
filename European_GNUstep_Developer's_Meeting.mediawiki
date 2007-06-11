@@ -16,6 +16,7 @@ to be defined
 # Sarentino - to be verified 
 # Freiburg area
 # [http://de.wikipedia.org/wiki/Emmental Switzerland (Emmental?)]
+# [http://groups.google.de/group/gnu.gnustep.discuss/tree/browse_frm/thread/21e56b75739d4d2d/6de368aeb0f91a92?rnum=1&_done=%2Fgroup%2Fgnu.gnustep.discuss%2Fbrowse_frm%2Fthread%2F21e56b75739d4d2d%2F%3F#doc_6de368aeb0f91a92 Switzerland CH-1923 Les Marécottes]
 
 === Cost ===
 We hope that we can keep accomodation cost low.

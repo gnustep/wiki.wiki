@@ -29,11 +29,13 @@ Missing:
 
 == SWK Browser (running on MacOS X 10.4) ==
 
-SWK Browser is part of the SimpleWebKit project and more or less a test bed forit, although it has most features of a full browser. It has
+SWK Browser is part of the SimpleWebKit project and more or less a test bed for it, although it has most features of a full browser.
+These are
 * multiple documents 
-* shows page source
 * shows (X)HTML, Images etc.
-* allows to inspect the DOM Tree
+* can show page source code
+* can show activities (i.e. subresources)
+* can show a DOM Tree inspector
 * has a JavaScript console
  
 We have also compiled Simple WebKit and SWK Browser against Cocoa so that it runs natively on a Mac.

@@ -1,3 +1,10 @@
+=== June 16, 2997 ===
+
+* '''Anyone interrested in maintaining GNUstep in MacPorts?'''
+: [mailto:yves@gnu-darwin.org Yves de Champlain] writes:
+: ''I won't be able to keep that job anymore. I'm just waiting for the next MacPorts release to push the make-2 code out.''
+: ''A quick look at the [http://svn.macports.org/repository/macports/trunk/dports/gnustep ports]. If anybody feels like giving it a try, or just for any questions, please contact me.''
+
 === June 8, 2007 ===
 
 * '''[[GWorkspace]] version 0.8.6'''

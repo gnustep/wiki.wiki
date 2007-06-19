@@ -1,7 +1,5 @@
-{{stub}}
-
 {{Application|
-shortdescription = SimpleAgenda is a simple calender and agenda application. |
+shortdescription = SimpleAgenda is a simple calendar and agenda application. |
 
 currentversion = [http://coyote.octets.fr/pub/gnustep/SimpleAgenda-0.20.tar.gz 0.20] |
 
@@ -9,14 +7,22 @@ releasedate = Jun 16, 2007 |
 
 license = GPL 2 |
 
-overview = |
+overview =
 
-features = |
+Based on ChronographerSource anb libical, SimpleAgenda handle multiple read/write local calendars and multiple read-only (for now) distant ones. In the future, ChronographerSource dependency may be removed and iCalendar support will be improved.|
+
+features =
+* multiples agendas
+* monthly calendar, day view and summary
+* create, resize and move appointments easily
+* changing rapidly
+* open to suggestions |
 
 maintainer = Philippe Roussel |
 
 relatedlinks =
 * [http://coyote.octets.fr/pub/gnustep/ Official page] |
+* [http://www.citadel.org/doku.php/installation:start libical download page] |
 
 category = [[Category:PIM Applications]]
 }}

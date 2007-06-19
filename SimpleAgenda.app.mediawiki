@@ -1,9 +1,9 @@
 {{Application|
 shortdescription = SimpleAgenda is a simple calendar and agenda application. |
 
-currentversion = [http://coyote.octets.fr/pub/gnustep/SimpleAgenda-0.20.tar.gz 0.20] |
+currentversion = [http://coyote.octets.fr/pub/gnustep/SimpleAgenda-0.21.tar.gz 0.21] |
 
-releasedate = Jun 16, 2007 |
+releasedate = Jun 19, 2007 |
 
 license = GPL 2 |
 
@@ -13,7 +13,7 @@ Based on ChronographerSource anb libical, SimpleAgenda handle multiple read/writ
 
 features =
 * multiples agendas
-* monthly calendar, day view and summary (not released yet...)
+* monthly calendar, day view and summary
 * create, resize and move appointments easily
 * changing rapidly
 * open to suggestions |

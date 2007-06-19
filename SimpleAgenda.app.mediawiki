@@ -21,8 +21,10 @@ features =
 maintainer = Philippe Roussel |
 
 relatedlinks =
-* [http://coyote.octets.fr/pub/gnustep/ Official page] |
-* [http://www.citadel.org/doku.php/installation:start libical download page] |
+* [http://coyote.octets.fr/pub/gnustep/ Official page]
+* [http://www.citadel.org/doku.php/installation:start libical download page]
+
+[[Image:SimpleAgenda.jpg]] |
 
 category = [[Category:PIM Applications]]
 }}

@@ -24,7 +24,7 @@ relatedlinks =
 * [http://coyote.octets.fr/pub/gnustep/ Official page]
 * [http://www.citadel.org/doku.php/installation:start libical download page]
 
-[[Image:SimpleAgenda.jpg]] |
+[[Image:SimpleAgenda.png]] |
 
 category = [[Category:PIM Applications]]
 }}

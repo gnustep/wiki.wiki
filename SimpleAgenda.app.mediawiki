@@ -13,7 +13,7 @@ Based on ChronographerSource anb libical, SimpleAgenda handle multiple read/writ
 
 features =
 * multiples agendas
-* monthly calendar, day view and summary
+* monthly calendar, day view and summary (not released yet...)
 * create, resize and move appointments easily
 * changing rapidly
 * open to suggestions |

@@ -1,15 +1,17 @@
 {{Application|
 shortdescription = SimpleAgenda is a simple calendar and agenda application. |
 
-currentversion = [http://coyote.octets.fr/pub/gnustep/SimpleAgenda-0.22.tar.gz 0.22] |
+currentversion = [http://coyote.octets.fr/pub/gnustep/SimpleAgenda-0.23.tar.gz 0.23] |
 
-releasedate = Jun 22, 2007 |
+releasedate = Jul 01, 2007 |
 
 license = GPL 2 |
 
 overview =
 
-Based on ChronographerSource anb libical, SimpleAgenda handle multiple read/write local calendars and multiple read-only (for now) distant ones. In the future, ChronographerSource dependency may be removed and iCalendar support will be improved.|
+Based on libical, SimpleAgenda handles multiple local and distant (through webcal) calendars. Starting with version 0.23, ChronographerSource no longer is a dependency and we're slowly moving the data structures to libical ones.
+
+The big missing point for now is account/calendar creation in the GUI. Except for the private local account, created by default, you will have to use 'defaults write...'. You will find an example in the source, a file called 'defaults'.|
 
 features =
 * multiples agendas

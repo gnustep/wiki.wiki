@@ -37,6 +37,8 @@ Libraries and accompanying applications will build with no modifications. Slackw
 === Version 11.0 ===
 This version of Slackware works the same as the previous (10.2).  Libraries and applications will build with no modifications, but due to the GCC version used (3.4.6) Objective-C++ is not supported.
 
+=== Version 12.0 ===
+GNUstep compiles and install on Slackware 12.0 perfectly.  Unfortunately, this version of Slackware does not include an Objective-C++ compiler.
 :'''Packages'''
 :Slackware packages have been created and can be found in:
 :* [ftp://ftp.gnustep.org/pub/gnustep/binaries/slackware/ GNUstep FTP] (Please read gnustep-core.README before installing)

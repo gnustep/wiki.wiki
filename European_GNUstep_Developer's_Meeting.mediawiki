@@ -33,6 +33,8 @@ Weekend in September
 
 something like Sat 15:00 - Sun 15:00
 
+like 31 August / 1 September (Saturday) / 2 September (Sunday)
+
 == GSParticipants ==
 
 Everybody who thinks he/she can contribute to the development of GNUstep is welcome!

@@ -7,7 +7,7 @@ releasedate = July 20, 2007 |
 
 license = LGPL |
 
-overview = |
+overview =   Addresses for GNUstep is a versatile address book application for managing contact information. It stores addresses, phone numbers, pictures, instant messaging information, email, homepages and whatever.  |
 
 features = 
 * Addresses is sourcecode-compatible with Apple's AddressBook.framework.

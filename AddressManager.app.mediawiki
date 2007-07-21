@@ -2,9 +2,9 @@
 {{Application|
 shortdescription = AddressManager is a versatile address book application for managing contact information. |
 
-currentversion = [http://giesler.biz/bjoern/en/sw_addr_body.html#downloads_0.4.6 0.4.6] |
+currentversion = [http://savannah.nongnu.org/download/gap/Addresses-0.4.7.tar.gz 0.4.7] |
 
-releasedate = July 29, 2004 |
+releasedate = July 20, 2007 |
 
 license = LGPL |
 
@@ -16,6 +16,7 @@ maintainer = * [mailto:bjoern@PLEASE.DELETE.ME.giesler.de Bjoern Giesler] |
 
 relatedlinks =
 * [http://giesler.biz/bjoern/en/sw_addr.html Official Page]
+* [http://gap.nongnu.org/addresses/index.html Original Page]
 * [[Addresses]] |
 
 category = [[Category:Mail Applications]] [[Category:PIM Applications]]

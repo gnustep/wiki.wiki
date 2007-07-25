@@ -1,3 +1,7 @@
+=== July 24, 2007 ===
+* '''[[European_GNUstep_Developer%27s_Meeting|AlpenStep]] GSTimeframe and GSLocation fixed: 1st & 2nd September in Les Merecottes'''
+: Please track and contribute to the AlpenStep Workshop announcement page.
+
 === July 20, 2007 ===
 * '''[[Addresses]] 0.4.7 released'''
 : Bug fixes, updated for current gnustep and make 2.0, improved VCF import.

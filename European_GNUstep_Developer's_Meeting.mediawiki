@@ -46,15 +46,15 @@ Note: development is more than coding - it includes bug reporting, documentation
 
 (Please add yourself or write a note to gnustep.discuss)
 
-# Fred Kiefer
-# Gerold Rupprecht
+# Fred Kiefer -to be confirmed
+# Gerold Rupprecht -confirmed
 # [http://livecd.gnustep.org/ Gürkan Sengün]
 # Lars Sonchocky-Helldorf
 # M J Ray
 # Nicolas Roard
-# Nikolaus Schaller
+# Nikolaus Schaller -confirmed
 # Quentin Mathé
-# Riccardo Mottola
+# Riccardo Mottola -to be confirmed
 # Richard Frith-Macdonald - interested, but most probably not 
 # Roland Schwingel 
 # Sašo Kiselkov

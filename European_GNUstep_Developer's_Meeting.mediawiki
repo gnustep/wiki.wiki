@@ -52,10 +52,8 @@ Note: development is more than coding - it includes bug reporting, documentation
 
 == GSAgenda ==
 
-to be finalized
-
 # Welcome
-# Collection of Topics to discuss and fix the GSAgenda based on wishes from the GSRealParticipants
+# Collection of Topics to discuss and finally fix the GSAgenda based on wishes from the GSRealParticipants
 # Planning for FOSDEM 2008
 # Demonstrations, Talks, Discussions, Fun
 # Decisions
@@ -66,7 +64,7 @@ Topics from the mail discussion:
 * SimpleWebKit status, issues, missing parts in GNUstep Base and GUI 
 * Etoile 
 * how to attract new developers and users? 
-* organization for FOSDEM 2008 + participation in other OSS / Linux  events? 
+* organization for FOSDEM 2008 + participation in other OSS / Linux  events
 * how to handle ObjC-2.0 and new features of OS X 10.5? 
 * GAP
 * Hacking session(s)

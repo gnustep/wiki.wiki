@@ -1,5 +1,5 @@
 === July 24, 2007 ===
-* '''[[European_GNUstep_Developer%27s_Meeting|AlpenStep]] GSTimeframe and GSLocation fixed: 1st & 2nd September in Les Merecottes'''
+* '''[[European_GNUstep_Developer%27s_Meeting|AlpenStep]] GSTimeframe and GSLocation fixed: 1st & 2nd September in Les Marecottes'''
 : Please track and contribute to the AlpenStep Workshop announcement page.
 
 === July 20, 2007 ===

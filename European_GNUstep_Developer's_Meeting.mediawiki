@@ -7,7 +7,7 @@ A thread started on the discussion list http://groups.google.de/group/gnu.gnuste
 So, let's make nails with heads and have GSFun, GSHack and maybe GSHike!
 
 == GSLocation ==
-Hotel des Marécottes
+Hotel des Marécottes,
 Les Marécottes, Valais,Switzerland
 
 

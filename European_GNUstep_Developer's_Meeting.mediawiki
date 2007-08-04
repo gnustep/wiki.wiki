@@ -79,7 +79,7 @@ Note: development is more than coding - it includes bug reporting, documentation
 # [http://livecd.gnustep.org/ Gürkan Sengün] -confirmed
 # Lars Sonchocky-Helldorf
 # M J Ray
-# Nicolas Roard
+# Nicolas Roard -confirmed (2 persons)
 # Nikolaus Schaller -confirmed
 # Quentin Mathé
 # Riccardo Mottola -to be confirmed

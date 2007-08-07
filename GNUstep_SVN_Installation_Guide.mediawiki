@@ -2,8 +2,8 @@ This page is a step-by-step "How-to compile the latest svn version of GNUstep". 
 
 <b>NOTE:</b> Instruction on installing GNUstep on Windows are available at [[Installation on Windows]].
 
-== Prerequisits ==
-Make sure to have the libraries mentioned as [[Dependencies]] installed &ndash; from their specific web sites or using your packaging system. (Note that some distris/flavours put header files into separate *-dev or *-devel packages. In this case these must be installed, too!) You may also want to have a look at the article [[Platform compatibility]] for notes on your platform.
+== Prerequisites ==
+Make sure to have the libraries mentioned as [[Dependencies]] installed &ndash; from their specific web sites or using your packaging system. (Note that some distributions/variants put header files into separate *-dev or *-devel packages. In this case these must be installed, too!) You may also want to have a look at the article [[Platform compatibility]] for notes on your platform.
 
 ==Download==
   svn co http://svn.gna.org/svn/gnustep/modules/core

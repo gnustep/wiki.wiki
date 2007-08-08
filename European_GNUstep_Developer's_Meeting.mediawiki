@@ -82,7 +82,7 @@ Note: development is more than coding - it includes bug reporting, documentation
 # Fred Kiefer -to be confirmed
 # Gerold Rupprecht -confirmed
 # [http://livecd.gnustep.org/ Gürkan Sengün] -confirmed
-# Lars Sonchocky-Helldorf
+# Lars Sonchocky-Helldorf -confirmed
 # M J Ray
 # Nicolas Roard -confirmed (2 persons)
 # Nikolaus Schaller -confirmed

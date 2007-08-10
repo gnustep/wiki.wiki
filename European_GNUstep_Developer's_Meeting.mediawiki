@@ -79,7 +79,7 @@ Note: development is more than coding - it includes bug reporting, documentation
 
 (Please add yourself or write a note to gnustep.discuss)
 
-# Fred Kiefer -to be confirmed
+# Fred Kiefer -confirmed (2 persons)
 # Gerold Rupprecht -confirmed
 # [http://livecd.gnustep.org/ Gürkan Sengün] -confirmed
 # Lars Sonchocky-Helldorf -confirmed

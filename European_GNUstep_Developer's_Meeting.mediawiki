@@ -86,11 +86,12 @@ Note: development is more than coding - it includes bug reporting, documentation
 # M J Ray
 # Nicolas Roard -confirmed (2 persons)
 # Nikolaus Schaller -confirmed
-# Quentin Mathé
-# Riccardo Mottola -to be confirmed
-# Richard Frith-Macdonald - interested, but most probably not 
+# Quentin Mathé -to be confirmed
+# Riccardo Mottola -confirmed
+# Richard Frith-Macdonald - unavailable 
 # Roland Schwingel 
 # Sašo Kiselkov
+# Oliver Langer to be confirmed 19.8
 
 == GSAgenda ==
 

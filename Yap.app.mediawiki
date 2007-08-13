@@ -10,7 +10,9 @@ releasedate = February 4, 2007 |
 
 license = GPL 2 |
 
-overview = |
+overview =
+A PostScript/PDF previewer and front end to the a2ps text formatting tool. Harness the full power of a2ps to beautifully format source code (C, Objective C, Scheme, Perl, etc.) and many other kinds of text files. PostScript/PDF rendering is done using GPL GhostScript.
+|
 
 features =
 *  extensive use of OOP programming techniques

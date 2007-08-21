@@ -79,14 +79,14 @@ Note: development is more than coding - it includes bug reporting, documentation
 
 (Please add yourself or write a note to gnustep.discuss)
 
-# Fred Kiefer -confirmed (2 persons)
+# Fred Kiefer -confirmed
 # Gerold Rupprecht -confirmed
 # [http://livecd.gnustep.org/ Gürkan Sengün] -confirmed
 # Lars Sonchocky-Helldorf -confirmed
 # M J Ray
 # Nicolas Roard -confirmed (2 persons)
 # Nikolaus Schaller -confirmed
-# Quentin Mathé -to be confirmed
+# Quentin Mathé -confirmed
 # Riccardo Mottola -confirmed
 # Richard Frith-Macdonald - unavailable 
 # Roland Schwingel 

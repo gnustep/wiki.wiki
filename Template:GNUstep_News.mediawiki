@@ -1,3 +1,7 @@
+=== August 26, 2007 ===
+
+* GNUstep is now officially part of OpenBSD [http://www.openbsd.org/cgi-bin/cvsweb/ports/x11/gnustep/ ports] and packages
+
 === August 03, 2007 ===
 
 * '''[[Adun]] version 0.73 released'''

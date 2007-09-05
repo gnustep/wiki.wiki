@@ -1,8 +1,7 @@
-{{stub}}
 {{Framework|
 shortdescription = Class library for mathematical manipulation of matrices. |
-currentversion = [http://downloads.planetmirror.com/pub/gnustep/gnustep/contrib/MathArray-1.0.tar.gz 1.0] |
-releasedate = Jun 07, 2005 |
+currentversion = [ftp://ftp.gnustep.org/pub/gnustep/contrib/MathArray-1.1.tar.gz 1.1] |
+releasedate = Sep 04, 2007 |
 license = LGPL 2 |
 overview = MathArray is a general library of classes for performing mathematical
 operations on arrays (vectors, matrices, etc) of values. It can
@@ -18,6 +17,6 @@ user-defined functions.
 features = <...> |
 maintainer = Adam Fedor |
 relatedlinks =
-* [http://downloads.planetmirror.com/pub/gnustep/gnustep/contrib/MathArray-1.0.README README]|
+* [ftp://ftp.gnustep.org/pub/gnustep/contrib/MathArray-1.0.README README]|
 category = [[Category:Development Frameworks]]
 }}

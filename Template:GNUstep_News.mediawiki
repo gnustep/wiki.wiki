@@ -1,3 +1,8 @@
+=== August 03, 2007 ===
+
+* '''[[MathArray]] version 1.1 released'''
+*: Works with make 2.0, adds Xcode project and updates complex function names to avoid conflict with builtins.
+
 === August 26, 2007 ===
 
 * GNUstep is now officially part of OpenBSD [http://www.openbsd.org/cgi-bin/cvsweb/ports/x11/gnustep/ ports] and packages

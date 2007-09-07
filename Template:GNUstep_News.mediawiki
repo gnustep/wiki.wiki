@@ -1,4 +1,4 @@
-=== August 03, 2007 ===
+=== September 03, 2007 ===
 
 * '''[[MathArray]] version 1.1 released'''
 *: Works with make 2.0, adds Xcode project and updates complex function names to avoid conflict with builtins.

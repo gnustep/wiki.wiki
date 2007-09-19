@@ -1,3 +1,9 @@
+=== September 19, 2007 ===
+
+* '''GNUstep Startup 0.18.2 released'''
+: Minor configuration fixes
+: ([http://www.gnustep.org/experience/Startup.html Startup Page])
+
 === September 03, 2007 ===
 
 * '''[[MathArray]] version 1.1 released'''

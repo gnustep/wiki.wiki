@@ -1,2 +1,2 @@
-=== [[FOSDEM 2007]] ===
-* Scheduled for Feb 24-25, 2007 (Sat & Sun)
+=== [[FOSDEM 2008]] ===
+* Scheduled for Feb 23-24, 2008 (Sat & Sun)

@@ -1,3 +1,9 @@
+=== October 08, 2007 ===
+
+* '''[[Adun]] version 0.8 released'''
+
+* '''[[Cenon]] version 3.83 released'''
+
 === September 19, 2007 ===
 
 * '''GNUstep Startup 0.18.2 released'''

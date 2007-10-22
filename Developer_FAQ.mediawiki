@@ -149,7 +149,7 @@ To write testcases, you need to use svn to install the latest GNUstep sourcecode
 === How can I help with the GNUstep website? ===
 
 '''Please consider contributing to this Wiki as opposed to the website.'''
-Talk to Adam Fedor fedor@gnu.org, the maintainer.
+Contact Adam Fedor fedor@gnu.org, the maintainer.
 
 The GNUstep website is kept as a CVS module, but the largest portions of it (the FAQ and the Documentation) are actually generated from files in the individual GNUstep packages.
 

@@ -150,7 +150,7 @@ Download the latest version of libxml from [ftp://xmlsoft.org/libxml2/].
 
 == Install GNUstep base ==
 
-go in gnustep-base, and type 
+Enter the gnustep-base directory, and type 
  cd ~/install/gnustep/core/base
  ./configure
  make

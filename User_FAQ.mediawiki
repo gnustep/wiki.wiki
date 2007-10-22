@@ -66,7 +66,7 @@ Check the [http://www.gnustep.org/resources/sources.html Download Section] for l
 
 === How do I start the applications I just installed? ===
 
-First, read http://www.gnustep.org/resources/documentation/User/GNUstep/gnustep-howto_4.html#SEC7 to make sure you've set up your environment correctly. Then do:
+First, read http://www.gnustep.org/resources/documentation/User/GNUstep/gnustep-howto_4.html#SEC7 to make sure you have set up your environment correctly. Then from a terminal enter:
 
  openapp Application.app
 

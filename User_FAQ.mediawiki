@@ -75,7 +75,7 @@ First, read http://www.gnustep.org/resources/documentation/User/GNUstep/gnustep-
 These warnings:
   /usr/bin/ld: warning: type and size of dynamic symbol
   `__objc_class_name_NSConstantString' are not defined
-are a common occurence and are due to a mismatch between gcc and ld. They don't do any harm so they can be safely ignored. They have been fixed in GCC version 3.1.
+are a common occurence and are due to a mismatch between the gcc compiler and the ld linker. They don't do any harm so they can be safely ignored. They have been fixed in the 3.1 version of the GCC compiler.
 
 === What are these import warnings? ===  
 

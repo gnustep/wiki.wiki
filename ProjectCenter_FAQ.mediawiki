@@ -1,7 +1,7 @@
 [[Category:FAQ]]
 
 == General Information ==
-=== What is Project Center, aka PC? === 
+=== What is ProjectCenter, aka PC? === 
 :ProjectCenter is the GNUstep counterpart to NeXT's ProjectBuilder. The project is not finished yet - and won't be for a long time - but is already usable for real world projects. It is designed towards an extendibility and as much as programmer's freedom as possible!
 
 :The ProjectCenter will hopefully consist of the following capabilities somewhen in the midterm future:

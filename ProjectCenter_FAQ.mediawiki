@@ -1,16 +1,16 @@
 [[Category:FAQ]]
 
 == General Information ==
-=== What is Poject Center, aka PC? === 
-:ProjectCenter is the GNUstep counterpart to NeXT's ProjectBuilder. The project is not finished yet - and won't be for a long time - but is already usable for realworld projects. It is designed towards an extendability and as much as programmer's freedom as possible!
+=== What is Project Center, aka PC? === 
+:ProjectCenter is the GNUstep counterpart to NeXT's ProjectBuilder. The project is not finished yet - and won't be for a long time - but is already usable for real world projects. It is designed towards an extendibility and as much as programmer's freedom as possible!
 
 :The ProjectCenter will hopefully consist of the following capabilities somewhen in the midterm future:
 :* ''Project management''
 ::This includes versioning control, automatic makefile generation, file management etc.
 :* ''Source code editing facilities''
-::A builtin editor will be available in a future release. This has not main priority, though.
-:* ''Debugging fascilities''
-::A builtin debugger will be added to ProjectCenter as soon as possible!
+::A built-in editor will be available in a future release. This has not main priority, though.
+:* ''Debugging facilities''
+::A built-in debugger will be added to ProjectCenter as soon as possible!
 :* ''Documentation automation help''
 ::Automatic documentation generation using autogsdoc or another tool will be introduced later.
 :* ''UML-based case tool''

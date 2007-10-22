@@ -76,7 +76,7 @@
 
 == The ProjectCenter Team ==
 === Who is currently involved in writing code? ===
-* '''Serg Stoyan''' is the main author and responsible for the design of ProjectCenter
+* '''Serg Stoyan''' is the main author and responsible for the ProjectCenter design
 * '''Philippe C.D. Robert''' was the previous author and maintainer
 * '''Adam Fedor contributed''' Makefile patches
 * '''Pierre-Yves Rivaille''' contributed the Gorm project type

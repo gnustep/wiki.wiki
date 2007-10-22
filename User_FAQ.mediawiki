@@ -62,7 +62,7 @@ Read the file 'GNUstep-HOWTO', which comes with the GNUstep distribution (gnuste
 
 === Are there any precompiled packages available? ===
 
-Check [http://www.gnustep.org/resources/sources.html Download Section] for links to RPMs, Debian packages, and BSD ports. There's also Windows installers, Mac OS X binaries and others.
+Check the [http://www.gnustep.org/resources/sources.html Download Section] for links to RPMs, Debian packages, and BSD ports. There are also Windows installers, Mac OS X binaries and others.
 
 === How do I start the applications I just installed? ===
 

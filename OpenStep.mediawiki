@@ -7,4 +7,4 @@ OpenStep consists of three parts:
 
 The OpenStep specification is available in a couple of different formats from [http://www.gnustep.org/developers/documentation.html].
 
-Commercial successor of the [[OpenStep]] is Apple's [[Cocoa]].
+The commercial successor to the [[OpenStep]] APi is Apple's [[Cocoa]] API.

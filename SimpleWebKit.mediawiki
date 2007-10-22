@@ -11,20 +11,20 @@
 
 == Status ==
 
-Features of the code in SVN trunk:
+Features of the Subversion (SVN) trunk code:
 * parses (X)HTML into a DOM tree
 * renders approx. 50% of the HTML 4.0 tags in a reasonable way (e.g. < font color="#667788">, < center>, < h2>, works)
 * makes <a> links clickable and processes them
 * loads <img>, is prepared  for<script> etc. i.e. loads them as subresources
 * is prepared to handle <frame>
 * is prepared to handle <form>
-* has a ECMAScript engine that parses 90% of the syntax and evaluates expressions (missing are Statements and the native Objects incl. "document", "window", "event" etc.)
+* has an ECMAScript engine that parses 90% of the syntax and evaluates expressions (missing are Statements and the native Objects including "document", "window", "event" etc.)
 
 Missing:
 * properly handle < table>, < ul> etc.
 * really process forms and POST results
 * properly compile and run <script>
-* completion of ECMAScript engine
+* completion of the ECMAScript engine
 * all CSS processing
 
 == SWK Browser (running on MacOS X 10.4) ==

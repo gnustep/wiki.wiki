@@ -1,7 +1,7 @@
 [[Image:Étoilé screenshot.png|frame|Étoilé screenshot with Dock, [[Grr.app|Grr]], Info Panel]]
 
 {{Desktop Environment|
-shortdescription = '''Étoilé''' aims at creating a desktop environment based on GNUstep. It is intended to be modular, lightweight, document / work-flow centred. |
+shortdescription = '''Étoilé''' aims at creating a GNUstep based desktop environment. It is intended to be modular, lightweight, document / work-flow centred. |
 
 currentversion = [http://www.etoile-project.org/etoile/mediawiki/index.php?title=Download v0.1] |
 
@@ -9,7 +9,7 @@ releasedate = No official release yet |
 
 license = Mixed |
 
-overview = Étoilé intends to be an innovative GNUstep based user environment build from the ground up on highly modular and light components with project and document orientation in mind, in order to allow users to create their own work-flow by reshaping or recombining provided Services (aka Applications), Components etc. Flexibility and modularity on both User Interface and code level should allow us to scale from PDA to computer environment. |
+overview = Étoilé intends to be an innovative GNUstep based user environment built from the ground up on highly modular and light components with project and document orientation in mind, in order to allow users to create their own work-flow by reshaping or recombining provided services (aka Applications), components etc. Flexibility and modularity on both User Interface and code level should allow us to scale from PDA to computer environments. |
 
 features = See [http://www.etoile-project.org/etoile/mediawiki/index.php?title=Status Étoilé Development Status] |
 

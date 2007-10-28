@@ -1,6 +1,6 @@
 == Proposal for a Desktop Services Framework ==
 
-With Camaelon theming, GNUstep applications may be able to offer an "almost native" experience in alien environments like Windows and MacOS.
+With [[Camaelon]] theming, GNUstep applications may be able to offer an "almost native" experience in alien environments like Windows and MacOS.
 
 To avoid significant and repetitive modifications to applications which may require some support from the native desktop environment or provide services to other applications (classic low-threshhold activities such as handling MIME and file types, all the way through to native file dialogs and gateways into local accessibility services), it may be sensible to begin work on a DesktopServicesKit.
 

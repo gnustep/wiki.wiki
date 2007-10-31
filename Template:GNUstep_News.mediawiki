@@ -1,3 +1,7 @@
+=== October 31, 2007 ===
+
+* '''[[SimpleAgenda.app]] 0.28 released'''
+
 === October 08, 2007 ===
 
 * '''[[Adun]] version 0.8 released'''

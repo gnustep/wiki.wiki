@@ -215,6 +215,12 @@ It also has several differences over NeXT's implementation:
 
 Apple has recently added new functionality to their runtime, including built-in exception handling, etc. Hopefully these will be ported to the GNU runtime in the future.
 
+
+=== Where can I get a gcc compiler with Objective C support? ===
+*TBA.
+=== How I check if my gcc compiler has good objective C environment ? ===
+*TBD.
+
 == GNUstep Base Library ==
 
 === What is the GNUstep Base Library? ===

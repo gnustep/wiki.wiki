@@ -160,16 +160,21 @@ If you want to work on other parts of the website, you can grab a copy of the we
 The main task with the website is to figure out which bits are out-of-date (or wrong) and update/mark-as-outdated as required.
 
 === How can I take part with a GNUstep autobuilder for the testfarm? ===
-
-         mkdir gnustep-testfarm && cd gnustep-testfarm
-         wget http://ftp.gnustep.org/pub/daily-snapshots/Startup.current.tar.bz2
-         wget http://ftp.gnustep.org/pub/daily-snapshots/core.current.tar.bz2
-         tar xjf Startup.current.tar.bz2
-         tar xjf core.current.tar.bz2
-         cd Startup/scripts
-         ./test-gnustep
+* General Procedure
+** Make sure you have a gcc compiler with objc support.
+** mkdir gnustep-testfarm && cd gnustep-testfarm
+** wget http://ftp.gnustep.org/pub/daily-snapshots/Startup.current.tar.bz2
+** wget http://ftp.gnustep.org/pub/daily-snapshots/core.current.tar.bz2
+** tar xjf Startup.current.tar.bz2
+** tar xjf core.current.tar.bz2
+** cd Startup/scripts
+** ./test-gnustep
 
 The results get posted to the gnustep-dev@gnu.org list and to http://ftp.gnustep.org/pub/testfarm/. The test script will automatically update using SVN if possible.
+
+* Solaris 10 x86 Procedure
+** Make sure you have a gcc compiler with objc support.
+** TBA.
 
 == GNU Objective C Compiler and Runtime ==
 

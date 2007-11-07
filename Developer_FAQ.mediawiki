@@ -173,7 +173,28 @@ The main task with the website is to figure out which bits are out-of-date (or w
 The results get posted to the gnustep-dev@gnu.org list and to http://ftp.gnustep.org/pub/testfarm/. The test script will automatically update using SVN if possible.
 
 * Solaris 10 x86 Procedure
+** OS info
+*** Solaris 10 x86 Update 4, with everything installed.
+<pre>
+bash-3.00# cat /etc/release
+                        Solaris 10 8/07 s10x_u4wos_12b X86
+           Copyright 2007 Sun Microsystems, Inc.  All Rights Reserved.
+                        Use is subject to license terms.
+                            Assembled 16 August 2007
+bash-3.00#
+
+</pre>
 ** Make sure you have a gcc compiler with objc support.
+*** gcc come with Solaris U4 doesn't have objective-C enabled.
+<pre>
+bash-3.00# /usr/sfw/bin/gcc -v
+Reading specs from /usr/sfw/lib/gcc/i386-pc-solaris2.10/3.4.3/specs
+Configured with: /builds/sfw10-gate/usr/src/cmd/gcc/gcc-3.4.3/configure --prefix=/usr/sfw --with-as=/usr/sfw/bin/gas --with-gnu-as --with-ld=/usr/ccs/bin/ld --without-gnu-ld --enable-languages=c,c++ --enable-shared
+Thread model: posix
+gcc version 3.4.3 (csl-sol210-3_4-branch+sol_rpath)
+bash-3.00#
+
+</pre>
 ** TBA.
 
 == GNU Objective C Compiler and Runtime ==

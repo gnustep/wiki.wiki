@@ -162,6 +162,7 @@ The main task with the website is to figure out which bits are out-of-date (or w
 === How can I take part with a GNUstep autobuilder for the testfarm? ===
 * General Procedure
 ** Make sure your build system  have a gcc compiler with objc support.
+*** run "gcc -v" to see if obc is on the list of --enable-language option
 ** mkdir gnustep-testfarm && cd gnustep-testfarm
 ** wget http://ftp.gnustep.org/pub/daily-snapshots/Startup.current.tar.bz2
 ** wget http://ftp.gnustep.org/pub/daily-snapshots/core.current.tar.bz2

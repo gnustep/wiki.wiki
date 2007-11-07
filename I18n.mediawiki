@@ -40,10 +40,8 @@ Both UIM and SCIM support more  Japanese engines (e.g. Anthy, PRIME...)than kinp
 
 ===Current Status===
 
-* Gnustep currently doesn't support font substitution. but there is a patch available.
-** http://web.telia.com/~u42308495/alex/font_substitution_1.1.patch
-** This patch adds a user default: GSSubstituteFonts
-** The default should be set to a list of font names that the text system will fall back on, when a glyph isn't available in the system fonts
+* Gnustep has font substitution support.
+** The GSPreferredFonts default should be set to a list of font names that the text system will fall back on, when a glyph isn't available in the system fonts
 
 ===Related Information===
 

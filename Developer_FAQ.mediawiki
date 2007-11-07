@@ -218,8 +218,10 @@ Apple has recently added new functionality to their runtime, including built-in 
 
 === Where can I get a gcc compiler with Objective C support? ===
 *TBA.
+=== How I can compile my own gcc compiler with objective-C support ? ===
+* TBA.
 === How I check if my gcc compiler has good objective C environment ? ===
-*TBD.
+* TBA.
 
 == GNUstep Base Library ==
 

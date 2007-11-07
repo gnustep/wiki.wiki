@@ -175,14 +175,14 @@ The results get posted to the gnustep-dev@gnu.org list and to http://ftp.gnustep
 * Solaris 10 x86 Procedure
 ** OS info
 *** Solaris 10 x86 Update 4, with everything installed.
-<pre>
+    <pre>
     bash-3.00# cat /etc/release
                         Solaris 10 8/07 s10x_u4wos_12b X86
            Copyright 2007 Sun Microsystems, Inc.  All Rights Reserved.
                         Use is subject to license terms.
                             Assembled 16 August 2007
     bash-3.00#
-</pre>
+    </pre>
 ** Make sure you have a gcc compiler with objc support.
 *** gcc come with Solaris U4 doesn't have objective-C enabled.
    <pre>

@@ -1,3 +1,11 @@
+=== Nov 08, 2007 ===
+* '''GNUstep [[Make]]  2.0.2 released'''
+: GPLv3 license and bug fixes
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-make-2.0.2.tar.gz Download Make])
+* '''GNUstep [[Base]]  1.14.1 stable release'''
+: GPLv3 license and bug fixes
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-base-1.14.1.tar.gz Download Base])
+
 === October 31, 2007 ===
 
 * '''[[SimpleAgenda.app]] 0.28 released'''

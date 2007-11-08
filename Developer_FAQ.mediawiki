@@ -164,11 +164,11 @@ The main task with the website is to figure out which bits are out-of-date (or w
 ** Make sure your build system  have a gcc compiler with objc support.
 *** run "gcc -v" to see if obc is on the list of --enable-language option
 ** mkdir gnustep-testfarm && cd gnustep-testfarm
-** wget http://ftp.gnustep.org/pub/daily-snapshots/Startup.current.tar.bz2
+** wget http://ftp.gnustep.org/pub/daily-snapshots/startup.current.tar.bz2
 ** wget http://ftp.gnustep.org/pub/daily-snapshots/core.current.tar.bz2
-** tar xjf Startup.current.tar.bz2
+** tar xjf startup.current.tar.bz2
 ** tar xjf core.current.tar.bz2
-** cd Startup/scripts
+** cd startup/scripts
 ** ./test-gnustep
 
 The results get posted to the gnustep-dev@gnu.org list and to http://ftp.gnustep.org/pub/testfarm/. The test script will automatically update using SVN if possible.

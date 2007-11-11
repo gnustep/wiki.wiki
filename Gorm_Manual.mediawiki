@@ -155,7 +155,7 @@ First you need to understand a few basic concepts. Gorm's main window includes a
 * first responder - an object or a view that will receive actions as first - NSFirst
 * a font manager representation - NSFont
 
-[[Image:GormDocument.png|thumb|The document window of Gorm showing NSOwner and NSFirst.]]
+[[Image:GormDocument.jpg|thumb|The document window of Gorm showing NSOwner and NSFirst.]]
 
 '''NSOwner''' is the class which "owns" the interface.  This is, by default, [[NSApplication]], but it can be any class you like.   You can change it by selecting NSOwner in the document window and going to the "Custom Class" inspector in the inspectors window.  From there, you should see all of the classes which the NSOwner can assume.   We'll discuss more about this later when we go over how to create a new application
 

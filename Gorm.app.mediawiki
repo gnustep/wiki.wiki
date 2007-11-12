@@ -1,11 +1,11 @@
 {{Application|
 shortdescription = Gorm (''Graphical Object Relationship Modeller'') is meant to be the counter part to NeXT's [[Interface Builder]]. With Gorm designing tough and complex graphical interfaces for your applications can easy and quickly be done using drag & drop, powerful inspectors and teamwork with [[ProjectCenter]]. |
 
-currentversion = [http://ftpmain.gnustep.org/pub/gnustep/dev-apps/gorm-1.2.1.tar.gz 1.2.1] |
+currentversion = [http://ftpmain.gnustep.org/pub/gnustep/dev-apps/gorm-1.2.2.tar.gz 1.2.2] |
 
 releasedate = May 8, 2007 |
 
-license = GPL 2.0 |
+license = GPL 3.0 |
 
 overview = Before NeXT Computer Inc. revolutionized software developement with its OpenStep API, a new way of designing graphical user interfaces was already introduced by NeXT at the beginning of the 90s. Its operating system NeXTstep featured Interface Builder, an application that for the first time allowed developers to quickly create nice user interfaces without having to code everything manually. Using drag & drop elements of windows such as buttons, sliders, textfields etc. were created and edited, then linked to functions and variables. Thus, Interface Builder helped developers to focus on the code for the actual functions without having to care about stuff not related to their project goal.
 

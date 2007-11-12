@@ -3,7 +3,7 @@ shortdescription = Gorm (''Graphical Object Relationship Modeller'') is meant to
 
 currentversion = [http://ftpmain.gnustep.org/pub/gnustep/dev-apps/gorm-1.2.2.tar.gz 1.2.2] |
 
-releasedate = May 8, 2007 |
+releasedate = November 11, 2007 |
 
 license = GPL 3.0 |
 

@@ -1,9 +1,9 @@
 {{Application|
 shortdescription = SimpleAgenda is a simple calendar and agenda application. |
 
-currentversion = [http://coyote.octets.fr/pub/gnustep/SimpleAgenda-0.29.tar.gz 0.29] |
+currentversion = [http://coyote.octets.fr/pub/gnustep/SimpleAgenda-0.30.tar.gz 0.30] |
 
-releasedate = Nov 3, 2007 |
+releasedate = Nov 12, 2007 |
 
 license = GPL 2 |
 
@@ -11,14 +11,15 @@ overview =
 
 Based on libical, SimpleAgenda handles multiple local and distant (through webcal) calendars. Starting with version 0.23, ChronographerSource no longer is a dependency and we're slowly moving the data structures to libical ones.
 
-Just a tip : don't use webcal:// prefix in iCal agenda URLs, change it to http|
+Just a tip : don't use webcal:// prefix in iCalendar agenda URLs, change it to http|
 
 features =
 * multiples agendas
-* support local and distant (ftp, http) iCal agendas
-* monthly calendar, day view and summary
+* handle events and tasks
+* support local and distant (ftp, http) iCalendar agendas
+* monthly calendar, day view, summary and tasks view
 * create, resize and move appointments easily
-* export individual appointments as files and to pasteboard
+* export individual elements as files and to pasteboard
 * import .ics files
 * simple text search 
 * changing rapidly, open to suggestions and friendly with contributors ! |
@@ -28,7 +29,7 @@ maintainer = Philippe Roussel |
 relatedlinks =
 * [http://coyote.octets.fr/pub/gnustep/ official download page]
 * [http://www.octets.fr/projets/gnustep/ alternate download page]
-* [http://www.citadel.org/doku.php/installation:start libical download page]
+* [http://sourceforge.net/project/showfiles.php?group_id=16077 libical download page on sourceforge]
 
 [[Image:SimpleAgenda.png]] |
 

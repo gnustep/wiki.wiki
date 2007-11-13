@@ -2,7 +2,7 @@
 {{Application|
 shortdescription=Adun is a multipurpose, open source molecular simulation framework. It is also an object oriented program entirely written in Objective-C that aims to incorporate most of the current implementations of molecular simulation algorithms at the micro-, meso- and macroscopic levels.|
 currentversion=[http://download.gna.org/adun/Adun-0.8.2.tar.gz 0.8.2]|
-releasedate=July 11, 2007|
+releasedate=October 25, 2007|
 license=GPL|
 overview=|
 features=|

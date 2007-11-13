@@ -32,3 +32,12 @@ No specific requirements
 
 == GNUstep Back ==
 Major and minor version must match Gui major and minor version.
+
+== GNUstep Applications ==
+
+{| border="1"
+! Application !! Version !! Requires
+|-
+| Gorm || 1.2.2 || gui >= 0.13.0
+|-
+|}

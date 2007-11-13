@@ -1,3 +1,7 @@
+=== Nov 13, 2007 ===
+* '''[[SimpleAgenda.app]] 0.30 released'''
+: tasks (iCalendar VTODO) support, and bug fixes.
+
 === Nov 09, 2007 ===
 
 * '''GNUstep [[AppKit|Gui]]  0.13.0 released'''

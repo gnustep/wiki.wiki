@@ -4,6 +4,16 @@ The con/pro comments are given in headwords. It must be kept in mind that the pr
 
 Please fill in more. This is just a beginning.
 
+== General considerations ==
+Headwordwise:
+* prescriptiveness: (i.e. mention: code, development, API, OpenStep ...)
+*:Some say -- with regard to the low publicity -- a slogan should give a short description of what GNUstep is
+*:Others say, it should leave space for imagination.
+* mentioning Cocoa/NeXT/Apple/Mac:
+*:Some say Cocoa should be mentioned to give a better idea of what GNUstep is like, and/or to use Apple's publicity
+*:Others say that could lead to legal problems with Apple, exspecially when claiming superiority. Competing boldly with Apple could also hurt credibility.
+*mentioning advantages (i.e. productivity, portability ...)
+
 ==Proposal list (uncomplete!)==
 ;GNUstep -- a step forward from the masses 
 ;GNUstep -- Cocoa, just more professional
@@ -30,13 +40,3 @@ Please fill in more. This is just a beginning.
 ;GNUstep -- we ain't WindowMaker, Jack!
 :'''con''' possibly offensive
 :'''con''' not descriptive
-
-== General considerations ==
-Headwordwise, again:
-* prescriptiveness: (i.e. mention: code, development, API, OpenStep ...)
-*:Some say -- with regard to the low publicity -- a slogan should give a short description of what GNUstep is
-*:Others say, it should leave space for imagination.
-* mentioning Cocoa/NeXT/Apple/Mac:
-*:Some say Cocoa should be mentioned to give a better idea of what GNUstep is like, and/or to use Apple's publicity
-*:Others say that could lead to legal problems with Apple, exspecially when claiming superiority. Competing boldly with Apple could also hurt credibility.
-*mentioning advantages (i.e. productivity, portability ...)

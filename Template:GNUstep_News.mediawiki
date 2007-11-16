@@ -1,3 +1,6 @@
+=== Nov 16, 2007 ===
+*[[Slogan]] discussion
+
 === Nov 13, 2007 ===
 * '''[[SimpleAgenda.app]] 0.30 released'''
 : tasks (iCalendar VTODO) support, and bug fixes.

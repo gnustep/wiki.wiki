@@ -14,7 +14,7 @@ Headwordwise:
 *:Others say that could lead to legal problems with Apple, exspecially when claiming superiority. Competing boldly with Apple could also hurt credibility.
 *mentioning advantages (i.e. productivity, portability ...)
 
-==Proposal list (uncomplete!)==
+==Proposal list (incomplete!)==
 ;GNUstep -- a step forward from the masses 
 ;GNUstep -- Cocoa, just more professional
 ;GNUstep -- Cocoa, just portable

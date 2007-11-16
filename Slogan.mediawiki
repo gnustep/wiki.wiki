@@ -15,12 +15,25 @@ Headwordwise:
 *mentioning advantages (i.e. productivity, portability ...)
 
 ==Proposal list (incomplete!)==
-;GNUstep -- a step forward from the masses 
+;GNUstep -- a step forward from the masses
+;GNUstep -- boost your (open source GUI) developement productvity
+:'''con''' too long
 ;GNUstep -- Cocoa, just more professional
 ;GNUstep -- Cocoa, just portable
+;GNUstep -- Cocoa opened / GNUstep -- free Cocoa / GNUstep -- free as in Cocoa
+:easy to remember, but possibly trouble with Apple
+;GNUstep -- Cocoa revisidet
+;GNUstep -- code differently
+:'''con''' differently does not necessarily mean better
+;GNUstep -- code intelligently / GNUstep -- code smartly
+;GNUstep -- code less, deploy everywhere
+:'''pro''' gives an idea of what GNUstep is
+:'''pro''' sums the most important advantages
 ;GNUstep -- Differently Thunk.
 :'''con''' differently does not necessarily mean better
+:'''con''' not descriptive
 ;GNUStep -- integrate your thoughts
+;GNUstep -- Mac free
 ;GNUstep -- making your users smile
 :'''pro''' positive message
 :'''con''' not descriptive in any way
@@ -28,10 +41,12 @@ Headwordwise:
 ;GNUstep -- NeXT for the rest of us
 ;GNUstep -- Not your father's Cocoa!
 :'''con''' risk of problems with Apple (?)
+:describes roughly what GNUstep is, but does not point out a clear benefit
+;GNUStep -- object oriented portability
+:'''con''' does not describe GNUstep's aim but the mechanics behind. (?)
+;GNUstep -- professional. productive. anywhere. 
 ;GNUstep -- the greatest API you've never heard of
 :'''pro''' comic
-:describes roughly what GNUstep is, but does not point out a clear benefit
-;GNUstep -- professional. productive. anywhere. 
 ;GNUstep -- the real NeXT heir
 ;GNUstep -- strong shoulders! / GNUstep -- gentle giant with strong shoulders! / GNUstep -- gentle giant with strong shoulders to make your app stand tall
 ;GNUstep -- The Ultimate Development Environment
@@ -40,3 +55,4 @@ Headwordwise:
 ;GNUstep -- we ain't WindowMaker, Jack!
 :'''con''' possibly offensive
 :'''con''' not descriptive
+;Put your best to the test. GNUStep does the rest.

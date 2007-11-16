@@ -1,6 +1,6 @@
 == FOSDEM 2008 Announcement ==
 
-[http://www.fosdem.org/2007/announcement FOSDEM 2008] will take place at at the Université Libre de Bruxelles, in Brussels on the 23/24. Feb 2008.
+[http://www.fosdem.org/8 FOSDEM 2008] will take place at at the Université Libre de Bruxelles, in Brussels on the 23/24. Feb 2008.
 
 This page is for organizing GNUstep's participation in the event. This includes the organization of a developer meeting
 the Friday before FOSDEM.

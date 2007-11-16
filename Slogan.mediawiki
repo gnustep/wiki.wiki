@@ -1,0 +1,22 @@
+Whilst GNUstep has no official slogan so far, the potential benefit of having one was discussed and many drafts were proposed on the mailing lists recently (around 2nd November week). This is the attempt of summing them up together with some pros and cons which were noted.
+
+The con/pro comments are given in headwords. It must be kept in mind that the pros and cons are weighted rather differently by the individual discussion participants.
+
+Please fill in more. This is just a beginning.
+
+;GNUstep -- Differently Thunk.
+*'''con''' differently does not necessarily mean better
+;GNUStep -- integrate your thoughts
+;GNUstep -- Not your father's Cocoa!
+*'''con''' risk of problems with Apple (?)
+;GNUstep -- making your users smile
+*'''pro''' positive message
+*'''con''' not descriptive in any way
+;GNUstep -- the greatest API you've never heard of
+*'''pro''' comic
+*describes roughly what GNUstep is, but does not point out a clear benefit
+;GNUstep -- The Ultimate Development Environment
+*describes roughly what GNUstep is, but does not point out a clear benefit
+;GNUstep -- we ain't WindowMaker, Jack!
+*'''con''' possibly offensive
+*'''con''' not descriptive

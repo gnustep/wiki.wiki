@@ -1,9 +1,10 @@
 Whilst GNUstep has no official slogan so far, the potential benefit of having one was discussed and many drafts were proposed on the mailing lists recently (around 2nd November week 2007). This is the attempt of summing them up together with some pros and cons which were noted.
 
-The con/pro comments are given in headwords. It must be kept in mind that the pros and cons are weighted rather differently by the individual discussion participants.
+The con/pro comments are given in headwords. It must be kept in mind that the pros and cons are weighted rather differently by the individual discussion participants. Proposals without comment were more or less ignored so far.
 
 Please fill in more. This is just a beginning.
 
+==Proposal list (uncomplete!)==
 ;GNUstep -- a step forward from the masses 
 ;GNUstep -- Cocoa, just more professional
 ;GNUstep -- Cocoa, just portable
@@ -30,7 +31,7 @@ Please fill in more. This is just a beginning.
 :'''con''' possibly offensive
 :'''con''' not descriptive
 
-=== General considerations ===
+== General considerations ==
 Headwordwise, again:
 * prescriptiveness: (i.e. mention: code, development, API, OpenStep ...)
 *:Some say -- with regard to the low publicity -- a slogan should give a short description of what GNUstep is

@@ -15,4 +15,4 @@ For information on how to install [[Dependencies]] or even GNUstep itself with y
 <big>[[Platform compatibility]]</big>!
 
 == Links ==
-* [http://gnustep.made-it.com/BuildGuide/ Build-Guide for Unix-like systems]
+* [http://gnustep.made-it.com/BuildGuide/ Build-Guide for Unix-like systems] describes  installation and configuration step-by-step.

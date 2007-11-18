@@ -16,7 +16,8 @@ Headwordwise:
 
 ==Proposal list (incomplete!)==
 ;GNUstep -- a step forward from the masses
-;GNUstep -- boost your (open source GUI) developement productvity
+;GNUstep -- boost your developement productvity
+;GNUstep -- boost your open source GUI developement productvity
 :'''con''' too long
 ;GNUstep -- Cocoa, just more professional
 ;GNUstep -- Cocoa, just portable

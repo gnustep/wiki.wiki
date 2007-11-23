@@ -18,6 +18,19 @@ David Wetzel recommends using the current version that can be obtained by execut
 
 maintainer = David Wetzel |
 
+Installation tips =
+* Install GNUstep core and gdl2 components
+* Install Apache 2.x
+* Download svn current version (see above)
+* Install Apache 2 <-> GNUstepWeb adaptor module (see GSWAdaptors/Apache/INSTAL in GNUstepWeb Tree)
+* Setup Adaptor configuration (see GSWAdaptors/Apache/INSTAL)
+* Build and install GNUstepWeb (see INSTALL) in GNUstepWeb Tree
+* Build and install Examples/hello (see Examples/hello/INSTALL)
+* Run hello
+* Point your browser to: http://localhost/GSWeb/hello.gswa.
+
+|
+
 relatedlinks = 
 * Apple has [http://developer.apple.com/documentation/LegacyTechnologies/WebObjects/WebObjects_4.5/webobjects.html legacy WebObjects 4.5 documentation] available. Please note that the official site [http://www.gnustepweb.org/ gnustepweb.org] is somewhat out of date.  
 * David Wetzel runs a low-volume mailing list called [http://lists.turbocat.net/mailman/listinfo.cgi/gswhackers gswhackers].

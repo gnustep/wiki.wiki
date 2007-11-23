@@ -22,7 +22,7 @@ Installation tips =
 * Install GNUstep core and gdl2 components
 * Install Apache 2.x
 * Download svn current version (see above)
-* Install Apache 2 <-> GNUstepWeb adaptor module (see GSWAdaptors/Apache/INSTAL in GNUstepWeb Tree)
+* Install Apache2 / GNUstepWeb adaptor module (see GSWAdaptors/Apache/INSTAL in GNUstepWeb Tree)
 * Setup Adaptor configuration (see GSWAdaptors/Apache/INSTAL)
 * Build and install GNUstepWeb (see INSTALL) in GNUstepWeb Tree
 * Build and install Examples/hello (see Examples/hello/INSTALL)

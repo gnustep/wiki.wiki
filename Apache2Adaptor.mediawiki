@@ -22,6 +22,8 @@ The main difference between the older adaptors and the new one for Apache2 is th
  App Name=TCWebMail Instance=1 Host=10.1.0.1:9901
  App Name=PBX Instance=1 Host=127.0.0.1:9001
 
+Your application should be reachable at http://www.example.com/wo/appname.woa/
+
 == Notes ==
 
 If the adaptor receives an request it cannot forward to the requested application, it will list the configured applications if '''ShowApps on''' was configured. Otherwise just a useless page is displayed.

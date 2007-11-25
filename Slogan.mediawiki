@@ -54,6 +54,7 @@ Headwordwise:
 :'''pro''' comic
 ;GNUstep -- the real NeXT heir
 ;GNUstep -- strong shoulders! / GNUstep -- gentle giant with strong shoulders! / GNUstep -- gentle giant with strong shoulders to make your app stand tall
+: '''con''' to long
 ;GNUstep -- The Ultimate Development Environment
 :describes roughly what GNUstep is, but does not point out a clear benefit
 ;GNUstep -- want help fixing it? 
@@ -61,3 +62,7 @@ Headwordwise:
 :'''con''' possibly offensive
 :'''con''' not descriptive
 ;Put your best to the test. GNUStep does the rest.
+;GNUstep -- make development fun again
+:'''pro''' positive message
+:'''pro''' descriptive
+:'''pro''' catchy

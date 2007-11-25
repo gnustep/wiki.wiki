@@ -13,6 +13,9 @@ Headwordwise:
 *:Some say Cocoa should be mentioned to give a better idea of what GNUstep is like, and/or to use Apple's publicity
 *:Others say that could lead to legal problems with Apple, exspecially when claiming superiority. Competing boldly with Apple could also hurt credibility.
 *mentioning advantages (i.e. productivity, portability ...)
+* memorability
+*: not to many words
+*: something catchy would be great
 
 ==Proposal list (incomplete!)==
 ;GNUstep -- a step forward from the masses

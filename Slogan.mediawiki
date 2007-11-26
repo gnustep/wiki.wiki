@@ -58,6 +58,7 @@ Headwordwise:
 ;GNUstep -- The Ultimate Development Environment
 :describes roughly what GNUstep is, but does not point out a clear benefit
 ;GNUstep -- want help fixing it? 
+:'''con''' gives the impression that it is totally broken
 ;GNUstep -- we ain't WindowMaker, Jack!
 :'''con''' possibly offensive
 :'''con''' not descriptive

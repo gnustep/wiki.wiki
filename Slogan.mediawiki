@@ -63,7 +63,7 @@ Headwordwise:
 :'''con''' possibly offensive
 :'''con''' not descriptive
 ;Put your best to the test. GNUStep does the rest.
-;GNUstep -- make development fun again
+;GNUstep -- make(s) development fun again
 :'''pro''' positive message
 :'''pro''' descriptive
 :'''pro''' catchy

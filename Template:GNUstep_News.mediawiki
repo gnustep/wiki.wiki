@@ -11,6 +11,10 @@
 * '''[[SimpleAgenda.app]] 0.30 released'''
 : tasks (iCalendar VTODO) support, and bug fixes.
 
+=== Nov 11, 2007 ===
+* '''[[Gorm.app]] 1.2.2 released'''
+: ([ftp://ftp.gnustep.org/pub/gnustep/dev-apps/gorm-1.2.2.tar.gz Download Gorm]), 
+
 === Nov 09, 2007 ===
 
 * '''GNUstep [[AppKit|Gui]]  0.13.0 released'''

@@ -23,3 +23,10 @@ I don't think that the libiconv stuff is necessary anymore, at least not with mo
 * outdated, pull in http://www.gnustep.org/resources/documentation/User/GNUstep/README.MinGW
 OR
 * delete or convince everyone of putting these kind of things on the wiki and not in some external file.
+
+== Compiling on cygwin ==
+
+Currently, running the base configure script on cygwin results in the following error:
+ configure: error: Unable to determine type for 16-bit integer
+Use MinGW instead.
+Yes, I have tried this.  And yes, I find it a little annoying.  But oh well...

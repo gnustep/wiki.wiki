@@ -8,6 +8,6 @@ overview = < ... > |
 features = < ... > |
 maintainer = R. Burns |
 relatedlinks =
-* http://www.eskimo.com/~pburns/Localize/ |
+* [http://rburns.paiges.net/localize/ Homepage] |
 category = [[Category:Development Applications]]
 }}

@@ -16,7 +16,7 @@ features = * Localized for Thai|
 
 maintainer = [mailto:rburns@paiges.net Rob Burns] |
 
-relatedlinks = http://www.eskimo.com/~pburns/Dictionaries/ |
+relatedlinks = http://rburns.paiges.net/dictionaries/ |
 
 category = [[Category:TextProcessing Applications]]
 }}

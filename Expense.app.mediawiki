@@ -8,6 +8,6 @@ overview = < ... > |
 features = < ... > |
 maintainer = Rob Burns |
 relatedlinks =
-* http://www.eskimo.com/~pburns/Expense/ |
+* [http://rburns.paiges.net/expense/ Homepage] |
 category = [[Category:PIM Applications]]
 }}

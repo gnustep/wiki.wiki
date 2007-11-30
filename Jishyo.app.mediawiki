@@ -15,7 +15,8 @@ features = * exact', 'similar', and 'related' queries, that return successively 
 
 maintainer = [mailto:rburns@paiges.net Rob Burns] |
 
-relatedlinks = http://www.eskimo.com/~pburns/Dictionaries/ |
+relatedlinks = 
+* [http://www.eskimo.com/~pburns/Dictionaries/ Homepage] |
 
 category = [[Category:TextProcessing Applications]]
 }}

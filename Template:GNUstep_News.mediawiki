@@ -1,3 +1,10 @@
+=== Nov 29, 2007 ===
+
+* '''JIGS 1.5.7 released'''
+: Various updates
+: ([http://www.gnustep.it/jigs/  Official Page])
+
+
 === Nov 18, 2007 ===
 
 * '''GNUstep Startup 0.19.0 released'''

@@ -4,7 +4,6 @@
 : Various updates
 : ([http://www.gnustep.it/jigs/  Official Page])
 
-
 === Nov 18, 2007 ===
 
 * '''GNUstep Startup 0.19.0 released'''

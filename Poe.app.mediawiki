@@ -14,7 +14,7 @@ features =
 * Allows editing of all the comment fields in a file, not just the ones Poe is aware of. |
 maintainer = [[User: Rburns|Rob Burns]] |
 relatedlinks = 
-* [http://www.eskimo.com/~pburns/Poe Homepage] 
+* [http://rburns.paiges.net/poe Homepage] 
 * [http://packages.debian.org/poe.app Debian package(s)] |
 category = [[Category:Audio_Applications]]
 }}

@@ -8,6 +8,6 @@ overview = < ... > |
 features = < ... > |
 maintainer = Bjorn Ghola, Rob Burns |
 relatedlinks =
-* http://popup.sourceforge.net/ |
+* [http://rburns.paiges.net/popup Homepage] |
 category = [[Category:TextProcessing Applications]]
 }}

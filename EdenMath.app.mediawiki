@@ -18,7 +18,7 @@ maintainer =
 * Chad Armstrong -- OSX Version  |
 
 relatedlinks = 
-* [http://www.eskimo.com/~pburns/EdenMath/ GNUstep version]
+* [http://rburns.paiges.net/edenmath/ GNUstep version]
 * [http://www.edenwaith.com/products/edenmath/ OSX version] |
 
 category = [[Category:Science Applications]]

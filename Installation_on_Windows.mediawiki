@@ -218,7 +218,7 @@ There are three sub packages
 * Download the msi from here.
 * answer following questions.
 * Test the installation.
-== Prepare your gnustep win32 development environment ==
+== Prepare your Win32 gnustep WiX packaging environment ==
 === List of depended software ===
 * WiX Win32 MSI package creation tool.
 ** candle.exe 

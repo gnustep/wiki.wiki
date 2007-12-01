@@ -24,6 +24,18 @@ The main difference between the older adaptors and the new one for Apache2 is th
 
 Your application should be reachable at http://www.example.com/wo/appname.woa/
 
+==== Accessing WO 5 Applications via our Adaptor ====
+
+ App Name=HelloWorld Instance=1 Host= 10.1.0.99:4711
+ RewriteEngine On 
+ RewriteRule ^/cgi-bin/WebObjects/HelloWorld.woa/(.*)$ /wo/HelloWorld.woa/$1 [L,PT,QSA]
+
+Start your HelloWorld like this
+
+ ./dist/selfcontained/HelloWorld.woa/HelloWorld -WOPort 4711
+
+This will show you the Java HelloWorld if you point your browser to http://www.example.com/cgi-bin/WebObjects/HelloWorld.woa/
+
 == Notes ==
 
 If the adaptor receives an request it cannot forward to the requested application, it will list the configured applications if '''ShowApps on''' was configured. Otherwise just a useless page is displayed.

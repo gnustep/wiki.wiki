@@ -28,8 +28,9 @@ Currently tested on Darwin 6.x, 7.x
 
 '''Recommended compiler'''
 <br>gcc 3.3.2 or greater 3.3.* versions. Older versions will not compile on Darwin and 3.4.* versions don't support GNU runtime compilation on Darwin currently (The GCC bug report is http://gcc.gnu.org/bugzilla/show_bug.cgi?id=11572).
+<br>gcc 4.0.3 or greater 4.* versions (the bug mentioned above has been fixed for 4.0.3 and newer)
 
-Default compiler (Apple GCC) has unknown problems. Download the FSF GCC compiler and configure it with -enable-threads=posix. You don't need binutils or anything else. Use the GNU runtime. Make sure to add
+Default compiler (Apple GCC) has unknown problems. Download the FSF GCC compiler (mirrors at http://gcc.gnu.org/mirrors.html) and configure it with -enable-threads=posix. You don't need binutils or anything else. Use the GNU runtime. Make sure to add
 
   export CC=/usr/local/bin/gcc (use the correct path to FSF gcc)
 
@@ -41,9 +42,7 @@ so that the correct compiler is found
 '''Special Instructions'''
 <br>Read the README.Darwin file in the gnustep-make/Documentation directory for complete instructions.
 
-See also the [[Platform:BSD#Mac_OS_X|Mac OSX / PowerPC]] section 
-
-
+See also the [[Platform:BSD#Mac_OS_X|Mac OSX / PowerPC]] section
 
 = FreeBSD-based systems =
 

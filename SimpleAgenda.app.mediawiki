@@ -1,15 +1,15 @@
 {{Application|
 shortdescription = SimpleAgenda is a simple calendar and agenda application. |
 
-currentversion = [http://coyote.octets.fr/pub/gnustep/SimpleAgenda-0.31.tar.gz 0.31] |
+currentversion = [http://coyote.octets.fr/pub/gnustep/SimpleAgenda-0.32.tar.gz 0.32] |
 
-releasedate = Nov 21, 2007 |
+releasedate = Dec 07, 2007 |
 
 license = GPL 2 |
 
 overview =
 
-Based on libical, SimpleAgenda handles multiple local and distant (through webcal) calendars. Starting with version 0.23, ChronographerSource no longer is a dependency and we're slowly moving the data structures to libical ones.
+Based on libical, SimpleAgenda handles multiple local and distant (through webcal) calendars. You can share your calendars with Mozilla Calendar, Evolution and possibly others. It works for me but backup your data if it's really important !
 
 Just a tip : don't use webcal:// prefix in iCalendar agenda URLs, change it to http|
 
@@ -22,7 +22,7 @@ features =
 * export individual elements as files and to pasteboard
 * import .ics files
 * simple text search 
-* changing rapidly, open to suggestions and friendly with contributors ! |
+* open to suggestions and friendly with contributors ! |
 
 maintainer = Philippe Roussel |
 

@@ -1,3 +1,8 @@
+=== Dec 08, 2007 ===
+* '''[[SimpleAgenda.app]] 0.33 released'''
+: Fancier appearance
+: Bug fixes
+
 === Nov 29, 2007 ===
 
 * '''JIGS 1.5.7 released'''

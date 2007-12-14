@@ -99,3 +99,8 @@ Some first screen shots (made from SWK Browser on a Mac)
 * uses Foundation for basic types (string, number, boolean, null)
 * uses WebScriptObject as the base Object representation
 * DOMObjects are a subclass of WebScriptObjects and therefore provide bridging, so that changing a DOMHTML tree element through JavaScript automativally triggers the appropriate WebDocumentView notification
+
+== Contact ==
+
+Author: Nikolaus Schaller
+QuantumSTEP: http://www.quantum-step.com

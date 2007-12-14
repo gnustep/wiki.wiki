@@ -1,12 +1,13 @@
 === SimpleWebKit ===
 
-(for further editing)
+Some background information:
 
 * originated in mySTEP
-* is completely written in Objective-C (1.0) so that it can be compiled on any system
+* is completely written in Objective-C (1.0) so that it can be compiled on any system, even with gcc 2.95.3
 * aims at providing the most popular documented methods of Full WebKit for the classes WebView, WebFrame, WebDataSource, etc.
 * aims at rendering (X)HTML as well as possible (but not perfectly)
-* is work in heavy progress - so expect larger changes throughout the whole project
+* uses NSAttributedStrings passed into NSTextView as the rendering backend
+* already displays many pages
 * is used in the [[Vespucci.app]] Web Browser application for GNUstep
 
 == Status ==

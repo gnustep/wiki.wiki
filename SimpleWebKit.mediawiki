@@ -27,7 +27,7 @@ Missing:
 * completion of the ECMAScript engine
 * all CSS processing
 
-== SWK Browser (running on MacOS X 10.4) ==
+== SWK Browser ==
 
 SWK Browser is part of the SimpleWebKit project and more or less a test bed for it, although it has most features of a full browser.
 These are
@@ -38,9 +38,9 @@ These are
 * can show a DOM Tree inspector
 * has a JavaScript console
  
-We have also compiled Simple WebKit and SWK Browser against Cocoa so that it runs natively on a Mac.
+We have compiled Simple WebKit and SWK Browser with Cocoa so that it runs natively on a Mac.
 
-Download this here: [http://www.quantum-step.com/download/SWKBrowser.app.zip]
+Download it here: [http://www.quantum-step.com/download/SWKBrowser.app.zip]
 
 == Screenshots ==
 

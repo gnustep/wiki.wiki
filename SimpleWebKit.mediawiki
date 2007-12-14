@@ -1,6 +1,6 @@
 === SimpleWebKit ===
 
-Some background information:
+== Background Information ==
 
 * originated in mySTEP
 * is completely written in Objective-C (1.0) so that it can be compiled on any system, even with gcc 2.95.3
@@ -9,6 +9,12 @@ Some background information:
 * uses NSAttributedStrings passed into NSTextView as the rendering backend
 * already displays many pages
 * is used in the [[Vespucci.app]] Web Browser application for GNUstep
+
+== Source Code ==
+
+svn+ssh://user@svn.gna.org/svn/gnustep/libs/simplewebkit/trunk
+
+http://svn.gna.org/viewcvs/gnustep/libs/simplewebkit/trunk
 
 == Status ==
 

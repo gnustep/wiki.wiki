@@ -44,7 +44,7 @@ Download this here: [http://www.quantum-step.com/download/SWKBrowser.app.zip]
 
 == Screenshots ==
 
-Some first screen shots (made from SWK Browser)
+Some first screen shots (made from SWK Browser on a Mac)
 
 [[Image:SimpleWebKit_Example_1.png]]
 

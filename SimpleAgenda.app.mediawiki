@@ -24,7 +24,7 @@ features =
 * simple text search 
 * open to suggestions and friendly with contributors ! |
 
-maintainer = Philippe Roussel |
+maintainer = [mailto:p.o.roussel@free.fr Philippe Roussel] |
 
 relatedlinks =
 * [http://coyote.octets.fr/pub/gnustep/ official download page]

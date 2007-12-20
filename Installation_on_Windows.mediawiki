@@ -2,7 +2,7 @@
 Using the binary installer is the easiest way to get the GNUstep development libraries to your PC. Unfortunately the releases are very sporadic.
 
 == Install instructions ==
-* Download [ftp://ftp.gnustep.org/pub/gnustep/binaries/windows gnustep installer] and run it.
+* Download installers from [ftp://ftp.gnustep.org/pub/gnustep/binaries/windows the ftp site] (i.e. gnustep-system-0.9.1-setup.exe + gnustep-core-0.9.1-setup.exe) and run them.
 * select install binaries
 Now you have an MSYS environment (minimal GNU with shell and basic programs). You can start the shell via "Start &rarr; Programs &rarr; GNUstep Development &rarr; MSYS for GNUstep" and begin programming.
 

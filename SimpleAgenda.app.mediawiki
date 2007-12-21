@@ -11,12 +11,14 @@ overview =
 
 Based on libical, SimpleAgenda handles multiple local and distant (through webcal) calendars. You can share your calendars with Mozilla Calendar, Evolution and possibly others. It works for me but backup your data if it's really important !
 
-Just a tip : don't use webcal:// prefix in iCalendar agenda URLs, change it to http|
+Just a tip : don't use webcal:// prefix in iCalendar agenda URLs, change it to http.
+
+Since version 0.29, SimpleAgenda requires at least GNUstep Startup 0.19.0.|
 
 features =
 * multiples agendas
 * handle events and tasks
-* support local and distant (ftp, http) iCalendar agendas
+* support local and distant (http) iCalendar agendas
 * monthly calendar, day view, summary and tasks view
 * create, resize and move appointments easily
 * export individual elements as files and to pasteboard

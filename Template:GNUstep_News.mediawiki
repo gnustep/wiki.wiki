@@ -1,6 +1,6 @@
 === Dec 21, 2007 ===
 * '''New [http://www.gnustep.org/experience/Windows.html Windows Installer]'''
-: Complete GNUstep installation on Windows
+: Complete GNUstep [[installation on Windows]]
 
 === Dec 08, 2007 ===
 * '''[[SimpleAgenda.app]] 0.33 released'''

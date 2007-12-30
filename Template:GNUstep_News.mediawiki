@@ -1,6 +1,6 @@
 === Dec 30, 2007 ===
 
-* '''GNUstep Startup 0.18.3 released'''
+* '''GNUstep [[Startup]] 0.18.3 released'''
 : Incorporates latest GNUstep core stable libraries
 * '''GNUstep [[Base]]  1.14.2 stable release'''
 : configuration fix

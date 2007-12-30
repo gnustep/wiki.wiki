@@ -1,0 +1,24 @@
+{{Framework|
+shortdescription = '''GNUstep back''' is the core package required by GNUstep [[gui]] for drawing. |
+
+currentversion = [ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-back-0.12.1.tar.gz gnustep-back 0.12.1]  |
+
+releasedate = December 30, 2007 |
+
+license = LGPL |
+
+overview =   GNUstep back translates the abstract drawing functions of [[gui]] into calls to one of the graphics libraries usable as drawing backends.
+
+It requires GNUstep [[make]], [[base]] and [[gui]] for building. |
+
+features = Generally not used directly by application programmers, but used internally by [[Gui]]. See [[Gui]] and [[AppKit]] for GUI Programming.
+
+See [[backend]] for infomation on possible backends. |
+
+maintainer = * Fred Kiefer |
+
+relatedlinks = 
+ |
+
+category = 
+}}

@@ -1,0 +1,20 @@
+{{Framework|
+shortdescription = '''GNUstep GUI''' is the core package implementing the [[AppKit]]. |
+
+currentversion = [ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-gui-0.12.1.tar.gz gnustep-gui 0.12.1]  |
+
+releasedate = December 30, 2007 |
+
+license = LGPL (service apps GPL) |
+
+overview =   GNUstep GUI implements the graphical part of the OpenStep specification. It requires the packages GNUstep [[make]] and [[base]] to build, and [[back]] to run. |
+
+features = For a description of the API, see [[AppKit]] |
+
+maintainer = * Fred Kiefer |
+
+relatedlinks = * [http://www.gnustep.org/resources/documentation/Developer/Gui/Reference/index.html API Docs]
+ |
+
+category = 
+}}

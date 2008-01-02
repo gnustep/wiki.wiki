@@ -1,5 +1,5 @@
 = Binary installer  =
-Using the binary [http://www.gnustep.org/experience/Windows.html installer] (created using Nullsoft's [http://nsis.sourceforge.net/Main_Page NSIS]) is the easiest way to get the GNUstep development libraries to your PC. Unfortunately the releases are somewhat sporadic.
+Using the binary [http://www.gnustep.org/experience/Windows.html installer] (created using Nullsoft's [http://nsis.sourceforge.net/Main_Page NSIS]) is the easiest way to get the GNUstep development libraries to your PC.
 
 == Install instructions ==
 * Download installers from [ftp://ftp.gnustep.org/pub/gnustep/binaries/windows the ftp site] (i.e. gnustep-system-0.9.1-setup.exe + gnustep-core-0.9.1-setup.exe) and run them.

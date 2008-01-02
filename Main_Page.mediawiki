@@ -4,7 +4,7 @@
 
 Sounds interesting? Have a look at the more in-depth [[Introduction to GNUstep|introduction]]!
 
-* '''Download Core packages :''' [http://ftpmain.gnustep.org/pub/gnustep/core/gnustep-make-2.0.2.tar.gz Make v2.0.2], [http://ftpmain.gnustep.org/pub/gnustep/core/gnustep-base-1.15.1.tar.gz Base v1.15.1], [http://ftpmain.gnustep.org/pub/gnustep/core/gnustep-gui-0.13.0.tar.gz GUI v0.13.0], [http://ftpmain.gnustep.org/pub/gnustep/core/gnustep-back-0.13.0.tar.gz Back v0.13.0]
+* '''Download Core packages :''' [http://ftpmain.gnustep.org/pub/gnustep/core/gnustep-make-2.0.3.tar.gz Make v2.0.3], [http://ftpmain.gnustep.org/pub/gnustep/core/gnustep-base-1.15.2.tar.gz Base v1.15.2], [http://ftpmain.gnustep.org/pub/gnustep/core/gnustep-gui-0.13.1.tar.gz GUI v0.13.1], [http://ftpmain.gnustep.org/pub/gnustep/core/gnustep-back-0.13.1.tar.gz Back v0.13.1]
 
 * '''Developer applications:''' [[Gorm.app|Gorm 1.2.2]], [[ProjectCenter.app| ProjectCenter 0.4.3]], [[ProjectManager.app|ProjectManager 0.2]]
 |}
@@ -16,6 +16,7 @@ Sounds interesting? Have a look at the more in-depth [[Introduction to GNUstep|i
 
 == Older News ==
 
+[[Application_News_2007|2007]],
 [[Application_News_2006|2006]],
 [[Application_News_2005|2005]],
 [[Application_News_2004|2004]],

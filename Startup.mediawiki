@@ -1,10 +1,10 @@
 '''GNUstep Startup''' is a compilation of the GNUstep core packages together with the required library ffcall and a script to build and install all packages on Unixlike platforms in the correct order.
 
-<h4>Current Version: [http://ftpmain.gnustep.org/pub/gnustep/core/gnustep-startup-0.18.3.tar.gz gnustep-startup 0.18.3]</h4>
+<h4>Current Version: [http://ftpmain.gnustep.org/pub/gnustep/core/gnustep-startup-0.19.1.tar.gz gnustep-startup 0.19.1]</h4>
 
 Contains the packages:
-* GNUstep [[make]] 2.0.2
-* GNUstep [[base]] 1.14.2
+* GNUstep [[make]] 2.0.3
+* GNUstep [[base]] 1.15.1
 * GNUstep [[gui]] 0.13.1
 * GNUstep [[back]] 0.13.1
 

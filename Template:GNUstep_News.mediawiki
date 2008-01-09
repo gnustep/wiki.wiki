@@ -1,3 +1,9 @@
+=== Jan 08, 2008 ===
+
+* '''GNUstep [[Make]]  2.0.4 release'''
+: Fixes relative path configuration issue on Windows
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-make-2.0.4.tar.gz Download Make])
+
 === Jan 01, 2008 ===
 
 * '''GNUstep [[Base]]  1.15.2 unstable release'''

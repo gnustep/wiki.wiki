@@ -11,7 +11,7 @@ No specific requirements
 {| border="1"
 ! Version !! Requires
 |-
-| 1.13.0 || make >= 1.13.0
+| 1.13.0 || make >= 1.13.0 and < 2.0.0 (some incompatibilities)
 |-
 | 1.14.X || make >= 2.0.0
 |-

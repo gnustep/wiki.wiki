@@ -1,3 +1,8 @@
+=== Jan 10, 2008 ===
+
+* '''Updated [http://www.gnustep.org/experience/Windows.html Windows] installer.'''
+: Includes all the latest core packages
+
 === Jan 08, 2008 ===
 
 * '''GNUstep [[Make]]  2.0.4 release'''

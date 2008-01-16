@@ -12,7 +12,7 @@ Note: this year we will have just a small stand/booth but no on-site devroom (se
 * Gerold Rupprecht
 * Adam Fedor
 
-== Who will attend the fosdem ==
+== Who will attend FOSDEM ==
 
 One of the main reasons people attend the event is that you can meet, and talk directly to, other developers, whom you would otherwise meet only virtually (on mailing lists, emails, newsgroups, IRC etc.). We expect many lead developers and contributors to be present, so if you have never met them, you shouldn't miss this occasion!
 
@@ -43,6 +43,15 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 | Jesse Ross ||    ||  ||   ||   || Étoilé
 |-
 | Gerold Rupprecht || yes || x || x || x || Sponsor Saturday dinner
+|-
+| Gregory Casamento ||   || ||   ||   || GORM
+|-
+| Nikolaus Schaller ||   || ||   ||   || mySTEP
+|-
+| Gürkan Sengün ||   || ||   ||   || http://livecd.gnustep.org
+|-
+| Fred Kiefer ||   || ||   ||   || GNUstep-gui, back
+
 |}
 
 == Suggested Hotels ==

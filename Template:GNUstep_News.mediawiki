@@ -1,6 +1,6 @@
 === Jan 16, 2008 ===
 
-[http://wiki.gnustep.org/index.php/FOSDEM_2008 FOSDEM 2008] -what, when, where, how to get there
+* [[FOSDEM 2008]]: what, when, where, how to get there
 
 
 === Jan 10, 2008 ===

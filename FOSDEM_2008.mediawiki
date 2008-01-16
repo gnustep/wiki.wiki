@@ -40,7 +40,7 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 |-
 | Nicolas Roard ||    ||   ||   ||   || Étoilé
 |-
-| Jesse Ross ||    ||  ||   ||   || Étoilé
+| Jesse Ross || no  ||  ||   ||   || Étoilé
 |-
 | Gerold Rupprecht || yes || x || x || x || Sponsor Saturday dinner
 |-

@@ -5,7 +5,7 @@
 This page is for organizing GNUstep's participation in the event. This includes the organization of a developer meeting
 the Friday before FOSDEM.
 
-Note: this year we will have just a small stand/booth but no devroom. So, we have to even better prepare our stand (product demos, leaflets, T-Shirts etc.)
+Note: this year we will have just a small stand/booth but no on-site devroom (see Sun hotel). So, we have to even better prepare our stand (product demos, leaflets, T-Shirts etc.)
 
 == Organizers ==
 

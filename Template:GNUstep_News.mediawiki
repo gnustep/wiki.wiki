@@ -2,7 +2,6 @@
 
 * [[FOSDEM 2008]]: what, when, where, how to get there
 
-
 === Jan 10, 2008 ===
 
 * '''Updated [http://www.gnustep.org/experience/Windows.html Windows] installer.'''

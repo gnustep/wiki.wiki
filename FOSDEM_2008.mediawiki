@@ -12,6 +12,39 @@ Note: this year we will have just a small stand/booth but no on-site devroom (se
 * Gerold Rupprecht
 * Adam Fedor
 
+== Who will attend the fosdem ==
+
+One of the main reasons people attend the event is that you can meet, and talk directly to, other developers, whom you would otherwise meet only virtually (on mailing lists, emails, newsgroups, IRC etc.). We expect many lead developers and contributors to be present, so if you have never met them, you shouldn't miss this occasion!
+
+The following is a list of people of GNUstep fame who have confirmed (or denied) that they will be able to join us at the GNUstep meeting at FOSDEM 2007:
+
+{| border="1"
+! Name
+! Presence
+! Friday
+! Saturday
+! Sunday
+! Special comments
+|-
+| Richard Frith-Macdonald ||    || || || || GNUstep-base
+|-
+| Helge Hess ||    || || || || OpenGroupware.org
+|-
+| Lars S.-Helldorf ||   ||   ||   ||   || 
+|-
+| Graham Lee ||    || ||   ||   ||
+|-
+| Quentin Mathé ||    ||   ||   ||   || Étoilé
+|-
+| Nicola Pero ||    || || || || GNUstep-make
+|-
+| Nicolas Roard ||    ||   ||   ||   || Étoilé
+|-
+| Jesse Ross ||    ||  ||   ||   || Étoilé
+|-
+| Gerold Rupprecht || yes || x || x || x || Sponsor Saturday dinner
+|}
+
 == Suggested Hotels ==
 
 Thanks to Nikolaus Schaller who has done some initial research as follows:

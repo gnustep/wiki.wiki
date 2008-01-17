@@ -60,7 +60,8 @@ Thanks to Nikolaus Schaller who has done some initial research as follows:
 
 ===Developer Meeting Hotel - Sun Hotel in Brussels (Belguim) ===
 **Rue du Berger, 38 
-**1050 Brussels (near Porte de Namur)
+**1050 Brussels 
+(near Porte de Namur)
 **Tel : +32(0)2 511 21 19
 **Fax : +32(0)2 512 32 71
 **sunhotel@skynet.be

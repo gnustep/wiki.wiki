@@ -14,6 +14,57 @@ For a web application, a special makefile is needed: luckily it's very similar t
 
 '''GNUmakefile'''
 
+Initial makefile includes needed to set up the make environment should be:
+<pre>
+include $(GNUSTEP_MAKEFILES)/common.make
+include $(GNUSTEP_MAKEFILES)/Auxiliary/gsweb_wo.make
+</pre>
+
+Note that the second include forces GNUstepWeb to use Apple's WebObjects naming conventions. Dropping the <b>_wo</b> in the included filename will enable GSW naming conventions. It is useful to decide which convention you plan to use in the application early on because changing later will involve changing the naming convention of class names in many files in your project.
+
+The key variables used in a web application's makefile are:
+;GSWAPP_NAME:used to define the project's name in the makefile, replace the <b><i>{PROJECTNAME}</i></b> with the name in the variables listed below
+;<i>{PROJECTNAME}</i>_HAS_GSW_COMPONENTS:used to indicate that [[GSWComponent]]s are present in the project. Normally, this is set to <TT>YES</TT>
+;<i>{PROJECTNAME}</i>_PRINCIPAL_CLASS:used to identify the main class of the web application
+;<i>{PROJECTNAME}</i>_RESOURCE_FILES:used to indicate the list of files that are needed in the runtime bundle
+;<i>{PROJECTNAME}</i>_OBJC_FILES:contains the list of Objective-C files needed to compile the web application
+;<i>{PROJECTNAME}</i>_COMPONENTS:lists the names of the components that will be used to create pages and other elements in the web application
+
+The final makefile includes needed to set up the make environment should be:
+<pre>
+-include GNUmakefile.preamble
+include $(GNUSTEP_MAKEFILES)/gswapp.make
+-include GNUmakefile.postamble
+</pre>
+The preamble and postamble files are optional includes and will not error if they don't exist. It's good practice to have these in place to allow compile-time modifications during the development process and also for others if you distribute the code.
+
+A worked-out example of a simple GNUmakefile for a GSWeb application is:
+
+<pre>
+include $(GNUSTEP_MAKEFILES)/common.make
+include $(GNUSTEP_MAKEFILES)/Auxiliary/gsweb_wo.make
+
+GSWAPP_NAME = SimpleDemo
+SimpleDemo_HAS_GSW_COMPONENTS = YES
+SimpleDemo_PRINCIPAL_CLASS = SimpleDemo
+#SimpleDemo_RESOURCE_FILES = Resources/SimpleDemo.eomodeld
+SimpleDemo_OBJC_FILES = \
+    SimpleDemo.m \
+    Session.m \
+    SimpleDemo_main.m \
+    Main.m \
+    Details.m
+
+SimpleDemo_COMPONENTS = \
+    Main.wo Details.wo
+
+-include GNUmakefile.preamble
+include $(GNUSTEP_MAKEFILES)/gswapp.make
+-include GNUmakefile.postamble
+</pre>
+
+The name of the project is <b>SimpleDemo</b>, and it contains GSWComponents (the basic building blocks of GSWeb), its principal class is SimpleDemo, there are no resource files for the runtime (there is an entry, but it's hashed-out), there are five Objective-C source files, and two components. You can see that the syntax allows you to break lines using the backslash '''\''' character as the last on the line to assist readability, especially for long lists of values, like the OBJC_FILES.
+
 For more information as to customising this file, as well as setting up compiler options for third party libraries and includes, see the GNUstep makefile manual.
 
 === Components ===

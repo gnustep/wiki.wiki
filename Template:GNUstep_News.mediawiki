@@ -1,3 +1,8 @@
+=== Jan 19, 2008 ===
+
+* '''SystemPreferences 1.0.2 release'''
+: ([ftp://ftp.gnustep.org/pub/gnustep/usr-apps/SystemPreferences-1.0.2.tar.gz Download])
+
 === Jan 16, 2008 ===
 
 * [[FOSDEM 2008]]: what, when, where, how to get there

@@ -46,7 +46,7 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 |-
 | Gregory Casamento ||   || ||   ||   || GORM
 |-
-| Nikolaus Schaller || probably  || x || x  || x  || mySTEP, QuantumSTEP, Simple WebKit, GSCoreData
+| Nikolaus Schaller || likely  || x || x  || x  || mySTEP, QuantumSTEP, Simple WebKit, GSCoreData
 |-
 | Gürkan Sengün ||   || ||   ||   || http://livecd.gnustep.org
 |-

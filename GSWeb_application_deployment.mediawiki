@@ -1,6 +1,6 @@
 It's recommended to use the new [[Apache2Adaptor]] to serve your dynamic pages using Apache 2.
 
-If using the new Apache2Adaptor, disregard instructions for the older adaptors that use libplist.
+If using the new Apache2Adaptor, disregard instructions for the older adaptors that use libproplist.
 
 Different platforms use different configuration styles for Apache 2. Ensure you identify how it works on your platform.
 

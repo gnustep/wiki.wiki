@@ -6,7 +6,7 @@ It is assumed you are familiar with GNUstep, and have a working GNUstep installa
 
 == File Components ==
 
-In building your web application you will need to create a number of files. From scratch, the following should be a rough guide to getting it working. These include the Makefile, ...
+In building your web application you will need to create a number of files. From scratch, the following should be a rough guide to getting it working. These include the Makefile, some mandatory "plumbing" code in Objective-C, [[GSWComponent]]s to provide the pages and subpage elements of the web application, and run-time resources.
 
 === The Makefile ===
 
@@ -66,6 +66,92 @@ include $(GNUSTEP_MAKEFILES)/gswapp.make
 The name of the project is <b>SimpleDemo</b>, and it contains GSWComponents (the basic building blocks of GSWeb), its principal class is SimpleDemo, there are no resource files for the runtime (there is an entry, but it's hashed-out), there are five Objective-C source files, and two components. You can see that the syntax allows you to break lines using the backslash '''\''' character as the last on the line to assist readability, especially for long lists of values, like the OBJC_FILES.
 
 For more information as to customising this file, as well as setting up compiler options for third party libraries and includes, see the GNUstep makefile manual.
+
+=== Mandatory code ===
+
+GNUstepWeb expects a small amount of glue code and several classes to be present at runtime. Initial implementation of a web application may leave these in boiler-plate form, but most real-world projects end up adding significant extra functionality through the extension mechanisms they offer.
+
+The mandatory code is as follows:
+;<b>main</b> function:the runtime jumps to the beginning of the main function, which is used for initialisation of the the web application and can be used for initialisation of other resources such as C libraries etc
+;<b>Session</b> class definition:used for per-session initialisation in the web application, in addition to holding instance variables and methods for each session. This class should be literally named Session.
+;<b>GSWApplication</b> or WOApplication-derived class definition:used for web application instance-wide initialisation, and it may hold instance variables and methods across the entire instance.
+
+Some worked out examples for the SimpleDemo web application follow. First <b>SimpleDemo_main.m</b>
+<pre>
+// SimpleDemo_main.m
+
+#import <WebObjects/WebObjects.h>
+
+int main (int argc, const char *argv[])
+{
+    int rc;
+    NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
+    rc = WOApplicationMain(@"SimpleDemo", argc, argv);
+    [pool release];
+    return rc;
+}
+</pre>
+This creates an autorelease pool and begins the web application by invoking the application object.
+
+Next <b>Session.h</b>:
+
+<pre>
+// Session.h from SimpleDemo
+
+#import <WebObjects/WebObjects.h>
+
+@interface Session: WOSession
+
+// fill me with session instance variables
+
+@end
+</pre>
+
+And <b>Session.m</b>:
+<pre>
+
+// Session.m from SimpleDemo
+#import "Session.h"
+
+@implementation Session
+
+- (id) init
+{
+    [super init];
+    [self setStoresIDsInCookies: YES];
+    [self setStoresIDsInURLs: NO];
+    return self;
+}
+
+@end
+</pre>
+
+The Session.m code above implements a small change in the normal behaviour of GNUstepWeb, forcing it to store session identifiers in cookies and not in the URL. There are good reasons not to do this in practice for some real web applications, but it does show the Session object may be used to change behaviour on a per-session basis.
+
+Now for the application object, in two parts, <b>SimpleDemo.h</b>:
+
+<pre>
+// SimpleDemo.h
+
+#import <WebObjects/WebObjects.h>
+
+@interface SimpleDemo: WOApplication
+
+@end
+</pre>
+
+And <b>SimpleDemo.m</b>:
+<pre>
+// SimpleDemo.m
+
+#import "SimpleDemo.h"
+
+@implementation SimpleDemo
+
+@end
+</pre>
+
+The application can run quite successfully with very little other than this boilerplate code. Of course, real functionality requirements may mean creating or overriding methods in these classes (especially the -init methods), creation of new instance variables and so on.
 
 === Components ===
 

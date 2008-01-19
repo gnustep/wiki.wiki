@@ -156,7 +156,38 @@ The application can run quite successfully with very little other than this boil
 === Components ===
 
 GSWeb uses a directory for every component. A component can represent a whole web page or just a part of it. It is easy to re-use pieces needed multiple times.
-A component contains three files they contain the HTML, the connections or bindings of your objects and additional information like the used encoding. Those files are suffixed .html, .wod and .woo.
+
+A component contains three files containing the HTML, the connections or bindings of your objects and additional information like the text-encoding used in the component. Those files are suffixed .html, .wod and .woo.
+
+Additionally, a component is normally implemented with a corresponding subclass of [[GSWComponent|GSWComponent or WOComponent]].
+
+In the SimpleDemo web application there are only two components defined. In a real application it's usual to have custom components providing style sheet information, headers, footers, navigation bars and so on that are reused in the components that correspond to pages.
+
+==== Main.wo ====
+
+The Main component normally provides the first page when a connection is made to the web application. The name is not arbitrary, and normally every GNUstepWeb application contains a Main component. Our implementation will consist of five files:
+# <tt>Main.h</tt> the Objective-C class header for the Main component
+# <tt>Main.m</tt> the Objective-C class implementation for the Main component
+# <tt>Main.wo/Main.html</tt> containing the HTML markup
+# <tt>Main.wo/Main.wod</tt> containing the bindings of the dynamic elements that exist in the HTML to the application's objects, and 
+# <tt>Main.wo/Main.woo</tt> which contains the text-encoding information.
+
+
+==== Details.wo ====
+
+The Details component is used to see how multiple page interactions and show additional component capabilities. The name is arbitrary.
+
+Our custom component implementation will consist of five files:
+# <tt>Details.h</tt> the Objective-C class header for this component
+# <tt>Details.m</tt> the Objective-C class implementation for this component
+# <tt>Details.wo/Details.html</tt> containing the HTML markup
+# <tt>Details.wo/Details.wod</tt> containing the bindings of the dynamic elements that exist in the HTML to the application's objects, and 
+# <tt>Details.wo/Details.woo</tt> which contains the text-encoding information.
+
+==== Want to know more? ====
+
+The .woo files can seem a little mysterious in that they are only being used here to identify the text-encoding information of the component. In actual fact, they can be used for a number of other, quite powerful purposes including serialised information related to direct database transactions initiated from the .html and .wod files - in other words to avoid writing code!
+
 A more in-depth description of [[GSWComponent|Components]] is available.
 
 ===The application dictionary===

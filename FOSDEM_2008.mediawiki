@@ -50,7 +50,7 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 |-
 | Gürkan Sengün ||   || ||   ||   || http://livecd.gnustep.org
 |-
-| Fred Kiefer ||   || ||   ||   || GNUstep-gui, back
+| Fred Kiefer || likely || x || x  ||   || GNUstep-gui, back
 
 |}
 

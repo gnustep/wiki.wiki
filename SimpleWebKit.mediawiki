@@ -20,9 +20,10 @@ http://svn.gna.org/viewcvs/gnustep/libs/simplewebkit/trunk
 
 Features of the Subversion (SVN) trunk code:
 * parses (X)HTML into a DOM tree
-* renders approx. 50% of the HTML 4.0 tags in a reasonable way (e.g. < font color="#667788">, < center>, < h2>, works)
+* renders approx. 90% of the HTML 4.0 tags in a reasonable way (e.g. < font color="#667788">, < center>, < h2>, works)
 * makes <a> links clickable and processes them
-* loads <img>, is prepared  for<script> etc. i.e. loads them as subresources
+* loads <img>
+* loads <script> etc. asynchronously i.e. loads them as subresources
 * is prepared to handle <frame>
 * is prepared to handle <form>
 * has an ECMAScript engine that parses 90% of the syntax and evaluates expressions (missing are Statements and the native Objects including "document", "window", "event" etc.)

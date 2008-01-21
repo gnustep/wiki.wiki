@@ -46,9 +46,9 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 |-
 | Gregory Casamento ||   || ||   ||   || GORM
 |-
-| Riccardo Mottola || ||  ||   ||   || BSD Ports, GNUstep Applications, SimpleWebKit, Vespucci
+| Riccardo Mottola || ||  ||   ||   || BSD Ports, [[http://www.nongnu.org/gap/ GNUstep Application Project]], SimpleWebKit, Vespucci
 |-
-| Nikolaus Schaller || likely  || x || x  || x  || mySTEP, QuantumSTEP, Simple WebKit, GSCoreData
+| Nikolaus Schaller || likely  || x || x  || x  || mySTEP, [[http://www.quantum-step.com QuantumSTEP]], [[http://wiki.gnustep.org/index.php/SimpleWebKit Simple WebKit]], GSCoreData
 |-
 | Gürkan Sengün ||   || ||   ||   || http://livecd.gnustep.org
 |-

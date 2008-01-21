@@ -76,7 +76,7 @@ Some first screen shots (made from SWK Browser on a Mac)
 * it translates the request and the response URLs
 * it provides an estimated content length (for a progress indicator) and the MIMEType of the incoming data stream
 * as soon as the header comes in a WebDocomentRepresentation is created and incoming segments are notified
-* it also collects the incoming data, so that a WebDocomentRepresentation can handle either segments or the collected data
+* it also collects the incoming data, so that a WebDocumentRepresentation can handle either segments or the collected data
 
 4. the WebDocumentRepresentation(s)
 * there is one for each MIME type (the WebView provides a mapping database)
@@ -85,12 +85,19 @@ Some first screen shots (made from SWK Browser on a Mac)
 * finally, it creates a WebDocumentView as the child of the WebView and attaches it to the WebFrame as the -webFrameView
 * so, if you want to handle an additional MIME type, write a class that conforms to the WebDocumentRepresentation protocol
 
-5. the DOMHTMLTree
-* is only for HTML content
-* is (re)built each time a new segment of HTML data comes in
-* any change in the DOMHTMLTree is notified to the WebDocumentView (or one of its subviews) by setNeedsLayout
+5. NSXMLParser
+* a private variant is used that adds a stalling mechanism and selection of the file encoding
+* recognizes the <?xml> tag for XHTML and has a lazy mode for pure HTML
+* it also has an Entity table that translates the HTML entities to character strings
 
-6. the WebDocumentView(s) an its subviews
+6. the DOMHTMLTree
+* is used only for HTML content
+* is built in WebHTMLDocumentRepresentation by parsing segment of HTML data coming in
+* any change in the DOMHTMLTree is notified to the WebDocumentView (or one of its subviews) by setNeedsLayout
+* each class of potential DOMHTMLTree records has methods to denote how to handle tags
+* the tag to class mapping is table driven
+
+7. the WebDocumentView(s) an its subviews
 * are responsible for displaying the contents of its WebDataRepresentation
 * either HTML, Images, PDF or whatever (e.g. SVG, XML, ...)
 * they gets notified about changes either by updates of the WebDataSource (-dadaSourceUpdated:) or directly (-setNeedsLayout:)
@@ -98,7 +105,7 @@ Some first screen shots (made from SWK Browser on a Mac)
 * this is a little tricky/risky since the -layout method is called within -drawRect: - so changing e.g. the View frame is very critical and may result in drawing glitches
 * for HTML, we do a simple trick: the WebDocumentView is an NSTextView and the DOMHTMLTree objects can be traversed to return an attributedString with embedded Tables and NSTextAttachments
 
-7. the JavaScript engine
+8. the JavaScript engine
 * is programmed according to the specificaion of [[http://www.ecma-international.org/publications/standards/Ecma-262.htm] ECMA-262]
 * uses a simple recursive stateless parser (could be optimized in stack useage and speed by a state-table driven approach)
 * parses the script into a Tree representation in a first step
@@ -107,6 +114,10 @@ Some first screen shots (made from SWK Browser on a Mac)
 * uses Foundation for basic types (string, number, boolean, null)
 * uses WebScriptObject as the base Object representation
 * DOMObjects are a subclass of WebScriptObjects and therefore provide bridging, so that changing a DOMHTML tree element through JavaScript automativally triggers the appropriate WebDocumentView notification
+
+9. the CSS engine
+* has to be written
+* shall have three components: CSS database, CSS parser, CSS evaluator
 
 == Contact ==
 

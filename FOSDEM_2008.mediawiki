@@ -51,6 +51,8 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 | Gürkan Sengün ||   || ||   ||   || http://livecd.gnustep.org
 |-
 | Fred Kiefer || likely || x || x  ||   || GNUstep-gui, back
+|-
+| Sašo Kiselkov || ||  ||   ||   || GSCoreData, DataBuilder
 
 |}
 

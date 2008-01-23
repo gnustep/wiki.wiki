@@ -28,7 +28,7 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 |-
 | Richard Frith-Macdonald || yes  || late || x || x || GNUstep-base
 |-
-| Helge Hess ||    || || || || OpenGroupware.org
+| Helge Hess ||    || || || || [[http://www.OpenGroupware.org OpenGroupware]]
 |-
 | Lars S.-Helldorf ||   ||   ||   ||   || 
 |-

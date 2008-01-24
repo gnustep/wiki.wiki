@@ -38,7 +38,7 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 |-
 | Nicola Pero ||    || || || || GNUstep-make
 |-
-| Nicolas Roard ||    ||   ||   ||   || Étoilé
+| Nicolas Roard ||  possibly  ||  x || x  || x  || Étoilé
 |-
 | Jesse Ross || no  ||  ||   ||   || Étoilé
 |-

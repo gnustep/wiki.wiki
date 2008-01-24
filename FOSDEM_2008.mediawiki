@@ -30,7 +30,7 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 |-
 | Helge Hess ||    || || || || [[http://www.OpenGroupware.org OpenGroupware]]
 |-
-| Lars S.-Helldorf ||   ||   ||   ||   || 
+| Lars S.-Helldorf || yes  || x  || x  || x  || 
 |-
 | Graham Lee ||    || ||   ||   ||
 |-

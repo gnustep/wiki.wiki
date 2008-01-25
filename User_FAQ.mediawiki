@@ -219,6 +219,11 @@ Yes! Please see [[Platform:BSD#Mac_OS_X | MacOS X installation notes]].
 
 === Is there any way to use gnustep-make and gnustep-base without using openapp/opentool? ===
 
+opentool is obsolete and you should be able to run command-line programs directly from your
+shell prompt like any other command-line program.
+
+openapp is useful to run applications but in standard situations you can also run directly
+the program from within the .app folder.
 
 === Can GNUstep help with porting applications from MacOS-X? Is there any HOWTO on that? ===
 

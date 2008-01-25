@@ -105,6 +105,9 @@ For a different desktop feel please see [[Themability]].
 
 First of all, GNUstep uses a slightly different directory structure than NEXTSTEP or Mac OS X. Part of this is historical, part is because we can't do things the same way (see the section [[User FAQ#Why not use framework bundles?]]). Although currently the structure is very similar to the one used in Mac OS X.
 
+It's also possible to configure GNUstep run using the standard FHS directory structured used under GNU/Linux
+and other unices so that it blends better in the host environment.
+
 === Why not use framework bundles? ===  
 
 Framework bundles are much more difficult to port and to use, and are very unnatural on a UNIX system; extremely unnatural on Windows. In a framework bundle, the shared dynamic library is inside a framework wrapper directory. Because of this, the dynamic linker can't find it.

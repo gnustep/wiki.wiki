@@ -20,7 +20,8 @@ See the list of [[Platform compatibility|supported platforms]] for information o
 
 The primary targets for GNUstep are free UNIX system-based platforms such as GNU/Linux and FreeBSD.
 
-That being said, the base library should run on Windows NT, 98, 2000, and XP with the [http://www.cygwin.com Cygwin UNIX system-emulation environment] from Cygnus, or the [http://www.mingw.org MinGW environment].
+That being said, the whole environment has been ported to [http://www.mingw.org MinGW environment]
+and the non-gui libraries are reported to work well.
 
 The GUI library uses the win32 backend library to work under Windows. The backend library is a thin layer that converts the GNUstep methods to handle drawing of GUI elements to calls to the Windows API. This project is currently in beta.
 

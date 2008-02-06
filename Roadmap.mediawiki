@@ -62,4 +62,4 @@ The GNUstep Roadmap represents where the team sees GNUstep going in future relea
 
 == Some considerations for the future ==
 
-* Include distcc as part of the GNUstep developement environment, somewhat akin to XCode's distributed compilation.
+* Include distcc as part of the GNUstep development environment, somewhat akin to XCode's distributed compilation.

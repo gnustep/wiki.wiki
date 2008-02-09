@@ -6,6 +6,7 @@
 * [http://www.orange-concept.com/ Orange Concept] is working mainly on [http://www.gnustepweb.org GNUstepWeb] and [[GDL|GDL2]] for it's eCommerce engine: [http://www.eCommStep.com eCommStep]
 * [http://www.turbocat.de/ Turbocat's Development]
 * [http://www.goldelico.com/ Golden Delicious Computers] is working on [http://www.quantum-step.com QuantumSTEP] for Embedded Devices
+* [http://www.smartsoft.de SMartSoft]
 
 == Companies which use and/or support GNUstep ==
 

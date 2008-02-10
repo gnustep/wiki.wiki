@@ -15,7 +15,7 @@ features = At the core is just a simple class which passes messages between bund
 maintainer = * [mailto:andy@aeruder.net Andrew Ruder] |
 
 relatedlinks = * [http://talksoup.aeruder.net TalkSoup's Official Web Site]
-* [http://gnustep.blogspot.com/2008/02/stepchat-talksoup-and-grouch.html] StepChat, TalkSoup and Grouch |
+* [http://gnustep.blogspot.com/2008/02/stepchat-talksoup-and-grouch.html StepChat, TalkSoup and Grouch] |
 
 category = [[Category:Network_Applications]]
 }}

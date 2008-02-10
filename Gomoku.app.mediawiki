@@ -15,7 +15,9 @@ maintainer =
 * [mailto:n.pero@mi.flashnet.it Nicola Pero]|
 
 relatedlinks =
-* [http://www.gnustep.it/nicola/Applications/Gomoku Gomoku Website]|
+* [http://www.gnustep.it/nicola/Applications/Gomoku Gomoku Website]
+* [http://gnustep.blogspot.com/2008/01/gomoku-and-localization-in-gnustep.html Gomoku and localization in GNUstep]
+|
 
 category = [[Category:Games_Applications]]
 }}

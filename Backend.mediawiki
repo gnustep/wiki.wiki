@@ -2,7 +2,7 @@
 
 GNUstep's '''backend''' provides a small set of functions used by the [[AppKit|GUI]] library to interface to the actual window system (X11, etc). It also has a drawing engine which emulates common PostScript functions.
 
-The package gnustep-back provides the following backends
+The package [[back|gnustep-back]] provides the following backends
 * art &ndash; default backend on unixlike systems. Uses the vector-based PostScriptlike 2d graphics library libArt.
 * winlib &ndash; default backend on windows systems. Calls the Windows API.
 * xlib &ndash; old (deprecated) X11 backend.

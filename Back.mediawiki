@@ -17,7 +17,8 @@ See [[backend]] for infomation on possible backends. |
 
 maintainer = * Fred Kiefer |
 
-relatedlinks = * GNUstep [[Installation]]|
+relatedlinks = * GNUstep [[Installation]]
+* [http://gnustep.blogspot.com/2008/01/font-manager-and-gnustep-backend.html Font manager and GNUstep backend] |
 
 category = 
 }}

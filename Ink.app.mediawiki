@@ -16,7 +16,8 @@ features = |
 
 maintainer = Fred Kiefer |
 
-relatedlinks = [http://www.gnustep.org/experience/examples.html GNUStep Examples page]|
+relatedlinks = [http://www.gnustep.org/experience/examples.html GNUStep Examples page]
+* [http://gnustep.blogspot.com/2008/01/ink-gnustep-text-editor-and-services.html Ink, a GNUstep text editor, and services]|
 
 category = [[Category:Editor Applications]]
 }}

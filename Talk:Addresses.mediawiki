@@ -1,0 +1,2 @@
+IMHO the addresses and addressmanager.app articles should be merged.
+the articles do not clearly state the difference between framework and app. and as the two come as bundle and require each other to be useful, one article should be ok.

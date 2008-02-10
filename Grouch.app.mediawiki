@@ -9,6 +9,7 @@ features = Grouch supports basic messaging and chat.  However it is lacking many
 maintainer =
 * Andrew L. Sveikauskas (a.l.sveikauskas&#64;gmail.com)|
 relatedlinks = 
-* [http://asveikau.ath.cx/projects/grouch.shtml Grouch's Web Site] |
+* [http://asveikau.ath.cx/projects/grouch.shtml Grouch's Web Site] 
+*[http://gnustep.blogspot.com/2008/02/stepchat-talksoup-and-grouch.html StepChat, TalkSoup and Grouch]|
 category = [[Category:Network_Applications]]
 }}

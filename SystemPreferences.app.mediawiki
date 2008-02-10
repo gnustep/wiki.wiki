@@ -1,13 +1,15 @@
 {{stub}}
 {{Application|
 shortdescription = A clone of the Apple OS X System Preferences. |
-currentversion = [http://www.gnustep.it/enrico/system-preferences/systempreferences-1.0.1.tar.gz 1.0.1] |
-releasedate =  Feb 23, 2006 |
+currentversion = [ftp://ftp.gnustep.org/pub/gnustep/usr-apps/SystemPreferences-1.0.2.tar.gz 1.0.2] |
+releasedate =  Jan 29, 2008 |
 license = GPL2 |
-overview = < ... > |
-features = < ... > |
+overview = System preferences is a tool to adjust the most important GNUstep settings. It is not meant to show all keys which one can modify via the defaults tool. |
+features = Set color theme, timezone, media mount points, fonts, modifier keys and some advanced settings |
 maintainer = Enrico Sersale |
 relatedlinks =
-* http://www.gnustep.it/enrico/system-preferences/ |
+* http://www.gnustep.it/enrico/system-preferences/ 
+* [http://gnustep.blogspot.com/2008/01/system-preferences-and-theme.html SystemPreferences and theme]
+|
 category = [[Category:Workspace Applications]]
 }}

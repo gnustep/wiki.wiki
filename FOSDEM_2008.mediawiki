@@ -44,7 +44,7 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 |-
 | Gerold Rupprecht || yes || x || x || x || Sponsor Saturday dinner
 |-
-| Gregory Casamento ||   || ||   ||   || GORM
+| Gregory Casamento || no || ||   ||   || GORM, GNUstep Chief Maintainer
 |-
 | Riccardo Mottola || ||  ||   ||   || BSD Ports, [[http://www.nongnu.org/gap/ GNUstep Application Project]], SimpleWebKit, Vespucci
 |-

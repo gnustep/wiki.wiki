@@ -17,7 +17,7 @@ Default compiler (Apple GCC) has unknown problems. Download the FSF GCC compiler
 so that the correct compiler is found
 
 '''Extra libs needed'''
-<br>Use ffcall because libffi hasn't been ported to Darwin x86.
+<br>Use libffi from http://sourceware.org/libffi/ or the older ffcall if this does not work for some reason.
 
 '''Special Instructions'''
 <br>Read the README.Darwin file in the gnustep-make/Documentation directory for complete instructions.

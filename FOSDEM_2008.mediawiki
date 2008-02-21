@@ -50,7 +50,7 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 |-
 | Nikolaus Schaller || yes  || x || x  || x  || mySTEP, [[http://www.quantum-step.com QuantumSTEP]], [[http://wiki.gnustep.org/index.php/SimpleWebKit Simple WebKit]], GSCoreData
 |-
-| Gürkan Sengün || yes  || x || x || x || http://livecd.gnustep.org
+| Gürkan Sengün || no  || x || x || x || http://livecd.gnustep.org
 |-
 | Fred Kiefer || yes || x || x  ||   || GNUstep-gui, back
 |-

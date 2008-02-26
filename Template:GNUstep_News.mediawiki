@@ -9,7 +9,7 @@
 : ([http://downloads.sourceforge.net/price/PRICE-0.8.2.tar.gz?modtime=1203540886&big_mirror=0 Source Download])
 
 === Feb 11, 2008 ===
-* '''[[LaternaMagica]] 0.1 release'''
+* '''[[LaternaMagica.app]] 0.1 release'''
 ([http://gap.nongnu.org/laternamagica/index.html homepage on GAP])
 
 === Jan 19, 2008 ===

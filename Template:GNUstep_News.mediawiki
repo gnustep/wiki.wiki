@@ -3,6 +3,11 @@
 * '''FOSDEM 2008 presentation - GNUstep on embedded Devices'''
 : Unfortunately, the talk by Nikolaus Schaller has to be cancelled. Please ([http://www.quantum-step.com/download/FOSDEM%202008%20Presentation.pdf Download]) the PDF slides.
 
+=== Feb 20, 2008 ===
+* '''[[Price.app]] 0.8.2 release'''
+([http://price.sourceforge.net/ Homepage])
+: ([http://downloads.sourceforge.net/price/PRICE-0.8.2.tar.gz?modtime=1203540886&big_mirror=0 Source Download])
+
 === Feb 11, 2008 ===
 * '''[[LaternaMagica]] 0.1 release'''
 ([http://gap.nongnu.org/laternamagica/index.html homepage on GAP])

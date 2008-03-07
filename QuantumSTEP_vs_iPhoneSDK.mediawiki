@@ -11,15 +11,18 @@
 |- 
 | Available for Developers ||	continuous progress since 2003 (mySTEP) ||	beta now, final June 2008 
 |- 
-| Frameworks ||	Foundation, AppKit, Small WebKit, PDFKit, IOBluetooth, X11Render, SQLite	|| Foundation, UIKit, WebKit, Core Audio, OpenAL, Core Animation, OpenGL, SQLite 
+| Frameworks ||	Foundation, full AppKit, Small WebKit, PDFKit, IOBluetooth, X11 (Render), SQLite	|| (Core) Foundation, UIKit, WebKit, Core Audio, Core Animation, OpenAL, OpenGL, SQLite 
 |- 
 | SDK cost ||	free (cross-gcc, etc.) ||	free (by registration only) 
 |- 
-| Simulator ||		not required (100% same source code) ||		included 
+| Simulator ||		not required (100% same source code) ||		included (since Apps don't run natively on a Mac)
 |- 
-| Development Systems ||		Mac: Xcode 2.4 or later, Interface Builder, Xtoolchain  Linux: Project Center, GORM coming ||		Intel Mac: Xcode 3.1, (Interface Builder coming), Linux: no 
+| Development Systems ||		Mac: Xcode 2.4 or later, Interface Builder, Xtoolchain
+Linux: Project Center, GORM coming
+||		Intel Mac: Xcode 3.1, (Interface Builder coming)
+Linux: no 
 |- 
-| Minimum gcc ||		2.95.3 (with Obj-C 1.0)	 ||	4.x (with Obj-C 2.0)  |
+| Minimum gcc ||		2.95.3 (with Obj-C 1.0)	 ||	4.x (with Obj-C 2.0)
 |- 
 | Distribution of your App ||		free and open as you like and need ||		only through „App Store“ at 99$-299$/year + revenue sharing  
 |- 
@@ -38,3 +41,5 @@
 | Installed Base (E2008) ||		10k ... 1 Mio  ||		ca. 10 Mio    
 |- 
 | Backed by	 ||	FSF GNUstep project, quantum-step.com ||		Apple
+|-
+| Portability   || Source can be (re)used on Mac, Linux, Windows ||  needs complete GUI rewrite of existing applications, even if Cocoa based

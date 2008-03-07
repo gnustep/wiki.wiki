@@ -1,3 +1,8 @@
+=== Mar 07, 2008 ===
+
+* '''Comparison of iPhone SDK to QuantumSTEP'''
+: A table comparing the GNUstep based QuantumSTEP SDK with the iPhone SDK: [[QuantumSTEP_vs_iPhoneSDK]]
+
 === Feb 24, 2008 ===
 
 * '''FOSDEM 2008 presentation - GNUstep on embedded Devices'''

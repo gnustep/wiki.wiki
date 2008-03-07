@@ -9,7 +9,7 @@
 ! QuantumSTEP 
 ! iPhone SDK
 |- 
-| Available for Developers ||	continuous progress since 2003 (mySTEP) ||	beta now, final June 2008 
+| Availability ||	continuous progress since 2003 (mySTEP) ||	beta now, final June 2008 
 |- 
 | Frameworks ||	Foundation, full AppKit, Small WebKit, PDFKit, IOBluetooth, X11 (Render), SQLite	|| (Core) Foundation, UIKit, WebKit, Core Audio, Core Animation, OpenAL, OpenGL, SQLite 
 |- 
@@ -27,8 +27,6 @@ Linux: no
 | Distribution of your App ||		free and open as you like and need ||		only through „App Store“ at 99$-299$/year + revenue sharing  
 |- 
 | Developer Program ||	none, but www.gnustep.org	 ||	appears to be initially limited and US only  
-|- 
-| Availability ||		since 2003 (mySTEP for Zaurus) ||		Beta: now, finally June 2008    
 |- 
 | Devices ||		Sharp Zaurus, OpenMoko, Acer n30, more to come	 ||	iPhone, iPod Touch, (more to expect, e.g. Tablet?)   
 |- 

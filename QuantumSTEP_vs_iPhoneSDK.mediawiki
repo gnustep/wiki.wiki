@@ -36,7 +36,7 @@ Linux: no
 |- 
 | Restrictions ||		none imposed by project ||		type of applications is restricted (i.e. no download of other executables)    
 |- 
-| Installed Base (E2008) ||		10k ... 1 Mio (number of OpenMoko devices with Linux/X11 capable of using mySTEP)  ||		ca. 10 Mio    
+| Addressable Deployments (E2008) ||		10k ... 1 Mio (estimated range of OpenMoko or other devices with Linux/X11 capable of using mySTEP)  ||		ca. 10 Mio    
 |- 
 | Backed by	 ||	FSF GNUstep project, quantum-step.com ||		Apple
 |-

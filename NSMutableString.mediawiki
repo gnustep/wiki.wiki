@@ -43,3 +43,7 @@ This can also be done with ranges:
   // start at index 2 and include the next 3 characters
   [str replaceCharactersInRange: range withString: @"new];
   // str is now = @"a new string"
+
+
+[[Category:Foundation]]
+[[Category:Snippets]]

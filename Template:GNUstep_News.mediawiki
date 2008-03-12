@@ -1,3 +1,12 @@
+=== Mar 11, 2008 ===
+
+* '''GNUstep [[Make]]  2.0.5 release'''
+: Updated C++ support, other changes
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-make-2.0.5.tar.gz Download Make])
+* '''GNUstep [[Base]]  1.15.3 unstable release'''
+: Added TLS/SSL and https support
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-base-1.15.3.tar.gz Download Base])
+
 === Mar 07, 2008 ===
 
 * '''Comparison of iPhone SDK to QuantumSTEP'''

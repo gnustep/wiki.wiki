@@ -1,3 +1,9 @@
+=== Mar 12, 2008 ===
+
+* '''GNUstep [[Base]]  1.14.3 stable release'''
+: Bug fixes
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-base-1.14.3.tar.gz Download Base])
+
 === Mar 11, 2008 ===
 
 * '''GNUstep [[Make]]  2.0.5 release'''

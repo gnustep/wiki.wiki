@@ -8,3 +8,4 @@ We need mentors to work with the students.  Please put your name below if you ar
 help:
 
 * Adam Fedor (administrator)
+* Nicolas Roard

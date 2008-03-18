@@ -9,7 +9,7 @@ These are the ideas that were proposed as projects.  This section is maintained 
 * MS Windows support (better integration in the MS Windows look and feel, especially the in-window-menu support, file dialogs, etc)
 * [[GNUstepWeb]] (add script language support, etc)
 * Finish input server [http://svn.gna.org/viewcvs/gnustep/libs/gui/branches/kazunobu_input_management/ support]
-
+* Finish project center
 
 === AppKit ===
 * Fix focusing bugs/issues making sure GNUstep apps can be used with all window managers

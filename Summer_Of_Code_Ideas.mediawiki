@@ -9,7 +9,8 @@ These are the ideas that were proposed as projects.  This section is maintained 
 * MS Windows support (better integration in the MS Windows look and feel, especially the in-window-menu support, file dialogs, etc)
 * Finish input server [http://svn.gna.org/viewcvs/gnustep/libs/gui/branches/kazunobu_input_management/ support]
 * Finish project center
-* Revamp Objective-C Garbage collection and make it compatible with the Apple implementation
+* Revamp Objective-C garbage collection and make it compatible with the Apple implementation
+* Cross-compilation from GNU/Linux to embedded devices
 * [[GNUstepWeb]] (add script language support, etc)
 
 === AppKit ===

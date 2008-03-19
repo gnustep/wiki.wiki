@@ -1,3 +1,9 @@
+=== Mar 19, 2008 ===
+
+* '''GNUstep [[Gui]]  0.13.2 unstable release'''
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-gui-0.13.2.tar.gz Download Gui])
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-back-0.13.2.tar.gz Download Back])
+
 === Mar 12, 2008 ===
 
 * '''GNUstep [[Base]]  1.14.3 stable release'''

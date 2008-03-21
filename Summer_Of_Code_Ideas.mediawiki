@@ -23,6 +23,8 @@ These are the ideas that were proposed as projects.  This section is maintained 
 * NSBitmapImageRep formats: Currenly, we support only reading and writing for TIFF, read-only for GIF, JPEG, PNG, PNM. We would like to have write support for these NSBitmapImageRep categories. Afterwards, SVG reading, then write support, would be nice. (Quentin Mathe)
 * NSDatePicker, NSLevelIndicator (and obligatory companion NSCell subclasses) implementations.
 * NSFormatter isn't working very well at this time (Quentin Mathe)
+* Backend: especially xlib but also art could use performance improvements. NSImageView scrolling on xlib comes to my mind for example.
+* improve our RTF parser, to be able to correctly load OO and MS-Office created RTFs. Add support for reading NeXT RTFDs. Correct loading of Apple RTFs including char encoding
 
 === Base ===
 * NSDateComponents implementation.

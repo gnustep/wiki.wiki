@@ -12,6 +12,7 @@ These are the ideas that were proposed as projects.  This section is maintained 
 * Revamp Objective-C garbage collection and make it compatible with the Apple implementation
 * Cross-compilation from GNU/Linux to embedded devices
 * [[GNUstepWeb]] (add script language support, etc)
+* [[SimpleWebKit]] help development (event handling, better renderer, parsing quirks)
 
 === AppKit ===
 * Fix focusing bugs/issues making sure GNUstep apps can be used with all window managers

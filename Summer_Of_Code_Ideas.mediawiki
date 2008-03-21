@@ -34,6 +34,7 @@ These are the ideas that were proposed as projects.  This section is maintained 
 * Implement Apple's scripting classes as a subproject of the base library.
 * Complete separation of gnustep specific extensions from Apple APIs an implement new Apple methods in existing classes.
 * Complete implementation of Apple's latest URL handling classes based on NSStream... testing on mswindows as well as unix.
+* implement CoreFoundation on Base
 
 === Core Data ===
 * Saso Kiselkov started implementing this [http://gscoredata.nongnu.org/ framework]. However, NSManagedObjectContext & NSPersistentStoreCoordinator have yet to be tackled according to his web page. Presumably NSPersistentDocument also needs to be implemented.

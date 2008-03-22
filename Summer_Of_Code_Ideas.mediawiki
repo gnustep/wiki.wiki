@@ -15,6 +15,7 @@ These are the ideas that were proposed as projects.  This section is maintained 
 * Cross-compilation from GNU/Linux to embedded devices
 * [[GNUstepWeb]] (add script language support, etc)
 * [[SimpleWebKit]] help development (event handling, better renderer, parsing quirks)
+* Screen change support ... handle resizing of the screen etc.  It's now common to run in virtual machines or with multiple displays with different sizes, so we need to gracefully handle changes of screen size while an application is running.
 
 === AppKit ===
 * Complete theming support ... go through each control in the gui and make sure it draws itsself using the theming engine, adding methods to the theming engine as required. Update/improve Thematic.app to match by providing wysiwyg editine/cretion of themes for each control.

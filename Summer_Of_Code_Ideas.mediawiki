@@ -36,7 +36,7 @@ These are the ideas that were proposed as projects.  This section is maintained 
 * Finish the NSPredicate implementation. This was partially done by Quentin Mathe, but is untested. The most important part is not done, which is to write a parser and lexer for the custom language used by NSPredicate. Also needed for this are NSComparisonPredicate, NSCompoundPredicate, and NSExpression implementations.
 * Test the NSXMLParser Cocoa class (both the native ObjC implementation and the wrapper around GSXML), (Nicola: it seems to work fine, but it would be nice to have regression tests). Once this is thoroughly tested, NSXMLDocument, NSXMLDTD, and NSXMLDTDNode, and NSXMLElement, and NSXMLNode implementations would be useful for compatibility.
 * Implement Apple's scripting/apple-events classes as a subproject of the base library.
-* Complete separation of gnustep specific extensions from Apple APIs an implement new Apple methods in existing classes.
+* Complete separation of gnustep specific extensions from Apple APIs and implement new Apple methods missing from existing classes for compatibility.
 * Complete implementation of Apple's latest URL handling classes based on NSStream... testing on mswindows as well as unix.
 * Implement CoreFoundation on Base
 * Now that Apple have XML based keyed coding, implement a version of Distributed Objects to talk directly to Apple applications (Nicolaus has done some work towards this in mGSTEP).

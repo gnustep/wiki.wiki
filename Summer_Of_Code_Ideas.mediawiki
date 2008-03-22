@@ -31,6 +31,7 @@ These are the ideas that were proposed as projects.  This section is maintained 
 * improve our RTF parser, to be able to correctly load OO and MS-Office created RTFs. Add support for reading NeXT RTFDs. Correct loading of Apple RTFs including char encoding
 
 === Base ===
+* Improve testsuite to have regression tests cover much more of base library.
 * NSDateComponents implementation.
 * NSCalendar implementation.
 * Finish the NSPredicate implementation. This was partially done by Quentin Mathe, but is untested. The most important part is not done, which is to write a parser and lexer for the custom language used by NSPredicate. Also needed for this are NSComparisonPredicate, NSCompoundPredicate, and NSExpression implementations.

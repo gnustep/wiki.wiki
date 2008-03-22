@@ -25,6 +25,7 @@ These are the ideas that were proposed as projects.  This section is maintained 
 * NSFormatter isn't working very well at this time (Quentin Mathe)
 * Backend: especially xlib but also art could use performance improvements. NSImageView scrolling on xlib comes to my mind for example.
 * improve our RTF parser, to be able to correctly load OO and MS-Office created RTFs. Add support for reading NeXT RTFDs. Correct loading of Apple RTFs including char encoding
+* complete theming support ... go through each control in the gui and make sure it draws itsself using the theming engine, adding methods to the theming engine as required.
 
 === Base ===
 * NSDateComponents implementation.

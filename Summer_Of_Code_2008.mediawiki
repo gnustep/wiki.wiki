@@ -10,3 +10,4 @@ help:
 * Adam Fedor (administrator)
 * Nicolas Roard
 * Richard Frith-Macdonald
+* David Chisnall

@@ -1,6 +1,6 @@
 === Mar 23, 2008 ===
 
-* GNUstep has been accepted again in to Google's [[ Summer of Code 2008 ]]. If you are
+* GNUstep has been accepted again to Google's [[ Summer_Of_Code_2008 ]]. If you are
 a student, submit an application, or talk to the developers to get ideas for a summer
 project.
 

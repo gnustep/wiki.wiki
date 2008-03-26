@@ -11,3 +11,4 @@ help:
 * Nicolas Roard
 * Richard Frith-Macdonald
 * David Chisnall
+* Fred Kiefer

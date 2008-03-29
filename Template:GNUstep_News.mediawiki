@@ -1,3 +1,8 @@
+=== Mar 29, 2008 ===
+
+* '''New [http://www.gnustep.org/experience/Windows.html Windows Installer]'''
+: Adds gdb plus latest core libraries release.
+
 === Mar 23, 2008 ===
 
 * GNUstep has been accepted again to Google's [[ Summer_Of_Code_2008 ]]. If you are

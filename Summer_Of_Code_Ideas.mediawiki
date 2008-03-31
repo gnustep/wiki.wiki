@@ -21,7 +21,7 @@ If you find a topic that you want to work on, please apply directly through the 
 * [[SimpleWebKit]] help development (event handling, better renderer, parsing quirks)
 * Screen change support ... handle resizing of the screen etc.  It's now common to run in virtual machines or with multiple displays with different sizes, so we need to gracefully handle changes of screen size while an application is running.
 
-=== AppKit ===
+=== AppKit (GUI) ===
 * Complete theming support ... go through each control in the gui and make sure it draws itsself using the theming engine, adding methods to the theming engine as required. Update/improve Thematic.app to match by providing wysiwyg editine/cretion of themes for each control.
 * Modify save and open panel, and perhaps browsers, to support multiple roots as needed on ms-windows where the filesystem has multiple roots (eg D:\... or //host/...) 
 * Fix focusing bugs/issues making sure GNUstep apps can be used with all window managers

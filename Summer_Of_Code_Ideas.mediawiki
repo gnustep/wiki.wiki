@@ -43,7 +43,7 @@ These are the ideas that were proposed as projects.  This section is maintained 
 
 === Core Data ===
 * Saso Kiselkov started implementing this [http://gscoredata.nongnu.org/ framework] and now hosted here [http://svn.gna.org/viewcvs/gnustep/libs/gscoredata/] as part of GNUstep. However, NSManagedObjectContext & NSPersistentStoreCoordinator have yet to be tackled according to his web page. Presumably NSPersistentDocument also needs to be implemented.
-
+* DataBuilder.app needs some final graphics improvements. And, should become able to read and write model files from Xcode.
 
 === Misc ===
 * Create a AJAX Framework for GNUstepWeb

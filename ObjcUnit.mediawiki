@@ -8,6 +8,7 @@ overview = ObjcUnit is a unit testing framework for Objective-C originally on Ma
 features = ObjcUnit is currently known to be used by the Zipper program and FlexiSheet. |
 maintainer = unknown |
 relatedlinks =
-* http://xanthippe.dyndns.org/Zipper/ |
+* http://xanthippe.dyndns.org/Zipper/ 
+* http://wincent.com/a/products/wotest/ an alternative for Mac OSX Xcode 2.1 or later|
 category = [[Category:Development Frameworks]]
 }}

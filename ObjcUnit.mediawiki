@@ -1,11 +1,11 @@
 {{stub}}
 {{Framework|
-shortdescription = ObjcUnit frammework for GNUstep. |
+shortdescription = ObjcUnit framework for GNUstep. |
 currentversion = [http://xanthippe.dyndns.org/Zipper/ObjcUnit-1.2-GNUstep.tar.gz 1.2] |
 releasedate = Jan 23, 2004 |
 license = IBM Public License Version 1.0 |
-overview = < ... > |
-features = < ... > |
+overview = < ObjcUnit is a unit testing framework for Objective-C originally on Mac OS X. Its design was copied from JUnit, written by Erich Gamma and Kent Beck, and then adapted somewhat for Objective-C. Authored by MalteTancred and Peter Lindberg and adapted for GNUstep by Ken Causey  > |
+features = < ObjcUnit is currently known to be used by the Zipper program and FlexiSheet > |
 maintainer = unknown |
 relatedlinks =
 * http://xanthippe.dyndns.org/Zipper/ |

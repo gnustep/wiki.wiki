@@ -1,4 +1,8 @@
-These are the ideas that were proposed as projects.  This section is maintained for historical interest, and to aid planning for the Summer of Code 2008 (if it happens again).  If you have a project that would be interesting for next year, feel free to add it here.
+GNUstep is a mentoring organization of the Google Summer of Code.
+
+In the list below you find the ideas that have been proposed as projects for the next Summer of Code.  If you have a project that would be interesting, feel free to add it here.
+
+If you find a topic that you want to work on, please apply directly through the SoC page [http://code.google.com/soc/2008/]
 
 
 === Porting ===

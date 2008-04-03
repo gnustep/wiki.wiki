@@ -13,18 +13,11 @@ I think a lot of the bugs listed bellow are caused by GNUstep and WindowMaker, a
 :: Cynthiune.app, DBModeler.app, Gorm.app, Lynkeos.app, ProjectCenter.app, Scheme.app, UL.app
 Can you start them by commandline or the Window Maker menu? Why can they not be started by GWorkspace? 
 * Some windows (for instance in DBModeler.app) can't be accessed since the title bar is off-screen (a seasoned GNUstepper knows how to fix this but what about the newbies?) (This happens with most GNUstep apps, and should be fixed in GNUstep/Gorm)
-* most dock icons show a generic icon at startup and reveal their true nature not before starting the associated application
-:Yes this was my fault due to the WMState file of Window Maker is different when it's running or not (pretty sucky, but it's like that).
 * Some menus behave oddly 
 :Is this related to GNUstep? Window Maker? Or the versions of them on the CD? This happens a lot more when I have GWorkspace running (which I avoid for this and several other bugs)
 ::This is a GNUstep issue!  Happens to me all the time, specially if the application is opened by GWorkspace, which has a while bunch of problems when handling applications (not sure how much of it is due to WindowMaker and how much is GWorkspace's fault).
 :: [[Image:menu-bug.png]]
 * Sometimes a PS/2 mouse isn't recognized (differs from boot time to boot time on the same hardware)
-* Some Apps have obvious bugs: 
-** Cenon: on startup: "NSRangeException Index 0 is out of range 0 (in 'objectAtIndex:')"
-::I know about this bug, any patches are welcome to fix this.
-** DBModeler: Inspector Window is off-screen (the titlebar)
-::I actually think this is fairly normal with GNUstep applications (at least it happens to me all the time).  With most WM all you have to do is press ALT with the mouse inside the window to move it.
 
 
 Bugs reported by Fred Kiefer:

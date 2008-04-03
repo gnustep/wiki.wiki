@@ -1,10 +1,10 @@
 There are several efforts to create Live CDs of GNUstep
 
 ==GNUSTEP Live CD==
-of Gürkan Sengün, [http://www.linuks.mine.nu/gnustep/ Version 1.0] released on November 6, 2006
+of Gürkan Sengün, [http://io.debian.net/~tar/gnustep/ Version 1.6] released on April 4, 2008
 
 ===Notes===
-I think a lot of the bugs listed bellow are caused by GNUstep and WindowMaker, and not the LiveCD itself.  The reason I say this is because I experience some of these issues with my GNUstep installation, and most times I build it from scratch from SVN or stable releases.
+I think a lot of the bugs listed bellow are caused by GNUstep and WindowMaker, and not the Live CD itself.  The reason I say this is because I experience some of these issues with my GNUstep installation, and most times I build it from scratch from SVN or stable releases.
 
 ====Bugs====
 
@@ -48,5 +48,4 @@ Bugs reported by Fred Kiefer:
 :: Can you mail me that file? How much is the effort needed to build such an installer (roundabout)?
 ::: Feel free to put it up on a server some where, cause I'd be interested too!  If the procedures aren't too intensive, it could probably be done by FOSDEM with sh scripts.
 
-:The file is online and linked to from http://livecd.gnustep.org/ at the Installing part: http://www.linuks.mine.nu/gnustep/install.txt (the only quirk is the CD doesn't have rsync, so apt-get install rsync before you run any of the rsync commands)
-::Well, rsync isn't really needed... in my opinion, cp will suffice.
+:The file is online and linked at the Installing as install.txt

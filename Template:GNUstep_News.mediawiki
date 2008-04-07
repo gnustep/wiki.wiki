@@ -2,6 +2,9 @@
 * ''' New [[LapisPuzzle]] 1.1.0'''
 : Version [http://savannah.nongnu.org/download/gap/LapisPuzzle-1.1.0.tar.gz 1.1.0]
 
+=== Apr 07, 2008 ===
+* '''New [[Gorm]] 1.2.4 release'''
+
 === Apr 03, 2008 ===
 
 * '''New [http://io.debian.net/~tar/gnustep/ GNUSTEP LIVE CD]'''

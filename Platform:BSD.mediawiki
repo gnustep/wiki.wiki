@@ -66,10 +66,9 @@ References:
 [http://www.freebsd.org/cgi/ports.cgi?query=gnustep&stype=all FreeBSD GNUstep ports], 
 [http://www.freshports.org/search.php?stype=longdescription&method=match&query=gnustep&num=10&orderby=category&orderbyupdown=asc&search=Search Freshports GNUstep]
 
-== FreeBSD-Kernel w/ GNU userland ==
+== FreeBSD-Kernel w/ GNU userland, and GNU C library ==
 It was reported that this runs GNUstep as well. For more details see the topic of
 the IRC channel #gnu-kbsd on irc.gnu.org
-
 
 == FreeSBIE ==
 [http://www.freesbie.org/ FreeSBIE] is a Live-CD Version of FreeBSD.

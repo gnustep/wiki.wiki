@@ -18,22 +18,15 @@ I think a lot of the bugs listed below are caused by GNUstep and WindowMaker, an
 
 ====Bugs====
 
-* Some Apps can't be started from [[GWorkspace]], instead openapp <MyApplication> is required 
-: Which?
-:: Cynthiune.app, DBModeler.app, Gorm.app, Lynkeos.app, ProjectCenter.app, Scheme.app, UL.app
-Can you start them by commandline or the Window Maker menu? Why can they not be started by GWorkspace? 
 * Some windows (for instance in DBModeler.app) can't be accessed since the title bar is off-screen (a seasoned GNUstepper knows how to fix this but what about the newbies?) (This happens with most GNUstep apps, and should be fixed in GNUstep/Gorm)
 * Some menus behave oddly 
 :Is this related to GNUstep? Window Maker? Or the versions of them on the CD? This happens a lot more when I have GWorkspace running (which I avoid for this and several other bugs)
 ::This is a GNUstep issue! Happens to me all the time, specially if the application is opened by GWorkspace, which has a while bunch of problems when handling applications (not sure how much of it is due to WindowMaker and how much is GWorkspace's fault).
 :: [[Image:menu-bug.png]]
-* Sometimes a PS/2 mouse isn't recognized (differs from boot time to boot time on the same hardware)
 
 
 Bugs reported by Fred Kiefer:
 
-* It took a long time to start up, during this it tried to get a network connection via DHCP and also prepared the nfonts. I think the first should be switched off and the fonts preprepared. 
-: Your computer is very slow? Run a DHCP server in the network? Hm yeah maybe the preparation is a good idea, wonder how...
 * There were no colour schemas predefined. 
 : Can you provide the schemas and tell where they get on the filesystem?
 :: There's some under the Modules/ColorSchemes directory of SystemPreferences in svn.  I'm not 100% sure, but I think they go under $GNUSTEP_SYSTEM_ROOT/Library/Colors.

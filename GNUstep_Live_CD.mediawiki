@@ -1,7 +1,17 @@
 There are several efforts to create Live CDs of GNUstep
 
-==GNUSTEP Live CD==
+==GNUSTEP live CD==
 of Gürkan Sengün, [http://io.debian.net/~tar/gnustep/ Version 1.8] released on April 8, 2008
+
+===Supported architectures===
+* i486
+* AMD64
+* PowerPC
+(all with multiple CPUs)
+
+===Minimal Requirements===
+64 MB Memory
+CD-Rom drive where you can boot from
 
 ===Notes===
 I think a lot of the bugs listed below are caused by GNUstep and WindowMaker, and not the Live CD itself.  The reason I say this is because I experience some of these issues with my GNUstep installation, and most times I build it from scratch from SVN or stable releases.

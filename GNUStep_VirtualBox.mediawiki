@@ -1,3 +1,6 @@
+= Why ? =
+To avoid the complex task of GNUStep compilation chain-reaction. Deploy and Develop !
+
 = [http://www.virtualbox.org/ VirtualBox] =
 Like VMWare player, it is also a free software, except it come with source code.
 * VirtualBox for Intel Mac

@@ -1,0 +1,3 @@
+=Creating a GNUStep VMWare appliance =
+== Developer Version ==
+== End User Version ==

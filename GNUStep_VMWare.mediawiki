@@ -1,3 +1,6 @@
-= Creating a GNUStep VMWare appliance =
+= Why  Creating a GNUStep VMWare appliance ? =
+* VMWare player is free, stable and back by commercial company VMWare Inc.
+* Deploy GNUStep without the painful compilation process.
+* Running one version of GNUStep on Windows and  Linux.
 == Developer Version ==
 == End User Version ==

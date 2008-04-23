@@ -4,3 +4,6 @@
 * VirtualBox for Windows XP
 * Virtualbox for Linux
 * VirtualBox for OpenSolaris
+
+== Install GNUStep VirtualBox from GNUStep Live CD ==
+TBA

@@ -1,5 +1,5 @@
 = [http://www.virtualbox.org/ VirtualBox] =
-
+Like VMWare player, it is also a free software, except it come with source code.
 * VirtualBox for Intel Mac
 * VirtualBox for Windows XP
 * Virtualbox for Linux

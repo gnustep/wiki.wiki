@@ -1,5 +1,6 @@
 = Why ? =
-To avoid the complex task of GNUStep compilation chain-reaction. Deploy and Develop !
+* To avoid the complex task of GNUStep compilation chain-reaction. Deploy and Develop !
+* Run one version of GNUStep on Windows, Linux, Solaris and Mac OS X.
 
 = [http://www.virtualbox.org/ VirtualBox] =
 Like VMWare player, it is also a free software, except it come with source code.

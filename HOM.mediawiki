@@ -56,6 +56,7 @@ will return all numbers in ''array2'' that do '''not''' end with an ''e''
 
   (two, four, six, seven, eight, ten)
 
+
 * ''-collect''
 Executes the argument message and returns an array of the responses to the argument message.
 

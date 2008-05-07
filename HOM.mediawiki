@@ -54,7 +54,7 @@ The inverse of ''-select''; it returns the elements responding NO.
 
 will return all numbers in ''array2'' that do '''not''' end with an ''e''
 
-  (two, four, six, seven, eight, ten)
+  (two, ten)
 
 
 * ''-collect''

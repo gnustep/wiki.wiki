@@ -141,6 +141,7 @@ When creating your subclass, you may have chosen to have Gorm create the class f
  @protected
      /* Outlets we added in our Gorm nib file */
      id * textView;
+     NSString* fileContents;
  }
  /* Basic methods used for loading and saving document data (respectively). */
  - (BOOL) loadDataRepresentation:(NSData*)representation ofType:(NSString*)type;
@@ -160,17 +161,17 @@ For example, in terms of the TextEdit example:
  - (BOOL) loadDataRepresentation:(NSData*) representation ofType:(NSString*)type
  {
     /*Check type information */
-    if ([representation equalTo:GSTextDocumentType]==NO)
+    if ([type equalTo:GSTextDocumentType]==NO)
         return NO;
     /* Clean out our old representation if it still exists */
-    if (fileContents) RELEASE(fileContents); <br>
+    if (self->fileContents) RELEASE(self->fileContents); <br>
     /* Allocate room for the new data, and try to initialise a string with it. */
     self->fileContents = [NSString alloc];
-    fileContents = [fileContents initWithBytes: [representation bytes]
-                         length: [representation length]
-                       encoding: NSASCIIStringEncoding]; <br>
+    self->fileContents = [self->fileContents initWithBytes: [representation bytes]
+                                                    length: [representation length]
+                                                  encoding: NSASCIIStringEncoding]; <br>
     /* If this can't be done, return NO */
-    if (!fileContents)
+    if (!self->fileContents)
         return NO; <br>
     /* Otherwise, set our TextView to the string data. */
     [self->textView setString: fileContents];

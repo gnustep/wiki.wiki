@@ -1,3 +1,7 @@
+=== May 09, 2008 ===
+* '''Description for [[Cross Compiling]] between Linux and OSX added'''
+: based on a recent discussion on the mailing list
+
 === Apr 17, 2008 ===
 * '''New [[Zipper]] 1.3 release'''
 : unzip and 7zip fixes

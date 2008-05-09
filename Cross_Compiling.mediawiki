@@ -6,35 +6,28 @@ You have several options - more or less complex.
 
 a) Copy source files to OSX 
 
-Add a wrapping Xcode project (in addition to the GNUstep makefile) and 
-configure it to compile directly on OSX for OSX using the OSX Cocoa 
-frameworks. You can share the sources e.g. through SVN. There is no 
-problem having GNUmakefiles and some .xcodeproj in the same source 
-code directory. 
+Add a wrapping Xcode project (in addition to the GNUstep makefile) and configure it to compile directly on OSX for OSX using the OSX Cocoa frameworks.
+You can share the sources e.g. through SVN.
+There is no problem having GNUmakefiles and some .xcodeproj in the same source code directory. 
 
-Examples: SWK Browser from the GNUstep SWK project, DataBuilder from 
-GSCoreData (look into the sources at www.gna.org) 
+Examples:
+1. SWK Browser from the GNUstep SWK project, DataBuilder from 
+2. GSCoreData (look into the sources at www.gna.org) 
 
-Development is done by either working on Linux and using GORM/Project 
-Center and compiling for Linux. or on OSX opening the project in 
-Xcode. The only thing to keep in mind is that you also update the 
-Xcode project or the GNUmakefile if you add source files or resources. 
-The GNUstep .app bundle is different and runs on Linux only. The 
-OSX .app bundle runs only on OSX, i.e. there is no single bundle that 
-covers all architectures (unless you do some additional tricks). 
+Development is done by either working on Linux and using GORM/Project Center and compiling for Linux. or on OSX opening the project in Xcode.
+The only thing to keep in mind is that you also update the Xcode project or the GNUmakefile if you add source files or resources. 
+The GNUstep .app bundle is different and runs on Linux only.
+The OSX .app bundle runs only on OSX, i.e. there is no single bundle that covers all architectures (unless you do some additional tricks). 
 
 b) Install GNUstep on OSX using MacPorts. 
 
 Then, you can set up an identical build environment on both machines. 
-The drawback is that you don't have a "native" OSX application which 
-you can easily launch by a double-click on the .app icon. 
+The drawback is that you don't have a "native" OSX application which you can easily launch by a double-click on the .app icon. 
 
 c) Real cross-compiling 
 
-This means that you have a gcc version on your Linux machine that 
-emits executables that run on OSX. Unfortunately, OSX uses MACH-O 
-binaries and building a cross-compiling gcc is very tricky. 
-So I would not consider this as a reasonable option. 
+This means that you have a gcc version on your Linux machine that emits executables that run on OSX. Unfortunately, OSX uses MACH-O binaries and building a cross-compiling gcc is very tricky. 
+So I would not consider this as a reasonable option.
 
 == I have an Xcode project and want to run on Linux ==
 

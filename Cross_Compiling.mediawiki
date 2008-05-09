@@ -18,7 +18,15 @@ The simplest, and best option is obviously to install gnustep-make
 
 and then compile your project by typing 'make'.  You get a native Apple OSX application compiled against the Apple OSX ObjC frameworks ... using   
 the same GNUmakefiles you were using on GNU/Linux/*BSD/Windows. :-)
- 
+
+N. Pero
+
+
+Additionally to the already suggested use of Xcode you can build   GNUstep on OS X with the apple-apple-apple combo.
+While this might   need a tweak or two to work, this gives you a thin layer of GNUstep   (it's additions) onto what Cocoa already provides. 
+
+Markus Hitter
+
 ==== Copy source files to OSX  and build using Xcode ====
 
 Add a wrapping Xcode project (in addition to the GNUstep makefile) and configure it to compile directly on OSX for OSX using the OSX Cocoa frameworks.

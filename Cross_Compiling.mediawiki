@@ -1,6 +1,6 @@
-= Cross Compiling and GNUstep =
+== Cross Compiling and GNUstep ==
 
-== I have a GNUstep source running on Linux/GNUstep and want the same application to run on OSX ==
+=== I have a GNUstep source running on Linux/GNUstep and want the same application to run on OSX ===
 
 You have several options - more or less complex. 
 
@@ -29,7 +29,7 @@ c) Real cross-compiling
 This means that you have a gcc version on your Linux machine that emits executables that run on OSX. Unfortunately, OSX uses MACH-O binaries and building a cross-compiling gcc is very tricky. 
 So I would not consider this as a reasonable option.
 
-== I have an Xcode project and want to run on Linux ==
+=== I have an Xcode project and want to run on Linux ===
 
 a) your target machine has a compiler 
 Here, you have to check that you are not using too specific 

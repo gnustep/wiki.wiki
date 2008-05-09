@@ -1,11 +1,10 @@
 = Cross Compiling and GNUstep =
 
-== I have a GNUstep source running on Linux/GNUstep and want the same 
-application to run on OSX ==
+== I have a GNUstep source running on Linux/GNUstep and want the same application to run on OSX ==
 
 You have several options - more or less complex. 
 
-#) Copy source files to OSX 
+a) Copy source files to OSX 
 
 Add a wrapping Xcode project (in addition to the GNUstep makefile) and 
 configure it to compile directly on OSX for OSX using the OSX Cocoa 
@@ -24,13 +23,13 @@ The GNUstep .app bundle is different and runs on Linux only. The
 OSX .app bundle runs only on OSX, i.e. there is no single bundle that 
 covers all architectures (unless you do some additional tricks). 
 
-#) Install GNUstep on OSX using MacPorts. 
+b) Install GNUstep on OSX using MacPorts. 
 
 Then, you can set up an identical build environment on both machines. 
 The drawback is that you don't have a "native" OSX application which 
 you can easily launch by a double-click on the .app icon. 
 
-#) Real cross-compiling 
+c) Real cross-compiling 
 
 This means that you have a gcc version on your Linux machine that 
 emits executables that run on OSX. Unfortunately, OSX uses MACH-O 
@@ -39,12 +38,12 @@ So I would not consider this as a reasonable option.
 
 == I have an Xcode project and want to run on Linux ==
 
-#) your target machine has a compiler 
+a) your target machine has a compiler 
 Here, you have to check that you are not using too specific 
 frameworks. Then, add a GNUmakefile. Copy the files to your Linux 
 system and run the GNUstep makefile. 
 
-#) your target machine is an embedded system 
+b) your target machine is an embedded system 
 In this case, you need a cross-compiler on the build host. This can be 
 a full Linux machine or a OSX machine (but it is more difficult to get 
 a working cross-compiler running on OSX).

@@ -8,7 +8,7 @@ The following is based on this discussion [[http://groups.google.de/group/gnu.gn
 
 You have several options - more or less complex.
 
-a) Copy source files to OSX and use gnustep-make
+==== Copy source files to OSX and use gnustep-make ====
 
 The simplest, and best option is obviously to install gnustep-make
 
@@ -19,7 +19,7 @@ The simplest, and best option is obviously to install gnustep-make
 and then compile your project by typing 'make'.  You get a native Apple OSX application compiled against the Apple OSX ObjC frameworks ... using   
 the same GNUmakefiles you were using on GNU/Linux/*BSD/Windows. :-)
  
-b) Copy source files to OSX  and build using Xcode
+==== Copy source files to OSX  and build using Xcode ====
 
 Add a wrapping Xcode project (in addition to the GNUstep makefile) and configure it to compile directly on OSX for OSX using the OSX Cocoa frameworks.
 You can share the sources e.g. through SVN.
@@ -34,7 +34,7 @@ The only thing to keep in mind is that you also update the Xcode project or the 
 The GNUstep .app bundle is different and runs on Linux only.
 The OSX .app bundle runs only on OSX, i.e. there is no single bundle that covers all architectures (unless you do some additional tricks). 
 
-c) Install GNUstep on OSX using MacPorts. 
+==== Install GNUstep on OSX using MacPorts ====
 
 Then, you can set up an identical build environment on both machines. 
 The drawback is that you don't have a "native" OSX application which you can easily launch by a double-click on the .app icon. 
@@ -68,7 +68,7 @@ I don't do anything on this app since 2 years ago so I don't remember well, but 
 And the result was a perfectly Mac OS X app build with GNUstep make. 
 
 
-d) Real cross-compiling (building on Linux for MacOS X)
+==== Real cross-compiling (building on Linux for MacOS X) ====
 
 This means that you have a gcc version on your Linux machine that emits executables that run on OSX. Unfortunately, OSX uses MACH-O binaries and building a cross-compiling gcc is very tricky. 
 So I would not consider this as a reasonable option.

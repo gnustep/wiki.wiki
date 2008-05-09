@@ -20,6 +20,7 @@ Installation can be easy or complex, depending on the system you use. If you enc
 * [http://www.gnustep.org/resources/documentation/User/GNUstep/filesystem_toc.html Filesystem Layout] ([http://www.gnustep.org/resources/documentation/User/GNUstep/filesystem.pdf PDF])
 * [[User_FAQ|GNUstep Users' FAQ]] ([http://www.gnustep.org/resources/documentation/User/GNUstep/userfaq.pdf PDF])
 * [[Get Help|Mailing Lists, IRC and Newsgroups]]
+* [[Cross Compiling]]
 
 == Other Info ==
 

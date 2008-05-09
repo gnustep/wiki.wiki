@@ -10,8 +10,9 @@ You have several options - more or less complex.
 
 ==== Copy source files to OSX and use gnustep-make ====
 
-The simplest, and best option is obviously to install gnustep-make
+The simplest, and best option is obviously to install [[http://mediawiki.gnustep.org/images/8/81/FOSDEM2007Make-2.0.pdf|gnustep-make]]
 
+  curl ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-make-2.0.5.tar.gz
   ./configure
   make
   sudo make install

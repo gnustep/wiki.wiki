@@ -1,5 +1,9 @@
 == Cross Compiling and GNUstep ==
 
+depends on what you want to achieve.
+
+The following is based on this discussion [[http://groups.google.de/group/gnu.gnustep.discuss/browse_frm/thread/06920400aed740d2#]]
+
 === I have a GNUstep source running on Linux/GNUstep and want the same application to run on OSX ===
 
 You have several options - more or less complex. 

@@ -17,12 +17,10 @@ GNUstep es un entorno de desarrollo, libre, de plataforma cruzada y orientado a 
 Para intalar GNUstep en tu sistema GNU/Linux, necesitas primero instalar ciertos paquetes que son prerrequisitos de las librerías de GNUstep. ¿Que paquetes se deben instalar? Esto depende de la distribución que utilices y puedes consultar aqui los paquetes requeridos en distintas distribuciones. Cumplidos estos prerrequisitos, necesitas bajarte los siguientes paquetes para instalar todo lo necesario, y poder empezar a programar en GNUstep.
 
 
-* [ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-startup-0.19.3.tar.gz Startup]
-* PDFKit
-* GWorkspace
-* GORM
-* Project Center
-* System Preferences
+* [ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-startup-0.19.3.tar.gz Startup-0.19.3]
+* [ftp://ftp.gnustep.org/pub/gnustep/dev-apps/gorm-1.2.4.tar.gz GORM-1.2.4]
+* [ftp://ftp.gnustep.org/pub/gnustep/dev-apps/ProjectCenter-0.4.3.tar.gz Project Center-0.4.3]
+* [ftp://ftp.gnustep.org/pub/gnustep/usr-apps/SystemPreferences-1.0.2.tar.gz System Preferences-1.0.2]
 
 
 Estos no son los únicos paquetes existentes para el entorno GNUstep (existen paquetes para manejo de bases de datos, creacion de aplicaciones Web, manejo de archivos de audio, etc.), pero son suficientes para desarrollar una gran gama de aplicaciones.

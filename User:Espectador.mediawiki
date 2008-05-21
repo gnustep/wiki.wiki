@@ -5,7 +5,7 @@ Esta página esta actualmente en cosntruccion.
 GNUstep es un entorno de desarrollo, libre, de plataforma cruzada y orientado a objetos, para el desarrollo de aplicaciones de escritorio. Hace uso del lenguaje Objective-C, e implementa las especificaciones OpenStep. GNUstep consiste en un conjunto de Frameworks, dos herramientas de desarrollo (GORM y Project Center), y un escritorio para integrar las herramientas y demás aplicaciones (GWorkspace).
 
 
-[[Image:GWork.jpg]]
+[[Image:GWork.jpg]|center]
 
 
 ¿No conoces Objective-C? ¿Nunca has programado? Entonces pincha aqui para bajarte el manual de introducción a GNUstep. Este manual te enseña como instalar GNUstep en tu sistema GNU/Linux, como programar con el lenguaje Objective-C, que es la programación orientada a objetos, y como crear aplicaciones utilizando los frameworks y herramientas de GNUstep.

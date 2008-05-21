@@ -11,7 +11,7 @@ GNUstep es un entorno de desarrollo, libre, de plataforma cruzada y orientado a 
 ¿No conoces Objective-C? ¿Nunca has programado? Entonces pincha aqui para bajarte el manual de introducción a GNUstep. Este manual te enseña como instalar GNUstep en tu sistema GNU/Linux, como programar con el lenguaje Objective-C, que es la programación orientada a objetos, y como crear aplicaciones utilizando los frameworks y herramientas de GNUstep.
 
 
-[[Image:GNUstep-manual.jpg | center]] 
+[[Image:GNUstep-manual.jpg |center]] 
 
 
 Para intalar GNUstep en tu sistema GNU/Linux, necesitas primero instalar ciertos paquetes que son prerrequisitos de las librerías de GNUstep. ¿Que paquetes se deben instalar? Esto depende de la distribución que utilices y puedes consultar [http://www.gnustep.org/resources/sources.html aqui] los paquetes requeridos en distintas distribuciones. Cumplidos estos prerrequisitos, necesitas bajarte los siguientes paquetes para instalar todo lo necesario, y poder empezar a programar en GNUstep.

@@ -2,7 +2,7 @@
 
 Esta página esta actualmente en cosntruccion.
 
-GNUstep es un entorno de desarrollo, libre, de plataforma cruzada y orientado a objetos, para el desarrollo de aplicaciones de escritorio. Hace uso del lenguaje Objective-C, e implementa las especificaciones OpenStep. GNUstep consiste en un conjunto de Frameworks (Base y GUI), dos herramientas de desarrollo (GORM y Project Center), y un escritorio para integrar las herramientas y demás aplicaciones (GWorkspace).
+GNUstep es un entorno de desarrollo, libre, de plataforma cruzada y orientado a objetos, para el desarrollo de aplicaciones de escritorio. Hace uso del lenguaje Objective-C, e implementa las especificaciones OpenStep. GNUstep consiste en un conjunto de Frameworks, dos herramientas de desarrollo (GORM y Project Center), y un escritorio para integrar las herramientas y demás aplicaciones (GWorkspace).
 
 
 [[Image:GWork.jpg]]
@@ -17,7 +17,7 @@ GNUstep es un entorno de desarrollo, libre, de plataforma cruzada y orientado a 
 Para intalar GNUstep en tu sistema GNU/Linux, necesitas primero instalar ciertos paquetes que son prerrequisitos de las librerías de GNUstep. ¿Que paquetes se deben instalar? Esto depende de la distribución que utilices y puedes consultar aqui los paquetes requeridos en distintas distribuciones. Cumplidos estos prerrequisitos, necesitas bajarte los siguientes paquetes para instalar todo lo necesario, y poder empezar a programar en GNUstep.
 
 
-* Startup
+* [ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-startup-0.19.3.tar.gz Startup]
 * PDFKit
 * GWorkspace
 * GORM

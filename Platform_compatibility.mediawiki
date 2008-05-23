@@ -18,14 +18,16 @@ To keep this list as brief as possible, information about these systems can [[Pl
 
 = Solaris =
 
+Take a look at the required and recommended [[dependencies]]. Most of these can be found at [http://www.blastwave.org/ BlastWave] (which I personally recommend) or [http://www.sunfreeware.com/ Sun Freeware].
+The notable exception are [http://www.haible.de/bruno/packages-ffcall.html ffcall]/[http://sources.redhat.com/libffi/ libffi], [http://www.apple.com/macosx/features/bonjour/ Bonjour] and [http://www.portaudio.com/ portaudio] (as of 2008-05-23).
+
+If you plan on compiling those from source, make sure to enable the creation of SHARED libraries. ''Bonjour'' and ''ffcall'' compile right out of the box. For ''portaudio'' to compile, you will need to grab a daily-snapshot and you need to install [http://www.blastwave.org/packages.php/osndsys Open Sound System headers].
+
+Then, if you follow the installation instructions for GNUstep, you should not run into any problems.
+
 === Intel ===
 
-Move over to [http://www.blastwave.org/ BlastWave] or [http://www.sunfreeware.com/ Sun Freeware] to download and install all required [[dependencies]]. (Personally, I recommend the packages from [http://www.blastwave.org/ BlastWave] which usually are quite up-to-date. Interestingly, they already offer GNUstep-make as a package.)
-
-If you follow the installation instructions for GNUstep, you should not run into any problems.
-
-However, if you want to select Window Maker from the X login, you need to do some additional editing. Check out http://www.gunfleet.com/solaris/winman.htm for that.
-The information about Window Maker found there basically also applies if you plan on using Azalea from [http://www.etoile-project.org/etoile/mediawiki/index.php?title=Main Étoilé].
+''Intentionally left blank''.
 
 === Sparc ===
 
@@ -57,6 +59,7 @@ There are many Unix Environment solutions for windows. Currently GNUstep is usin
 === MingW ===
 
 See [[Installation on Windows]] for details on MingW setup. Also look at precompiled binary installer, available from [ftp://ftp.gnustep.org/pub/gnustep/binaries/windows/ GNUstep's ftp site].
+
 
 = Others =
 To keep this list as brief as possible, information about these systems can [[Platform:Other|be found here]].

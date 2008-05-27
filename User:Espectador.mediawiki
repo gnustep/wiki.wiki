@@ -8,7 +8,7 @@ GNUstep es un entorno de desarrollo, libre, de plataforma cruzada y orientado a 
 [[Image:GWork.jpg |center]]
 
 
-¿No conoces Objective-C? ¿Nunca has programado? Entonces pincha [http://wiki.gnustep.org/images/7/7a/Manual_GNUstep.pdf aqui] para bajarte el manual de GNUstep. Este manual te enseña como instalar GNUstep en tu sistema GNU/Linux, como programar con el lenguaje Objective-C, que es la programación orientada a objetos, y como crear aplicaciones utilizando los frameworks y herramientas de GNUstep.
+Sin no conoces Objective-C o si nunca has programado, pincha [http://wiki.gnustep.org/images/7/7a/Manual_GNUstep.pdf aqui] para bajarte el manual de GNUstep en español. Este manual te enseña como instalar GNUstep en tu sistema GNU/Linux, como programar con el lenguaje Objective-C, que es la programación orientada a objetos, y como crear aplicaciones utilizando los frameworks y herramientas de GNUstep.
 
 
 [[Image:GNUstep-manual.jpg |center]] 

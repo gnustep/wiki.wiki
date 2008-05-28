@@ -1,3 +1,4 @@
+
 == GNUstep ==
 
 
@@ -22,4 +23,4 @@ Para intalar GNUstep en tu sistema GNU/Linux, necesitas primero instalar ciertos
 * [ftp://ftp.gnustep.org/pub/gnustep/usr-apps/SystemPreferences-1.0.2.tar.gz System Preferences-1.0.2]
 
 
-Estos no son los únicos paquetes existentes para el entorno GNUstep (existen paquetes para manejo de bases de datos, creacion de aplicaciones Web, manejo de archivos de audio, etc.), pero son suficientes para desarrollar una gran gama de aplicaciones.
+Estos no son los únicos paquetes existentes para el entorno GNUstep, pero son suficientes para desarrollar una gran gama de aplicaciones. Existen, además, paquetes para manejo de bases de datos, creacion de aplicaciones Web, manejo de archivos de audio, etc.

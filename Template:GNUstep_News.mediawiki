@@ -1,3 +1,7 @@
+=== May 29, 2008 ===
+* '''Introduction page in spanish [http://wiki.gnustep.org/index.php/User:Espectador here]'''
+: There is a manual in spanish about Objective-C and GNUstep
+
 === May 09, 2008 ===
 * '''Description for [[Cross Compiling]] between Linux and OSX added'''
 : based on a recent discussion on the mailing list

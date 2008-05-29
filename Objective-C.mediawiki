@@ -9,6 +9,7 @@ Objective-C derives its syntax from both C and Smalltalk. Most of the syntax (in
 # [http://developer.apple.com/documentation/Cocoa/Conceptual/ObjectiveC/ The Objective-C Programming Language]
 # [http://www.toodarkpark.org/computers/objc/ Object-Oriented Programming and the Objective-C Language]
 # [http://www.faqs.org/faqs/computer-lang/Objective-C/faq/ Objective-C FAQ]
+# [http://wiki.gnustep.org/images/7/7a/Manual_GNUstep.pdf Manual de Objective-C y GNUstep en español]
 
 
 [[Category:Objective-C]]

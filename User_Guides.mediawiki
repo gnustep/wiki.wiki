@@ -21,7 +21,7 @@ Installation can be easy or complex, depending on the system you use. If you enc
 * [[User_FAQ|GNUstep Users' FAQ]] ([http://www.gnustep.org/resources/documentation/User/GNUstep/userfaq.pdf PDF])
 * [[Get Help|Mailing Lists, IRC and Newsgroups]]
 * [[Cross Compiling]]
-* [http://wiki.gnustep.org/images/7/7a/Manual_GNUstep.pdf Manual de Objective-C y GNUstep (PDF)]
+* [http://wiki.gnustep.org/images/7/7a/Manual_GNUstep.pdf Manual de Objective-C y GNUstep (PDF en español)]
 
 == Other Info ==
 

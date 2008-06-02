@@ -22,6 +22,7 @@ Si no conoces Objective-C o si nunca has programado, pincha [http://wiki.gnustep
 
 Para intalar GNUstep en tu sistema GNU/Linux, puedes hacerlo desde los repositorios de tu distribución, o instalarlo desde el código (te recomiendo esto último). Si lo vas a instalar desde el código, necesitas primero instalar ciertos paquetes que son prerrequisitos de las librerías de GNUstep. Básicamente estos paquetes son
 
+
 * El compilador GCC.
 * El compilador de Objective-C (generalmente llamado gobjc).
 * Las librerías ffcall, incluyendo las de desarrollo (libffcall1 y libffcall-dev).
@@ -31,6 +32,7 @@ Para intalar GNUstep en tu sistema GNU/Linux, puedes hacerlo desde los repositor
 
 
 Y, dependiendo de tu distribución, puede que necesites los paquetes de desarrolo para las X (x11proto-''nombre_paquete''-dev).
+
 
 Los nombres de los paquetes dados entre parentesis, pueden cambiar de una distribución a otra. Si tienes problemas, puedes consultar [http://www.gnustep.org/resources/sources.html aqui] la instalación en distintas distribuciones. Cumplidos estos prerrequisitos, necesitas bajarte los siguientes paquetes para instalar todo lo necesario, y poder empezar a programar en GNUstep.
 

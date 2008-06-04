@@ -20,6 +20,12 @@ Si no conoces Objective-C o si nunca has programado, pincha [http://wiki.gnustep
 [[Image:GNUstep-manual.jpg |center]] 
 
 
+Si eres programador de C++ y/o Java, y deseas conocer Objective-C, el siguiente documento puede interesarte:
+
+
+* [http://dymas.ii.uam.es/~flh/macprog/LenguajeObjective-C.pdf El lenguaje Objective-C para programadores C++ y Java]
+
+
 Para intalar GNUstep en tu sistema GNU/Linux, puedes hacerlo desde los repositorios de tu distribución, o instalarlo desde el código (te recomiendo esto último). Si lo vas a instalar desde el código, necesitas primero instalar ciertos paquetes que son prerrequisitos de las librerías de GNUstep. Básicamente estos paquetes son
 
 

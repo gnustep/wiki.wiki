@@ -37,7 +37,7 @@ Para intalar GNUstep en tu sistema GNU/Linux, puedes hacerlo desde los repositor
 * Las librerías de desarrollo xext, xmu, art, xslt1, ssl, mp3 (libxext-dev, lixmu-dev, libssl-dev y ligmp3-dev).
 
 
-Y, dependiendo de tu distribución, puede que necesites los paquetes de desarrolo para las X (x11proto-''nombre_paquete''-dev).
+Y, dependiendo de tu distribución, puede que necesites los paquetes de desarrollo para las X (x11proto-''nombre_paquete''-dev).
 
 
 Los nombres de los paquetes dados entre parentesis, pueden cambiar de una distribución a otra. Si tienes problemas, puedes consultar [http://www.gnustep.org/resources/sources.html aqui] la instalación en distintas distribuciones (para la instalación en gNewSense 2, consulta [http://wiki.gnustep.org/images/3/37/GNUstep-gNewSense2.pdf este] documento). Cumplidos estos prerrequisitos, necesitas bajarte los siguientes paquetes para instalar todo lo necesario, y poder empezar a programar en GNUstep.

@@ -1,4 +1,8 @@
 === Jun 09, 2008 ===
+* Updated stable libraries released: Base 1.14.4, Gui 0.12.2, Back 0.12.2
+: Wee wiki main page for download location
+
+=== Jun 09, 2008 ===
 * http://sid.ethz.ch/gnustep-blogger-button.png http://sid.ethz.ch/gnustep-love-blogger-button.png
 : Blogger buttons for the web
 

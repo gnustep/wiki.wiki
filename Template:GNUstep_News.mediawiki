@@ -1,3 +1,7 @@
+=== Jun 09, 2008 ===
+* http://sid.ethz.ch/gnustep-blogger-button.png http://sid.ethz.ch/gnustep-love-blogger-button.png
+: Blogger buttons for the web
+
 === May 29, 2008 ===
 * '''Introduction page in spanish [http://wiki.gnustep.org/index.php/User:Espectador here]'''
 : There is a manual in spanish about Objective-C and GNUstep

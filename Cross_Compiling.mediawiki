@@ -71,8 +71,7 @@ the new version),
 
 There was a trick however, the first time I had to write manually some file, WRPInfo.plist if I remember well, and then it was used. 
 I don't do anything on this app since 2 years ago so I don't remember well, but I am pretty sure I had nothing more to do.
-And the result was a perfectly Mac OS X app build with GNUstep make. 
-
+And the result was a perfectly Mac OS X app build with GNUstep make.
 
 === Real cross-compiling (building on Linux for MacOS X) ===
 

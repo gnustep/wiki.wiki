@@ -11,7 +11,10 @@ Sounds interesting? Have a look at the more in-depth [[Introduction to GNUstep|i
 * '''Download Unstable Core packages :''' [http://ftpmain.gnustep.org/pub/gnustep/core/gnustep-make-2.0.6.tar.gz Make v2.0.6], [http://ftpmain.gnustep.org/pub/gnustep/core/gnustep-base-1.15.3.tar.gz Base v1.15.3], [http://ftpmain.gnustep.org/pub/gnustep/core/gnustep-gui-0.13.1.tar.gz GUI v0.13.1], [http://ftpmain.gnustep.org/pub/gnustep/core/gnustep-back-0.13.1.tar.gz Back v0.13.1]
 
 * '''Developer applications:''' [[Gorm.app|Gorm 1.2.4]], [[ProjectCenter.app| ProjectCenter 0.4.3]]
+
+[[ Report_Bugs | How to report Bugs]]
 |}
+
 
 == News ==
 <span class="plainlinks"><div style="text-align:right; vertical-align:top; font-size:10px;"><nowiki>[</nowiki>[{{SERVER}}{{localurl:Template:GNUstep_News|action=edit}} '''Add Entry''']<nowiki>]</nowiki></div></span>

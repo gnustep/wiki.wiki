@@ -90,7 +90,6 @@ In this case, you need a cross-compiler on the build host. This can be
 a full Linux machine or a OSX machine (but it is more difficult to get 
 a working cross-compiler running on OSX).
 
-
 == I have an Xcode project and want to run on Windows ==
 
 Please refer to [http://www.gnustep.org/experience/Windows.html]

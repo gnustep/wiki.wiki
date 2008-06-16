@@ -1,14 +1,13 @@
-NOTE: This was the annoucement. Should become a more comprehensive description with user instructions.
+NOTE: This was originally the annoucement. Should become a more comprehensive description with user instructions.
 
-
-Hi all, 
+= Database =
 after some experimentation, a new tool is up and running on the 
 GNUstep server to improve the user's experience of GNUstep: 
 
   http://www.gnustep.org/softwareindex/ 
 
-The idea behind is to have a complete and easily maintained repository 
-of GNUstep based applications. 
+The idea behind is to have a complete, global, comprehensive, up to date, collaborative and easily maintained repository 
+of all GNUstep based applications and components.
 
 It is NOT thought to replace any home page of applications, the Wiki 
 entries etc. because these can give much more individual information 
@@ -18,20 +17,28 @@ information to go to the individual self-presentation.
 Therefore, it does not store any code but allows to save links where 
 users can then download. 
 
+= Top 10 =
+
 Please note that we have a top10 index to see which pages are popular. 
+
+  http://www.gnustep.org/softwareindex/topten.php 
+
+= XML Property List =
+
 And, there is a hidden link which produces an XML property list of the 
 full database. This could become the basis for a GNUstep software 
 update manager, although it might be incompatible with the package 
 manager concepts of Linux distributions, where GNUstep is and should 
 remain included. 
 
-The link is: 
-
   http://www.gnustep.org/softwareindex/plist.php 
 
+= RSS =
 You can also use RSS to receive update notifications: 
 
   http://www.gnustep.org/softwareindex/rss.php 
+
+= Database =
 
 Now, to the data base itself. Each application (or framework or 
 whatever we want to put in) has a unique index. Updates that are 
@@ -47,6 +54,7 @@ level is a "manager". A manager can look into the change requests and
 approve/reject them individually. "standard" users can add comments 
 and track application updates (not only through RSS but by e-mail). 
 
+= Comments =
 Finally some more comments: 
 * the origin of this database is in www.killefiz.de (which was very 
 popular for the Sharp Zaurus) 
@@ -58,11 +66,8 @@ macupdates.com
 * if you need something changed in the system (not the content), 
 please contact me of file a bug
 
-Now comes your part: 
+= Now comes your part = 
 
 Applications do not come into the database by magic. So, if you are 
 the maintainer of any GNUstep related application or framework, please 
-add it to the database. Today. And add any updates, tomorrow. 
-
-Happy working, 
-Nikolaus
+add it to the database. Today. And add any updates, tomorrow.

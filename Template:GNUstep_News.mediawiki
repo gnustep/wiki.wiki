@@ -3,6 +3,11 @@
 : All the latest code
 : See main page (above) for download location
 
+=== Jun 13, 2008 ===
+* New GNUstep searchable, collaborative, global software index database is in operation
+: Location: http://www.gnustep.org/softwareindex/ 
+: See [http://groups.google.de/group/gnu.gnustep.discuss/browse_frm/thread/da6539b6cbef1f34#] for announcement and a description
+
 === Jun 09, 2008 ===
 * Updated stable libraries released: Base 1.14.4, Gui 0.12.2, Back 0.12.2
 : See wiki main page for download location

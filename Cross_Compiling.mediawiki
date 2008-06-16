@@ -24,20 +24,21 @@ Additionally to the already suggested use of Xcode, you can build GNUstep on OS 
 While this might need a tweak or two to work, this gives you a thin layer of GNUstep (its additions) onto what Cocoa already provides. 
 --Markus Hitter
 
-=== Copy source files to OSX  and build using Xcode ===
+=== Copy source files to OSX to develop, build and debug using Xcode ===
 
 Add a wrapping Xcode project (in addition to the GNUstep makefile) and configure it to compile directly on OSX for OSX using the OSX Cocoa frameworks.
 You can share the sources e.g. through SVN.
 There is no problem having GNUmakefiles and some .xcodeproj in the same source code directory. 
+The main benefit of this approach is that you can use the Xcode/gdb integration for debugging.
 
-Examples:
+Examples using this approach:
 1. SWK Browser from the GNUstep SWK project, DataBuilder from 
 2. GSCoreData (look into the sources at www.gna.org) 
 
 Development is done by either working on Linux and using GORM/Project Center and compiling for Linux, or on OSX opening the project in Xcode.
 The only thing to keep in mind is that you must also update the Xcode project or the GNUmakefile if you add source files or resources. 
 The GNUstep .app bundle is different and runs on Linux only.
-The OSX .app bundle runs only on OSX, i.e. there is no single bundle that covers all architectures (unless you do some additional tricks). 
+The OSX .app bundle runs only on OSX, i.e. there is no single bundle that covers all architectures (unless you do some additional tricks).
 
 === Install GNUstep on OSX using MacPorts ===
 

@@ -1,3 +1,8 @@
+=== Jun 17, 2008 ===
+* New bugfix of base library released: Base 1.16.1
+: Fixes problem with notification observers on some 64bit systems.
+: See main page (above) for download location
+
 === Jun 15, 2008 ===
 * New stable branch of core libraries released: Base 1.16.0, Gui 0.14.0, Back 0.14.0
 : All the latest code

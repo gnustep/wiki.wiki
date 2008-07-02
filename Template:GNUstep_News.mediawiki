@@ -1,3 +1,9 @@
+=== July 2, 2008 ===
+* New bugfix of base library released: Base 1.16.2
+: Fixes some problems with usage of libffi particularly on systems where memory is protected to prevent self modifying code.
+: Fixes problem with NSConnections used between threads.
+: See main page (above) for download location
+
 === Jun 17, 2008 ===
 * New bugfix of base library released: Base 1.16.1
 : Fixes problem with notification observers on some 64bit systems.

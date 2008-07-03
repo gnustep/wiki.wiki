@@ -1,3 +1,6 @@
+Esta página es actualizada constantemente con nuevo material para dar a conocer GNUstep en el mundo de habla hispana. Cualquier duda, comentario o sugerencia mandarlo a germanandre304@yahoo.com
+   
+
 == GNUstep ==
 
 
@@ -34,7 +37,7 @@ Para intalar GNUstep en tu sistema GNU/Linux, puedes hacerlo desde los repositor
 * Las librerías ffcall, incluyendo las de desarrollo (libffcall1 y libffcall-dev).
 * La librería de desarrollo xml2 (libxml2-dev).
 * Las librerías de desarrollo para Tiff, PNG y JPEG, opcionalmente para gif o ungif (libtiff4-dev, libpng12-dev, libjpeg62-dev).
-* Las librerías de desarrollo xext, xmu, art, xslt1, ssl, mp3 (libxext-dev, lixmu-dev, libssl-dev y ligmp3-dev).
+* Las librerías de desarrollo xext, xmu, art, xslt1, ssl, mp3 (libxext-dev, libxmu-dev, libssl-dev y libgmp3-dev).
 
 
 Y, dependiendo de tu distribución, puede que necesites los paquetes de desarrollo para las X (x11proto-''nombre_paquete''-dev).

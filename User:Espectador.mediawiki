@@ -1,5 +1,8 @@
-Esta página es actualizada constantemente con nuevo material para dar a conocer GNUstep en el mundo de habla hispana. Cualquier duda, comentario o sugerencia mandarlo a germanandre304@yahoo.com
-   
+{| style="border:1px solid black; background-color:lavender; padding:10pt; width:100%"
+|+
+|Esta página es actualizada constantemente con nuevo material para dar a conocer GNUstep en el mundo de habla hispana. Cualquier duda, comentario o sugerencia mandarlo a germanandre304@yahoo.com 
+|}
+
 
 == GNUstep ==
 

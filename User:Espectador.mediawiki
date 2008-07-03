@@ -1,6 +1,6 @@
 {| style="border:1px solid black; background-color:lavender; padding:10pt; width:100%"
 |+
-|Esta página es actualizada constantemente con nuevo material con el fin de dar a conocer GNUstep en el mundo de habla hispana. Cualquier duda, comentario o sugerencia es bienvenido (pueden mandarme un E-mail con el link '''E-mail this user''' en la sección toolbox del menú de la izquierda o directamente a '''germanandre@yahoo.com''').    
+|Esta página es actualizada constantemente con nuevo material con el fin de dar a conocer GNUstep en el mundo de habla hispana. Cualquier duda, comentario o sugerencia es bienvenido (puedes mandarme un E-mail con el link '''E-mail this user''' en la sección toolbox del menú de la izquierda o directamente a '''germanandre304@yahoo.com''').    
 |}
 
 

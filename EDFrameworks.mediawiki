@@ -10,7 +10,7 @@ The [[EDStyleSheet]] framework uses the parser from the EDCommon Framework to re
 The [[EDMessage]] framework contains classes to analyse and create Internet Messages with MIME extensions as well as a ready-to-use e-mail client class. |
 features =  All frameworks come with project files for XCode and makefiles for GNUstep. |
 maintainer = Mulle Kybernetik |
-relatedlinks = http://www.mulle-kybernetik.com/software/EDFrameworks/download.html#EDStyleSheet |
+relatedlinks = http://www.mulle-kybernetik.com/software/EDFrameworks/download.html |
 category = [[Category:Development_Frameworks]]
 [[Category:Networking_Frameworks]]
 }}

@@ -1,0 +1,12 @@
+{{Framework|
+shortdescription = The GNU 3DKit provides an object oriented graphics API for writing 3D graphics applications using GNUstep or Cocoa. |
+currentversion =  0.4 |
+releasedate =  |
+license = [http://www.gnu.org/copyleft/lesser.html GNU Lesser General Public License] |
+overview = The GNU 3DKit is officially part of the GNU project! It is an extension to GNUstep, which provides an object oriented application development framework and tool set for use on a wide variety of computer platforms. GNUstep is based on the original OpenStep specification provided by NeXT, Inc. (now Apple). Additionally the GNU 3DKit may also be used on Mac OS X using the Cocoa API. |
+features =  Instead of developing yet another OpenGL based scene graph API the new GNU 3DKit will become an object oriented graphics framework based on global illumination concepts which will use OpenGL only for preview capabilities. More information will be reveiled as soon as the time is ready for it.|
+maintainer = [http://www.nice.ch/~phip/ Philippe C.D. Robert] |
+relatedlinks = * [http://www.gnu.org/software/gnu3dkit/ GNU 3DKit]
+* [http://savannah.gnu.org/projects/gnu3dkit/ Savannah] |
+category = [[Category:Graphics_Frameworks]]
+}}

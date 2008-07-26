@@ -22,6 +22,11 @@ Port CVL.
 === F-Script ===
 [http://www.fscript.org/ F-Script] is useful for examining applications' properties and various Objective-C objects. It's FOSS, but I don't think there's a GNUstep port yet.
 
+: this is highly dependent on the objc-runtime
+
+=== ManOpen ===
+[http://www.clindberg.org/projects/ManOpen.html] Source is available and even an OpenSTEP variant. But not GNUstep.
+
 == Graphics ==
 
 === Blender ===

@@ -151,6 +151,8 @@ A spreadsheet application would be great for GNUstep.  A clone of Lotus Improv o
 
 : You could look at porting [http://www.materialarts.com/FlexiSheet/ FlexiSheet]; it's the only Cocoa FOSS spreadsheet I know of. Coincidentally, it has a couple of ideas borrowed from Lotus Improv.
 
+There has been recent progress for a FlexiSheet revival. GNUmakefiles are being worked on.
+
 === CSS/html editor ===
 
 A cool html/css editor - emphasis on the css structural side.

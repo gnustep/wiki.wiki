@@ -12,6 +12,8 @@ Some of the supporting libraries for GNUstep aren't included as 32bit devel libs
 * find and build each package as a 32bit library (more on this later)
 * find the rpms for each library as a i586 or i386 library and install it under /usr/local using the --relocate
 
+Also, please not, that these instructions only seem to apply to SuSE and distros derived from it.   Debian derived distributions don't seem to have an issue building 64bit using the normal build process.
+
 ==Building 32bit binaries==
 
 64bit distros of either linux or BSD are equipped, obviously, with a copy of gcc that can compile 64bit binaries.   These have an option which allows you to build 32bit binaries as well...  it's -m32.   When you build, it's possible to override certain settings in "configure" scripts by setting evironment variables.  The following script, which called "32bit" and put in my ~/bin directory, worked for me:

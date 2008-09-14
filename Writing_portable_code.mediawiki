@@ -57,11 +57,11 @@ Will need to:
 
 Do the following:
 
-* Open Xcode.
+* Open Xcode
 * Choose Application (if your project is an application)
 * Enter the name and location you wish the Project to reside at
 * Copy your files from your GNUstep application into the new project
-* Using the "Add Existing Files" option to add these file to your project.
+* Using the "Add Existing Files" option to add these file to your project
 
 You should preserve your original directory structure if you want to distribute one package for both GNUstep and Cocoa.
 

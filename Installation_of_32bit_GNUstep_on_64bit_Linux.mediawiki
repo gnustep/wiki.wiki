@@ -12,7 +12,7 @@ Some of the supporting libraries for GNUstep aren't included as 32bit devel libs
 * find and build each package as a 32bit library (more on this later)
 * find the rpms for each library as a i586 or i386 library and install it under /usr/local using the --relocate
 
-Also, please not, that these instructions only seem to apply to SuSE and distros derived from it.   Debian derived distributions don't seem to have an issue building 64bit using the normal build process.
+Also, please note, that these instructions only seem to apply to SuSE and distros derived from it.   Debian derived distributions don't seem to have an issue building 64bit using the normal build process.
 
 ==Building 32bit binaries==
 

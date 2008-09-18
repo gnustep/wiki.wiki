@@ -1,3 +1,9 @@
+=== Sep 19, 2008 ===
+
+* '''[http://www.gnustep.org/experience/Windows.html Windows Installer]'''
+: System Version 0.20.0: Complete MSYS/MinGW upgrade
+: Core Version 0.20.0: Upgrade to latest core packages
+
 === July 18, 2008 ===
 
 * '''New [http://io.debian.net/~tar/gnustep/ GNUSTEP LIVE CD]'''

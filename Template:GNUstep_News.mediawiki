@@ -1,3 +1,8 @@
+=== Sep 28, 2008 ===
+
+* '''[http://www.gnustep.org/experience/GWorkspace.html GWorkspace]'''
+: Version 0.28.7: new release
+
 === Sep 19, 2008 ===
 
 * '''[http://www.gnustep.org/experience/Windows.html Windows Installer]'''

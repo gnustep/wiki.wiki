@@ -66,6 +66,9 @@ svn co <nowiki>http://svn.gna.org/svn/etoile/trunk/Etoile/Bundles/Camaelon</nowi
 Estos temas pueden ser modificados para tener cualquier apariencia, como se muestra en la siguiente captura
 
 
+[[Image:Camaelon_tema1.jpg |center]]
+
+
 Estos no son los únicos paquetes existentes para el entorno GNUstep, pero son suficientes para desarrollar una gran gama de aplicaciones. Existen, además, paquetes para manejo de bases de datos, creación de aplicaciones Web, manejo de archivos de audio, etc. Para mayor información, puedes consultar la página oficial de GNUstep (en ingles) [http://www.gnustep.org www.gnustep.org].
 
 

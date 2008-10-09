@@ -7,14 +7,17 @@
 == GNUstep ==
 
 
+=== ¿Que es GNUstep? ===
+
 GNUstep es un entorno de desarrollo libre, de plataforma cruzada y orientado a objetos, para el desarrollo de aplicaciones de escritorio. Hace uso del lenguaje Objective-C, e implementa las especificaciones OpenStep. GNUstep consiste en un conjunto de Frameworks, dos herramientas de desarrollo (GORM y Project Center), y un escritorio para integrar las herramientas y demás aplicaciones (GWorkspace).
 
 
 [[Image:GWork.jpg |center]]
 
 
+=== Documentación ===
 
-Si no conoces Objective-C o si nunca has programado, pincha [http://wiki.gnustep.org/images/7/7a/Manual_GNUstep.pdf aqui] para bajarte el manual de GNUstep en español. Este manual te enseña todo lo necesario para comenzar a programar con GNUstep:
+Si no conoces Objective-C o si nunca has programado, pincha [http://wiki.gnustep.org/images/7/7a/Manual_GNUstep.pdf aquí] para bajarte el manual de GNUstep en español. Este manual te enseña todo lo necesario para instalar y comenzar a programar con GNUstep:
 
 ('''Este manual fue actualizado el 5/Julio/08 con notas sobre la instalación de GNUstep''') 
 
@@ -30,8 +33,11 @@ Si no conoces Objective-C o si nunca has programado, pincha [http://wiki.gnustep
 
 Si conoces el lenguaje C++ y/o Java puede interesarte el siguiente documento:
 
+
 * [http://dymas.ii.uam.es/~flh/macprog/LenguajeObjective-C.pdf El lenguaje Objective-C para programadores C++ y Java]
 
+
+=== Software necesario para tener GNUstep ===
 
 Para instalar GNUstep en tu sistema GNU/Linux, puedes hacerlo desde los repositorios de tu distribución, o instalarlo desde el código (te recomiendo esto último). Si lo vas a instalar desde el código, necesitas primero instalar ciertos paquetes que son prerrequisitos de las librerías de GNUstep. Básicamente estos paquetes son
 
@@ -60,7 +66,7 @@ Los nombres de los paquetes dados entre paréntesis, pueden cambiar de una distr
 El paquete Camaelon, un administrador de temas para GNUstep, puedes bajartelo por svn (debes tener instalado el paquete svn) tipeando en una terminal (primero cd a la carpeta donde deseas bajarlo)
 
 
-svn co <nowiki>http://svn.gna.org/svn/etoile/trunk/Etoile/Bundles/Camaelon</nowiki> Camaelon
+''svn co <nowiki>http://svn.gna.org/svn/etoile/trunk/Etoile/Bundles/Camaelon</nowiki> Camaelon''
 
 
 Estos temas pueden ser modificados para tener cualquier apariencia, como se muestra en la siguiente captura
@@ -72,7 +78,7 @@ Estos temas pueden ser modificados para tener cualquier apariencia, como se mues
 Estos no son los únicos paquetes existentes para el entorno GNUstep, pero son suficientes para desarrollar una gran gama de aplicaciones. Existen, además, paquetes para manejo de bases de datos, creación de aplicaciones Web, manejo de archivos de audio, etc. Para mayor información, puedes consultar la página oficial de GNUstep (en ingles) [http://www.gnustep.org www.gnustep.org].
 
 
-===GNUstep Live CD===
+=== GNUstep Live CD ===
 
 [http://io.debian.net/~tar/gnustep/ Aquí] puedes bajarte '''GNUstep live CD''' un sistema operativo conteniendo todo el software de GNUstep, el administrador de ventanas WindowMaker y varias aplicaciones hechas con GNUstep. Actualmente este sistema operativo solamente puede instalarse a través de Internet, aunque es posible convertir cualquier distribución (Ubuntu, Debian, etc) en GNUstep instalando algunos paquetes.
 

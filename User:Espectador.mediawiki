@@ -4,7 +4,7 @@
 |}
 
 
-= GNUstep =
+== GNUstep ==
 
 
 GNUstep es un entorno de desarrollo libre, de plataforma cruzada y orientado a objetos, para el desarrollo de aplicaciones de escritorio. Hace uso del lenguaje Objective-C, e implementa las especificaciones OpenStep. GNUstep consiste en un conjunto de Frameworks, dos herramientas de desarrollo (GORM y Project Center), y un escritorio para integrar las herramientas y demás aplicaciones (GWorkspace).

@@ -1,3 +1,9 @@
+=== Oct 11, 2008 ===
+
+* '''[http://www.gnustep.org/experience/Windows.html Windows Installer]'''
+: System Version 0.20.1: Fix problem on older Windows (2K, etc)
+: Core Version 0.20.1: Fix problem on older Windows (2K, etc)
+
 === Sep 28, 2008 ===
 
 * '''[http://www.gnustep.org/experience/GWorkspace.html GWorkspace]'''

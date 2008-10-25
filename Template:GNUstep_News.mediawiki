@@ -1,3 +1,8 @@
+=== Oct 25, 2008 ===
+
+* '''[http://www.gnustep.org/experience/Gorm.html Gorm]'''
+: Gorm 1.2.6: New release
+
 === Oct 21, 2008 ===
 
 * '''[http://www.gnustep.org/experience/Windows.html Windows Installer]'''

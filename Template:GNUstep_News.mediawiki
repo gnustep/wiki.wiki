@@ -2,6 +2,8 @@
 
 * '''[http://www.gnustep.org/experience/Gorm.html Gorm]'''
 : Gorm 1.2.6: New release
+* '''[http://www.gnustep.org/experience/ProjectCenter.html ProjectCenter]'''
+: ProjectCenter 0.5.0: New release
 
 === Oct 21, 2008 ===
 

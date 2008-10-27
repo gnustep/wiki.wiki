@@ -57,8 +57,8 @@ Los nombres de los paquetes dados entre paréntesis, pueden cambiar de una distr
 
 
 * [ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-startup-0.20.0.tar.gz Startup-0.20.0]
-* [ftp://ftp.gnustep.org/pub/gnustep/dev-apps/gorm-1.2.4.tar.gz GORM-1.2.4]
-* [ftp://ftp.gnustep.org/pub/gnustep/dev-apps/ProjectCenter-0.4.3.tar.gz Project Center-0.4.3]
+* [http://ftpmain.gnustep.org/pub/gnustep/dev-apps/gorm-1.2.6.tar.gz GORM-1.2.6]
+* [http://ftpmain.gnustep.org/pub/gnustep/dev-apps/ProjectCenter-0.5.0.tar.gz Project Center-0.5.0]
 * [ftp://ftp.gnustep.org/pub/gnustep/usr-apps/SystemPreferences-1.0.2.tar.gz System Preferences-1.0.2]
 * [ftp://ftp.gnustep.org/pub/gnustep/usr-apps/gworkspace-0.8.7.tar.gz GWorkspace-0.8.7]
 
@@ -76,7 +76,6 @@ Estos temas pueden ser modificados para tener cualquier apariencia, como se mues
 
 
 Estos no son los únicos paquetes existentes para el entorno GNUstep, pero son suficientes para desarrollar una gran gama de aplicaciones. Existen, además, paquetes para manejo de bases de datos, creación de aplicaciones Web, manejo de archivos de audio, etc. Para mayor información, puedes consultar la página oficial de GNUstep (en ingles) [http://www.gnustep.org www.gnustep.org].
-
 
 === GNUstep Live CD ===
 

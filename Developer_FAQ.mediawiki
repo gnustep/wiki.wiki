@@ -215,6 +215,8 @@ Saving to: `core.current.tar.bz2'
 error
 <pre>
 conftest.c:58:23: error: objc/objc.h: No such file or directory
+
+sudo yum install libobjc.i386
 </pre>
 
 ==== Solaris ====

@@ -235,6 +235,7 @@ Saving to: `core.current.tar.bz2'
                             Assembled 16 August 2007
     bash-3.00#
     </pre>
+* gcc
 ** Make sure you have a gcc compiler with objc support.
 *** gcc come with Solaris U4 doesn't have objective-C enabled.
    <pre>

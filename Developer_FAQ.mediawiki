@@ -175,6 +175,16 @@ The results get posted to the gnustep-dev@gnu.org list and to http://ftp.gnustep
 The test script will automatically update using SVN if possible.
 ==== Fedora 9 ====
  An example on Fedora9 
+Error
+<pre>
+conftest.c:58:23: error: objc/objc.h: No such file or directory
+</pre>
+
+Prework:
+<pre>
+sudo yum install libobjc gcc-objc gcc-objc++
+</pre>
+
 <pre>
 [test@fc9 ~]$ gcc -v
 Using built-in specs.
@@ -210,13 +220,6 @@ Saving to: `core.current.tar.bz2'
 [test@fc9 gnustep-testfarm]$ tar xjf startup.current.tar.bz2 ;tar xjf core.current.tar.bz2
 [test@fc9 gnustep-testfarm]$ cd startup/scripts/
 [test@fc9 scripts]$
-</pre>
-
-error
-<pre>
-conftest.c:58:23: error: objc/objc.h: No such file or directory
-
-sudo yum install libobjc gcc-objc gcc-objc++
 </pre>
 
 ==== Solaris ====

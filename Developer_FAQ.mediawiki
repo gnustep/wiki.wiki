@@ -216,7 +216,7 @@ error
 <pre>
 conftest.c:58:23: error: objc/objc.h: No such file or directory
 
-sudo yum install libobjc.i386
+sudo yum install libobjc gcc-objc gcc-objc++
 </pre>
 
 ==== Solaris ====

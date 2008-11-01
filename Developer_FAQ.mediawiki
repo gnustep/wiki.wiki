@@ -212,6 +212,11 @@ Saving to: `core.current.tar.bz2'
 [test@fc9 scripts]$
 </pre>
 
+error
+<pre>
+conftest.c:58:23: error: objc/objc.h: No such file or directory
+</pre>
+
 ==== Solaris ====
 ==== Solaris 10 x86 ====
 * Solaris 10 x86 Procedure

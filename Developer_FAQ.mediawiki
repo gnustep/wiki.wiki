@@ -331,6 +331,6 @@ GNU contracted with Aladdin Enterprises to add some key features to GNU Ghostscr
 
 Further development on DGS has been abandoned in favor of libraries such as Cairo and libart.
 
-=== What is the relationship between the Display Ghostscript Server and X Windows? ===
+=== What is the relationship between the Display Ghostscript Server and X-Window? ===
 
-Display Ghostscript runs on top of X Windows.
+Display Ghostscript runs on top of X-Window.

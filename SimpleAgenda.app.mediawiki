@@ -21,7 +21,6 @@ maintainer = [mailto:p.o.roussel@free.fr Philippe Roussel] |
 
 relatedlinks =
 * [http://coyote.octets.fr/simpleagenda/ official homepage]
-* [http://www.octets.fr/projets/gnustep/ alternate download page]
 * [http://sourceforge.net/project/showfiles.php?group_id=16077 libical download page on sourceforge]
 
 [[Image:SimpleAgenda.png]] |

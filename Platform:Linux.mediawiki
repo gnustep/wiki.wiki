@@ -12,6 +12,11 @@ The best way to get up-to-date GNUstep packages is to upgrade from ''stable'' to
  # apt-get install -t unstable gnumail.app
 This method might upgrade some other packages to satisfy dependencies, but will have a much smaller impact on the system since only the packages on which GNUstep depends will be upgraded.
 
+The full set of dependencies for GNUstep under Debian are:
+
+apt-get install libffcall1-dev libart-2.0-dev libtiff4-dev libjpeg62-dev  libpng12-dev libungif4g libxml2-dev libxslt1-dev libfreetype6-dev libx11-dev libxt-dev libxext-dev gobjc libobjc1
+
+
 === Ubuntu ===
 As Ubuntu is Debian-based you can likewise install gnustep libraries (and their dependencies) via
  sudo apt-get install gnustep gnustep-devel

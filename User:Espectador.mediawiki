@@ -56,7 +56,7 @@ Y, dependiendo de tu distribución, puede que necesites los paquetes de desarrol
 Los nombres de los paquetes dados entre paréntesis, pueden cambiar de una distribución a otra. Si tienes problemas, puedes consultar [http://www.gnustep.org/resources/sources.html aquí] la instalación en distintas distribuciones (para la instalación en gNewSense 2, consulta [http://wiki.gnustep.org/images/3/37/GNUstep-gNewSense2.pdf este] documento). Cumplidos estos prerrequisitos, necesitas bajarte los siguientes paquetes para instalar todo lo necesario, y poder empezar a programar en GNUstep.
 
 
-* [ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-startup-0.20.0.tar.gz Startup-0.20.0]
+* [ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-startup-0.20.1.tar.gz Startup-0.20.1]
 * [http://ftpmain.gnustep.org/pub/gnustep/dev-apps/gorm-1.2.6.tar.gz GORM-1.2.6]
 * [http://ftpmain.gnustep.org/pub/gnustep/dev-apps/ProjectCenter-0.5.0.tar.gz Project Center-0.5.0]
 * [ftp://ftp.gnustep.org/pub/gnustep/usr-apps/SystemPreferences-1.0.2.tar.gz System Preferences-1.0.2]

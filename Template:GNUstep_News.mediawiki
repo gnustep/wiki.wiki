@@ -1,3 +1,8 @@
+=== Nov 19, 2008 ===
+* New bugfix of base library released: Base 1.16.5
+: Fixes a a null pointer indirection accidentally introduced as part of a fix in the last bugfix release.
+: See main page (above) for download location
+
 === Nov 14, 2008 ===
 * New bugfix of base library released: Base 1.16.4
 : Fixes a variety of minor bugs.

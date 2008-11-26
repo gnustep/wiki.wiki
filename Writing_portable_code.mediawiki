@@ -86,7 +86,7 @@ On older GNUstep systems, you may have to work around this by providing your own
 
 === Porting .nib files from OPENSTEP or Mac OS X 10.1 and earlier ===
 
-On Mac OS X, this is a simple matter of loading the .nibs into InterfaceBuilder.app and saving them in the new format. Another possibility is using nib2gmodel, the only one when porting from OPENSTEP, and mind you, you need to do the converting ''there''. First, get [http://freshmeat.net/projects/nib2gmodel/ nib2gmodel], follow the included instructions to build and install it.  Once that's done you're ready to begin:
+GNUstep can handle nibs from 10.2 or later of Mac OS X, but it can't read nibs made with NeXTSTEP, OpenStep or Mac OS 10.1 or earlier.   On the latest version of Mac OS X, this is a simple matter of loading the .nibs into Interface Builder.app and saving them in the 10.2 format.  Another possibility is using nib2gmodel, the only one when porting from OPENSTEP, and, mind you, you need to do the converting ''there''. First, get [http://freshmeat.net/projects/nib2gmodel/ nib2gmodel], follow the included instructions to build and install it.  Once that's done you're ready to begin:
 
 Run the nib2gmodel program on your nib:
 
@@ -111,6 +111,10 @@ Conversion to a .gorm file is relatively straightforward:
 * Gorm will prompt you to either define the superclass for classes it doesn't know about or to parse the headers. 
 
 After you've defined all of the unknown classes, Gorm should complete the conversion.  Once this is done you should save the result to make sure you don't loose your work.
+
+==== .nib to .gorm conversion ====
+
+Since it's possible to load nibs into GNUstep application now, it should be easy to convert 10.2 or later nibs by simply loading them into Gorm and saving them as .gorm files.   This is not strictly necessary since GNUstep can handle them natively.
 
 === Xcode conversion ===
 

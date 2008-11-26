@@ -116,6 +116,8 @@ After you've defined all of the unknown classes, Gorm should complete the conver
 
 Since it's possible to load nibs into GNUstep application now, it should be easy to convert 10.2 or later nibs by simply loading them into Gorm and saving them as .gorm files.   This is not strictly necessary since GNUstep can handle them natively.
 
+NOTE: Our recommendation for this is not to use the nib2gmodel conversion and simply to use the nibs directly, if you can or to convert them as described above by loading them into Interface Builder and saving them as the newer nib format.
+
 === Xcode conversion ===
 
 * how to convert Xcode project to GNUstep project (creating a GNUstep [http://www.gnustep.it/nicola/Tutorials/WritingMakefiles/index.html Makefile] or [[ProjectCenter]])

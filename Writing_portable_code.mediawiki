@@ -122,7 +122,7 @@ NOTE: Our recommendation for this is not to use the nib2gmodel conversion and si
 
 * how to convert Xcode project to GNUstep project (creating a GNUstep [http://www.gnustep.it/nicola/Tutorials/WritingMakefiles/index.html Makefile] or [[ProjectCenter]])
 
-* [[pbxbuild]]
+* [[pbxbuild]] - this program converts an Xcode project into a set of targets and directories in which you can build by simply using make.
 
 * PBTOMAKE. [http://www.macdevcenter.com/pub/a/mac/2004/04/20/xcodetounix.html xcodetounix] (download at [http://members.bellatlantic.net/%7Evze35xda/software.html]) is a tool for converting Xcode and Project Builder files to generic Unix Makefiles.  It would probably be a good start for converting to a GNUstep makefile.
 

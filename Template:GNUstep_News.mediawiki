@@ -1,5 +1,5 @@
 === Dic 2, 2008 ===
-* [[FTP]] new 0.2 release
+* [[FTP.app]] new 0.2 release
 : new socket core, portable to Windows
 : threaded download operation for petter GUI responsiveness
 : bug fixes and minor enhancements

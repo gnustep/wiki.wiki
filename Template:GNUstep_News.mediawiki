@@ -2,6 +2,7 @@
 
 * '''[http://www.gnustep.org/experience/Gorm.html Gorm]'''
 : Gorm 1.2.8: New release
+: ([ftp://ftp.gnustep.org/pub/gnustep/dev-apps/gorm-1.2.8.tar.gz Download Gorm])
 
 === Dec 22, 2008 ===
 

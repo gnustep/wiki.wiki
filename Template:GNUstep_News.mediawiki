@@ -1,3 +1,10 @@
+=== Dec 27, 2008 ===
+
+* '''[http://www.gnustep.org/experience/Windows.html Windows Installer]'''
+: System Version 0.22.0: Includes openssl and gnutls
+: Core Version 0.22.0: Uses latest release of core libraries and libffi
+
+
 === Dec 25, 2008 ===
 
 * '''[http://www.gnustep.org/experience/Gorm.html Gorm]'''

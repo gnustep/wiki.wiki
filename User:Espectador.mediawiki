@@ -62,9 +62,9 @@ Los nombres de los paquetes dados entre paréntesis, pueden cambiar de una distr
 
 '''Notas para los que van a actualizar:'''
 
-     ''1)  Para instalar gnustep-startup-0.22.0, deber borrarse la versión anterior. No se puede simplemente actualizar.'' 
+1)  Para instalar gnustep-startup-0.22.0, deber borrarse la versión anterior. No se puede simplemente actualizar. 
 
-     ''2)  Para instalar Project Center 0.5.0 es indispensable desinstalar la versión anterior. La carpeta ProjectCenter.app en /GNUstep/Local/Applications, la herramienta ProjectCenter en /GNUstep/Local/Tools, y la carpeta ProjectCenter.frameworks en /GNUstep/Local/Library/Frameworks'' 
+2)  Para instalar Project Center 0.5.0 es indispensable desinstalar la versión anterior. La carpeta ProjectCenter.app en /GNUstep/Local/Applications, la herramienta ProjectCenter en /GNUstep/Local/Tools, y la carpeta ProjectCenter.frameworks en /GNUstep/Local/Library/Frameworks 
 
 
 

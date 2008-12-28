@@ -82,6 +82,7 @@ Estos temas pueden ser modificados para tener cualquier apariencia, como se mues
 
 Estos no son los únicos paquetes existentes para el entorno GNUstep, pero son suficientes para desarrollar una gran gama de aplicaciones. Existen, además, paquetes para manejo de bases de datos, creación de aplicaciones Web, manejo de archivos de audio, etc. Para mayor información, puedes consultar la página oficial de GNUstep (en ingles) [http://www.gnustep.org www.gnustep.org].
 
+
 === GNUstep Live CD ===
 
 [http://io.debian.net/~tar/gnustep/ Aquí] puedes bajarte '''GNUstep live CD''' un sistema operativo conteniendo todo el software de GNUstep, el administrador de ventanas WindowMaker y varias aplicaciones hechas con GNUstep. Actualmente este sistema operativo solamente puede instalarse a través de Internet, aunque es posible convertir cualquier distribución (Ubuntu, Debian, etc) en GNUstep instalando algunos paquetes.

@@ -60,9 +60,9 @@ Los nombres de los paquetes dados entre paréntesis, pueden cambiar de una distr
 * [ftp://ftp.gnustep.org/pub/gnustep/usr-apps/gworkspace-0.8.7.tar.gz GWorkspace-0.8.7]
 
 
-...Notas para los que van a actualizar
+'''Notas para los que van a actualizar:'''
 
-...Para instalar gnustep-startup-0.22.0, deber borrarse la versión anterior. No se puede simplemente actualizar. 
+'''Para instalar gnustep-startup-0.22.0, deber borrarse la versión anterior. No se puede simplemente actualizar.''' 
 
 '''Para instalar Project Center 0.5.0 es indispensable desinstalar la versión anterior. La carpeta ProjectCenter.app en /GNUstep/Local/Applications, la herramienta ProjectCenter en /GNUstep/Local/Tools, y la carpeta ProjectCenter.frameworks en /GNUstep/Local/Library/Frameworks''' 
 

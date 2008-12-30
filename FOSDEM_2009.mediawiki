@@ -63,6 +63,58 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 
 
 
+== Dev-Room Presentations ==
+
+The room at out disposal will be AW1.117 (capacity is 31 seats; in the building "AW"),
+-- on Saturday 2009-02-07 from 12:00 to 18:00
+-- on Sunday 2009-02-08 from 09:00 to 17:00
+
+Note that on Saturday, it ''is'' possible to use the room before 11:00
+
+{| border="1"
+!width="120pt"| Day !! width="100pt"| Time Slot !! width="120pt"| Author !! width="250pt"| Title !! width="150pt"| Slides
+|-
+| Saturday
+|-
+| Sat. Feb 07, 2009 || 12:00 - 13:00 ||  t.b.d. || t.b.d || t.b.d.
+|-
+| Sat. Feb 07, 2009 || 13:00 - 14:00 ||  t.b.d. || t.b.d || t.b.d.
+|-
+| Sat. Feb 07, 2009 || 14:00 - 15:00 ||  t.b.d. || t.b.d || t.b.d.
+|-
+| Sat. Feb 07, 2009 || 15:00 - 16:00 ||  t.b.d. || t.b.d || t.b.d.
+|-
+| Sat. Feb 07, 2009 || 16:00 - 17:00 ||  t.b.d. || t.b.d || t.b.d.
+|-
+| Sat. Feb 07, 2009 || 16:00 - 17:00 ||  t.b.d. || t.b.d || t.b.d.
+|-
+| Sat. Feb 07, 2009 || 17:00 - 18:00 ||  t.b.d. || t.b.d || t.b.d.
+|-
+| Sunday
+|-
+| Sun. Feb 08, 2009 || 09:00 - 10:00 ||  t.b.d. || t.b.d || t.b.d.
+|-
+| Sun. Feb 08, 2009 || 10:00 - 11:00 ||  t.b.d. || t.b.d || t.b.d.
+|-
+| Sun. Feb 08, 2009 || 11:00 - 12:00 ||  t.b.d. || t.b.d || t.b.d.
+|-
+| Sun. Feb 08, 2009 || 12:00 - 13:00 ||  t.b.d. || t.b.d || t.b.d.
+|-
+| Sun. Feb 08, 2009 || 13:00 - 14:00 ||  t.b.d. || t.b.d || t.b.d.
+|-
+| Sun. Feb 08, 2009 || 14:00 - 15:00 ||  t.b.d. || t.b.d || t.b.d.
+|-
+| Sun. Feb 08, 2009 || 15:00 - 16:00 ||  t.b.d. || t.b.d || t.b.d.
+|-
+| Sun. Feb 08, 2009 || 16:00 - 17:00 ||  t.b.d. || t.b.d || t.b.d.
+|-
+| Sun. Feb 08, 2009 || 16:00 - 17:00 ||  t.b.d. || t.b.d || t.b.d.
+|}
+
+
+Note: Does anyone have a projector for the talks? The FOSDEM organisation will gives us one if needed, but having our own would be more convenient (if only to have a good one, remember last year)
+
+
 == Suggested Hotels ==
 
 Thanks to Nikolaus Schaller who has done some initial research as follows:

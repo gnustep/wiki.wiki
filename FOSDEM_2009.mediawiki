@@ -63,7 +63,7 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 
 
 
-== Dev-Room Presentations ==
+== Dev-Room Presentations and Events ==
 
 The room at out disposal will be AW1.117 (capacity is 31 seats; in the building "AW"),
 -- on Saturday 2009-02-07 from 12:00 to 18:00
@@ -113,7 +113,6 @@ Note that on Saturday, it ''is'' possible to use the room before 11:00
 
 
 Note: Does anyone have a projector for the talks? The FOSDEM organisation will gives us one if needed, but having our own would be more convenient (if only to have a good one, remember last year)
-
 
 == Suggested Hotels ==
 

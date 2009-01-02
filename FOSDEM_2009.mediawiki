@@ -29,7 +29,7 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 ! Special comments
 
 |-
-| Richard Frith-Macdonald || ?  || ? || ? || ? || GNUstep-base
+| Richard Frith-Macdonald || yes  || ? || yes || yes || GNUstep-base
 |-
 | Helge Hess || ?   || ? || ? || ? || [[http://www.OpenGroupware.org OpenGroupware]]
 |-

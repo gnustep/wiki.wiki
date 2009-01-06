@@ -68,7 +68,15 @@ Los nombres de los paquetes dados entre paréntesis, pueden cambiar de una distr
 
 
 
-El paquete Camaelon, un administrador de temas para GNUstep, puedes bajartelo por svn (debes tener instalado el paquete svn) tipeando en una terminal (primero cd a la carpeta donde deseas bajarlo)
+'''Otros paquetes de interés'''
+
+La aplicación Thematic.app permite diseñar temas para las aplicaciones creadas con GNUstep. Los cambios posibles en estos temas se refieren a los colores de la aplicacion, estilo del menú, e imagenes para los botones. Puedes bajártelo por svn (debes tener instalado el paquete svn) tipeando en una terminal (primero cd a la carpeta donde deseas bajarlo)
+
+
+''svn co http://svn.gna.org/svn/gnustep/apps/thematic Thematic''
+
+
+El paquete Camaelon, es un administrador de temas para GNUstep más avanzado que Thematic.app. Sin embargo aun esta en desarrollo. Los cambios con este administrador incluyen colores de la aplicación, imágenes de botones, barras de desplazamiento, casillas selección, etc. Así como el estilo de la ventana, bordes, barra de titulo, etc. Puedes bajártelo por svn 
 
 
 ''svn co <nowiki>http://svn.gna.org/svn/etoile/trunk/Etoile/Bundles/Camaelon</nowiki> Camaelon''
@@ -81,7 +89,6 @@ Estos temas pueden ser modificados para tener cualquier apariencia, como se mues
 
 
 Estos no son los únicos paquetes existentes para el entorno GNUstep, pero son suficientes para desarrollar una gran gama de aplicaciones. Existen, además, paquetes para manejo de bases de datos, creación de aplicaciones Web, manejo de archivos de audio, etc. Para mayor información, puedes consultar la página oficial de GNUstep (en ingles) [http://www.gnustep.org www.gnustep.org].
-
 
 === GNUstep Live CD ===
 

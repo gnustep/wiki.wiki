@@ -37,7 +37,7 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 |-
 | Graham Lee || ?   || ? || ?  || ?  ||
 |-
-| Quentin Mathé || ?  || ? || ? || ? || Étoilé
+| Quentin Mathé || unlikely  || ? || ? || ? || Étoilé
 |-
 | Nicola Pero || yes ||  || yes || yes || GNUstep-make
 |-

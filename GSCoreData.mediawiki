@@ -1,0 +1,28 @@
+GNUstep Core Data
+
+THIS IS A STUB - PLEASE UPDATE.
+
+==== Current Version: [ftp://ftp.gnustep.org/pub/gnustep/libs/tbd] ====
+
+* Released tbc.
+
+=== Features ===
+
+GSCoreData consists of the following components: 
+
+* GSCoreData.framework
+: The fundamental library
+
+* DataBuilder
+: This tool allows to edit entity-relations
+
+=== State ===
+
+Not yet complete. DataBuilder works (also on on MacOS X).
+
+=== Maintainer ===
+
+* [mailto:tbd tbd]
+
+[[Category:Database Frameworks]]
+[[Category:Frameworks]]

@@ -27,3 +27,6 @@ http://netdev.netlab.sk/netmage3.png
 Please consider the above screenshots licensed under the FDL - I provide
 them in good faith for the endorsement of GNUstep, not for any profit
 (we don't sell the above mentioned software anyways...).
+
+= See also =
+[[GNUstep in production]]

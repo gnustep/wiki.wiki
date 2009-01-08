@@ -90,8 +90,6 @@ Note that on Saturday, it ''is'' possible to use the room before 11:00
 |-
 | Sat. Feb 07, 2009 || 16:00 - 17:00 ||  t.b.d. || t.b.d || t.b.d.
 |-
-| Sat. Feb 07, 2009 || 16:00 - 17:00 ||  t.b.d. || t.b.d || t.b.d.
-|-
 | Sat. Feb 07, 2009 || 17:00 - 18:00 ||  t.b.d. || t.b.d || t.b.d.
 |-
 | Sunday
@@ -109,8 +107,6 @@ Note that on Saturday, it ''is'' possible to use the room before 11:00
 | Sun. Feb 08, 2009 || 14:00 - 15:00 ||  t.b.d. || t.b.d || t.b.d.
 |-
 | Sun. Feb 08, 2009 || 15:00 - 16:00 ||  t.b.d. || t.b.d || t.b.d.
-|-
-| Sun. Feb 08, 2009 || 16:00 - 17:00 ||  t.b.d. || t.b.d || t.b.d.
 |-
 | Sun. Feb 08, 2009 || 16:00 - 17:00 ||  t.b.d. || t.b.d || t.b.d.
 |}

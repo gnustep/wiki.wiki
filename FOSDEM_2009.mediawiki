@@ -104,7 +104,7 @@ Note that on Saturday, it ''is'' possible to use the room before 11:00
 |-
 | Sun. Feb 08, 2009 || 13:00 - 14:00 ||  t.b.d. || t.b.d || t.b.d.
 |-
-| Sun. Feb 08, 2009 || 14:00 - 15:00 ||  Helge Hess || GroupDAV Meeting (to be organized) || t.b.d.
+| Sun. Feb 08, 2009 || 14:00 - 15:00 ||  Helge Hess || GroupDAV/CalDAV Implementors Meeting (to be organized) || t.b.d.
 |-
 | Sun. Feb 08, 2009 || 15:00 - 16:00 ||  t.b.d. || t.b.d || t.b.d.
 |-

@@ -80,7 +80,7 @@ Note that on Saturday, it ''is'' possible to use the room before 11:00
 |-
 | Saturday
 |-
-| Sat. Feb 07, 2009 || 12:00 - 13:00 ||  t.b.d. || t.b.d || t.b.d.
+| Sat. Feb 07, 2009 || 12:00 - 13:00 ||  Richard F-M  || Theming in GNUstep || t.b.d.
 |-
 | Sat. Feb 07, 2009 || 13:00 - 14:00 ||  lunchbreak
 |-
@@ -88,7 +88,7 @@ Note that on Saturday, it ''is'' possible to use the room before 11:00
 |-
 | Sat. Feb 07, 2009 || 15:00 - 16:00 ||  t.b.d. || t.b.d || t.b.d.
 |-
-| Sat. Feb 07, 2009 || 16:00 - 17:00 ||  t.b.d. || t.b.d || t.b.d.
+| Sat. Feb 07, 2009 || 16:00 - 17:00 ||  Richard F-M || Web Services in Objective-C || t.b.d.
 |-
 | Sat. Feb 07, 2009 || 17:00 - 18:00 ||  t.b.d. || t.b.d || t.b.d.
 |-

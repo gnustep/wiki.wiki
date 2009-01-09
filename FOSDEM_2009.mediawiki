@@ -49,7 +49,7 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 |-
 | Gregory Casamento || ? || ? || ?  || ?  || GORM, GNUstep Chief Maintainer
 |-
-| Riccardo Mottola || probably not, but I can provide and organize material for others on my topics || ? || ?  || ?  || BSD Ports, [[http://www.nongnu.org/gap/ GNUstep Application Project]]: LaternaMagica, Vespucci, FTP; PRICE
+| Riccardo Mottola || probably yes || ? || ?  || ?  || WebServices, [[http://www.nongnu.org/gap/ GNUstep Application Project]]: LaternaMagica, Vespucci, FTP, PRICE
 |-
 | Nikolaus Schaller || no (unfortunately) but I will provide an Openmoko and a Minibook for the Demo  || - || -  || -  || mySTEP, [[http://www.quantum-step.com QuantumSTEP]], [[http://wiki.gnustep.org/index.php/SimpleWebKit Simple WebKit]], GSCoreData
 |-

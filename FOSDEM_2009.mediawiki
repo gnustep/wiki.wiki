@@ -33,7 +33,7 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 |-
 | Helge Hess || yes  || (arriving ~3PM) || yes || yes || [[http://www.OpenGroupware.org OpenGroupware.org]]
 |-
-| Lars S.-Helldorf || yes  || ?  || x  || x  || 
+| Lars S.-Helldorf || yes  || ?  || yes  || yes  || 
 |-
 | Graham Lee || ?   || ? || ?  || ?  ||
 |-
@@ -41,7 +41,7 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 |-
 | Nicola Pero || yes ||  || yes || yes || GNUstep-make
 |-
-| Nicolas Roard ||  ?  ||  ? || ?  || ?  || Étoilé
+| Nicolas Roard ||  yes  ||   || yes  || yes  || Étoilé
 |-
 | Jesse Ross || ?  || ?  || ?  || ?  || Étoilé
 |-

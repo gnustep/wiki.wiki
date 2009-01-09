@@ -100,7 +100,7 @@ Note that on Saturday, it ''is'' possible to use the room before 11:00
 |-
 | Sun. Feb 08, 2009 || 11:00 - 12:00 ||  t.b.d. || t.b.d || t.b.d.
 |-
-| Sun. Feb 08, 2009 || 12:00 - 13:00 ||  Nicola Pero || Building Server Applications using GNUstep (Tutorial) || t.b.d.
+| Sun. Feb 08, 2009 || 12:00 - 13:00 ||  Nicola Pero || Building Server Applications using Objective-C and GNUstep (Tutorial) || t.b.d.
 |-
 | Sun. Feb 08, 2009 || 13:00 - 14:00 ||  lunchbreak
 |-

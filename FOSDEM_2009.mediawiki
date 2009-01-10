@@ -94,7 +94,7 @@ Note that on Saturday, it ''is'' possible to use the room before 11:00
 |-
 | Sunday
 |-
-| Sun. Feb 08, 2009 || 09:00 - 10:00 ||  t.b.d. || t.b.d || t.b.d.
+| Sun. Feb 08, 2009 || 09:00 - 10:00 ||  Richard F-M || Garbage  collection with Objective-C || t.b.d.
 |-
 | Sun. Feb 08, 2009 || 10:00 - 11:00 ||  Riccardo Mottola || GAP Applications + PRICE || t.b.d.
 |-

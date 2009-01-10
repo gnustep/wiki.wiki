@@ -80,21 +80,21 @@ Note that on Saturday, it ''is'' possible to use the room before 11:00
 |-
 | Saturday
 |-
-| Sat. Feb 07, 2009 || 12:00 - 13:00 ||  Richard F-M  || Theming in GNUstep || t.b.d.
+| Sat. Feb 07, 2009 || 12:00 - 13:00 ||  Richard Frith-Macdonald  || Theming in GNUstep || t.b.d.
 |-
-| Sat. Feb 07, 2009 || 13:00 - 14:00 ||  lunchbreak
+| Sat. Feb 07, 2009 || 13:00 - 14:00 ||  ''lunchbreak''
 |-
 | Sat. Feb 07, 2009 || 14:00 - 15:00 ||  Helge Hess || ScalableOGo || t.b.d.
 |-
 | Sat. Feb 07, 2009 || 15:00 - 16:00 ||  Nicola Pero || Cross-Platform Objective-C Development using GNUstep (Presentation) || t.b.d.
 |-
-| Sat. Feb 07, 2009 || 16:00 - 17:00 ||  Richard F-M  + Riccardo Mottola|| Web Services in Objective-C (with example app)|| t.b.d.
+| Sat. Feb 07, 2009 || 16:00 - 17:00 ||  Richard Frith-Macdonald  & Riccardo Mottola|| Web Services in Objective-C (with example app)|| t.b.d.
 |-
 | Sat. Feb 07, 2009 || 17:00 - 18:00 ||  Nicolas Roard || Etoile || t.b.d.
 |-
 | Sunday
 |-
-| Sun. Feb 08, 2009 || 09:00 - 10:00 ||  Richard F-M || Garbage  collection with Objective-C || t.b.d.
+| Sun. Feb 08, 2009 || 09:00 - 10:00 ||  Richard Frith-Macdonald || Garbage  collection with Objective-C || t.b.d.
 |-
 | Sun. Feb 08, 2009 || 10:00 - 11:00 ||  Riccardo Mottola || GAP Applications + PRICE || t.b.d.
 |-
@@ -102,7 +102,7 @@ Note that on Saturday, it ''is'' possible to use the room before 11:00
 |-
 | Sun. Feb 08, 2009 || 12:00 - 13:00 ||  Nicola Pero || Building Server Applications using Objective-C and GNUstep (Tutorial) || t.b.d.
 |-
-| Sun. Feb 08, 2009 || 13:00 - 14:00 ||  lunchbreak
+| Sun. Feb 08, 2009 || 13:00 - 14:00 ||  ''lunchbreak''
 |-
 | Sun. Feb 08, 2009 || 14:00 - 15:00 ||  Helge Hess || GroupDAV/CalDAV Implementors Meeting (to be organized) || t.b.d.
 |-

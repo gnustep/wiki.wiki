@@ -78,7 +78,7 @@ Note that on Saturday, it ''is'' possible to use the room before 11:00
 {| border="1"
 !width="120pt"| Day !! width="100pt"| Time Slot !! width="120pt"| Author !! width="250pt"| Title !! width="150pt"| Slides
 |-
-| Saturday
+| '''Saturday'''
 |-
 | Sat. Feb 07, 2009 || 12:00 - 13:00 ||  Richard Frith-Macdonald  || Theming in GNUstep || t.b.d.
 |-
@@ -92,7 +92,7 @@ Note that on Saturday, it ''is'' possible to use the room before 11:00
 |-
 | Sat. Feb 07, 2009 || 17:00 - 18:00 ||  Nicolas Roard || Etoile || t.b.d.
 |-
-| Sunday
+| '''Sunday'''
 |-
 | Sun. Feb 08, 2009 || 09:00 - 10:00 ||  Richard Frith-Macdonald || Garbage  collection with Objective-C || t.b.d.
 |-

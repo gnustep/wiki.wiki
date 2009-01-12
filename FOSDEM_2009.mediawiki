@@ -45,7 +45,7 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 |-
 | Jesse Ross || ?  || ?  || ?  || ?  || Étoilé
 |-
-| Gerold Rupprecht || ? || ? || ? || ? || 
+| Gerold Rupprecht || yes || ? || yes || yes || Flexisheet
 |-
 | Gregory Casamento || ? || ? || ?  || ?  || GORM, GNUstep Chief Maintainer
 |-

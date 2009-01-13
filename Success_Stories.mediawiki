@@ -1,3 +1,6 @@
+= GNUspeech =
+[http://www.gnu.org/software/gnuspeech/ GNUspeech] an extensible, text-to-speech package, based on real-time, articulatory, speech-synthesis-by-rules. That is, it converts text strings into phonetic descriptions, aided by a pronouncing dictionary, letter-to-sound rules, rhythm and intonation models; transforms the phonetic descriptions into parameters for a low-level articulatory synthesiser; and uses these to drive an articulatory model of the human vocal tract producing an output suitable for the normal sound output devices.
+
 = Cenon =
 [http://www.cenon.info/ Cenon] is a vector graphics tool with a wide range of applications. It is built upon a modular graphical core, and offers a variety of applications beyond desktop publishing. Cenon can convert, import, and export many graphics formats. The modular concept allows the extension of Cenon for specialized applications.
 

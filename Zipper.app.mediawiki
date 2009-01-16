@@ -8,7 +8,7 @@ currentversion = [http://xanthippe.dyndns.org/Zipper/Zipper-1.3.tar.gz 1.3] |
 
 releasedate = April 17, 2008 |
 
-license = GPL |
+license = no restrictions |
 
 overview = Zipper consists only of a single window, displaying the contents of the selected archive. Currently, you can view and extract .tar, .tar.gz, .tar.bz2, .rar, .lha, .lhz and .zip archives. |
 

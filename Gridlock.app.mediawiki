@@ -5,7 +5,7 @@ currentversion = [http://www.dozingcatsoftware.com/Gridlock/Gridlock-gnustep-1.1
 
 releasedate = Nov 26 2005 |
 
-license = Unknown |
+license = MIT |
 
 overview = See the [http://www.dozingcatsoftware.com/Gridlock/readme.html Readme] for a detailed description. |
 

@@ -2,7 +2,7 @@
 shortdescription = RIGS stands for "Ruby Interface to GNUstep" and is library that allows programmers to develop GNUstep applications using the remarkable Ruby language. |
 currentversion = [ftp://ftp.gnustep.org/pub/gnustep/libs/rigs-0.2.2.tar.gz 0.2.2]|
 releasedate = Feb 24, 2005 |
-license = LGPL (?) |
+license = LGPL / GPL |
 overview = Ruby is a remarkably well designed OO scripting language written by Yukihiro Matsumoto (a.k.a. Matz). Ruby has taken the best of many modern languages (Perl regexp, Eiffel syntax, SmallTalk pure OO approach, Objective C categories and protocols) and put them together. The result is a fast and lightweight interpreted scripting language for quick and easy object-oriented programming. |
 features = There are a number of features in RIGS that makes programmers life easier: Ruby strings are automatically mapped on GNUstep strings and vice-versa. The same applies for Ruby numbers and Objective C NSNumbers.
 

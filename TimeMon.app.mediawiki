@@ -2,7 +2,7 @@
 shortdescription = CPU time usage monitor. |
 currentversion = [http://savannah.nongnu.org/download/gap/TimeMon-4.1.tar.gz 4.1] |
 releasedate =  Jun 18, 2008 |
-license = unknown |
+license = Permission to use, copy, modify, and distribute without fee |
 overview = TimeMon gives a graphical representation of where the CPU cycles are going. It's coarse, but better than nothing. The best feature is that it runs in an icon on your dock, so that you never lose it. |
 description = 
 TimeMon gives a graphical representation of where the CPU cycles are going. Version 4.0 was basically the OPENSTEP port of TimeMon3.2, there were no new features. TimeMon 4.1 is the port to GNUstep and should be usable on a number of systems including Linux, FreeBSD, NetBSD, OpenBSD. Version 4.1 was ported also to MacOS X 10.1 or later, continuing the OPENSTEP and Rhapsody tradition.

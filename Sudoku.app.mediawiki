@@ -1,0 +1,27 @@
+{{stub}}
+
+{{Application|
+shortdescription=Sudoku solver and generator. |
+
+currentversion=[http://www.gnustep.it/marko/Sudoku/Sudoku6.tgz 0.6] |
+
+releasedate=August 02, 2007 |
+
+license=GPL2 |
+
+overview= Create any number of Sudokus and solve them. Store Sudokus for in-depth study.
+Solvability guaranteed. Drag digits from the palette or click on the board
+and wait for the desired digit to appear. Neither method will let you place
+double digits.|
+
+features= Includes automatic markup.
+You can input external sudokus for solution.|
+
+maintainer=
+* [mailto:markoriedelde@yahoo.de Marko Riedel] |
+
+relatedlinks=
+* [http://www.gnustep.it/marko/Sudoku/index.html Official Page] |
+
+category=[[Category:Games Applications]]
+}}

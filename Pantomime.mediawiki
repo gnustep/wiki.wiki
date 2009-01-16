@@ -5,7 +5,7 @@ currentversion = [http://www.collaboration-world.com/cgi-bin/project/cvs.cgi?pid
 
 releasedate = Sep 24, 2006 |
 
-license = GPL2.1 |
+license = LGPL2.1 |
 
 overview = Pantomime provides a set of Objective-C classes that model a mail system. Pantomime can be seen as a JavaMail 1.2 clone written in Objective-C.
 

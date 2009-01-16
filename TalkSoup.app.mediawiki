@@ -6,7 +6,7 @@ currentversion = [http://prdownloads.sourceforge.net/talksoup/TalkSoup-1.0alpha.
 
 releasedate = September 7, 2005 |
 
-license = Unknown |
+license = GPL2 |
 
 overview = |
 

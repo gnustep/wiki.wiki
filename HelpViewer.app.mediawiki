@@ -6,7 +6,7 @@ currentversion = [http://www.roard.com/helpviewer/download/HelpViewer-0.3.tgz 0.
 
 releasedate = April 05, 2003 |
 
-license =  |
+license = GPL2 |
 
 overview = |
 

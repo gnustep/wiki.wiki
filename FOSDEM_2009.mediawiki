@@ -62,6 +62,8 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 | Ludovic Marcotte || ? || ? || ? || ? || [[http://sogo.opengroupware.org ScalableOGo]]
 |-
 | Marcus Mueller || yes  || (arriving ~7PM) || yes || yes || [[http://sope.opengroupware.org SOPE]]
+|-
+| Sebastian Reitenbach || yes  || (arriving ~7PM) || yes || yes || [[http://www.opengroupware.org OGo]]
 
 |}
 

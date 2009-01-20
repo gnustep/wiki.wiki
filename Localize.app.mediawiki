@@ -1,13 +1,13 @@
 {{stub}}
 {{Application|
 shortdescription = Application to aid in the translation of .strings files. |
-currentversion = [http://www.eskimo.com/~pburns/Localize/files/Localize-20040424.tar.gz 0.0.1] |
+currentversion = [http://rburns.paiges.net/software/localize/files/Localize-20040424.tar.gz 0.0.1] |
 releasedate = Apr 24, 2004 |
 license = GPl2 |
 overview = < ... > |
 features = < ... > |
 maintainer = R. Burns |
 relatedlinks =
-* [http://rburns.paiges.net/localize/ Homepage] |
+* [http://rburns.paiges.net/software/localize/ Homepage] |
 category = [[Category:Development Applications]]
 }}

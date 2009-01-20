@@ -17,7 +17,7 @@ features = * Localized for Thai|
 maintainer = [mailto:rburns@paiges.net Rob Burns] |
 
 relatedlinks = 
-* [http://rburns.paiges.net/dictionaries/ Homepage] |
+* [http://rburns.paiges.net/software/dictionaries/ Homepage] |
 
 category = [[Category:TextProcessing Applications]]
 }}

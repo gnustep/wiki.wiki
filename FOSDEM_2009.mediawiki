@@ -127,6 +127,7 @@ Thanks to Nikolaus Schaller who has done some initial research as follows:
 *Fax +32 2  514 12 22
 *reception@hotel-argus.be
 *Rate: 65/night - but you have to ask for the 'GNUstep/FOSDEM' discount
+*has free Internet ;-)
 
 Normal prices are here:
 

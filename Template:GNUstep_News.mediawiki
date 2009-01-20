@@ -1,5 +1,5 @@
 === Jan 8, 2009 ===
-* Marcelo Yassunori Matuda announced his port of GNUspeech to GNUstep.  Thank you, Marcelo!!
+* Marcelo Yassunori Matuda announced that he has gotten GNUspeech working on GNUstep.  Thank you, Marcelo!!
 * You can find out more about the  GNUspeech project [http://www.gnu.org/software/gnuspeech/ here].
 * To download the GNUstep version of GNUspeech, get it from SVN at svn://svn.sv.gnu.org/gnuspeech/gnustep/trunk.
 

@@ -1,13 +1,13 @@
 {{stub}}
 {{Application|
 shortdescription = Application to track your expense. |
-currentversion = [http://www.eskimo.com/~pburns/Expense/files/Expense-0.1.tar.gz 0.1] |
+currentversion = [http://rburns.paiges.net/software/expense/files/Expense-0.1.tar.gz 0.1] |
 releasedate =  Apr 4, 2004 |
 license = GPL2 |
 overview = < ... > |
 features = < ... > |
 maintainer = Rob Burns |
 relatedlinks =
-* [http://rburns.paiges.net/expense/ Homepage] |
+* [http://rburns.paiges.net/software/expense/ Homepage] |
 category = [[Category:PIM Applications]]
 }}

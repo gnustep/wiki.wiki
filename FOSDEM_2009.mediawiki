@@ -139,7 +139,7 @@ http://www.hotel-argus.be/ukpromotions.htm
 
 and we'll ask for even better discounts for a group booking (we need to know who's will be there for that!)
 
-Some people booked that hotel: Nicolas, Marcus, Helge (,Lars?).
+Some people booked that hotel: Nicolas, Marcus, Helge ,Lars.
 
 === Sun Hotel in Brussels (Belguim)  (not recommended) ===
 *Rue du Berger, 38 

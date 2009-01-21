@@ -80,11 +80,11 @@ Note that on Saturday, it ''is'' possible to use the room before 11:00
 {| border="1"
 !width="120pt"| Day !! width="100pt"| Time Slot !! width="120pt"| Author !! width="250pt"| Title !! width="150pt"| Slides
 |-
-| '''Saturday'''
+| colspan="5" style="background:#ddd;" | '''Saturday'''
 |-
 | Sat. Feb 07, 2009 || 12:00 - 13:00 ||  Richard Frith-Macdonald  || Theming in GNUstep || t.b.d.
 |-
-| Sat. Feb 07, 2009 || 13:00 - 14:00 ||  ''lunchbreak''
+| Sat. Feb 07, 2009 || 13:00 - 14:00 || colspan="3" style="background:#eee;"  |  ''lunchbreak''
 |-
 | Sat. Feb 07, 2009 || 14:00 - 15:00 ||  Helge Hess || ScalableOGo || t.b.d.
 |-
@@ -94,7 +94,7 @@ Note that on Saturday, it ''is'' possible to use the room before 11:00
 |-
 | Sat. Feb 07, 2009 || 17:00 - 18:00 ||  Nicolas Roard || Etoile || t.b.d.
 |-
-| '''Sunday'''
+| colspan="5" style="background:#ddd;" | '''Sunday'''
 |-
 | Sun. Feb 08, 2009 || 09:00 - 10:00 ||  Richard Frith-Macdonald || Garbage  collection with Objective-C || t.b.d.
 |-
@@ -104,7 +104,7 @@ Note that on Saturday, it ''is'' possible to use the room before 11:00
 |-
 | Sun. Feb 08, 2009 || 12:00 - 13:00 ||  Nicola Pero || Building Server Applications using Objective-C and GNUstep (Tutorial) || t.b.d.
 |-
-| Sun. Feb 08, 2009 || 13:00 - 14:00 ||  ''lunchbreak''
+| Sun. Feb 08, 2009 || 13:00 - 14:00 || colspan="3" style="background:#eee;"  |  ''lunchbreak''
 |-
 | Sun. Feb 08, 2009 || 14:00 - 15:00 ||  Helge Hess || GroupDAV/CalDAV Implementors Meeting (to be organized) || t.b.d.
 |-

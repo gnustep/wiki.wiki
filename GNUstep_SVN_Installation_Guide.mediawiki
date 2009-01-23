@@ -14,6 +14,9 @@ See also [[Using Subversion]].
 cd core/make
 ./configure
 make
+sudo make install
+
+or if already using root:
 make install
 </pre>
 For configurations options see <code>./configure --help</code>. For example <code>./configure --with-layout=fhs</code> enables a more FHS-conformable filesystem layout.

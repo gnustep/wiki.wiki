@@ -22,7 +22,7 @@ The following is the current (as of December 27, 2006) list of ''direct'' depend
 
 ''' Required '''
 * GNUstep-make  
-* [http://www.haible.de/bruno/packages-ffcall.html ffcall] '''or''' [http://sources.redhat.com/libffi/ libffi-dev (libffi)] -- stack-frame handling
+* [http://sources.redhat.com/libffi/ libffi-dev (libffi)] currently recommended default '''or''' [http://www.haible.de/bruno/packages-ffcall.html ffcall] -- stack-frame handling
 
 ''' Recommended development kit dependencies'''
 * [http://xmlsoft.org/ libxml2-dev (xml2)] -- for XML-based property-lists

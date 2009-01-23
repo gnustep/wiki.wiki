@@ -34,7 +34,7 @@ The recommended and optional development kit packages in Debian and Ubuntu will 
 The remaining references give only the typical library name.
 
 ''' Optional '''
-* [http://www.gnu.org/software/libiconv/ libiconv] -- Unicode support, only install if not provided by your system / glibc
+* [http://www.gnu.org/software/libiconv/ libiconv] -- Unicode support, only install if not provided by your system. Note the GNU 'C' library (libc6-dev) provides the required functionality on all recent linux systems
 * [http://www.swox.com/gmp/ libgmp4] -- arbitrary precision arithmetic
 * libbfd -- universal "Binary File Descriptor" library, part of [http://www.gnu.org/software/binutils/ GNU binutils]
 * [http://developer.apple.com/opensource/internet/bonjour.html mDNSResponder] -- for [http://www.apple.com/macosx/features/bonjour/ Bonjour] service discovery, as implemented by [[NSNetService]] and [[NSNetServiceBrowser]]

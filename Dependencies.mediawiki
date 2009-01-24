@@ -85,13 +85,13 @@ In Ubuntu and Debian installing portaudio19-dev will automatically pull in libas
 
 = GNUstep-back =
 
-GNUstep-back currently supports three separate back-ends (xlib, art and cairo).
+GNUstep-back currently supports three separate back-ends (xlib, art and cairo). Windows currently uses its own default backend.
 
 ''' Required for all back-ends '''
 * GNUstep-gui   
 
 ''' Recommended for all back-ends'''
-* [http://fontconfig.org/ libXft] -- Freetype based font drawing API
+* [http://fontconfig.org/ libXft] -- Freetype based font drawing API This changes the anti-aliasing of fonts over the default methods.
 
 In Ubuntu and Debian install the libxft-dev development kit.
 

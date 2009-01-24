@@ -81,6 +81,8 @@ In Ubuntu and Debian install libcups2-dev will automatically pull in comerr-dev,
 
 * [http://www.portaudio.com/ portaudio] -- sound, needs at least portaudio-v19
 
+In Ubuntu and Debian installing portaudio19-dev will automatically pull in libasound2-dev, libfreebob0, libjack-dev, libjack0, libjack0.100.0-dev, libportaudio2 development kits.
+
 = GNUstep-back =
 
 == XLIB ==

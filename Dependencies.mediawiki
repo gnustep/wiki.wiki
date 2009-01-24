@@ -39,6 +39,9 @@ The remaining references give only the typical library name.
 * libbfd -- universal "Binary File Descriptor" library, part of [http://www.gnu.org/software/binutils/ GNU binutils]
 * [http://developer.apple.com/opensource/internet/bonjour.html mDNSResponder] -- for [http://www.apple.com/macosx/features/bonjour/ Bonjour] service discovery, as implemented by [[NSNetServices]] and [[NSNetServiceBrowser]] Search for libavahi under Ubuntu and Debian for the equivalent. See http://www.avahi.org/ for additional details.
 
+Selecting libavahi-compat-libdnssd-dev in Ubuntu or debian will automatically add
+libavahi-client-dev, libavahi-common-dev,libdbus-1-dev development kits.
+
 = GNUstep-gui =
 
 ''' Required '''

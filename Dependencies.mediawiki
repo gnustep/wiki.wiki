@@ -75,7 +75,7 @@ In Ubuntu and Debian install the libaspell-dev development kit.
 
 In Ubuntu and Debian install libcups2-dev will automatically pull in comerr-dev, libkadm55, libkrb5-dev development kits.
 
-* [http://icns.sourceforge.net/] -- libicns-dev for manipulation of the MacOS icns resource format. This development kit in Ubuntu and Debian will pull in the libicns1 library.
+* [http://icns.sourceforge.net/ libicns-dev] for manipulation of the MacOS icns resource format. This development kit in Ubuntu and Debian will pull in the libicns1 library.
 
 * [http://www.68k.org/~michael/audiofile/ libaudiofile] -- sound   
 

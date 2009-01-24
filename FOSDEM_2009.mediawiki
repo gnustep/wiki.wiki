@@ -82,9 +82,9 @@ Note that on Saturday, it ''is'' possible to use the room before 11:00
 |-
 | colspan="5" style="background:#ddd;" | '''Saturday'''
 |-
-| Sat. Feb 07, 2009 || 12:00 - 13:00 ||  Richard Frith-Macdonald  || Theming in GNUstep || t.b.d.
+| Sat. Feb 07, 2009 || 12:00 - 13:00 || colspan="3" style="background:#eee;"  |  ''"lunchbreak"'' (is it really a break if it's before we start? ;-))
 |-
-| Sat. Feb 07, 2009 || 13:00 - 14:00 || colspan="3" style="background:#eee;"  |  ''lunchbreak''
+| Sat. Feb 07, 2009 || 13:00 - 14:00 ||  Richard Frith-Macdonald  || Theming in GNUstep || t.b.d.
 |-
 | Sat. Feb 07, 2009 || 14:00 - 15:00 ||  Helge Hess || ScalableOGo || t.b.d.
 |-

@@ -91,7 +91,9 @@ In Ubuntu and Debian installing portaudio19-dev will automatically pull in libas
 * GNUstep-gui   
 
 ''' Recommended '''
-* [http://fontconfig.org/ libXft-dev] -- Freetype based font drawing API
+* [http://fontconfig.org/ libXft] -- Freetype based font drawing API
+
+In Ubuntu and Debian install the libxft-dev development kit.
 
 == ART ==
 

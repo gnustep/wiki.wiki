@@ -27,7 +27,7 @@ The following is the current (as of December 27, 2006) list of ''direct'' depend
 ''' Recommended development kit dependencies'''
 * [http://xmlsoft.org/ libxml2-dev (xml2)] -- for XML-based property-lists
 * [http://xmlsoft.org/XSLT/ libxslt1-dev (xslt)] -- for style sheet support for use with XML
-* [http://www.openssl.org/ libsssl-dev (openssl)] -- for HTTPS connections in [[NSURL]]
+* [http://www.openssl.org/ libssl-dev (openssl)] -- for HTTPS connections in [[NSURL]]
 
 The recommended and optional development kit packages in Debian and Ubuntu will pull in the compiled libraries for you as a dependancy. Selecting only the run-time library will generate a configure warning. If you continue with 'make', then the noted library functionalities will be missing in your final executable.
 

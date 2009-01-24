@@ -85,38 +85,31 @@ In Ubuntu and Debian installing portaudio19-dev will automatically pull in libas
 
 = GNUstep-back =
 
-== XLIB ==
+GNUstep-back currently supports three separate back-ends (xlib, art and cairo).
 
-''' Required '''
+''' Required for all back-ends '''
 * GNUstep-gui   
 
-''' Recommended '''
+''' Recommended for all back-ends'''
 * [http://fontconfig.org/ libXft] -- Freetype based font drawing API
 
 In Ubuntu and Debian install the libxft-dev development kit.
 
+== XLIB ==
+
+As above.
+
 == ART ==
 
-''' Required '''
-* GNUstep-gui   
 * [http://freetype.sourceforge.net/freetype1/projects.html freetype2] -- TrueType font rendering engine
 * [http://www.levien.com/libart/ libart_lgpl2] -- 2D graphics supporting
-
-''' Recommended '''
-* [http://fontconfig.org/ libXft] -- font API
 
 == CAIRO ==
 
 ''' Required '''
-* GNUstep-gui   
 * [http://www.levien.com/libart/ libart_lgpl2] -- 2D graphics supporting
 * [http://freedesktop.org/Software/glitz glitz] -- OpenGL image compositing library
 * [http://www.cairographics.org/ cairo] -- PDF 1.4 imaging model
-
-''' Recommended '''
-* [http://fontconfig.org/ libXft] -- font API
-
-
 
 = Documentation =
 

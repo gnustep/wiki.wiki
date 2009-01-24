@@ -51,6 +51,8 @@ libavahi-client-dev, libavahi-common-dev,libdbus-1-dev development kits.
 * GNUstep-base  
 * [http://www.remotesensing.org/libtiff/ tiff] -- Tag Image File Format (TIFF) support for image data
 
+In Ubuntu and Debian the development kit libtiff4-dev automatically pulls in libjpeg62-dev and libtiffxx0c2.
+
 ''' Recommended '''   
 * [http://www.ijg.org/ jpeg] -- JPEG support
 * [http://www.libpng.org/pub/png/libpng.html png] -- PNG support  

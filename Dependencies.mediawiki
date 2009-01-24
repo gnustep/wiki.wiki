@@ -68,8 +68,17 @@ In Ubuntu and Debian install the libpng12-dev development kit.
 In Ubuntu and Debian are transitioning to the libgif-dev instead of the older libungif4-dev development kit.
 
 * [http://aspell.sourceforge.net/ aspell] -- spell checking
-* [http://www.cups.org/ cups-base] -- printing   
+
+In Ubuntu and Debian install the libaspell-dev development kit.
+
+* [http://www.cups.org/ cups-base] -- printing
+
+In Ubuntu and Debian install libcups2-dev will automatically pull in comerr-dev, libkadm55, libkrb5-dev development kits.
+
+* [http://icns.sourceforge.net/] -- libicns-dev for manipulation of the MacOS icns resource format. This development kit in Ubuntu and Debian will pull in the libicns1 library.
+
 * [http://www.68k.org/~michael/audiofile/ libaudiofile] -- sound   
+
 * [http://www.portaudio.com/ portaudio] -- sound, needs at least portaudio-v19
 
 = GNUstep-back =

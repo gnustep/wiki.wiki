@@ -58,7 +58,9 @@ In Ubuntu and Debian the development kit libtiff4-dev automatically pulls in lib
 
 In Ubuntu and Debian look for the libjpeg62-dev development kit.
 
-* [http://www.libpng.org/pub/png/libpng.html png] -- PNG support  
+* [http://www.libpng.org/pub/png/libpng.html png] -- Portable Network Graphics (PNG) support
+
+In Ubuntu and Debian look for the libpng12-dev development kit.
 
 ''' Optional '''
 * [http://sourceforge.net/projects/libungif/ libungif] -- for reading and writing GIF images

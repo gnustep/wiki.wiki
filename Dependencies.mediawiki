@@ -100,7 +100,7 @@ In Ubuntu and Debian install the libxft-dev development kit.
 As above.
 
 == ART ==
-
+'''Required'''
 * [http://freetype.sourceforge.net/freetype1/projects.html freetype2] -- TrueType font rendering engine
 
 In Ubuntu and Debian install the libfreetype6-dev development kit.

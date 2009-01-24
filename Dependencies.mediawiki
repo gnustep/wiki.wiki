@@ -87,7 +87,7 @@ In Ubuntu and Debian installing portaudio19-dev will automatically pull in libas
 
 GNUstep-back currently supports three separate back-ends (xlib, art and cairo). Windows currently uses its own default backend.
 
-''' Required for all back-ends '''
+'' Required for all back-ends ''
 * GNUstep-gui   
 
 ''Required for X11 back-ends'''

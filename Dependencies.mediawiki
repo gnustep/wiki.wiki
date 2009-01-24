@@ -107,6 +107,8 @@ In Ubuntu and Debian install the libfreetype6-dev development kit.
 
 * [http://www.levien.com/libart/ libart_lgpl2] -- 2D graphics supporting
 
+In Ubuntu and Debian install the libart-2.0-dev development kit.
+
 == CAIRO ==
 
 ''' Required '''

@@ -49,7 +49,7 @@ libavahi-client-dev, libavahi-common-dev,libdbus-1-dev development kits.
 
 ''' Required '''
 * GNUstep-base  
-* [http://www.remotesensing.org/libtiff/ tiff] -- TIFF support
+* [http://www.remotesensing.org/libtiff/ tiff] -- Tag Image File Format (TIFF) support for image data
 
 ''' Recommended '''   
 * [http://www.ijg.org/ jpeg] -- JPEG support
@@ -61,8 +61,6 @@ libavahi-client-dev, libavahi-common-dev,libdbus-1-dev development kits.
 * [http://www.cups.org/ cups-base] -- printing   
 * [http://www.68k.org/~michael/audiofile/ libaudiofile] -- sound   
 * [http://www.portaudio.com/ portaudio] -- sound, needs at least portaudio-v19
-
-
 
 = GNUstep-back =
 

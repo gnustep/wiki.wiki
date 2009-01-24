@@ -102,6 +102,9 @@ As above.
 == ART ==
 
 * [http://freetype.sourceforge.net/freetype1/projects.html freetype2] -- TrueType font rendering engine
+
+In Ubuntu and Debian install the libfreetype6-dev development kit.
+
 * [http://www.levien.com/libart/ libart_lgpl2] -- 2D graphics supporting
 
 == CAIRO ==

@@ -54,7 +54,10 @@ libavahi-client-dev, libavahi-common-dev,libdbus-1-dev development kits.
 In Ubuntu and Debian the development kit libtiff4-dev automatically pulls in libjpeg62-dev and libtiffxx0c2.
 
 ''' Recommended '''   
-* [http://www.ijg.org/ jpeg] -- JPEG support
+* [http://www.ijg.org/ jpeg] -- Joint Photographic Experts Group (JPEG) lossy image data compression support
+
+In Ubuntu and Debian look for the libjpeg62-dev development kit.
+
 * [http://www.libpng.org/pub/png/libpng.html png] -- PNG support  
 
 ''' Optional '''

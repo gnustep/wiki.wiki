@@ -18,7 +18,7 @@ The following is the current (as of December 27, 2006) list of ''direct'' depend
 
 = GNUstep-base =
 
-''' Required '''http://www.avahi.org/
+''' Required '''
 * GNUstep-make  
 * [http://sources.redhat.com/libffi/ libffi-dev (libffi)] currently recommended default '''or''' [http://www.haible.de/bruno/packages-ffcall.html ffcall] -- stack-frame handling
 

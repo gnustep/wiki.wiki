@@ -10,7 +10,12 @@ overview =
 Existing EOModels may be opened and modified, new ones may be created manually, or even "reverse-engineered" from an existing database if DBModeler is able to connect to an existing database.
 
 The resulting EOModels can be used to allow simple database connectivity in GNUstep applications, tools, or within GNUstep Web applications without significant additional coding effort.|
-features = |
+features = 
+* create entity-relationship models
+* view models in diagram form
+* reverse-engineer models from existing databases
+* drag-and-drop entities and relationships into Gorm for integration into GUI apps
+* generate databases and table schemas in supported databases |
 maintainer = * [mailto:ratmice@yahoo.com Matt Rice] |
 relatedlinks = |
 category =

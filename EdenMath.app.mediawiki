@@ -1,7 +1,7 @@
 {{stub}}
 
 {{Application|
-shortdescription = EdenMath is a scientific calcualtor originally written for Mac OS X. |
+shortdescription = EdenMath is a scientific calculator originally written for Mac OS X. |
 
 currentversion = [http://rburns.paiges.net/software/edenmath/files/EdenMath_GNUstep-1.1.1.tar.gz 1.1.1] |
 

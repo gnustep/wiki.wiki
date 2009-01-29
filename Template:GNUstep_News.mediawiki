@@ -1,6 +1,6 @@
 === Feb 7,8 2009 ===
 * Join other GNUstep developers at FOSDEM in Brussels for presentations, tutorials, hacking and meeting other developers.
-  More details can be found at http://www.fosdem.org
+More details can be found at http://www.fosdem.org
 
 === Jan 8, 2009 ===
 * Marcelo Yassunori Matuda announced that he has gotten GNUspeech working on GNUstep.  Thank you, Marcelo!!

@@ -144,3 +144,7 @@ There are cases where you may need to write platform-specific code, especially i
 These platform-specific, or even desktop-specific requirements could be re-used by other projects - and even enhance desktop-integration efforts for GNUstep applications - by abstracting out common code into currently hypothetical [[PlatformKit]] and [[DesktopServicesKit]] frameworks.
 
 [[Category:Project procedures]]
+
+=== Cross Compiling ===
+
+See [[Cross_Compiling]]

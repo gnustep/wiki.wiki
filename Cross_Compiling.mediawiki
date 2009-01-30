@@ -2,7 +2,7 @@ Cross Compiling and GNUstep depends on what you want to achieve.
 
 The following is based on [http://groups.google.com/group/gnu.gnustep.discuss/browse_frm/thread/06920400aed740d2 this discussion] on the mailing list.
 
-See also: Writing_portable_code
+See also: [[Writing_portable_code]]
 
 == I have a GNUstep source running on Linux/GNUstep and want the same application to run on OSX ==
 

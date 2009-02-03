@@ -10,13 +10,15 @@ Make sure to have the libraries mentioned as [[Dependencies]] installed &ndash; 
 See also [[Using Subversion]].
 
 == Makefile Package ==
+You should isntall these packages as root.
+<pre>
+sudo
+</pre>
+Now, start with the Makefile Package.
 <pre>
 cd core/make
 ./configure
 make
-sudo make install
-
-or if already using root:
 make install
 </pre>
 For configurations options see <code>./configure --help</code>. For example <code>./configure --with-layout=fhs</code> enables a more FHS-conformable filesystem layout. <code>./configure --prefix=MYPATH</code> will install into MYPATH instead of the standard /usr/GNUstep. Typical options are / (into root directly, as NeXT or Apple do), /usr/local/GNUstep, /opt/GNUstep.

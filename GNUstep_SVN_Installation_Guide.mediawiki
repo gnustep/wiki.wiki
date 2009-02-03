@@ -10,7 +10,7 @@ Make sure to have the libraries mentioned as [[Dependencies]] installed &ndash; 
 See also [[Using Subversion]].
 
 == Makefile Package ==
-You should isntall these packages as root.
+You should install these packages as root.
 <pre>
 sudo
 </pre>

@@ -8,6 +8,9 @@ The package [[back|gnustep-back]] provides the following backends
 * xlib &ndash; old (deprecated) X11 backend.
 * cairo &ndash; experimental backend using the cairo 2D graphics library. Whilst being not ready for daily work it is planned to replace the current default backends and let cairo care about the underlying graphics system (xlib/xrender, win32, opengl...)
 
+You can choose the backend to be used by e.g.
+  defaults write NSGlobalDomain GSBackend libgnustep-cairo
+
 ===  Related Links ===
 *[http://www.gnome.org/~mathieu/libart/libart.html LibArt]
 *[http://www.cairographics.org/ Cairo]

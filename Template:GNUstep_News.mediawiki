@@ -1,3 +1,12 @@
+=== Feb 7 2009 ===
+
+We are currently 25 persons listening to David Chisnall's remote presentation on Pragmatic Smalltalk and the LanguageKit.
+which allows using Smalltalk with Objective-C. Under 1000 lines of code are specific to Smalltalk.
+
+Objective-C objects and Smalltalk objects use the same structure. An object can have methods in Objective-C and Smalltalk. No virtual machine, just a small runtime library is being used.
+
+Slides will hopefully be up later.
+
 === Feb 7,8 2009 ===
 * Join other GNUstep developers at FOSDEM in Brussels for presentations, tutorials, hacking and meeting other developers.
 More details can be found at http://www.fosdem.org

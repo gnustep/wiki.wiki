@@ -40,9 +40,14 @@ This version of Slackware works the same as the previous (10.2).  Libraries and 
 
 === Version 12.0 ===
 GNUstep compiles and install on Slackware 12.0 perfectly.  Unfortunately, this version of Slackware does not include an Objective-C++ compiler.
-:'''Packages'''
-:Slackware packages have been created and can be found in:
-:* [ftp://ftp.gnustep.org/pub/gnustep/binaries/slackware/ GNUstep FTP] (Please read gnustep-core.README before installing)
+
+=== Version 12.2 ===
+==== Packages ====
+Slackware packages have been created and can be found in:
+* [ftp://ftp.gnustep.org/pub/gnustep/binaries/slackware/ GNUstep FTP] (Please read gnustep-core.README before installing)
+==== Build Scripts ====
+SlackBuild scripts can be found at:
+* [http://slackbuilds.org/result/?search=gnustep SlackBuilds.org GNUstep scripts]
 
 == SuSE ==
 Packages provided by Richard Stonehouse [http://www.rstonehouse.co.uk/extras/gnustep-general/index.html here] (including installation instructions).

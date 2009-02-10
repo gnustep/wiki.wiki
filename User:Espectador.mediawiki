@@ -73,7 +73,7 @@ Los nombres de los paquetes dados entre paréntesis, pueden cambiar de una distr
 La aplicación Thematic.app permite diseñar temas para las aplicaciones creadas con GNUstep. Los cambios posibles en estos temas se refieren a los colores de la aplicación, estilo del menú, e imágenes para los botones. Puedes bajártelo por svn (debes tener instalado el paquete svn) tipeando en una terminal (primero cd a la carpeta donde deseas bajarlo)
 
 
-''svn co <nowiki>http://svn.gna.org/svn/gnustep/apps/thematic</nowiki> Thematic''
+''svn co <nowiki>http://svn.gna.org/svn/gnustep/apps/thematic/trunk</nowiki> Thematic''
 
 
 El paquete Camaelon, es un administrador de temas para GNUstep más avanzado que Thematic.app. Sin embargo, aun esta en desarrollo. Los cambios con este administrador incluyen colores de la aplicación, imágenes de botones, barras de desplazamiento, casillas de selección, etc. Así como el estilo de la ventana, bordes, barra de titulo, etc. Puedes bajártelo por svn 

@@ -146,9 +146,11 @@ Apple indicates that their KeyChain is derived from the open-source Common Data 
 
 == Text Processing / Office ==
 
-=== Abiword (Word Processor) ===
+=== Word Processor ===
 
 A port of the Cocoa version of [http://www.abisource.com/ AbiWord] would be great, considering a word processor is a pretty vital application, and that Abiword is a pretty good one.
+
+Porting Bean from the Macintosh 10.4 is currently done in the [[GAP]] GNUstep application project. It mostly works and the build is done using [[pbxbuild]], but no release to the general public yet.
 
 === Spreadsheet ===
 

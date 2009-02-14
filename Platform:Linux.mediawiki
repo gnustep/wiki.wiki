@@ -25,6 +25,8 @@ If you want to compile from source install the following packages (applies to bo
 
 Optional: <tt>libaspell-dev</tt> for [[GSspell.service]]
 
+Please follow the instructions on [[GNUstep_SVN_installation_guide]].
+
 == Gentoo ==
 To install GNUstep libs and scripts, do
  emerge gnustep-env

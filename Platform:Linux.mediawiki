@@ -1,7 +1,8 @@
 {{stub}}
 
 
-== Debian ==
+== Debian / Ubuntu ==
+=== Debian ===
 Since Debian ''Sarge'' (3.1) you can use '''apt-get''' to obtain GNUstep packages.
 
  # apt-get install x-window-system-core wmaker gnustep gnustep-devel gnustep-games

@@ -1,24 +1,24 @@
 GNUstep Database Library 2 (GDL2) is a set of libraries to map Objective-C objects to rows of relational database management systems (RDBMS). It aims to be compatible with Enterprise Objects Framework ([[EOF]]) as released with WebObjects 4.5 from Apple Inc and is used in conjuction with [[GNUstepWeb]].
 
-==== Current Version: [ftp://ftp.gnustep.org/pub/gnustep/libs/gnustep-dl2-0.10.1.tar.gz 0.10.1] ====
+==== Current Version: [ftp://ftp.gnustep.org/pub/gnustep/libs/gnustep-dl2-0.11.0.tar.gz 0.11.0] ====
 
-* Released September 14, 2006
+* Released June 12, 2007
 
 === Features ===
 
 GDL2 consists of the following components: 
 
-* EOControl (gnustep-db2control)
+* EOControl
 : The fundamental abstraction library which includes many non RDBMS related extensions such as KeyValueCoding extensions and other categories. Most importantly it contains the classes which handle the coordination of object graphs namely EOEditingContext.
 
-* EOAccess (gnustep-db2)
+* EOAccess
 : This library implements the underlying mechanism to retrieve and store data in RDBMS. It defines the abstract classes like EOAdaptor which are subclassed to interface with concrete RDBMS implementations.
 
 * EOInterface
 : This library implements classes used to synchronize UI components such as NSTextFields, NSButtons and NSTableViews with the state of objects which an EOEditingContext contains.
 
 * EOAdaptors
-: This is a collection of concrete EOAdaptor projects needed to connect to specific databases. GDL2 currently only supplies an Adaptor for the PostgreSQL database. Even though the Adaptor is still called Postgres95 we aim to support PostgreSQL 7.2 and higher API. In fact the Adaptor may very soon be renamed to PostgreSQL.
+: This is a collection of concrete EOAdaptor projects needed to connect to specific databases. GDL2 currently supplies an Adaptor for PostgreSQL and SQLite.
 
 * DBModeler
 : GDL2 offers an alpha version of [[DBModeler]] to create and maintain .eomodel(d) files.
@@ -29,7 +29,7 @@ Currently GDL2 is meant for developers who can help test and contribute to the c
 
 Expect the current interface to change especially with respect to functions and methods not documented in EOF 4.5. Even the library names themselves may change.
 
-We currently do not support the EOSchemaSynchronization methods yet. But you are likely to find many more missing implementations within the source. If you identify something that you need, please let us know at or even better get copyright assignment for the FSF and post a patch.
+If you identify something that you need, please let us know at or even better get copyright assignment for the FSF and post a patch.
 
 === Maintainer ===
 

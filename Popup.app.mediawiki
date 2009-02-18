@@ -1,11 +1,15 @@
 {{stub}}
 {{Application|
-shortdescription = Interactive learning aid for pairs of words. |
+shortdescription = Spaced repetition learning system for pairs of words. |
 currentversion = [http://heanet.dl.sourceforge.net/sourceforge/popup/Popup-0.5pre1.tar.gz 0.5] |
 releasedate = Oct 28, 2004 |
 license = GPL2 |
-overview = < ... > |
-features = < ... > |
+overview = Popup is an interactive learning aid for pairs of words. It behaves much like a stack of flashcards, but handles one-to-many and many-to-one word relationships better, and includes an integrated scheduler for efficient use of your 'cards'. |
+features = * An editor with support for copying and pasting groups of words, as well as drag and drop.
+* Three quiz styles: multiple choice, spelling, and flashcard.
+* Supports quizes and practice
+* Graduated time interval scheduler.
+* Localized for Thai and German. |
 maintainer = Bjorn Ghola, Rob Burns |
 relatedlinks =
 * [http://rburns.paiges.net/software/popup Homepage] |

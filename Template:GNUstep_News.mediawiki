@@ -1,3 +1,10 @@
+===Feb 19 2009 ===
+
+* '''[http://www.gnustep.org/experience/Windows.html Windows Developer Tools]'''
+This is the 1.0.0 release of the developer tools installer.  This installer has
+several tools that are useful for developing GNUstep on Windows.  These include ssh,
+cvs and svn for getting the source code.  It also includes perl, autoconf and libtool.
+
 === Feb 7 2009 ===
 
 We are currently 25 persons listening to David Chisnall's remote presentation on Pragmatic Smalltalk and the LanguageKit.

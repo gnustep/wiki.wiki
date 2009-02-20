@@ -1,8 +1,8 @@
 GNUstep Database Library 2 (GDL2) is a set of libraries to map Objective-C objects to rows of relational database management systems (RDBMS). It aims to be compatible with Enterprise Objects Framework ([[EOF]]) as released with WebObjects 4.5 from Apple Inc and is used in conjuction with [[GNUstepWeb]].
 
-==== Current Version: [ftp://ftp.gnustep.org/pub/gnustep/libs/gnustep-dl2-0.11.0.tar.gz 0.11.0] ====
+==== Current Version: [ftp://ftp.gnustep.org/pub/gnustep/libs/gnustep-dl2-0.12.0.tar.gz 0.12.0] ====
 
-* Released June 12, 2007
+* Released February 20, 2009
 
 === Features ===
 
@@ -22,6 +22,33 @@ GDL2 consists of the following components:
 
 * DBModeler
 : GDL2 offers an alpha version of [[DBModeler]] to create and maintain .eomodel(d) files.
+
+* EOModeler
+: This framework is used by DBModeler can be used to write bundles for DBModeler to interface with the application.
+
+* GDL2Palette
+: Both Gorm and InterfaceBuilder can be used to create nib files which contain display groups an EOEditingContext.  The palette provides those applications with the necessary code to hook up UI components with the model objects.
+
+* Examples/Trading
+: The Trading framework, provides an example model, and some routines to create a database from the model, and populate the database with data, while not an example itself it is intended for use by example applications using GDL2 alone, EOInterface or GSWeb, and for higher level tests.
+
+* Using GDL2 in other Projects
+
+: Typically you would want to use EOControl and EOAccess for tools and
+EOInterface additionally for applications.
+
+:: Tools:
+<pre>
+ADDITIONAL_NATIVE_LIBS += EOControl EOAccess
+</pre>
+:: Applications:
+<pre>
+ADDITIONAL_NATIVE_LIBS += EOControl EOAccess EOInterface
+</pre>
+:: GDL2 based Palettes / DBModeler Bundles:
+<pre>
+ADDITIONAL_NATIVE_LIBS += EOControl EOAccess EOInterface EOModeler
+</pre>
 
 === State ===
 

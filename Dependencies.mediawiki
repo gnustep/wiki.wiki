@@ -98,7 +98,7 @@ In Ubuntu and Debian installing the libxt-dev development kit will automatically
 
 In Ubuntu and Debian install the libxft-dev development kit.
 
-
+In Ubuntu and Debian install the libxext-dev development kit to support shared memory and additional X-Windows extensions (highly recommended)
 
 == XLIB ==
 

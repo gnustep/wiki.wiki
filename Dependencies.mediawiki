@@ -93,12 +93,14 @@ GNUstep-back currently supports three separate back-ends (xlib, art and cairo). 
 
 In Ubuntu and Debian installing the libxt-dev development kit will automatically pull in libice-dev, libsm-dev
 
+In Ubuntu and Debian install the libxext-dev development kit to support shared memory and additional X-Windows extensions
+
 ''' Recommended for all X11 back-ends '''
 * [http://fontconfig.org/ libXft] -- Freetype based font drawing API This changes the anti-aliasing of fonts over the default methods.
 
 In Ubuntu and Debian install the libxft-dev development kit.
 
-In Ubuntu and Debian install the libxext-dev development kit to support shared memory and additional X-Windows extensions (highly recommended)
+
 
 == XLIB ==
 

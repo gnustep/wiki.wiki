@@ -90,7 +90,7 @@ Note that on Saturday, it ''is'' possible to use the room before 11:00
 |-
 | Sat. Feb 07, 2009 || 15:00 - 16:00 ||  Nicola Pero || Cross-Platform Objective-C Development using GNUstep (Presentation) || t.b.d.
 |-
-| Sat. Feb 07, 2009 || 16:00 - 17:00 ||  Richard Frith-Macdonald  & Riccardo Mottola|| Web Services in Objective-C (with example app)|| [[Media:WebServices.odp] [Media:FOSDEM-DataBasin.odp]]
+| Sat. Feb 07, 2009 || 16:00 - 17:00 ||  Richard Frith-Macdonald  & Riccardo Mottola|| Web Services in Objective-C (with example app)|| [[Media:WebServices.odp]][ [Media:FOSDEM-DataBasin.odp]]
 |-
 | Sat. Feb 07, 2009 || 17:00 - 18:00 ||  Nicolas Roard || Etoile || t.b.d.
 |-

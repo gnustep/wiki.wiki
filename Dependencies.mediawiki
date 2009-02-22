@@ -9,7 +9,7 @@ The following is the current (as of December 27, 2006) list of ''direct'' depend
 = GNUstep-make =   
 
 ''' Required '''
-* [http://gcc.gnu.org/ GCC with ObjC support] -- preferably version 4.x, 2.95 minimum (with gnustep-supllied libobjc)
+* [http://gcc.gnu.org/ GCC with ObjC support] -- preferably version 4.x, 2.95 minimum (with gnustep-supplied libobjc)
 * [http://www.gnu.org/software/make/make.html GNU make] -- called ''gmake'' or ''gnumake'' on some systems
 
 ''' Optional '''

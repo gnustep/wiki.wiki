@@ -90,7 +90,7 @@ Note that on Saturday, it ''is'' possible to use the room before 11:00
 |-
 | Sat. Feb 07, 2009 || 15:00 - 16:00 ||  Nicola Pero || Cross-Platform Objective-C Development using GNUstep (Presentation) || t.b.d.
 |-
-| Sat. Feb 07, 2009 || 16:00 - 17:00 ||  Richard Frith-Macdonald  & Riccardo Mottola|| Web Services in Objective-C (with example app)|| [[Media:WebServices.odp]] | [[Media:FOSDEM-DataBasin.odp]]
+| Sat. Feb 07, 2009 || 16:00 - 17:00 ||  Richard Frith-Macdonald  & Riccardo Mottola|| Web Services in Objective-C (with example app)|| [[Media:WebServices.odp]] - [[Media:FOSDEM-DataBasin.odp]]
 |-
 | Sat. Feb 07, 2009 || 17:00 - 18:00 ||  Nicolas Roard || Etoile || t.b.d.
 |-
@@ -98,7 +98,7 @@ Note that on Saturday, it ''is'' possible to use the room before 11:00
 |-
 | Sun. Feb 08, 2009 || 09:00 - 10:00 ||  Richard Frith-Macdonald || Garbage  collection with Objective-C || [[Media:GarbageCollection.odp]]
 |-
-| Sun. Feb 08, 2009 || 10:00 - 11:00 ||  Riccardo Mottola || GAP Applications + PRICE || [[Media:FOSDEM-GAP-v2.odp]] | [[Media:FOSDEM-SWK-v2.odp]]
+| Sun. Feb 08, 2009 || 10:00 - 11:00 ||  Riccardo Mottola || GAP Applications + PRICE || [[Media:FOSDEM-GAP-v2.odp]] - [[Media:FOSDEM-SWK-v2.odp]]
 |-
 | Sun. Feb 08, 2009 || 11:00 - 12:00 ||  Nicolas Roard || Pragmatic Smalltalk || t.b.d.
 |-

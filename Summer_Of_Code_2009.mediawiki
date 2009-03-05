@@ -31,8 +31,12 @@ Here are some ideas -- Feel free to add more
 * '''Misc'''
 ** Create a AJAX Framework for GNUstepWeb (similar to what [http://wiki.objectstyle.org/confluence/display/WO/Project+WONDER-Overview Project Wonder] [http://en.wikibooks.org/wiki/Programming:WebObjects/Project_WONDER/Frameworks/Ajax provides for WebObjects]
 
+* '''More Ideas'''
+** [[Summer Of Code Ideas]]
 
-== Note ==
+
+
+=== Note ===
 
 We need [http://code.google.com/soc/mentorfaq.html mentor(s)] to manage the volunteers...
 

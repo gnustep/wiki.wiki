@@ -1,4 +1,4 @@
-This page links all the FOSDEM (anualy Free and Open Source Developers Meeting in Brussels) events where GNUstep participated
+This page links all the [http://fosdem.org/ FOSDEM] (anualy Free and Open Source Developers Meeting in Brussels) events where GNUstep participated
 
 [http://www.gnustep.net/GNUstep_Developers_Forum.html FOSDEM 2002]
 

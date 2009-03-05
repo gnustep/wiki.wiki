@@ -1,7 +1,9 @@
-[[Summer_Of_Code_2006]]
+This page links all the [http://code.google.com/soc/ Google Summer of Code] events where GNUstep participated
 
-[[Summer_Of_Code_2007]]
+[[Summer Of Code 2006]]
 
-[[Summer_Of_Code_2008]]
+[[Summer Of Code 2007]]
 
-[[Summer_Of_Code_2009]]
+[[Summer Of Code 2008]]
+
+[[Summer Of Code 2009]]

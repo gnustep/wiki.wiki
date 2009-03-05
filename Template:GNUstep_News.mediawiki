@@ -1,3 +1,7 @@
+=== Mar 06 2009 ===
+
+[http://code.google.com/soc/ Google Summer Of Code 2009] will begin accepting applications from mentoring organizations on March 9, 2009. Post your ideas [[Summer Of Code 2009|here]]
+
 ===Feb 19 2009 ===
 
 * '''[http://www.gnustep.org/experience/Windows.html Windows Developer Tools]'''

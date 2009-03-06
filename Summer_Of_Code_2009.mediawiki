@@ -23,7 +23,7 @@ Here are some ideas -- Feel free to add more
 
 
 * '''AppKit'''
-
+** Themes for GNUstep. This includes coming up with a general concept for the handling of AppKit subclasses in themes, the moving of all drawing code from the GUI classes into theme methods, replacing all hard coded panels with Gorm/NIB files and as the prove of the concept a native Windows theme (Or at least one theme that looks sufficiently different from standard GNUstep).
 
 * '''Base'''
 

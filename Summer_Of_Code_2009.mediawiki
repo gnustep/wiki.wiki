@@ -13,7 +13,7 @@ Here are some ideas -- Feel free to add more
 
 * '''Porting'''
 ** Porting [http://developer.apple.com/opensource/internet/webkit.html WebKit] (using GCC 4.x with ObjC++ support) should be a lot easier by now (see http://lwat.blogspot.com/2008/11/redistributable-webkit.html and http://lwat.blogspot.com/2009/02/opencflite-476171-release.html)
-** helping to improve Simple WebKit which does not require gcc 4.xx and Obj-C++ and has a much smaller footprint
+** helping to improve Simple WebKit which does not require gcc 4.xx and Obj-C++ and has less dependencies and a much smaller footprint than full WebKit
 
 
 * '''General Improvements'''

@@ -276,3 +276,5 @@ Use several machines side-by side with:
 * some BSD machine
 * some x86 hardware to show that GNUstep is even available on Windows
 * some other hardware (connected to the LCD we had) showing a presentation/video on GNUstep - something flashy, with sound and talk
+
+[[Category:FOSDEM]]

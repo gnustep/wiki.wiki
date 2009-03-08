@@ -47,3 +47,5 @@ We need [http://code.google.com/soc/mentorfaq.html mentor(s)] to manage the volu
 === Students ===
 
 - t.b.a.
+
+[[Category:Summer Of Code]]

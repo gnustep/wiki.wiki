@@ -41,7 +41,7 @@ We need [http://code.google.com/soc/mentorfaq.html mentor(s)] to manage the volu
 
 === Mentors ===
 
-- t.b.a.
+* Quentin Mathé
 
 
 === Students ===

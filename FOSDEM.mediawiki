@@ -1,17 +1,1 @@
-This page links all the [http://fosdem.org/ FOSDEM] (anualy Free and Open Source Developers Meeting in Brussels) events where GNUstep participated
-
-[http://www.gnustep.net/GNUstep_Developers_Forum.html FOSDEM 2002]
-
-[http://www.gnustep.it/fosdem2003/ FOSDEM 2003]
-
-[http://oldwiki.gnustep.org/index.php?pagename=fosdem%202004 FOSDEM 2004]
-
-[[FOSDEM 2005]]
-
-[[FOSDEM 2006]]
-
-[[FOSDEM 2007]]
-
-[[FOSDEM 2008]]
-
-[[FOSDEM 2009]]
+#REDIRECT [[Category:FOSDEM]]

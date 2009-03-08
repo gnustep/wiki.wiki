@@ -1,0 +1,1 @@
+This page links all the [http://code.google.com/soc/ Google Summer of Code] events where GNUstep participated

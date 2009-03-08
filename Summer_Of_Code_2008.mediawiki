@@ -12,3 +12,5 @@ help:
 * Richard Frith-Macdonald
 * David Chisnall
 * Fred Kiefer
+
+[[Category:Summer Of Code]]

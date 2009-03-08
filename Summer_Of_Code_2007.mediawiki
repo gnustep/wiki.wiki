@@ -24,3 +24,5 @@ The following agreed to provide additional mentoring, and answer questions for s
 * Adam Fedor (Also main administrator)
 * Nicolas Roard
 * Richard Frith-Macdonald
+
+[[Category:Summer Of Code]]

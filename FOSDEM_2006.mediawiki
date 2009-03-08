@@ -180,3 +180,5 @@ See [[Marketing CD]]
 
 [[Nicola Pero]] and [[Nicolas Roard]] (nicolas at roard dot com),
 [[Helge Hess]] for OpenGroupware.org (hh at opengroupware dot org)
+
+[[Category:FOSDEM]]

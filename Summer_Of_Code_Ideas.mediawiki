@@ -55,3 +55,5 @@ If you find a topic that you want to work on, please apply directly through the 
 * There's a truck load of stuff in WO 5.4.1 that GNUstepWeb is missing: [http://developer.apple.com/documentation/DeveloperTools/Reference/WO541Reference/index.html]
 * Create Objective-C bindings for DBUS
 * User your yacc/bison and (f)lex knowledge to finalize a source code translator for ObjC-2.0 to ObjC-1.0 [http://www.quantum-step.com/download/sources/mySTEP/objc-2.0/]
+
+[[Category:Summer Of Code]]

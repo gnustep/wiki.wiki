@@ -190,3 +190,5 @@ A quick introduction to Brussels:
 http://wikitravel.org/en/Brussel
 
 ----
+
+[[Category:FOSDEM]]

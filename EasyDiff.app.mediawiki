@@ -2,18 +2,18 @@
 {{Application|
 shortdescription = See the differences between two text files! |
 
-currentversion = [http://ftp.debian.org/debian/pool/main/e/easydiff.app/easydiff.app_0.3.0.orig.tar.gz 0.3.0] |
+currentversion = [ftp://ftp.gnustep.org/pub/gnustep/usr-apps/EasyDiff-0.4.0.tar.gz 0.4.0] |
 
-releasedate = Jul 07, 2003 (?) |
+releasedate = Mar 09, 2009 |
 
 license = GPL2 
 (EasyDiff is also in the GNUstep svn repository.)|
 
-overview = EasyDiff lets you easily see the differences betweem two text files. |
+overview = EasyDiff lets you easily see the differences between two text files. |
 
-features =  |
+features =  Compare two files and create patches for right and left file. Compare against CVS. |
 
-maintainer = Pierre-Yves Rivaille |
+maintainer = Pierre-Yves Rivaille (Original Author), Riccardo Mottola, GNUstep Team |
 
 relatedlinks = * http://www.gnustep.org/experience/apps.html |
 

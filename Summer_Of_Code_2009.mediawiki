@@ -55,6 +55,7 @@ Take a look at Étoilé [http://etoileos.com/dev/projects/ Open Projects page].
 === Mentors ===
 
 * Quentin Mathé
+* David Chisnall
 
 
 === Students ===

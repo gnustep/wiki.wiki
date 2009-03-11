@@ -57,8 +57,19 @@ Take a look at Étoilé [http://etoileos.com/dev/projects/ Open Projects page].
 
 === OpenGroupware.org Ideas ===
 
-''Feel free to add ideas…''
+Some ideas by Sebastian Reitenbach:
 
+(a) port SOPE/OGo to from libFoundation to gnustep-base
+
+(b) implement the CalDAV/CardDAV REPORT operations in ZideStore
+
+(c) implement VTODO put in ZideStore
+
+(d) Complete the SOAP implementation in SOPE.
+
+For (b) and (c) I think I could help them out and both I would consider
+pretty 'educational' since it touched on allot of things (Obj-C, HTTP,
+DAV, etc...)  They are also [relatively] small-ish. Whereas I would apply to help with (a).
 
 === Mentors ===
 

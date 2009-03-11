@@ -22,11 +22,18 @@ The idea of a joint application for [http://www.gnustep.org GNUstep], [http://ww
 * '''General Improvements'''
 ** Windows support
 ** Compare current API with Leopard's (Mac OS X 10.5) API, indicate which classes are missing, and summarize the current status of the existing ones, then work to complete them... ;) The best would be to have a tool which parses all headers (both from Cocoa and GNUstep) and outputs differences in HTML (XML probably too by the way). This would summarize missing classes, missing or partially implementated methods in existing classes and GNUstep-specific extensions. Eventually we should include links to the related documentation on both GNUstep and Cocoa web sites.
+** Garbage Collection ... get this working reliably for all classes in the base library (mostly done already) and then make the gui and back libraries support garbage collection too.
 ** Craft a system which allows to distribute GNUstep to the various packaging systems (rpm, debian, ports, etc.) on various distributions (Ubuntu, Red Hat, FreeBSD, etc.) with a snap and without knowledge of the specific packaging system. This system should be able to distribute GNUstep libraries, and existing or new applications written with it. The user should be able to choose how often this is done: on request, on each release, on in regular intervals, tracking a source code repository. Ideally, changes to the library/app's sources are minimized and/or calculated at runtime.
 
 
+* '''Foundation'''
+** Update the main class/API coverage to match OSX 10.5 by implementing the missing NSXML classes (for tree-based XML processing and XSLT etc) and the NSOperation class (leave the scripting classes as a separate task).
+** CoreFoundation ... implement the CoreFoundation API as an extension of the base library so that Apple code which uses it can easily be ported.
+** Implement the apple scripting classes and produce example/test programs and utilities/tools for scripting using those classes from applescript and/or an objective-c like scripting language.  Supporting applescript would be good for OSX compatibility.  Supporting objective-c scripting would be great for GNUstepWeb.
+** Implement a version of distributed objects binary compatible with the Apple implementation by using keyed archiving (work on NIB support means that the keyed archiving is now basically binary compatible) and my using Nicolas' work on NSSocketPort etc in mySTEP (he says that his port implementation is binary compatible with OSX).  This would let GNUstep applications communicate directly with cocoa applications.
+
 * '''AppKit'''
-** Themes for GNUstep. This includes coming up with a general concept for the handling of AppKit subclasses in themes, the moving of all drawing code from the GUI classes into theme methods, replacing all hard coded panels with Gorm/NIB files and as the prove of the concept a native Windows theme (Or at least one theme that looks sufficiently different from standard GNUstep).
+** Themes for GNUstep. This includes coming up with a general concept for the handling of AppKit subclasses in themes, the moving of all drawing code from the GUI classes into theme methods, replacing all hard coded panels with Gorm/NIB files and as the proof of the concept a native Windows theme (Or at least one theme that looks sufficiently different from standard GNUstep).
 
 
 * '''GNUstepWeb'''
@@ -56,6 +63,7 @@ Take a look at Étoilé [http://etoileos.com/dev/projects/ Open Projects page].
 
 * Quentin Mathé
 * David Chisnall
+* Richard Frith-Macdonald
 
 
 === Students ===

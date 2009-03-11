@@ -35,6 +35,7 @@ The idea of a joint application for [http://www.gnustep.org GNUstep], [http://ww
 
 * '''AppKit'''
 ** Themes for GNUstep. This includes the moving of all drawing code from the GUI classes into theme methods, replacing all hard coded panels with Gorm/NIB files, updating Thematic.app to support the new theming methods, and as the proof of the concept a native Windows theme (Or at least one theme that looks sufficiently different from standard GNUstep).
+** Implement a test framework for the graphical part of the GNUstep AppKit implementation. We already have a great test framework for base and this is well suited for non-graphical tests.
 
 
 * '''GNUstepWeb'''

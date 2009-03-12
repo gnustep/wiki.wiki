@@ -52,8 +52,9 @@ Take a look at Étoilé [http://etoileos.com/dev/projects/ Open Projects page].
 
 === GAP Ideas ===
 
-''Feel to add ideas…''
+* Debug and Complete FlexiSheet, making sure it works on Cocoa as expected and noting incompatibilities with GNUstep. Those should be either fixed for both platforms (FlexiSheet portability of code improvment) or noted as a bug or missing feature in GNUstep.
 
+''Feel to add ideas…''
 
 === OpenGroupware.org Ideas ===
 

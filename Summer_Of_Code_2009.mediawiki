@@ -80,6 +80,7 @@ DAV, etc...)  They are also [relatively] small-ish. Whereas I would apply to hel
 * David Chisnall
 * Richard Frith-Macdonald
 * Fred Kiefer
+* Riccardo Mottola (as co-Mentor, as Fred suggested)
 
 === Students ===
 

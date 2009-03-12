@@ -62,7 +62,7 @@ Take a look at Étoilé [http://etoileos.com/dev/projects/ Open Projects page].
 
 Some ideas by Sebastian Reitenbach:
 
-(a) port SOPE/OGo to from libFoundation to gnustep-base
+(a) port SOPE/OGo from libFoundation to gnustep-base
 
 (b) implement the CalDAV/CardDAV REPORT operations in ZideStore
 

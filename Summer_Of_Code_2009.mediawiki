@@ -50,9 +50,10 @@ The idea of a joint application for [http://www.gnustep.org GNUstep], [http://ww
 Take a look at Étoilé [http://etoileos.com/dev/projects/ Open Projects page].
 
 
-=== GAP Ideas ===
+=== GAP (GNUstep Application Project) Ideas ===
 
 * Debug and Complete FlexiSheet, making sure it works on Cocoa as expected and noting incompatibilities with GNUstep. Those should be either fixed for both platforms (FlexiSheet portability of code improvment) or noted as a bug or missing feature in GNUstep.
+* implement (Extract from Addresses) an iSync compatible framework, its corresponding managment application and then integrating it with AddressBook (which already has part of such framework). The goal would be to have syncronization of Addresses (but in future, perhaps calendar, Vespucci bookmarks) gnustep to gnustep, gnustep to mac and gnustep to .Mac/MobileMe by having such account.
 
 ''Feel to add ideas…''
 

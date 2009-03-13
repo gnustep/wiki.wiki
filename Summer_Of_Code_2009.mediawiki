@@ -105,6 +105,7 @@ DAV, etc...)  They are also [relatively] small-ish. Whereas I would apply to hel
 * Fred Kiefer
 * Riccardo Mottola (as co-Mentor, as Fred suggested)
 * Xavier Glattard
+* Nicolas Roard
 
 === Students ===
 

@@ -50,7 +50,7 @@ The idea of a joint application for [http://www.gnustep.org GNUstep], [http://ww
 ** Implement a test framework for the graphical part of the GNUstep AppKit implementation. We already have a great test framework for base and this is well suited for non-graphical tests.
 ** ''NSMovie/QTMovie class'' : on Mac OSX, the NSMovie (now deprecated) and QTMovie classes are based on QuickTime Apple tecnologies. GNUstep compatible classes might be based on open source ans multiplatform technologies like [http://www.videolan.org VideoLAN]
 ** NSOpenGLPixelBuffer : this class has been introduced in Mac OSX 10.5. It might be useful for any modern OpenGL application.
-
+** Improve/clean the text system -- add temporary attributes, pango support
 
 * '''GNUstepWeb'''
 ** GNUstepWeb (add script language support, etc)

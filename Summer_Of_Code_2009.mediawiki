@@ -17,7 +17,10 @@ The idea of a joint application for [http://www.gnustep.org GNUstep], [http://ww
 * '''Core Data''': A CoreData compatible library is today in a alpha stage and needs some improvements.
 ** ''NSPersistentStore concrete classes'' based on SQLite, XML, binary, etc. backends.
 ** ''DataBuilder.app'' is a graphical application for designing data models. The GUI needs some improvement. Moreover DataBuilder should be turn into a true CoreData application.
-** ''File formats compatibility'' with Cocoa, including model files. 
+** ''File formats compatibility'' with Cocoa, including model files.
+** ''Model versioning and data Migration'' : Instances of NSMigrationManager and associated classes perform a migration of data from one persistent store to another using a given mapping model.
+** ''NSPersistentDocument'' is a subclass of NSDocument that integrates with the Core Data framework.
+** ''NSEditor'' and ''NSEditorRegistration'' protocols are implemented by NSManagedObjectContext.
 
 
 * '''WebKit / SimpleWebKit'''

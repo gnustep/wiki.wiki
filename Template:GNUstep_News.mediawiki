@@ -1,5 +1,8 @@
+=== Mar 14 2009 ===
+* '''[[GSPdf.app]]  0.2.0 release''' : updated makefiles, updated to newer version of GhostScript, incorporated in GAP.
+
 === Mar 13 2009 ===
-'''[http://www.nongnu.org/fisicalab/ FísicaLab 0.1]''' released. This is an educational application to solve physics problems.
+* '''[http://www.nongnu.org/fisicalab/ FísicaLab 0.1]''' released. This is an educational application to solve physics problems.
 
 === Mar 9 2009 ===
 * '''[[EasyDiff.app]]  0.4.0 release''' : updated makefiles, bug fixes and optimizations, CVS executable selection

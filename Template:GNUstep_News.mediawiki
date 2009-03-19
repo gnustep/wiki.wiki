@@ -1,3 +1,6 @@
+=== Mar 19 2009 ===
+* '''[[SimpleAgenda.app]] 0.38 release''' : bug fixes, simple week view, calendar ui changes and easier dates navigation
+
 === Mar 14 2009 ===
 * '''[[GSPdf.app]]  0.2.0 release''' : updated makefiles, updated to newer version of GhostScript, incorporated in GAP.
 

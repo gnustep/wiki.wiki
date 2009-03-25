@@ -21,6 +21,10 @@ The GNUstep Roadmap represents where the team sees GNUstep going in future relea
 ** popup/pulldown menu operation ... sometimes (often) popup menus seem to fail to track the mouse, so you can't select their buttons. cursor bug?
 *** [https://savannah.gnu.org/bugs/?6152 Correct a few long standing, but minor, focus problems] 
 *** [https://savannah.gnu.org/bugs/?10825 Support for NSColor colorWithPatternImage:] 
+** Integration of Camaelon into gui (and windows theme)
+** In-window menu support for Windows
+** Nib support in gui, complete keyed archiving support. (In progress)
+*** Phase 1: Nib reading (Percent complete: 100%)
 
 * Back
 **  Better Windows Support (''see [[Roadmap to Windows#Gui|Gui on Windows]]'')
@@ -33,6 +37,8 @@ The GNUstep Roadmap represents where the team sees GNUstep going in future relea
 * Development Environment:
 **  Gorm 1.4.x
 **  ProjectCenter 0.6.x
+** Create an "xcodebuild" like tool, perhaps called simply "codebuild" which will allow users to build xcodeprojects on a GNUstep system without having to resort to writing GNUmakefiles.  
+*** 80% Done: see [[pbxbuild]].
 
 * User apps
 **  GWorkspace 0.9.x
@@ -47,21 +53,8 @@ The GNUstep Roadmap represents where the team sees GNUstep going in future relea
 == GNUstep 1.1 ==
 
 * GUI
-** Integration of Camaelon into gui (and windows theme)
-** In-window menu support for Windows
-** Nib support in gui, complete keyed archiving support. (In progress)
-*** Phase 1: Nib reading (Percent complete: 100%)
-*** Phase 2: Nib writing (Percent complete: 100%)
+** Nib Compatibility Phase 2: Nib writing (Percent complete: 95%)
 
 
 * General
 ** Maybe extract functionality from core libraries into other lightweight libraries if useful?
-
-
-* Development Environment
-** Create an "xcodebuild" like tool, perhaps called simply "codebuild" which will allow users to build xcodeprojects on a GNUstep system without having to resort to writing GNUmakefiles.  
-*** Done: see [[pbxbuild]].
-
-== Some considerations for the future ==
-
-* Include distcc as part of the GNUstep development environment, somewhat akin to XCode's distributed compilation.

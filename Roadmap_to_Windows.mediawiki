@@ -1,4 +1,5 @@
-This page is the starter for the "Road to Windows", a goal of the GNUstep project to deliver a very [[What is Native on Windows|native]] implementation.
+This page is the starter for the "Road to Windows", a goal of the GNUstep project to deliver a very [[What is Native on Windows|native]] implementation.  GNUstep currently works very well on Windows, but does not entirely blend in.  The hope is that by completing the tasks discussed here that it will help GNUstep be a better Windows "citizen." 
+
 Windows has many differences with *nix and OpenStep generally. These need to be dealt with in a way that delivers a 'Windows experience' to the end users but doesn't compromise the OpenStep API.
 Some differences are expected, but must be minimised in order to maximise software portability.
 

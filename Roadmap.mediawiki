@@ -13,12 +13,14 @@ The GNUstep Roadmap represents where the team sees GNUstep going in future relea
 **  Improvements for Windows (''see [[Roadmap to Windows#Base|Base on Windows]]'')
 
 * GUI
-** Improve printing support.
+** Improve printing support.  
+*** Alpha support for printing.  All other operations are working.
 ** Stable interface
-** Correct any severe bugs.
+*** GNUstep's API has stablized a lot recently.
+** Correct any severe bugs which remain in the codebase (none known at this time)
 ** popup/pulldown menu operation ... sometimes (often) popup menus seem to fail to track the mouse, so you can't select their buttons. cursor bug?
-*** [https://savannah.gnu.org/bugs/?6152 Focus problem] 
-*** [https://savannah.gnu.org/bugs/?10825 Support for NSColor] 
+*** [https://savannah.gnu.org/bugs/?6152 Correct a few long standing, but minor, focus problems] 
+*** [https://savannah.gnu.org/bugs/?10825 Support for NSColor colorWithPatternImage:] 
 
 * Back
 **  Better Windows Support (''see [[Roadmap to Windows#Gui|Gui on Windows]]'')
@@ -29,11 +31,11 @@ The GNUstep Roadmap represents where the team sees GNUstep going in future relea
 *# any other GNUstep application deactivates (hides its menu and panels)
 
 * Development Environment:
-**  Gorm 1.1.x
-**  ProjectCenter 0.4.x
+**  Gorm 1.4.x
+**  ProjectCenter 0.6.x
 
 * User apps
-**  GWorkspace 0.8.x
+**  GWorkspace 0.9.x
 **  Need more basic user apps
 *** GNUMail, GWorkspace, Terminal, Preferences, TextEdit, others?
 *** Contribute as subprojects for more accessibility or at least mirror?

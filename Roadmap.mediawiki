@@ -21,7 +21,7 @@ The GNUstep Roadmap represents where the team sees GNUstep going in future relea
 ** popup/pulldown menu operation ... sometimes (often) popup menus seem to fail to track the mouse, so you can't select their buttons. cursor bug?
 *** [https://savannah.gnu.org/bugs/?6152 Correct a few long standing, but minor, focus problems] 
 *** [https://savannah.gnu.org/bugs/?10825 Support for NSColor colorWithPatternImage:] 
-** Integration of Camaelon into gui (and windows theme)
+** Complete themeing in GUI (and windows theme)
 ** In-window menu support for Windows
 ** Nib support in gui, complete keyed archiving support. (In progress)
 *** Phase 1: Nib reading (Percent complete: 100%)
@@ -43,9 +43,9 @@ The GNUstep Roadmap represents where the team sees GNUstep going in future relea
 * User apps
 **  GWorkspace 0.9.x
 **  Need more basic user apps
-*** GNUMail, GWorkspace, Terminal, Preferences, TextEdit, others?
-*** Contribute as subprojects for more accessibility or at least mirror?
-*** Common data formats and DnD.
+
+* Other
+** Initial public release of SimpleWebKit
 
 * Packaging
 **  Package name, like GNUstep 1.0 for everything...

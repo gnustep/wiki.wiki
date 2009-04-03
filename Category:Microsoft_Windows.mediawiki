@@ -1,0 +1,1 @@
+Stuff for installing, deploying and developing with GNUstep on Microsoft Windows

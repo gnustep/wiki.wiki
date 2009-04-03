@@ -14,3 +14,5 @@ Lower priority items include:
 
 * Support all Win32 input methods
 * Accessibility support
+
+[[Category:Microsoft Windows]]

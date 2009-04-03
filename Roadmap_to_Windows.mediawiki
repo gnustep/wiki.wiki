@@ -116,3 +116,5 @@ If you'd like to work on any of these tasks you should put your hand up in gnust
 ** If NSDefaultOpenDirectory isn't set should use "~/" on *nix and "My Documents" on Win32.
 ** Must support multiple drives etc on Win32
 ** Should have theme able to display as Treeview, rather than Browser
+
+[[Category:Microsoft Windows]]

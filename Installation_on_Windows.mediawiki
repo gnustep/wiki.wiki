@@ -271,3 +271,5 @@ C:\tmp>
 
 === Checkout gnustep.wxs ===
 === overview of gnustep.wxs ===
+
+[[Category:Microsoft Windows]]

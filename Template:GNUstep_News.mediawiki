@@ -1,3 +1,6 @@
+=== Apr 3 2009 ===
+* '''[[AClock.app]] 0.3 release''' : updated about window, updated drawing code
+
 === Mar 19 2009 ===
 * '''[[SimpleAgenda.app]] 0.38 release''' : bug fixes, simple week view, calendar ui changes and easier dates navigation
 

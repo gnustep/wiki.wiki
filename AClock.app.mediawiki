@@ -5,7 +5,7 @@ currentversion = [http://gnu.ethz.ch/linuks.mine.nu/aclock/aclock-0.3.tar.gz 0.3
 releasedate = Apr 3, 2003 |
 license = GPL3 |
 overview = AClock displays a smooth analog clock in its app symbol|
-features =  |
+features = Alarm, scalable, roman or arabic hour numbering |
 maintainer = Gürkan Sengün |
 relatedlinks =
 * http://gnu.ethz.ch/linuks.mine.nu/aclock/ |

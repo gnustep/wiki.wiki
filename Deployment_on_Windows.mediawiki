@@ -43,3 +43,5 @@ Warning: simply using putenv might fail if, for some reason, the class NSProcess
 Voila! Your GNUstep-based application can now be shipped without the user having to know about or install GNUstep - and you don't have the risk of an untested version of GNUstep being loaded by your application either.
 
 Happy GSCoding ;-)
+
+[[Category:Microsoft Windows]]

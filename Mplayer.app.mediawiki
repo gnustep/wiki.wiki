@@ -22,7 +22,7 @@ features =
 maintainer = * [mailto:fabien@sonappart.net Fabien Vallon] |
 
 relatedlinks =
-* [http://www.sonappart.net/gnustep/mplayer/ Official Page]
+* [http://www.sonappart.net/gnustep/mplayer/ Official Page (404)]
 * [http://mplayerosx.sourceforge.net/ MPlayer OSX] |
 
 category = [[Category:Video Applications]]

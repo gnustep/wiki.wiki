@@ -163,93 +163,19 @@ The main task with the website is to figure out which bits are out-of-date (or w
 * General Procedure
 ** Make sure your build system  have a gcc compiler with objc support.
 *** run "gcc -v" to see if obc is on the list of --enable-language option
-** mkdir gnustep-testfarm && cd gnustep-testfarm
-** wget http://ftp.gnustep.org/pub/daily-snapshots/startup.current.tar.bz2
-** wget http://ftp.gnustep.org/pub/daily-snapshots/core.current.tar.bz2
-** wget http://ftp.gnustep.org/pub/daily-snapshots/tests.current.tar.bz2
-** tar xjf startup.current.tar.bz2 ; tar xjf core.current.tar.bz2; tar xjf tests.current.tar.bz2
+** Download the source code and test files
+*** mkdir gnustep-testfarm && cd gnustep-testfarm
+*** wget http://ftp.gnustep.org/pub/daily-snapshots/startup.current.tar.bz2
+*** wget http://ftp.gnustep.org/pub/daily-snapshots/core.current.tar.bz2
+*** wget http://ftp.gnustep.org/pub/daily-snapshots/tests.current.tar.bz2
+*** tar xjf startup.current.tar.bz2 ; tar xjf core.current.tar.bz2; tar xjf tests.current.tar.bz2
+** Or just get them via SVN:
+*** svn co http://svn.gna.org/svn/gnustep/autotest gnustep-testfarm
 ** cd startup/scripts
 ** ./test-gnustep
 
 The results get posted to the gnustep-dev@gnu.org list and to http://ftp.gnustep.org/pub/testfarm/. 
 The test script will automatically update using SVN if possible.
-==== Fedora 9 ====
- An example on Fedora9 
-Error
-<pre>
-conftest.c:58:23: error: objc/objc.h: No such file or directory
-</pre>
-
-Prework:
-<pre>
-sudo yum install libobjc gcc-objc gcc-objc++
-</pre>
-
-<pre>
-[test@fc9 ~]$ gcc -v
-Using built-in specs.
-Target: i386-redhat-linux
-Configured with: ../configure --prefix=/usr --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=http://bugzilla.redhat.com/bugzilla --enable-bootstrap --enable-shared --enable-threads=posix --enable-checking=release --with-system-zlib --enable-__cxa_atexit --disable-libunwind-exceptions --enable-languages=c,c++,objc,obj-c++,java,fortran,ada --enable-java-awt=gtk --disable-dssi --enable-plugin --with-java-home=/usr/lib/jvm/java-1.5.0-gcj-1.5.0.0/jre --enable-libgcj-multifile --enable-java-maintainer-mode --with-ecj-jar=/usr/share/java/eclipse-ecj.jar --disable-libjava-multilib --with-cpu=generic --build=i386-redhat-linux
-Thread model: posix
-gcc version 4.3.0 20080428 (Red Hat 4.3.0-8) (GCC)
-[test@fc9 ~]$ mkdir gnustep-testfarm && cd gnustep-testfarm
-[test@fc9 gnustep-testfarm]$ wget http://ftp.gnustep.org/pub/daily-snapshots/startup.current.tar.bz2
---2008-11-01 08:28:12--  http://ftp.gnustep.org/pub/daily-snapshots/startup.current.tar.bz2
-Resolving ftp.gnustep.org... 81.201.178.155
-Connecting to ftp.gnustep.org|81.201.178.155|:80... connected.
-HTTP request sent, awaiting response... 200 OK
-Length: 3832637 (3.7M) [application/x-bzip2]
-Saving to: `startup.current.tar.bz2'
-
-100%[======================================>] 3,832,637    394K/s   in 8.5s
-
-2008-11-01 08:28:22 (443 KB/s) - `startup.current.tar.bz2' saved [3832637/3832637]
-
-[test@fc9 gnustep-testfarm]$ wget http://ftp.gnustep.org/pub/daily-snapshots/core.current.tar.bz2
---2008-11-01 08:28:32--  http://ftp.gnustep.org/pub/daily-snapshots/core.current.tar.bz2
-Resolving ftp.gnustep.org... 81.201.178.155
-Connecting to ftp.gnustep.org|81.201.178.155|:80... connected.
-HTTP request sent, awaiting response... 200 OK
-Length: 8481316 (8.1M) [application/x-bzip2]
-Saving to: `core.current.tar.bz2'
-
-100%[======================================>] 8,481,316    519K/s   in 18s
-
-2008-11-01 08:28:50 (466 KB/s) - `core.current.tar.bz2' saved [8481316/8481316]
-
-[test@fc9 gnustep-testfarm]$ tar xjf startup.current.tar.bz2 ;tar xjf core.current.tar.bz2
-[test@fc9 gnustep-testfarm]$ cd startup/scripts/
-[test@fc9 scripts]$
-</pre>
-
-==== Solaris ====
-==== Solaris 10 x86 ====
-* Solaris 10 x86 Procedure
-** OS info
-*** Solaris 10 x86 Update 4, with everything installed.
-    <pre>
-    bash-3.00# cat /etc/release
-                        Solaris 10 8/07 s10x_u4wos_12b X86
-           Copyright 2007 Sun Microsystems, Inc.  All Rights Reserved.
-                        Use is subject to license terms.
-                            Assembled 16 August 2007
-    bash-3.00#
-    </pre>
-* gcc
-** Make sure you have a gcc compiler with objc support.
-*** the gcc that comes with Solaris U4 doesn't have objective-C enabled.
-   <pre>
-   bash-3.00# /usr/sfw/bin/gcc -v
-   Reading specs from /usr/sfw/lib/gcc/i386-pc-solaris2.10/3.4.3/specs
-   Configured with: /builds/sfw10-gate/usr/src/cmd/gcc/gcc-3.4.3/configure 
-   --prefix=/usr/sfw --with-as=/usr/sfw/bin/gas --with-gnu-as       
-   --with-ld=/usr/ccs/bin/ld --without-gnu-ld --enable-languages=c,c++ --enable-shared
-   Thread model: posix
-   gcc version 3.4.3 (csl-sol210-3_4-branch+sol_rpath)
-   bash-3.00#
-   </pre>
-
-** TBA.
 
 == GNU Objective C Compiler and Runtime ==
 

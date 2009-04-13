@@ -166,7 +166,8 @@ The main task with the website is to figure out which bits are out-of-date (or w
 ** mkdir gnustep-testfarm && cd gnustep-testfarm
 ** wget http://ftp.gnustep.org/pub/daily-snapshots/startup.current.tar.bz2
 ** wget http://ftp.gnustep.org/pub/daily-snapshots/core.current.tar.bz2
-** tar xjf startup.current.tar.bz2 ; tar xjf core.current.tar.bz2
+** wget http://ftp.gnustep.org/pub/daily-snapshots/tests.current.tar.bz2
+** tar xjf startup.current.tar.bz2 ; tar xjf core.current.tar.bz2; tar xjf tests.current.tar.bz2
 ** cd startup/scripts
 ** ./test-gnustep
 

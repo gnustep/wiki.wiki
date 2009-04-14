@@ -163,18 +163,18 @@ The main task with the website is to figure out which bits are out-of-date (or w
 * General Procedure
 ** Make sure your build system  have a gcc compiler with objc support.
 *** run "gcc -v" to see if obc is on the list of --enable-language option
-** Download the source code and test files
+** (Preferred Option): Get the source code via SVN:
+*** svn co http://svn.gna.org/svn/gnustep/autotest gnustep-testfarm
+** (Alternate Option): ...Or download the source code and test files
 *** mkdir gnustep-testfarm && cd gnustep-testfarm
 *** wget http://ftp.gnustep.org/pub/daily-snapshots/startup.current.tar.bz2
 *** wget http://ftp.gnustep.org/pub/daily-snapshots/core.current.tar.bz2
 *** wget http://ftp.gnustep.org/pub/daily-snapshots/tests.current.tar.bz2
 *** tar xjf startup.current.tar.bz2 ; tar xjf core.current.tar.bz2; tar xjf tests.current.tar.bz2
-** Or just get them via SVN:
-*** svn co http://svn.gna.org/svn/gnustep/autotest gnustep-testfarm
 ** cd startup/scripts
 ** ./test-gnustep
 
-The results get posted to the gnustep-dev@gnu.org list and to http://ftp.gnustep.org/pub/testfarm/. 
+The results get posted to http://www.gnustep.org/developers/testfarm.html 
 The test script will automatically update using SVN if possible.
 
 == GNU Objective C Compiler and Runtime ==

@@ -6,7 +6,7 @@ currentversion = [ftp://ftp.gnustep.org/pub/gnustep/usr-apps/EasyDiff-0.4.0.tar.
 
 releasedate = Mar 09, 2009 |
 
-license = GPL2 
+license = GNU GPL 3
 (EasyDiff is also in the GNUstep svn repository.)|
 
 overview = EasyDiff lets you easily see the differences between two text files. |

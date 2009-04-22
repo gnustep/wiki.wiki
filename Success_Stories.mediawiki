@@ -1,3 +1,6 @@
+= eggPlant =
+Created by [http://www.testplant.com TestPlant], eggPlant is an application which is used by developers for user interface testing.   It is an image based testing program which includes an integrated VNC client which can connect to other machines which are running VNC servers to run it's scripts against them using it's scripting language known as SenseTalk.
+
 = GNUspeech =
 [http://www.gnu.org/software/gnuspeech/ GNUspeech] an extensible, text-to-speech package, based on real-time, articulatory, speech-synthesis-by-rules. That is, it converts text strings into phonetic descriptions, aided by a pronouncing dictionary, letter-to-sound rules, rhythm and intonation models; transforms the phonetic descriptions into parameters for a low-level articulatory synthesiser; and uses these to drive an articulatory model of the human vocal tract producing an output suitable for the normal sound output devices.
 

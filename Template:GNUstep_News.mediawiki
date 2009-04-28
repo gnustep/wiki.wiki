@@ -2,7 +2,7 @@
 * '''[[AClock.app]] 0.3 release''' : updated about window, updated drawing code
 
 === Apr 1 2009 ===
-* [http://www.testplant.com TestPlant] uses GNUstep to port Eggplant (a GUI testing and scripting tool) to Linux.   See success stories for more information about this application.
+* [http://www.testplant.com TestPlant] uses GNUstep to port Eggplant (a GUI testing and scripting tool) to Linux.   See [http://wiki.gnustep.org/index.php/Success_Stories success stories] for more information about this application.
 
 === Mar 19 2009 ===
 * '''[[SimpleAgenda.app]] 0.38 release''' : bug fixes, simple week view, calendar ui changes and easier dates navigation

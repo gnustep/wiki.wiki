@@ -13,6 +13,7 @@
 * [http://www.intars.at/ Ayers Application Design & Development]
 * [http://www.ivt.baug.ethz.ch/oev/RailMLEditor_d.html Institut für Verkehrsplanung und Transportsysteme]
 * Microcom ([http://www.cyberpokershop.com CyberPokerShop], [http://www.cyberdvdfilms.com CyberDVDFilms]) <br>uses [http://www.eCommStep.com eCommStep], an eCommerce engine based on [http://www.gnustep.org GNUstep], [http://www.gnustepweb.org GNUstepWeb] and [[GDL2]] to run its shops since may 2003.
+* [http://www.lmet.fr Le Monde en Tique] the famous french Computer Science library uses [http://www.eCommStep.com eCommStep] for it's B2C and B2B e-Commerce web site.
 * Orillion
 * [http://www.seat-1.com seat-1 Software GmbH ], business software for small to medium-sized production, trading and service companies. The software product IntarS is powered by [[GNUstepWeb]] on GNU based operating systems.
 

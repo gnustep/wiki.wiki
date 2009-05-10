@@ -1,3 +1,12 @@
+=== May 10 2009 ===
+* '''GNUstep [[Make]]  2.2.0 stable release'''
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-make-2.2.0.tar.gz Download Make])
+* '''GNUstep [[Base]]  1.19.1 unstable release'''
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-base-1.19.1.tar.gz Download Base])
+* '''GNUstep [[Gui]]  0.17.0 unstable release'''
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-gui-0.17.0.tar.gz Download Gui])
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-back-0.17.0.tar.gz Download Back])
+
 === Apr 3 2009 ===
 * '''[[AClock.app]] 0.3 release''' : updated about window, updated drawing code
 

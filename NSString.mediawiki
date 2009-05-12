@@ -79,7 +79,7 @@ The following example demonstrates this:
 
 An array of string can also be joined together with the [array componentsJoinedByString:] method as follows:
 
-  NSArray *strings = [NSArray arrayWithObjects: @"John", @"Bob", @"Jane"];
+  NSArray *strings = [NSArray arrayWithObjects: @"John", @"Bob", @"Jane", nil];
   NSString *string = [strings componentsJoinedByString: @", "];
   // creating the string @"John, Bob, Jane"
 
@@ -100,6 +100,8 @@ One the other hand, if you know the indexes ahead of time one of three substring
   NSRange range = {3, 6};
   NSLog([string substringWithRange: range]);
   // Starting at index three get a string of length six ("hn, Bo")
+  // This can be written on one line as:
+  // NSLog([string substringWithRange: NSMakeRange(3, 6)]);
 
 [[http://www.gnustep.org/resources/documentation/Developer/Base/Reference/TypesAndConstants.html#type$NSRange NSRange]] is a structure used mainly in string and arrays, defining the beginning index and the offset.
 

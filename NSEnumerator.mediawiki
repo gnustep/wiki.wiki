@@ -4,7 +4,7 @@
 
 The following example demonstrates the use of NSEnumerator with an [[NSArray]] object:
 
-  NSArray *aArray = [NSArray arrayWithObjects: @"John", @"Bob", @"Jane"];
+  NSArray *aArray = [NSArray arrayWithObjects: @"John", @"Bob", @"Jane", nil];
   NSEnumerator *enumerator = [aArray objectEnumerator];
   id obj;
   

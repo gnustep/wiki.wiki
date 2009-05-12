@@ -97,11 +97,8 @@ One the other hand, if you know the indexes ahead of time one of three substring
   NSLog([string substringToIndex: 6]);
   // Get the first six characters in the string ("John, ")
   
-  NSRange range = {3, 6};
-  NSLog([string substringWithRange: range]);
+  NSLog([string substringWithRange: NSMakeRange(3, 6)]);
   // Starting at index three get a string of length six ("hn, Bo")
-  // This can be written on one line as:
-  // NSLog([string substringWithRange: NSMakeRange(3, 6)]);
 
 [[http://www.gnustep.org/resources/documentation/Developer/Base/Reference/TypesAndConstants.html#type$NSRange NSRange]] is a structure used mainly in string and arrays, defining the beginning index and the offset.
 

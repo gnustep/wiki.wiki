@@ -1,3 +1,9 @@
+=== May 26 2009 ===
+
+* '''[http://www.gnustep.org/experience/Windows.html Windows Core Packkge] 0.23.0 release'''
+This is the 0.23.0 release of gnustep-system and gnustep-core, the Windows installer
+packages for installing GNUstep onto a Windows machine.
+
 === May 10 2009 ===
 * '''GNUstep [[Make]]  2.2.0 stable release'''
 : ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-make-2.2.0.tar.gz Download Make])

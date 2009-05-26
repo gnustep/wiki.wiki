@@ -1,6 +1,6 @@
 === May 26 2009 ===
 
-* '''[[Terminal]] 0.9.5 release'''
+* '''[[Terminal.app]] 0.9.5 release'''
 This 0.9.5 is a maintenance release with bugfixes and updates as well as improved portability to non-linux system.
 
 

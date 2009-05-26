@@ -1,13 +1,15 @@
-{{stub}}
 {{Application|
 shortdescription = Terminal emulation. |
-currentversion = [ftp://ftp.it.debian.org/debian/pool/main/t/terminal.app/terminal.app_0.9.4+cvs20051125.orig.tar.gz 0.9.4] |
-releasedate =  Nov 11, 2005 |
+currentversion = [ftp://ftp.it.debian.org/debian/pool/main/t/terminal.app/terminal.app_0.9.4+cvs20051125.orig.tar.gz 0.9.5] |
+releasedate =  May 25, 2009 |
 license = GPL2 |
 overview = Terminal.app displays a console window. It also offers services to other apps using command line tools as backends (i.e. word counting, inserting date/time, looking up words with dict ...) |
 features =  |
-maintainer = Alexander Malmberg |
+maintainer = 
+The GNUstep Application Project Team
+Alexander Malmberg |
 relatedlinks =
+* http://gap.nongnu.org/terminal/
 * http://www.nongnu.org/backbone/ |
 category = [[Category:Workspace Applications]]
 }}

@@ -6,8 +6,8 @@ license = GPL2 |
 overview = Terminal.app displays a console window. It also offers services to other apps using command line tools as backends (i.e. word counting, inserting date/time, looking up words with dict ...) |
 features =  |
 maintainer = 
-The GNUstep Application Project Team
-Alexander Malmberg |
+* The GNUstep Application Project Team
+* Alexander Malmberg (Original author) |
 relatedlinks =
 * http://gap.nongnu.org/terminal/
 * http://www.nongnu.org/backbone/ |

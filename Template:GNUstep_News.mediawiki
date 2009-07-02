@@ -1,3 +1,7 @@
+=== July 1 2009 ===
+
+New blog about GNUstep in spanish at '''[http://www.gnustep.wordpress.com www.gnustep.wordpress.com]'''
+
 === May 26 2009 ===
 
 * '''[[Terminal.app]] 0.9.5 release'''

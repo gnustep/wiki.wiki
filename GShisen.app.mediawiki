@@ -1,10 +1,9 @@
-{{stub}}
 {{Application|
 shortdescription = GShisen.app, the first GNUstep game!|
 
-currentversion = [http://www.gnustep.it/enrico/gshisen/gshisen-1.2.1.tar.gz 1.2.1]|
+currentversion = [http://www.gnustep.it/enrico/gshisen/gshisen-1.2.1.tar.gz 1.3.0]|
 
-releasedate =  Jun 18, 2006|
+releasedate =  Jul 05, 2009|
 
 license = GPL |
 
@@ -15,12 +14,13 @@ Remember that lines may cross the empty border. If you are stuck, you can use th
 features = |
 
 maintainer =
+* [http://gap.nongnu.org GAP Team], Riccardo Mottola
 * [mailto:enrico@imago.ro Enrico Sersale]
 * [mailto:james@skwirl.ca James Dessart]
 * [mailto:larryliberty@yahoo.com Larry Coleman]|
 
 relatedlinks =
-* http://www.gnustep.it/enrico/gshisen/|
+* http://gap.nongnu.org/gshisen/index.html|
 
 category = [[Category:Games_Applications]]
 }}

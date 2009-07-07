@@ -4,9 +4,9 @@
 
 shortdescription = GSPdf is a Postscript and Pdf Viewer for GNUstep. |
 
-currentversion =  [http://savannah.nongnu.org/download/gap/GSPdf-0.2.tar.gz 0.2]|
+currentversion =  [http://savannah.nongnu.org/download/gap/GSPdf-0.3.tar.gz 0.3]|
 
-releasedate = Mar 14, 2009 |
+releasedate = Jul 4, 2009 |
 
 license = GPL 2.0 |
 

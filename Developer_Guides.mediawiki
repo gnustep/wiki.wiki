@@ -41,6 +41,10 @@ A regular issue that programmers face is storing structured configuration inform
 
 This article will tell you how to deploy GNUstep applications on Windows.
 
+=== [[Adding a new Natural Language to GNUstep|Translating GNUstep]] ===
+
+Translation of GNUstep applications involves a number of steps, including translation of GNUstep Base and GNUstep GUI.
+
 == Graphical Applications ==
 
 === Simple Graphical Application Design ===

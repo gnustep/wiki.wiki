@@ -8,8 +8,8 @@ overview=|
 features=|
 maintainer=
 * Michael A. Johnston
-* I. F. Galvn
-* Jordi Vill-Freixa
+* I. F. Galván
+* Jordi Villà-Freixa
 * Alexander V. Diemand|
 relatedlinks=
 * http://diana.imim.es/Adun|

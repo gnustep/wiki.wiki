@@ -4,7 +4,7 @@ shortdescription=Adun is a multipurpose, open source molecular simulation framew
 currentversion=[http://download.gna.org/adun/Adun-0.8.2.tar.gz 0.8.2]|
 releasedate=October 25, 2007|
 license=GPL|
-overview=|
+overview=
 
 Objectives
 
@@ -47,6 +47,7 @@ The plugin & scripting capabilities coupled with the rigorous structure of the A
 Data management
 
 Many current simulators leave managing their inputs and output to the user. However raw simulation data and subsequent data derived from it can have complex inter-relationships (between themselves and with the output of other simulations). Keeping track and accessing all this data is a time consuming and difficult task – a burden which Adun removes from the user. However Adun goes beyond data management as it can be augmented through the use of SQL databases. Not only does this provide more advanced storage solutions it also allows browsing and manipulation of Adun data residing in remote databases. This expands the amount of data available for analysis aswell as allowing collaboration through a single interface.
+|
 
 features=|
 maintainer=

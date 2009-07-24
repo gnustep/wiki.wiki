@@ -8,9 +8,12 @@ overview=|
 features=|
 maintainer=
 * Michael A. Johnston
-* I. F. Galván
+* Raúl Alcántara
 * Jordi Villà-Freixa
 * Alexander V. Diemand|
 relatedlinks=
 * http://diana.imim.es/Adun|
 category=[[Category:Science_Applications]]}}
+references=
+* Johnston, MA, Galvan, IF, and Villa-Freixa, J (2005). Framework-based design of a new all-purpose molecular simulation application: the Adun simulator. J Comput Chem 26(15):1647-59.
+* Johnston, MA and Villà-Freixa, J (2007). Enabling Data Sharing and Collaboration in Complex Systems Applications LNIB 4360:124-140.

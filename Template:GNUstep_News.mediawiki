@@ -1,3 +1,7 @@
+=== Aug 25 2009 ===
+* '''GNUstep [[Base]]  0.19.2 unstable release'''
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-base-1.19.2.tar.gz Download Base])
+
 === Aug 1 2009 ===
 * '''GNUstep [[Gui]]  0.17.1 unstable release'''
 : ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-gui-0.17.1.tar.gz Download Gui])

@@ -1,3 +1,6 @@
+=== Aug 27 2009 ===
+* '''[http://www.gnustep.org/experience/Windows.html Windows Core Package] 0.23.1 release'''
+
 === Aug 25 2009 ===
 * '''GNUstep [[Base]]  0.19.2 unstable release'''
 : ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-base-1.19.2.tar.gz Download Base])

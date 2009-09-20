@@ -1,9 +1,9 @@
 {{Application|
 shortdescription = SimpleAgenda is a simple calendar and agenda application. |
 
-currentversion = [http://coyote.octets.fr/pub/gnustep/SimpleAgenda-0.38.tar.gz 0.38] |
+currentversion = [http://coyote.octets.fr/pub/gnustep/SimpleAgenda-0.39.tar.gz 0.39] |
 
-releasedate = Mar 18, 2009 |
+releasedate = Sep 20, 2009 |
 
 license = GPL 2 or later |
 
@@ -15,7 +15,7 @@ Since version 0.29, SimpleAgenda requires at least GNUstep Startup 0.19.0.|
 
 features =
 
-Check the project [http://coyote.octets.fr/simpleagenda/ homepage] detailed features. |
+Check the project [http://coyote.octets.fr/simpleagenda/ homepage] for detailed features. |
 
 maintainer = [mailto:p.o.roussel@free.fr Philippe Roussel] |
 

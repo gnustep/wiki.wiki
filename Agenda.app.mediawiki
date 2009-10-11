@@ -1,7 +1,7 @@
 {{stub}}
 
 {{Application|
-shortdescription = Agenda is a calender application. |
+shortdescription = Agenda is a calender application. This application is defunct. It's homepage and download link are down. You can use [[SimpleAgenda.app]] instead. |
 
 currentversion = [http://www.linuks.mine.nu/agenda/agenda-0.1.tar.gz 0.1] |
 

@@ -1,3 +1,6 @@
+=== Oct 16 2009 ===
+Call for participation and organizing [[FOSDEM_2010]]
+
 === Aug 27 2009 ===
 * '''[http://www.gnustep.org/experience/Windows.html Windows Core Package] 0.23.1 release'''
 

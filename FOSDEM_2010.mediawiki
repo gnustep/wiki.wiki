@@ -32,6 +32,8 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 | Nicolas Roard || likely  || likely  || likely  || likely  || 
 |-
 | Gerold Rupprecht || likely  || likely  || likely  || likely  ||
+|-
+| Nikolaus Schaller || probably  || tbd.  || tbd.  || tbd.  ||
 |}
 
 == Suggested Hotels ==

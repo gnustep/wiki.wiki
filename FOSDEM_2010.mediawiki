@@ -29,6 +29,8 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 |-
 | Lars S.-Helldorf || likely  || likely  || likely  || likely  || 
 |-
+| Nicola Pero   || Yes     || No      || Yes     || Yes     ||
+|-
 | Nicolas Roard || likely  || likely  || likely  || likely  || 
 |-
 | Gerold Rupprecht || likely  || likely  || likely  || likely  ||

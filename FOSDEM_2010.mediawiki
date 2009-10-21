@@ -22,8 +22,11 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 ! Name
 ! Presence
 ! Friday
+5. Feb
 ! Saturday
+6. Feb
 ! Sunday
+7. Feb
 ! Special comments
 
 |-

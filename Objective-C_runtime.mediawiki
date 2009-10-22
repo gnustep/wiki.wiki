@@ -1,5 +1,5 @@
 {{stub}}
-The '''Objective-C runtime''' is low-level code that makes your applications work. Every Objective-C program links to the runtime, and the runtime manages objects, looks up methods, and implements the features of Objective-C.
+The '''Objective-C runtime''' provides C functions and data structures required to execute an Objective C program.. It is low-level code that makes your applications work. Every Objective-C program links to the runtime, and the runtime manages objects, looks up methods, and implements the features of Objective-C.
 =History=
 The first Objective-C runtime was created by [[NeXT]] in the 1980s for their implementation of Obj-C and NeXTSTEP. The GNU project started to re-write it in 1992. This runtime was significantly modified in 1993 by Kresten Krab Thorup. Since then, there have been two runtimes evolving in parallel.
 

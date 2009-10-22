@@ -56,7 +56,7 @@ Two issues differentiate Darwin from its FreeBSD cousin.
 # Darwin uses the Apple [[Objective-C runtime]], not the GNU version
 # Darwin uses the Apple version of GCC, not the GNU version
 
-It is recommended to compile GNUstep with the GNU version of GCC, not Apple's version. (See the file <tt>README.Darwin</tt> for more info. Furthermore, since Darwin includes Apple's runtime, you must decide which to use at compile time. For more information, see [[Library combos]].
+See [[Platform:BSD#Darwin]].
 
 = Windows =
 

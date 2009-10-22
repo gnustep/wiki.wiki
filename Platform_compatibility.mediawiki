@@ -17,7 +17,6 @@ To keep this list as brief as possible, information about these systems can [[Pl
 
 
 = Solaris =
-
 Take a look at the required and recommended [[dependencies]]. Most of these can be found at [http://www.blastwave.org/ BlastWave] (which I personally recommend) or [http://www.sunfreeware.com/ Sun Freeware].
 The notable exception are [http://www.haible.de/bruno/packages-ffcall.html ffcall]/[http://sources.redhat.com/libffi/ libffi], [http://www.apple.com/macosx/features/bonjour/ Bonjour] and [http://www.portaudio.com/ portaudio] (as of 2008-05-23).
 
@@ -51,6 +50,13 @@ This will be an add-on packages to OpenSolaris distributions using TWW tools to 
 
 It will have a nice name like GNUstep O.S. (OpenSolaris).
 
+
+= Darwin =
+Two issues differentiate Darwin from its FreeBSD cousin.
+# Darwin uses the Apple [[Objective-C runtime]], not the GNU version
+# Darwin uses the Apple version of GCC, not the GNU version
+
+It is recommended to compile GNUstep with the GNU version of GCC, not Apple's version. (See the file <tt>README.Darwin</tt> for more info. Furthermore, since Darwin includes Apple's runtime, you must decide which to use at compile time. For more information, see [[Library combos]].
 
 = Windows =
 

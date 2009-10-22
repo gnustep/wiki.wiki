@@ -18,4 +18,4 @@ The following options are supported:
 | Apple || Apple || Apple
 |}
 
-Of these, the first and last options are recommended (all GNU or all Apple). The default when building on Darwin and OS X is <tt>apple-apple-apple</tt>.
+Of these, the first and last options are recommended (all GNU or all Apple). The default when building on Darwin and OS X is <tt>apple-apple-apple</tt>. Even when GNUstep apps use the all Apple option, GNUstep extensions are available to the app.

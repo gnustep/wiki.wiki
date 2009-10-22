@@ -6,7 +6,7 @@ The first Objective-C runtime was created by [[NeXT]] in the 1980s for their imp
 
 When Jobs returned to Apple, he brought with him NeXTSTEP's code. The Obj-C runtime used in Apple's [[Mac OS X]] is inherited from NeXT. Apple has made many changes to it. The biggest change Apple has made is supporting [[Objective-C 2.0]].
 
-The [[Etoile]] project maintained its own extension to the GNU runtime for a few years. This updated runtime added support for many of the features that Apple added. However, David Chisnall added all the features from the Etoile runtime into a framework that runs on top of the GNU runtime. This framework, <tt>ObjectiveC2.framework</tt> obsoletes the Etoile runtime and makes it easier for regular GNUstep applications to use.
+The [[Etoile]] project maintained its own extension to the GNU runtime for a few years. This updated runtime added support for many of the features that Apple added. However, David Chisnall added all the features from the Etoile runtime into a framework that runs on top of the GNU runtime. This framework, <tt>ObjectiveC2.framework</tt> obsoletes the Etoile runtime and makes it easier for regular GNUstep applications to use.<ref>[http://etoileos.com/news/archive/2009/09/10/1744/ The Étoilé Runtime is dead, long live the GNUstep runtime!]</ref>
 
 ==Choosing a runtime==
 * The GNU runtime supports everything needed by traditional Objective-C applications. Apple calls this Objective-C 1.0. Nothing special needs to be done for a GNUstep application to use this runtime.

@@ -38,7 +38,7 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 |-
 | Gerold Rupprecht || likely  || likely  || likely  || likely  ||
 |-
-| Nikolaus Schaller || probably  || tbd.  || tbd.  || tbd.  ||
+| Nikolaus Schaller || Yes  || Yes  || Yes  || Yes  ||
 |-
 | Fred Kiefer || likely  || likely  || likely  || likely  ||
 |-

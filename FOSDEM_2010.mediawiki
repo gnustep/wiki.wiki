@@ -27,7 +27,7 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 6. Feb
 ! Sunday
 7. Feb
-! Special comments
+! Special comments / topics
 
 |-
 | Lars S.-Helldorf || likely  || likely  || likely  || likely  || 

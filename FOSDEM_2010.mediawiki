@@ -42,9 +42,11 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 |-
 | Fred Kiefer || likely  || likely  || likely  || likely  ||
 |-
-| Richard Frith-Macdonald || Yes  || maybe  || Yes  || Yes  || 
+| Richard Frith-Macdonald || Yes  || maybe  || Yes  || Yes  || GNUstep-base, server software
 |-
-| Riccardo Mottola || likely  || maybe  || likely  || likely  || 
+| Riccardo Mottola || likely  || maybe  || likely  || likely  ||
+|-
+| David Chisnall || likely  || maybe  || likely  || likely  || Etoile,libobjc,base
 |}
 
 == Suggested Hotels ==

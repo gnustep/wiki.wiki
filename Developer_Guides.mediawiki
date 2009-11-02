@@ -16,7 +16,7 @@ While Objective-C is not a difficult language to learn or use, some of the terms
 
 === [http://www.roard.com/docs/lmf2.article/en.html (GUI) Programming under GNUstep] ===
 
-This guide will introduce you to the [[AppKit]] classes and how to use [[Gorm]] to create graphical interfaces.
+This tutorial will introduce you to the [[AppKit]] classes and how to use [[Gorm]] to create graphical interfaces.
 
 === [[Writing Makefiles]] ===
 

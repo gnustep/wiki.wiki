@@ -1,3 +1,7 @@
+=== Nov 2 2009 ===
+* '''[[SystemPreferences.app]] 1.1.0 release'''
+: ([ftp://ftp.gnustep.org/pub/gnustep/usr-apps/SystemPreferences-1.1.0.tar.gz Download SystemPreferences])
+
 === Oct 16 2009 ===
 Call for participation and organizing [[FOSDEM_2010]]
 

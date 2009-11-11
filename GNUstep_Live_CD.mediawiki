@@ -42,3 +42,6 @@ Bugs reported by Fred Kiefer:
 ::: Feel free to put it up on a server some where, cause I'd be interested too!  If the procedures aren't too intensive, it could probably be done by FOSDEM with sh scripts.
 
 :The file is online and linked at the Installing as install.txt
+
+===Future===
+Future versions are planned, help is welcome and needed that gnustep-make,base,gui,back in Debian packages are updated to the latest tarball releases.

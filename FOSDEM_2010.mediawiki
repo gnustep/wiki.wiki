@@ -55,7 +55,7 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 
 '''deadline for the papers is Sunday 2010-01-10'''
 
-The room at out disposal will be AW1.117 (capacity is 31 seats; in the building "AW"),
+The room at out disposal will be '''AW1.117''' (capacity is 31 seats; in the building "AW"),
 -- on '''Sunday 2010-02-07''' from '''09:00''' to '''17:00'''
 
 '''Note:''' The FOSDEM organizers strongly recommend a granularity of 15 minute blocks. So if a talk is just 15, 30 or 45 minutes long - fine! But we should have 15 minutes breaks between the talks so that the visitors have enough time to find a seat and the presenters have enough time to get ready

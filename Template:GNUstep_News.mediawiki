@@ -1,7 +1,7 @@
 === Dec 1 2009 ===
 New installers for [http://www.gnustep.org/experience/Windows.html Windows]:
-* [http://ftpmain.gnustep.org/pub/gnustep/binaries/windows/SystemPreferences-1.1.0-setup.exe SystemPreferences-1.1.0-setuo.exe]
-* [http://ftpmain.gnustep.org/pub/gnustep/binaries/windows/Gorm-1.2.10-setup.exe Gorm-1.2.10.exe]
+* [http://ftpmain.gnustep.org/pub/gnustep/binaries/windows/SystemPreferences-1.1.0-setup.exe SystemPreferences-1.1.0-setup.exe]
+* [http://ftpmain.gnustep.org/pub/gnustep/binaries/windows/Gorm-1.2.10-setup.exe Gorm-1.2.10-setup.exe]
 
 === Nov 2 2009 ===
 * '''[[SystemPreferences.app]] 1.1.0 release'''

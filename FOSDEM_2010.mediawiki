@@ -58,7 +58,17 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 The room at out disposal will be '''AW1.117''' (capacity is 31 seats; in the building "AW"),
 -- on '''Sunday 2010-02-07''' from '''09:00''' to '''17:00'''
 
-'''Note:''' The FOSDEM organizers strongly recommend a granularity of 15 minute blocks. So if a talk is just 15, 30 or 45 minutes long - fine! But we should have 15 minutes breaks between the talks so that the visitors have enough time to find a seat and the presenters have enough time to get ready
+'''Note:''' The FOSDEM organizers strongly recommend a granularity of 15 minute blocks. So if a talk is just 15, 30 or 45 minutes long - fine! But we should have 15 minutes breaks between the talks so that the visitors have enough time to find a seat and the presenters have enough time to get ready.
+
+=== List of submitted talk proposals ===
+
+* David Chisnall:
+** Objective-C 2: libobjc2 and Clang, current status, plans for the future.
+** Étoilé: Where it is, where it's going, why it isn't there yet.
+** LanguageKit: Supporting other dynamic languages on the ObjC runtime.
+** general talk on porting Cocoa apps to other platforms - what works, what doesn't, what to do to make porting easier.
+
+=== Schedule ===
 
 {| border="1"
 !width="120pt"| Day !! width="100pt"| Time Slot !! width="120pt"| Author !! width="250pt"| Title !! width="150pt"| Slides

@@ -66,7 +66,7 @@ The room at out disposal will be '''AW1.117''' (capacity is 31 seats; in the bui
 ** Objective-C 2: libobjc2 and Clang, current status, plans for the future.
 ** Étoilé: Where it is, where it's going, why it isn't there yet.
 ** LanguageKit: Supporting other dynamic languages on the ObjC runtime.
-** general talk on porting Cocoa apps to other platforms - what works, what doesn't, what to do to make porting easier.
+** Porting Cocoa apps to other platforms: what works, what doesn't, what to do to make porting easier.
 
 === Schedule ===
 

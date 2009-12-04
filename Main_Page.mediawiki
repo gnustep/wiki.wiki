@@ -12,6 +12,8 @@ Sounds interesting? Have a look at the more in-depth [[Introduction to GNUstep|i
 
 * '''Developer applications:''' [[Gorm.app|Gorm 1.2.8]], [[ProjectCenter.app| ProjectCenter 0.5.0]]
 
+New Objective-C 2.0 [[ObjC2_FAQ|FAQ]]
+
 If you find bugs, please refer how to [[ Report_Bugs | report bugs]]. 
 |}
 

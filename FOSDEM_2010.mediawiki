@@ -7,8 +7,8 @@ the Friday before FOSDEM.
 
 == Organizers ==
 
-* Lars Sonchocky-Helldorf
-* t.b.d.
+* Lars Sonchocky-Helldorf (lars dot sonchocky dash helldorf at hamburg dot de)
+* Richard Frith-Macdonald (richard at tiptree dot demon dot co dot uk)
 
 == Who will attend FOSDEM ==
 

@@ -60,7 +60,7 @@ The room at out disposal will be '''AW1.117''' (capacity is 31 seats; in the bui
 
 '''Note:''' The FOSDEM organizers strongly recommend a granularity of 15 minute blocks. So if a talk is just 15 (lightning talk), 30 or 45 minutes long - fine! But we should have 15 minutes breaks between the talks so that the visitors have enough time to find a seat and the presenters have enough time to get ready.
 
-=== List of submitted talk proposals ===
+=== List of submitted talk/discussion/session proposals ===
 
 * David Chisnall:
 ** "Objective-C 2: libobjc2 and Clang, current status, plans for the future." Afternoon

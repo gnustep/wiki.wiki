@@ -63,10 +63,13 @@ The room at out disposal will be '''AW1.117''' (capacity is 31 seats; in the bui
 === List of submitted talk proposals ===
 
 * David Chisnall:
-** Objective-C 2: libobjc2 and Clang, current status, plans for the future. Afternoon
-** Étoilé: Where it is, where it's going, why it isn't there yet. Afternoon
-** LanguageKit: Supporting other dynamic languages on the ObjC runtime. Afternoon
-** Porting Cocoa apps to other platforms: what works, what doesn't, what to do to make porting easier. Afternoon
+** "Objective-C 2: libobjc2 and Clang, current status, plans for the future." Afternoon
+** "Étoilé: Where it is, where it's going, why it isn't there yet." Afternoon
+** "LanguageKit: Supporting other dynamic languages on the ObjC runtime." Afternoon
+** "Porting Cocoa apps to other platforms: what works, what doesn't, what to do to make porting easier." Afternoon
+
+* Fred Kiefer will moderate a discussion titled:
+** "Towards GNUsep GUI 1.0: what we need to get there and how to achieve this within the next year."
 
 === Schedule ===
 

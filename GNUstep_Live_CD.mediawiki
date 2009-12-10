@@ -11,7 +11,7 @@ of Gürkan Sengün, [http://io.debian.net/~tar/gnustep/ Version 1.9] released on
 (all with multiple CPUs)
 
 ===Minimal Requirements===
-* 64 MB Memory
+* 128 MB Memory
 * CD-Rom drive where you can boot from
 
 ===Notes===

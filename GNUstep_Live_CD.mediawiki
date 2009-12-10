@@ -1,7 +1,7 @@
 There are several efforts to create Live CDs of GNUstep
 
 ==GNUSTEP live CD==
-of Gürkan Sengün, [http://io.debian.net/~tar/gnustep/ Version 1.9] released on July 14, 2008
+of Gürkan Sengün, [http://io.debian.net/~tar/gnustep/ Version 2.0] released on December 10, 2009
 
 ===Supported architectures===
 * i686

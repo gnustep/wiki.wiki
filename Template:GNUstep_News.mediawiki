@@ -1,7 +1,7 @@
 === Dec 10, 2009 ===
 
-* '''New [http://io.debian.net/~tar/gnustep/ GNUSTEP LIVE CD]'''
-: Version 2.0 (i686). Linux 2.6.31, latest GNUstep tarball release.
+* '''New [http://io.debian.net/~tar/gnustep/ GNUSTEP LIVE CD & USB IMAGE]'''
+: Version 2.0 (i686, sparc64). Linux 2.6.31, latest GNUstep tarball release.
 
 === Dec 1 2009 ===
 New installers for [http://www.gnustep.org/experience/Windows.html Windows]:

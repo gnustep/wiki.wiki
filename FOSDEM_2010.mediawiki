@@ -58,7 +58,7 @@ The room at out disposal will be '''AW1.117''' (capacity is 31 seats; in the bui
 
 === Call for participation ===
 
-We are looking for people who want to give a talk, moderate a discussion, hold a hand ons (practice) / hacking session or organize a code sprint. Please send your proposals to [mailto:discuss-gnustep@gnu.org GNUstep discussion list], the organizers mentioned above or - if you've got a wiki acount - enter them right [[FOSDEM_2010#List of submitted talk/discussion/session proposals&action=edit|here]]. At first a title, a short summary, proposed duration and a preffered time slot would do, so we can start scheduling as soon as possible.
+We are looking for people who want to give a talk, moderate a discussion, hold a hand ons (practice) / hacking session or organize a code sprint. Please send your proposals to [mailto:discuss-gnustep@gnu.org GNUstep discussion list], the organizers mentioned above or - if you've got a wiki acount - enter them right [http://wiki.gnustep.org/index.php?title=FOSDEM_2010&action=edit&section=6 here]. At first a title, a short summary, proposed duration and a preffered time slot would do, so we can start scheduling as soon as possible.
 
 '''deadline for filing is Sunday 2010-01-03, deadline for the papers is Sunday 2010-01-10'''
 

@@ -49,6 +49,8 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 | David Chisnall || likely  || maybe  || likely  || likely  || Etoile,libobjc,base
 |-
 | Quentin Mathé || likely  || likely  || likely  || likely  || Étoilé
+|-
+| Gürkan Sengün || No || No || No || No || http://livecd.gnustep.org/
 |}
 
 == Dev-Room Presentations and Events ==

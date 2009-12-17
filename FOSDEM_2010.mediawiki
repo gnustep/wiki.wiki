@@ -86,7 +86,7 @@ We are looking for people who want to give a talk, moderate a discussion, hold a
 |-
 | Sun. Feb 07, 2009 || 09:00 - ??:?? ||  t.b.d. || t.b.d || t.b.d.
 |-
-| Sun. Feb 07, 2009 || 11:00 - 11:45 ||  Richard Frith-Macdonald || Developing 24x7 server applications in Objective-C || t.b.d.
+| Sun. Feb 07, 2009 || 11:00 - 11:45 ||  Richard Frith-Macdonald || Developing 24x7 enterprise server applications in Objective-C || t.b.d.
 |-
 | Sun. Feb 07, 2009 || ??:?? - ??:?? ||  t.b.d. || t.b.d || t.b.d.
 |-

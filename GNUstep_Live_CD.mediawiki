@@ -20,10 +20,7 @@ I think a lot of the bugs listed below are caused by GNUstep and WindowMaker, an
 ====Bugs====
 
 * Some windows (for instance in DBModeler.app) can't be accessed since the title bar is off-screen (a seasoned GNUstepper knows how to fix this but what about the newbies?) (This happens with most GNUstep apps, and should be fixed in GNUstep/Gorm)
-* Some menus behave oddly 
-:Is this related to GNUstep? Window Maker? Or the versions of them on the CD? This happens a lot more when I have GWorkspace running (which I avoid for this and several other bugs)
-::This is a GNUstep issue! Happens to me all the time, specially if the application is opened by GWorkspace, which has a while bunch of problems when handling applications (not sure how much of it is due to WindowMaker and how much is GWorkspace's fault).
-:: [[Image:menu-bug.png]]
+
 
 
 Bugs reported by Fred Kiefer:

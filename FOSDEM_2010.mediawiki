@@ -77,6 +77,9 @@ We are looking for people who want to give a talk, moderate a discussion, hold a
 * Fred Kiefer will moderate a discussion titled:
 ** "Towards GNUsep GUI 1.0: what we need to get there and how to achieve this within the next year."
 
+* Nicolas Roard:
+** "CodeMonkey: an Étoilé IDE"
+
 === Schedule ===
 
 {| border="1"

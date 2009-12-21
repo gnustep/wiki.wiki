@@ -51,6 +51,8 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 | Quentin Mathé || likely  || likely  || likely  || likely  || Étoilé
 |-
 | Gürkan Sengün || No || No || No || No || http://livecd.gnustep.org/
+|-
+| Sebastian Reitenbach || Yes || Yes || Yes || Yes || OpenGroupware port to GNUstep
 |}
 
 == Dev-Room Presentations and Events ==

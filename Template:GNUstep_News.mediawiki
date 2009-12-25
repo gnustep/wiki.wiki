@@ -1,3 +1,6 @@
+=== Dec 24, 2009 ===
+* [http://gap.nongnu.org/batmon/index.html BatMon] 0.4 released. Improved graphics and APM support.
+
 === Dec 15, 2009 ===
 
 The call for [[FOSDEM_2010#Call_for_participation|FOSDEM 2010 participation]] is out

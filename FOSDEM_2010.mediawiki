@@ -82,6 +82,11 @@ We are looking for people who want to give a talk, moderate a discussion, hold a
 * Nicolas Roard:
 ** "CodeMonkey: an Étoilé IDE"
 
+* Nikolaus Schaller (30 minutes each - please keep together):
+** "Simple WebKit - a simplified WebKit compatible implementation in pure Obj-C 1.0" / status, architecture, demo, discussion
+** "ocpp-2.0 - a preprocessor approach to translate Obj-C 2.0 extensions to Obj-C 1.0 for (older) platforms" / status, discussion
+** "Learnings from porting QuantumSTEP to different Linux Handhelds (e.g. Openmoko)" / demo, cross-compiler, performance, optimization, discussion
+
 === Schedule ===
 
 {| border="1"

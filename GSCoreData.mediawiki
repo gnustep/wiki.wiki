@@ -13,7 +13,7 @@ GSCoreData consists of the following components:
 * GSCoreData.framework
 : The fundamental library
 
-* DataBuilder
+* DataBuilder.app
 : This tool allows to edit entity-relations
 
 === State ===

@@ -3,7 +3,7 @@ GNUstep Core Data
 THIS IS A STUB - PLEASE UPDATE.
 
 ==== Current Version: [ftp://ftp.gnustep.org/pub/gnustep/libs/tbd] ====
-
+* http://svn.gna.org/viewcvs/gnustep/libs/gscoredata/
 * Released tbc.
 
 === Features ===

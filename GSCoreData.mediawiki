@@ -18,7 +18,7 @@ GSCoreData consists of the following components:
 
 === State ===
 
-Not yet complete. DataBuilder works (also on on MacOS X).
+Not yet complete. DataBuilder works (also on MacOS X).
 
 === Maintainer ===
 

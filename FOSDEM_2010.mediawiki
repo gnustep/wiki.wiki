@@ -95,7 +95,7 @@ We are looking for people who want to give a talk, moderate a discussion, hold a
 === Schedule ===
 
 {| border="1"
-!width="65pt"| Time Slot !! width="130pt"| Author !! width="350pt"| Title !! width="120pt"| Kind !! width="50pt" | Slides
+!width="65pt"| Time Slot !! width="130pt"| Author !! width="360pt"| Title !! width="130pt"| Kind !! width="40pt" | Slides
 |-
 | colspan="5" style="background:#ddd;" | '''Sunday, Feb 07, 2009'''
 |-
@@ -105,7 +105,7 @@ We are looking for people who want to give a talk, moderate a discussion, hold a
 |-
 | 10:30 - 11:00 || Nikolaus Schaller || "Learnings from porting QuantumSTEP to different Linux Handhelds (e.g. Openmoko)" || demo, cross-compiler, performance, optimization, discussion || t.b.d.
 |-
-| 11:15 - 12:00 || Fred Kiefer (moderator) || "Towards GNUsep GUI 1.0: what we need to get there and how to achieve this within the next year." || discussion || t.b.d.
+| 11:15 - 12:00 || Fred Kiefer (moderator) || "Towards GNUstep GUI 1.0: what we need to get there and how to achieve this within the next year." || discussion || t.b.d.
 |-
 | 12:15 - 12:45 || Mathé Quentin & David Chisnall || "Étoilé: Where it is, where it's going, why it isn't there yet." || status, discussion || t.b.d.
 |-

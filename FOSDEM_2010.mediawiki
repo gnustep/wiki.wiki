@@ -95,17 +95,29 @@ We are looking for people who want to give a talk, moderate a discussion, hold a
 === Schedule ===
 
 {| border="1"
-!width="120pt"| Day !! width="100pt"| Time Slot !! width="120pt"| Author !! width="250pt"| Title !! width="150pt"| Slides
+!width="65pt"| Time Slot !! width="130pt"| Author !! width="350pt"| Title !! width="120pt"| Kind !! width="50pt" | Slides
 |-
-| colspan="5" style="background:#ddd;" | '''Sunday'''
+| colspan="5" style="background:#ddd;" | '''Sunday, Feb 07, 2009'''
 |-
-| Sun. Feb 07, 2009 || 09:00 - ??:?? ||  t.b.d. || t.b.d || t.b.d.
+| 09:00 - 09:30 || Nikolaus Schaller || "Simple WebKit - a simplified WebKit compatible implementation in pure Objective-C 1.0" || status, architecture, demo, discussion || t.b.d.
 |-
-| Sun. Feb 07, 2009 || 11:00 - 11:45 ||  Richard Frith-Macdonald || Developing 24x7 enterprise server applications in Objective-C || t.b.d.
+| 09:45 - 10:15 || Nikolaus Schaller || "ocpp-2.0 - a preprocessor approach to translate Obj-C 2.0 extensions to Objective-C 1.0 for (older) platforms" || status, discussion || t.b.d.
 |-
-| Sun. Feb 07, 2009 || ??:?? - ??:?? ||  t.b.d. || t.b.d || t.b.d.
+| 10:30 - 11:00 || Nikolaus Schaller || "Learnings from porting QuantumSTEP to different Linux Handhelds (e.g. Openmoko)" || demo, cross-compiler, performance, optimization, discussion || t.b.d.
 |-
-| Sun. Feb 07, 2009 || ??:?? - 17:00 ||  t.b.d. || t.b.d || t.b.d.
+| 11:15 - 12:00 || Fred Kiefer (moderator) || "Towards GNUsep GUI 1.0: what we need to get there and how to achieve this within the next year." || discussion || t.b.d.
+|-
+| 12:15 - 12:45 || Mathé Quentin & David Chisnall || "Étoilé: Where it is, where it's going, why it isn't there yet." || status, discussion || t.b.d.
+|-
+| 13:00 - 13:45 || Nicolas Roard || "CodeMonkey: an Étoilé IDE" || t.b.d. || t.b.d.
+|-
+| 14:00 - 14:45 || Mathé Quentin || "EtoileUI": Fast UI Development with EtoileUI and Smalltalk." || t.b.d. || t.b.d.
+|-
+| 15:00 - 15:30 || David Chisnall || "Objective-C 2: libobjc2 and Clang, current status, plans for the future." || t.b.d. || t.b.d.
+|-
+| 15:45 - 16:15 || David Chisnall || "LanguageKit: Supporting other dynamic languages on the ObjC runtime." || t.b.d. || t.b.d.
+|-
+| 16:30 - 17:00 || David Chisnall || "Porting Cocoa apps to other platforms: what works, what doesn't, what to do to make porting easier." || t.b.d. || t.b.d.
 |}
 
 == Suggested Hotels ==

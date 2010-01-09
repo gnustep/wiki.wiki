@@ -99,18 +99,13 @@ We are looking for people who want to give a talk, moderate a discussion, hold a
 |-
 | colspan="5" style="background:#ddd;" | '''Sunday, Feb 07, 2009'''
 |-
-| 09:00 - 10:00 || Developers || "Developer's Meeting" || meeting || -
+| 09:00 - 09:30 || Developers || "Developer's Meeting" || meeting || -
 |-
-| 10:00 - 11:00 || Nikolaus Schaller || 10:00-10:20 "Simple WebKit: A simplified WebKit compatible implementation in pure Objective-C 1.0"
-
-10:20-10:40 "Learnings from porting QuantumSTEP to different Linux Handhelds (e.g. Openmoko)" 
-
-10:40-11:00 "ocpp-2.0: A preprocessor approach to translate Obj-C 2.0 extensions to Objective-C 1.0 for (older) platforms"
-
- || status, architecture, demo, discussion
-status, discussion
-demo, cross-compiler, performance, optimization, discussion
- || t.b.d.
+| 09:30 - 10:00 || Nikolaus Schaller || "Simple WebKit - a simplified WebKit compatible implementation in pure Objective-C 1.0" || status, architecture, demo, discussion || t.b.d.
+|-
+| 10:00 - 10:30 || Nikolaus Schaller || "Learnings from porting QuantumSTEP to different Linux Handhelds (e.g. Openmoko)" || demo, cross-compiler, performance, optimization, discussion || t.b.d.
+|-
+| 10:30 - 11:00 || Nikolaus Schaller || "ocpp-2.0 - a preprocessor approach to translate Obj-C 2.0 extensions to Objective-C 1.0 for (older) platforms" || status, discussion || t.b.d.
 |-
 | 11:15 - 12:00 || Fred Kiefer (moderator) || "Towards GNUstep GUI 1.0: what we need to get there and how to achieve this within the next year." || moderated discussion || t.b.d.
 |-
@@ -120,12 +115,11 @@ demo, cross-compiler, performance, optimization, discussion
 |-
 | 14:00 - 14:45 || Quentin Mathé || "EtoileUI": Fast and Flexible UI Development with EtoileUI and Smalltalk." || t.b.d. || t.b.d.
 |-
-| 15:00 - 17:00 || David Chisnall || 15:00-15:30 "Objective-C 2: libobjc2 and Clang, current status, plans for the future."
-
-15:45-16:15 "LanguageKit: Supporting other dynamic languages on the ObjC runtime."
-
-16:30-17:00 "Porting Cocoa apps to other platforms: what works, what doesn't, what to do to make porting easier."
- || t.b.d. || t.b.d.
+| 15:00 - 15:30 || David Chisnall || "Objective-C 2: libobjc2 and Clang, current status, plans for the future." || t.b.d. || t.b.d.
+|-
+| 15:45 - 16:15 || David Chisnall || "LanguageKit: Supporting other dynamic languages on the ObjC runtime." || t.b.d. || t.b.d.
+|-
+| 16:30 - 17:00 || David Chisnall || "Porting Cocoa apps to other platforms: what works, what doesn't, what to do to make porting easier." || t.b.d. || t.b.d.
 |}
 
 == Suggested Hotels ==

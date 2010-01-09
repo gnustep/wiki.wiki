@@ -30,7 +30,7 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 ! Special comments / topics
 
 |-
-| Lars S.-Helldorf || Yes  || likely  || Yes  || Yes  || 
+| Lars S.-Helldorf || Yes  || Yes  || Yes  || Yes  || 
 |-
 | Nicola Pero   || Yes     || No      || Yes     || Yes     ||
 |-

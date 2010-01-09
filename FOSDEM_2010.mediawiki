@@ -99,7 +99,7 @@ We are looking for people who want to give a talk, moderate a discussion, hold a
 |-
 | colspan="5" style="background:#ddd;" | '''Sunday, Feb 07, 2009'''
 |-
-| 09:00 - 09:30 || Developers || "Developer's Meeting" || meeting || -
+| 09:00 - 09:30 || Developers || "Developer's Meeting" || meeting, discussion || -
 |-
 | 09:30 - 10:00 || Nikolaus Schaller || "Simple WebKit - a simplified WebKit compatible implementation in pure Objective-C 1.0" || status, architecture, demo, discussion || t.b.d.
 |-
@@ -113,7 +113,7 @@ We are looking for people who want to give a talk, moderate a discussion, hold a
 |-
 | 13:00 - 13:45 || Nicolas Roard || "CodeMonkey: an Étoilé IDE" || t.b.d. || t.b.d.
 |-
-| 14:00 - 14:45 || Quentin Mathé || "EtoileUI": Fast and Flexible UI Development with EtoileUI and Smalltalk." || t.b.d. || t.b.d.
+| 14:00 - 14:45 || Quentin Mathé || "EtoileUI: Fast and Flexible UI Development with EtoileUI and Smalltalk." || t.b.d. || t.b.d.
 |-
 | 15:00 - 15:30 || David Chisnall || "Objective-C 2: libobjc2 and Clang, current status, plans for the future." || t.b.d. || t.b.d.
 |-

@@ -112,13 +112,13 @@ We are looking for people who want to give a talk, moderate a discussion, hold a
 |-
 | 12:15 - 12:45 || Quentin Mathé & David Chisnall || "Étoilé: Where it is, where it's going, why it isn't there yet." || status, discussion || t.b.d.
 |-
-| 13:00 - 13:45 || Nicolas Roard || "CodeMonkey: an Étoilé IDE" || t.b.d. || t.b.d.
+| 13:00 - 13:45 || Quentin Mathé || "EtoileUI: Fast and Flexible UI Development with EtoileUI and Smalltalk." || t.b.d. || t.b.d.
 |-
-| 14:00 - 14:45 || Quentin Mathé || "EtoileUI: Fast and Flexible UI Development with EtoileUI and Smalltalk." || t.b.d. || t.b.d.
+| 14:00 - 14:30 || David Chisnall || "Objective-C 2: libobjc2 and Clang, current status, plans for the future." || t.b.d. || t.b.d.
 |-
-| 15:00 - 15:30 || David Chisnall || "Objective-C 2: libobjc2 and Clang, current status, plans for the future." || t.b.d. || t.b.d.
+| 14:45 - 15:15 || David Chisnall || "LanguageKit: Supporting other dynamic languages on the ObjC runtime." || t.b.d. || t.b.d.
 |-
-| 15:45 - 16:15 || David Chisnall || "LanguageKit: Supporting other dynamic languages on the ObjC runtime." || t.b.d. || t.b.d.
+| 15:30 - 16:15 || Nicolas Roard || "CodeMonkey: an Étoilé IDE" || t.b.d. || t.b.d.
 |-
 | 16:30 - 17:00 || David Chisnall || "Porting Cocoa apps to other platforms: what works, what doesn't, what to do to make porting easier." || t.b.d. || t.b.d.
 |}

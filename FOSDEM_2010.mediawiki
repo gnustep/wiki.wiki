@@ -99,7 +99,7 @@ We are looking for people who want to give a talk, moderate a discussion, hold a
 |-
 | colspan="5" style="background:#ddd;" | '''Sunday, Feb 07, 2009'''
 |-
-| 09:00 - 10:00 || Developers || "Developer's Meeting" || discussion || -
+| 09:00 - 10:00 || Developers || "Developer's Meeting" || meeting || -
 |-
 | 10:00 - 11:00 || Nikolaus Schaller || 10:00-10:20 "Simple WebKit: A simplified WebKit compatible implementation in pure Objective-C 1.0"
 
@@ -112,7 +112,7 @@ status, discussion
 demo, cross-compiler, performance, optimization, discussion
  || t.b.d.
 |-
-| 11:15 - 12:00 || Fred Kiefer (moderator) || "Towards GNUstep GUI 1.0: what we need to get there and how to achieve this within the next year." || discussion || t.b.d.
+| 11:15 - 12:00 || Fred Kiefer (moderator) || "Towards GNUstep GUI 1.0: what we need to get there and how to achieve this within the next year." || moderated discussion || t.b.d.
 |-
 | 12:15 - 12:45 || Quentin Mathé & David Chisnall || "Étoilé: Where it is, where it's going, why it isn't there yet." || status, discussion || t.b.d.
 |-

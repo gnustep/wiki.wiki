@@ -78,10 +78,10 @@ We are looking for people who want to give a talk, moderate a discussion, hold a
 * Fred Kiefer will moderate a discussion titled:
 ** "Towards GNUsep GUI 1.0: what we need to get there and how to achieve this within the next year."
 
-* Mathé Quentin:
-** "EtoileUI": Fast UI Development with EtoileUI and Smalltalk." (around 45 to 60 minutes)
+* Quentin Mathé:
+** "EtoileUI": Fast and Flexible UI Development with EtoileUI and Smalltalk." (around 45 to 60 minutes)
 
-* Mathé Quentin & David Chisnall
+* Quentin Mathé & David Chisnall
 ** "Étoilé: Where it is, where it's going, why it isn't there yet." (around 20 to 40 minutes) Afternoon
 
 * Nicolas Roard:
@@ -118,7 +118,7 @@ demo, cross-compiler, performance, optimization, discussion
 |-
 | 13:00 - 13:45 || Nicolas Roard || "CodeMonkey: an Étoilé IDE" || t.b.d. || t.b.d.
 |-
-| 14:00 - 14:45 || Quentin Mathé || "EtoileUI": Fast UI Development with EtoileUI and Smalltalk." || t.b.d. || t.b.d.
+| 14:00 - 14:45 || Quentin Mathé || "EtoileUI": Fast and Flexible UI Development with EtoileUI and Smalltalk." || t.b.d. || t.b.d.
 |-
 | 15:00 - 17:00 || David Chisnall || 15:00-15:30 "Objective-C 2: libobjc2 and Clang, current status, plans for the future."
 

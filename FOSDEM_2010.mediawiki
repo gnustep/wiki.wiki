@@ -99,13 +99,13 @@ We are looking for people who want to give a talk, moderate a discussion, hold a
 |-
 | colspan="5" style="background:#ddd;" | '''Sunday, Feb 07, 2009'''
 |-
-| 09:00 - 09:30 || Developers || "Developer's Meeting" || meeting, discussion || -
+| 09:00 - 09:45 || Developers || "Developer's Meeting" || meeting, discussion || -
 |-
-| 09:30 - 10:00 || Nikolaus Schaller || "Simple WebKit - a simplified WebKit compatible implementation in pure Objective-C 1.0" || status, architecture, demo, discussion || t.b.d.
+| 09:45 - 10:15 || Nikolaus Schaller || "Simple WebKit: a simplified WebKit compatible implementation in pure Objective-C 1.0" || status, architecture, demo, discussion || t.b.d.
 |-
-| 10:00 - 10:30 || Nikolaus Schaller || "Learnings from porting QuantumSTEP to different Linux Handhelds (e.g. Openmoko)" || demo, cross-compiler, performance, optimization, discussion || t.b.d.
+| 10:15 - 10:45 || Nikolaus Schaller || "Learnings from porting QuantumSTEP to different Linux Handhelds (e.g. Openmoko)" || demo, cross-compiler, performance, optimization, discussion || t.b.d.
 |-
-| 10:30 - 11:00 || Nikolaus Schaller || "ocpp-2.0 - a preprocessor approach to translate Obj-C 2.0 extensions to Objective-C 1.0 for (older) platforms" || status, discussion || t.b.d.
+| 10:45 - 11:00 || Nikolaus Schaller || "ocpp-2.0: a preprocessor approach to translate Obj-C 2.0 extensions to Objective-C 1.0 for (older) platforms" || status, discussion || t.b.d.
 |-
 | 11:15 - 12:00 || Fred Kiefer (moderator) || "Towards GNUstep GUI 1.0: what we need to get there and how to achieve this within the next year." || moderated discussion || t.b.d.
 |-

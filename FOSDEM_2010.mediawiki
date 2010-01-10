@@ -100,7 +100,11 @@ We are looking for people who want to give a talk, moderate a discussion, hold a
 |-
 | colspan="5" style="background:#ddd;" | '''Sunday, Feb 07, 2009'''
 |-
-| 09:00 - 09:45 || GNUstep Developers || "GNUstep Developer's Meeting" || meeting, discussion || -
+| 09:00 - 09:45 || GNUstep Developers || "GNUstep Developer's Meeting"
+
+Meet the GNUstep developers face to face, discuss current afairs of GNUstep, share news about the latest development and plans on GNUstep, improve collaboration between the several GNUstep related projects
+
+ || meeting, discussion || -
 |-
 | 09:45 - 10:15 || Nikolaus Schaller || "Simple WebKit: a simplified WebKit compatible implementation in pure Objective-C 1.0"
 

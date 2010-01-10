@@ -159,7 +159,7 @@ This talk will discuss the implementation of LanguageKit and cover some of its c
 
  || t.b.d. || t.b.d.
 |-
-| 15:30 - 16:15 || Nicolas Roard || "CodeMonkey: an Étoilé IDE" || t.b.d. || t.b.d.
+| 15:30 - 16:15 || Nicolas Roard || "CodeMonkey, an integrated development environment (IDE) for Étoilé" || t.b.d. || t.b.d.
 |-
 | 16:30 - 17:00 || David Chisnall || "Porting Cocoa apps to other platforms: what works, what doesn't, what to do to make porting easier."
 

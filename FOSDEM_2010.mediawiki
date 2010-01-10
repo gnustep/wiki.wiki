@@ -151,7 +151,13 @@ Objective-C also requires a runtime library to implement the dynamic features.  
 
  || t.b.d. || t.b.d.
 |-
-| 14:45 - 15:15 || David Chisnall || "LanguageKit: Supporting other dynamic languages on the ObjC runtime." || t.b.d. || t.b.d.
+| 14:45 - 15:15 || David Chisnall || "LanguageKit: Supporting other dynamic languages on the ObjC runtime."
+
+The Objective-C runtime library provides a set of functions and data structures used to implement the dynamic behaviour of Objective-C.  This is a Smalltalk-like object model, with dynamic message sending and introspection.  LanguageKit is part of the Étoilé project and provides an interpreter, just-in-time, and static compiler back end, using LLVM, for implementing dynamic languages.
+
+This talk will discuss the implementation of LanguageKit and cover some of its current and potential uses. LanguageKit is used to implement Étoilé's Pragmatic Smalltalk, which generates classes that are ABI-compatible with Objective-C, meaning that Objective-C and Smalltalk classes can subclass or extend each other, with no bridging overhead.  In common cases Smalltalk performance is similar to that of Objective-C.
+
+ || t.b.d. || t.b.d.
 |-
 | 15:30 - 16:15 || Nicolas Roard || "CodeMonkey: an Étoilé IDE" || t.b.d. || t.b.d.
 |-

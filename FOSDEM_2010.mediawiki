@@ -126,7 +126,7 @@ With the introduction of OS X 10.5 Apple had defined an gcc-extension for Object
 |-
 | 13:00 - 13:45 || Quentin Mathé || "EtoileUI: Fast and Flexible UI Development with EtoileUI and Smalltalk." || t.b.d. || t.b.d.
 |-
-| 14:00 - 14:30 || David Chisnall || "Objective-C 2: libobjc2 and Clang, current status, plans for the future." || t.b.d. || t.b.d.
+| 14:00 - 14:30 || David Chisnall || "Objective-C 2.0: libobjc2 and Clang, current status, plans for the future." || t.b.d. || t.b.d.
 |-
 | 14:45 - 15:15 || David Chisnall || "LanguageKit: Supporting other dynamic languages on the ObjC runtime." || t.b.d. || t.b.d.
 |-

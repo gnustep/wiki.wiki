@@ -161,7 +161,13 @@ This talk will discuss the implementation of LanguageKit and cover some of its c
 |-
 | 15:30 - 16:15 || Nicolas Roard || "CodeMonkey: an Étoilé IDE" || t.b.d. || t.b.d.
 |-
-| 16:30 - 17:00 || David Chisnall || "Porting Cocoa apps to other platforms: what works, what doesn't, what to do to make porting easier." || t.b.d. || t.b.d.
+| 16:30 - 17:00 || David Chisnall || "Porting Cocoa apps to other platforms: what works, what doesn't, what to do to make porting easier."
+
+GNUstep began life as an implementation of the OpenStep specification.  Now, the most well-known implementation of OpenStep is called Cocoa and is the recommended way of developing software for Mac OS X and the iPhone.  GNUstep has continued to track these changes, and has become a good way of porting code from Mac OS X to Windows or *NIX.
+
+This session will begin with a short talk, covering the overall state of GNUstep from the perspective of a Cocoa programmer, followed by a short demo moving an example application from OS X to FreeBSD.
+
+ || t.b.d. || t.b.d.
 |}
 
 == Suggested Hotels ==

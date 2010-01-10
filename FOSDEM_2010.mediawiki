@@ -120,7 +120,15 @@ With the introduction of OS X 10.5 Apple had defined an gcc-extension for Object
 
  || lightning talk, discussion || t.b.d.
 |-
-| 11:15 - 12:00 || Fred Kiefer (moderator) || "Towards GNUstep GUI 1.0: what we need to get there and how to achieve this within the next year." || moderated discussion || t.b.d.
+| 11:15 - 12:00 || Fred Kiefer (moderator) || "Towards GNUstep GUI 1.0: what we need to get there and how to achieve this within the next year."
+
+The GNUstep project has existed for 15 years now, still there was no 1.0
+release of the graphical framework. This may change within the current
+year.
+This discussion will focus on the outstanding tasks for a 1.0 release of
+GNUstep gui and how they can be achieved.
+
+ || moderated discussion || t.b.d.
 |-
 | 12:15 - 12:45 || Quentin Mathé & David Chisnall || "Étoilé: Where it is, where it's going, why it isn't there yet."
 

@@ -6,36 +6,36 @@ To subscribe to, unsubscribe from or view the archives of any of the mailing lis
 
 === For Users and Developers ===
 
-* [http://mail.gnu.org/mailman/listinfo/discuss-gnustep discuss-gnustep@gnu.org] 
+* [http://lists.gnu.org/mailman/listinfo/discuss-gnustep discuss-gnustep@gnu.org] 
 : This is the most active list for all general discussions and questions. We also would like to hear about ideas for applications for the GNUstep environment and related issues.
 
-* [http://mail.gnu.org/mailman/listinfo/info-gnustep info-gnustep@gnu.org]
+* [http://lists.gnu.org/mailman/listinfo/info-gnustep info-gnustep@gnu.org]
 : For infos and announcements related to GNUstep libraries and applications.
 
-* [http://mail.gnu.org/mailman/listinfo/apps-gnustep apps-gnustep@gnu.org]
+* [http://lists.gnu.org/mailman/listinfo/apps-gnustep apps-gnustep@gnu.org]
 : For discussions related to GNUstep applications.
 
-* [http://mail.gnu.org/mailman/listinfo/help-gnustep help-gnustep@gnu.org]
+* [http://lists.gnu.org/mailman/listinfo/help-gnustep help-gnustep@gnu.org]
 : For help with GNUstep libraries and applications. This list is rarely read, so it is better to use discuss-gnustep.
 
 === For Developers ===
 
-* [http://mail.gnu.org/mailman/listinfo/gnustep-dev gnustep-dev@gnu.org]
+* [http://lists.gnu.org/mailman/listinfo/gnustep-dev gnustep-dev@gnu.org]
 : This mailing list has been established to keep the noise low when it comes to core topics and generally boring discussions about technical aspects of GNUstep.
 
-* [http://mail.gnu.org/mailman/listinfo/bug-gnustep bug-gnustep@gnu.org]
+* [http://lists.gnu.org/mailman/listinfo/bug-gnustep bug-gnustep@gnu.org]
 : A mailing list for submitting bug reports and patches. Reports filed in the bug tracker are also sent here.
 
-* [http://mail.gnu.org/mailman/listinfo/gnustep-packagers gnustep-packagers@gna.org]
+* [http://lists.gnu.org/mailman/listinfo/gnustep-packagers gnustep-packagers@gna.org]
 : Mailing list for people who package GNUstep itself and related GNUstep apps.
 
-* [http://mail.gnu.org/mailman/listinfo/gnustep-ui gnustep-ui@gna.org]
+* [http://lists.gnu.org/mailman/listinfo/gnustep-ui gnustep-ui@gna.org]
 : Discussion about the GNUstep User Interface, its look and behaviour.
 
-* [http://mail.gnu.org/mailman/listinfo/gnustep-marketing gnustep-marketing@gna.org]
+* [http://lists.gnu.org/mailman/listinfo/gnustep-marketing gnustep-marketing@gna.org]
 : Marketing and promotion of the GNUstep project and its applications.
 
-* [http://mail.gnu.org/mailman/listinfo/gnustep-webmasters gnustep-webmasters@gnustep.org]
+* [http://lists.gnu.org/mailman/listinfo/gnustep-webmasters gnustep-webmasters@gnustep.org]
 : For comments and discussions about GNUstep web pages.
 
 == IRC ==

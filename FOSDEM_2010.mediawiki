@@ -159,7 +159,21 @@ This talk will discuss the implementation of LanguageKit and cover some of its c
 
  || t.b.d. || t.b.d.
 |-
-| 15:30 - 16:15 || Nicolas Roard || "CodeMonkey, an integrated development environment (IDE) for Étoilé" || t.b.d. || t.b.d.
+| 15:30 - 16:15 || Nicolas Roard || "CodeMonkey, an integrated development environment (IDE) for Étoilé"
+
+Étoilé allows (and encourage) programs to be written in
+Smalltalk instead of Objective-C, as our Smalltalk implementation,
+Pragmatic Smalltalk, directly integrates with the Objective-C runtime.
+That way, programmers can get the best of both world, mixing Smalltalk
+and Objective-C freely. But Smalltalk, being a dynamic language by
+nature, authorize a more powerful development environment, and
+CodeMonkey wants to implement such an IDE for Étoilé.
+
+CodeMonkey is heavily based on LanguageKit, and people interested by
+the low-level implementation of Pragmatic Smalltalk are strongly
+encourage to assist david chisnall's talk!
+
+ || t.b.d. || t.b.d.
 |-
 | 16:30 - 17:00 || David Chisnall || "Porting Cocoa apps to other platforms: what works, what doesn't, what to do to make porting easier."
 

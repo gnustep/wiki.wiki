@@ -112,7 +112,7 @@ Simple Webkit is a reimplementation of major parts of the WebKit Obj-C API (WebV
 
 || status, architecture, demo, discussion || t.b.d.
 |-
-| 10:15 - 10:45 || Nikolaus Schaller || '''"Learnings from porting QuantumSTEP to different Linux Handhelds (e.g. Openmoko)"'''
+| 10:15 - 10:45 || Nikolaus Schaller || '''"Learnings from porting QuantumSTEP to different Linux Handhelds (e.g. Openmoko, BeagleBoard)"'''
 
 This talk will present recent experimental results from QuantumSTEP on several embedded devices. QuantumSTEP is a full mobile application suite (e.g. PIM, dialer, browser etc.). It is based on an experimental variant of GNUstep called mySTEP. Many optimizations have been applied to learn what has to be considered for embedded devices with tight memory and processing power constraints.
 

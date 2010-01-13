@@ -27,7 +27,7 @@ Features of the Subversion (SVN) trunk code:
 * loads CSS etc. asynchronously i.e. loads them as subresources
 * handles <frame>
 * handles <form>
-* handles <table> (if the NSTextView backend can handle)
+* handles < table > (if the NSTextView backend can handle)
 * has an ECMAScript engine that parses 90% of the syntax and evaluates expressions (missing are Statements and the native Objects including "document", "window", "event" etc.)
 
 Missing:

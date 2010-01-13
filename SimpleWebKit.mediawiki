@@ -113,11 +113,12 @@ Some first screen shots (made from SWK Browser on a Mac)
 * this allows to store scripts in translated form and reevaluate them when needed (e.g. on mouse events)
 * uses Foundation for basic types (string, number, boolean, null)
 * uses WebScriptObject as the base Object representation
-* DOMObjects are a subclass of WebScriptObjects and therefore provide bridging, so that changing a DOMHTML tree element through JavaScript automativally triggers the appropriate WebDocumentView notification
+* DOMObjects are a subclass of WebScriptObjects and therefore provide bridging, so that changing a DOMHTML tree element through JavaScript automatically triggers the appropriate WebDocumentView update notification
 
 9. the CSS engine
-* has to be written
-* shall have three components: CSS database, CSS parser, CSS evaluator
+* CSS style sheets are translated into a DOMCSS tree
+* @import ed sheets are loaded as needed
+* the CSS is not yet applied to the HTML -> NSAttributedString translation
 
 == Contact ==
 

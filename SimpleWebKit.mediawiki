@@ -20,20 +20,20 @@ http://svn.gna.org/viewcvs/gnustep/libs/simplewebkit/trunk
 
 Features of the Subversion (SVN) trunk code:
 * parses (X)HTML into a DOM tree
-* renders approx. 90% of the HTML 4.0 tags in a reasonable way (e.g. < font color="#667788">, < center>, < h2>, works)
+* renders approx. 98% of the HTML 4.0 tags in a reasonable way (e.g. < font color="#667788">, < center>, < h2>, works)
 * makes <a> links clickable and processes them
 * loads <img>
 * loads <script> etc. asynchronously i.e. loads them as subresources
-* is prepared to handle <frame>
-* is prepared to handle <form>
+* loads CSS etc. asynchronously i.e. loads them as subresources
+* handles <frame>
+* handles <form>
+* handles <table> (if the NSTextView backend can handle)
 * has an ECMAScript engine that parses 90% of the syntax and evaluates expressions (missing are Statements and the native Objects including "document", "window", "event" etc.)
 
 Missing:
-* properly handle < table>, < ul> etc.
-* really process forms and POST results
 * properly compile and run <script>
 * completion of the ECMAScript engine
-* all CSS processing
+* properly parse and apply CSS
 
 == SWK Browser ==
 

@@ -5,6 +5,11 @@ Simply run:
 
 You cannot use SVN+SSH unless you are a developer, and have a username and SSH public key registered at gna.org. See below for more details. You cannot check out <tt>/devmodules</tt> unless you are a developer. <tt>/modules</tt> is the same as <tt>/devmodules</tt>, except the SVN external references work for anonymous SVN checkouts.
 
+== Developer GNUstep SVN Checkout ==
+
+Simply run: 
+ svn co svn+ssh://svn.gna.org/svn/gnustep/devmodules
+
 == Setting up Subversion for Developer Use ==
 
 The first thing you will want to do is setup the ssh access to svn.gna.org.  If you cannot type

@@ -1,8 +1,12 @@
+=== Jan 14, 2010 ===
+
+* '''[[Terminal.app]] 0.9.6 release'''
+This 0.9.6 is a maintenance release with bugfixes for services and preferences. It also features reversed display.
+
 === Dec 31, 2009 ===
 * '''[[Price.app]] 0.9.1 release''' (bug fix release for GNUstep)
 :([http://price.sourceforge.net/ Homepage]),
 :([https://sourceforge.net/projects/price/files/PRICE%20source/0.9.1/PRICE-0.9.1.tar.gz/download Source Download])
-
 
 === Dec 25, 2009 ===
 * '''[[Price.app]] 0.9.0 release'''

@@ -1,10 +1,10 @@
 {{Application|
 shortdescription = Terminal emulation. |
-currentversion = [ftp://ftp.it.debian.org/debian/pool/main/t/terminal.app/terminal.app_0.9.4+cvs20051125.orig.tar.gz 0.9.5] |
-releasedate =  May 25, 2009 |
+currentversion = [http://savannah.nongnu.org/download/gap/Terminal-0.9.6.tar.gz 0.9.6] |
+releasedate =  Jan 14, 2010 |
 license = GPL2 |
-overview = Terminal.app displays a console window. It also offers services to other apps using command line tools as backends (i.e. word counting, inserting date/time, looking up words with dict ...) |
-features =  |
+overview = Terminal is terminal emulator for GNUstep. Multiple windows, scroll buffer and all the expected features are present.  |
+features = Multiple It also offers services to other apps using command line tools as backends (i.e. word counting, inserting date/time, looking up words with dict ...)|
 maintainer = 
 * The GNUstep Application Project Team
 * Alexander Malmberg (Original author) |

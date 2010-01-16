@@ -3,7 +3,9 @@ shortdescription = FísicaLab.app is an educational application to solve physics
 currentversion = 0.1 |
 releasedate = March, 2009 |
 license = GPLv3 |
-overview = FísicaLab  |
+overview = 
+[[Image:Fisicalab.jpg|frame|FisicaLab solving an static problem]]
+FísicaLab consist in a chalkboard to set the problems and a palette with elements like mobiles, blocks, forces,... that let the user set the problems.   |
 features = FísicaLab can solve the fallowing problems
 * Kinematic of particles in 2D
 * Static of particles in 2D

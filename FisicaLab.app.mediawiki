@@ -14,6 +14,6 @@ maintainer = [mailto:german@xelalug.org Germán Arias] |
 relatedlinks = 
 * [http://www.nongnu.org/fisicalab/index.en.html FísicaLab's Official Web Site] |
 category = 
-[[Category: Science]]
-[[Category: Education]] 
+[[Category: Science Applications]]
+[[Category: Education Applications]] 
 }}

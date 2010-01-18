@@ -6,4 +6,4 @@ This page links all the [http://fosdem.org/ FOSDEM] (anualy Free and Open Source
 
 [http://oldwiki.gnustep.org/index.php?pagename=fosdem%202004 FOSDEM 2004]
 
-[FOSDEM_2010]
+[[FOSDEM_2010]]

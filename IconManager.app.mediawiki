@@ -1,0 +1,11 @@
+{{IconManager|
+shortdescription = IconManager is a tool to handle AppIcons and MiniWindows |
+currentversion = 0.1 |
+releasedate = 8 January, 2010  |
+license = GPL |
+overview = < ... > |
+features =  |
+maintainer = [mailto:german@xelalug.org Germán Arias] |
+relatedlinks = [http://www.gnustep.org/softwareindex/showdetail.php?app=103 IconManager on Software Index] |
+category = [[Category: Science Applications]]
+}}

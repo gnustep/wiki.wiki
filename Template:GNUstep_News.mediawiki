@@ -1,5 +1,10 @@
 === Jan 26, 2010 ===
 
+* '''[[LaternaMagica.app]] 0.2 release'''
+New keyboard shortcuts, improved usage with in-window menus, keyboard shortcuts, JPEG saving and bug fixes.
+:([http://gap.nongnu.org/laternamagica/index.html Homepage])
+
+
 * The schedule for the [[FOSDEM_2010#Schedule|FOSDEM 2010 talks and sessions]] is out and final.
 
 === Jan 14, 2010 ===

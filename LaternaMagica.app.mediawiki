@@ -1,13 +1,16 @@
 {{Application|
 shortdescription = '''LaternaMagica''' is an image viewer and slideshow application.
 LaternaMagica is an image viewer and slideshow application. |
-currentversion = [http://savannah.nongnu.org/download/gap/LaternaMagica-0.1.tar.gz 0.1] |
-releasedate =  Feb 11, 2008 |
+currentversion = [http://savannah.nongnu.org/download/gap/LaternaMagica-0.2.tar.gz 0.2] |
+releasedate =  Jan 26, 2010 |
 license = GPL 2.0 |
  |
 overview =
 LaternaMagica is a single-window image viewer application which is capable of switching to full-screen mode.
 LaternaMagica maintains its image list in a window and the user selects which image to display, making it easy to assemble a show from different source directories.
+
+=== 0.2 ===
+Improved keyboard shortcuts, works with in-window menus, JPEG saving.
 
 === 0.1 ===
 Initial release

@@ -1,6 +1,6 @@
 === Jan 26, 2010 ===
 
-* The schedule for the [[http://wiki.gnustep.org/index.php/FOSDEM_2010#Schedule|FOSDEM 2010 talks and sessions]] is out and final.
+* The schedule for the [[FOSDEM_2010#Schedule|FOSDEM 2010 talks and sessions]] is out and final.
 
 === Jan 14, 2010 ===
 

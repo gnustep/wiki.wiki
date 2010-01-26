@@ -1,4 +1,4 @@
-{{Application|
+{{Template|
 shortdescription = IconManager is a tool to handle AppIcons and MiniWindows |
 currentversion = [http://ftpmain.gnustep.org/pub/gnustep/contrib/IconManager-0.1.tar.gz 0.1] |
 releasedate = 8 January, 2010  |

@@ -1,3 +1,7 @@
+=== Jan 26, 2010 ===
+
+* The schedule for the [[http://wiki.gnustep.org/index.php/FOSDEM_2010#Schedule|FOSDEM 2010 talks and sessions]] is out and final.
+
 === Jan 14, 2010 ===
 
 * '''[[Terminal.app]] 0.9.6 release'''
@@ -18,7 +22,7 @@ This 0.9.6 is a maintenance release with bugfixes for services and preferences. 
 
 === Dec 15, 2009 ===
 
-The call for [[FOSDEM_2010#Call_for_participation|FOSDEM 2010 participation]] is out
+* The call for [[FOSDEM_2010#Call_for_participation|FOSDEM 2010 participation]] is out
 
 === Dec 10, 2009 ===
 

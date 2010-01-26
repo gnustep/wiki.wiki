@@ -1,4 +1,4 @@
-{{IconManager|
+{{Appliation|
 shortdescription = IconManager is a tool to handle AppIcons and MiniWindows |
 currentversion = 0.1 |
 releasedate = 8 January, 2010  |
@@ -11,5 +11,5 @@ features =  This tool let you
 * How these will be added. |
 maintainer = [mailto:german@xelalug.org Germán Arias] |
 relatedlinks = [http://www.gnustep.org/softwareindex/showdetail.php?app=103 IconManager on Software Index] |
-category = [[Category: Science Applications]]
+category = [[Category: Workspace Applications]]
 }}

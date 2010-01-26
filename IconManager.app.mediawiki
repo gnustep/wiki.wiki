@@ -1,4 +1,4 @@
-{{IconManager|
+{{Application|
 shortdescription = IconManager is a tool to handle AppIcons and MiniWindows |
 currentversion = 0.1 |
 releasedate = 8 January, 2010  |

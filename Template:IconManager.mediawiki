@@ -1,1 +1,15 @@
-
+{{IconManager|
+shortdescription = IconManager is a tool to handle AppIcons and MiniWindows |
+currentversion = 0.1 |
+releasedate = 8 January, 2010  |
+license = GPL |
+overview = [[Image:IconManagerXfce.jpg | frame | IconManager on Xfce]]
+This tool is useful on desktops that can't handle GNUstep AppIcons and MiniWindows. This package comes with an app called IMPreferences to configure the tool. |
+features =  This tool let you
+* Set the size of the icons
+* The position of icons and
+* How these will be added. |
+maintainer = [mailto:german@xelalug.org Germán Arias] |
+relatedlinks = [http://www.gnustep.org/softwareindex/showdetail.php?app=103 IconManager on Software Index] |
+category = [[Category: Science Applications]]
+}}

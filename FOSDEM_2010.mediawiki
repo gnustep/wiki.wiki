@@ -41,7 +41,7 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 |-
 | Nikolaus Schaller || Yes  || Yes  || Yes  || Yes  || mySTEP (embedded), Simple Web Kit || Louise hotel
 |-
-| Fred Kiefer || likely  || likely  || likely  || likely  ||  ||
+| Fred Kiefer || Yes  || Yes  || Yes  || Yes  ||  || Argus hotel
 |-
 | Richard Frith-Macdonald || Yes  || maybe  || Yes  || Yes  || GNUstep-base, server software ||
 |-

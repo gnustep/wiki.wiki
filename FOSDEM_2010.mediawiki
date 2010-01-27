@@ -45,7 +45,7 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 |-
 | Richard Frith-Macdonald || Yes  || maybe  || Yes  || Yes  || GNUstep-base, server software ||
 |-
-| Riccardo Mottola || likely  || maybe  || likely  || likely  ||  ||
+| Riccardo Mottola || No  || No  || No  || No  ||  ||
 |-
 | David Chisnall || likely  || maybe  || likely  || likely  || Etoile,libobjc,base ||
 |-

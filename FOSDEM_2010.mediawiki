@@ -100,31 +100,13 @@ We are looking for people who want to give a talk, moderate a discussion, hold a
 |-
 | colspan="5" style="background:#ddd;" | '''Sunday, Feb 07, 2009'''
 |-
-| 09:00 - 09:45 || GNUstep Developers || '''"GNUstep Developer's Meeting"'''
+| 09:00 - 10:15 || GNUstep Developers || '''"GNUstep Developer's Meeting"'''
 
 Meet the GNUstep developers face to face, discuss current afairs of GNUstep, share news about the latest development and plans on GNUstep, improve collaboration between the several GNUstep related projects
 
  || meeting, discussion || -
 |-
-| 09:45 - 10:15 || Nikolaus Schaller || '''"Simple WebKit: a simplified WebKit compatible implementation in pure Objective-C 1.0"'''
-
-Simple Webkit is a reimplementation of major parts of the WebKit Obj-C API (WebView, WebFrame etc.). Internally it uses pure Obj-C. This keeps requirements towards the compiler low (there isn't Obj-C++ support for all embedded architectures). Another simplification is that it is completely based on the rendering engine of NSAttributedString and NSTextView instead of having its own. This keeps the code and binaries small for a full (X)HTML 4 compatible WebView (approx. 1 MByte). The presentation describes the internal architecture and the status of CSS and JavaScript integration.
-
-|| status, architecture, demo, discussion || t.b.d.
-|-
-| 10:15 - 10:45 || Nikolaus Schaller || '''"Learnings from porting QuantumSTEP to different Linux Handhelds (e.g. Openmoko, BeagleBoard)"'''
-
-This talk will present recent experimental results from QuantumSTEP on several embedded devices. QuantumSTEP is a full mobile application suite (e.g. PIM, dialer, browser etc.). It is based on an experimental variant of GNUstep called mySTEP. Many optimizations have been applied to learn what has to be considered for embedded devices with tight memory and processing power constraints.
-
-|| demo, cross-compiler, performance, optimization, discussion || t.b.d.
-|-
-| 10:45 - 11:00 || Nikolaus Schaller || '''"ocpp-2.0: a preprocessor approach to translate Objective-C 2.0 extensions to Objective-C 1.0 for (older) platforms"'''
-
-With the introduction of OS X 10.5 Apple had defined an gcc-extension for Objective-C which brings many interesting features to the language: garbage collection, properties, synchronization, fast enumerations, dot-notation for getters and setters, code blocks, etc. Although Apple provides their extensions back to gcc, integration is slow because it has to be tested against all other gcc features and also needs special considerations for different target architectures. So let's dicsuss another approach: write a preprocessor that maps the new Obj-C 2.0 features back to any existing Obj-C 1.0 compiler (plus some library calls if needed). This should allow to faster follow new developments of the language. The talk offers for discussion a flex/bison grammar for Obj-C 2.0 and some strategies for translating the new features.
-
- || lightning talk, discussion || t.b.d.
-|-
-| 11:15 - 12:00 || Fred Kiefer (moderator) || '''"Towards GNUstep GUI 1.0: what we need to get there and how to achieve this within the next year."'''
+| 10:30 - 11:15 || Fred Kiefer (moderator) || '''"Towards GNUstep GUI 1.0: what we need to get there and how to achieve this within the next year."'''
 
 The GNUstep project has existed for 15 years now, still there was no 1.0
 release of the graphical framework. This may change within the current
@@ -133,6 +115,12 @@ This discussion will focus on the outstanding tasks for a 1.0 release of
 GNUstep gui and how they can be achieved.
 
  || moderated discussion || t.b.d.
+|-
+| 11:30 - 12:00 || Nikolaus Schaller || '''"Simple WebKit: a simplified WebKit compatible implementation in pure Objective-C 1.0"'''
+
+Simple Webkit is a reimplementation of major parts of the WebKit Obj-C API (WebView, WebFrame etc.). Internally it uses pure Obj-C. This keeps requirements towards the compiler low (there isn't Obj-C++ support for all embedded architectures). Another simplification is that it is completely based on the rendering engine of NSAttributedString and NSTextView instead of having its own. This keeps the code and binaries small for a full (X)HTML 4 compatible WebView (approx. 1 MByte). The presentation describes the internal architecture and the status of CSS and JavaScript integration.
+
+|| status, architecture, demo, discussion || t.b.d.
 |-
 | 12:15 - 12:45 || Quentin Mathé & David Chisnall || '''"Étoilé: Where it is, where it's going, why it isn't there yet."'''
 
@@ -194,6 +182,18 @@ GNUstep began life as an implementation of the OpenStep specification.  Now, the
 This session will begin with a short talk, covering the overall state of GNUstep from the perspective of a Cocoa programmer, followed by a short demo moving an example application from OS X to FreeBSD.
 
  || t.b.d. || t.b.d.
+|-
+| 17:00 - 17:15 || Nikolaus Schaller || '''"ocpp-2.0: a preprocessor approach to translate Objective-C 2.0 extensions to Objective-C 1.0 for (older) platforms"'''
+
+With the introduction of OS X 10.5 Apple had defined an gcc-extension for Objective-C which brings many interesting features to the language: garbage collection, properties, synchronization, fast enumerations, dot-notation for getters and setters, code blocks, etc. Although Apple provides their extensions back to gcc, integration is slow because it has to be tested against all other gcc features and also needs special considerations for different target architectures. So let's dicsuss another approach: write a preprocessor that maps the new Obj-C 2.0 features back to any existing Obj-C 1.0 compiler (plus some library calls if needed). This should allow to faster follow new developments of the language. The talk offers for discussion a flex/bison grammar for Obj-C 2.0 and some strategies for translating the new features.
+
+ || lightning talk, discussion || t.b.d.
+|-
+| '''canceled''' || Nikolaus Schaller || '''"Learnings from porting QuantumSTEP to different Linux Handhelds (e.g. Openmoko, BeagleBoard)"'''
+
+This talk will present recent experimental results from QuantumSTEP on several embedded devices. QuantumSTEP is a full mobile application suite (e.g. PIM, dialer, browser etc.). It is based on an experimental variant of GNUstep called mySTEP. Many optimizations have been applied to learn what has to be considered for embedded devices with tight memory and processing power constraints.
+
+|| demo, cross-compiler, performance, optimization, discussion || t.b.d.
 |}
 
 == Suggested Hotels ==

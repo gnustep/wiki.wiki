@@ -1,3 +1,7 @@
+=== Feb 03, 2010 ===
+
+* The schedule for the [[FOSDEM_2010#Schedule|FOSDEM 2010 talks and sessions]] had to be adjusted to accommodate a schedule overlap with the OpenMoko dev room.
+
 === Jan 26, 2010 ===
 
 * '''[[LaternaMagica.app]] 0.2 release'''

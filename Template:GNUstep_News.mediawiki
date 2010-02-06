@@ -1,3 +1,9 @@
+=== Feb 06, 2010 ===
+
+* '''[[GNUstep-Icons]] 1.1 released'''
+Expanded GNUstep Icon package available primarily increased file/mime type icons.  
+:([http://ftpmain.gnustep.org/pub/gnustep/contrib/gnustep-icons-1.1.tar.gz Download])
+
 === Feb 03, 2010 ===
 
 * The schedule for the [[FOSDEM_2010#Schedule|FOSDEM 2010 talks and sessions]] had to be adjusted to accommodate a schedule overlap with the OpenMoko dev room.

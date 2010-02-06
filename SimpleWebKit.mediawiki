@@ -12,9 +12,19 @@
 
 == Source Code ==
 
+svn co http://svn.gna.org/svn/gnustep/libs/simplewebkit/trunk
+
 svn+ssh://user@svn.gna.org/svn/gnustep/libs/simplewebkit/trunk
 
 http://svn.gna.org/viewcvs/gnustep/libs/simplewebkit/trunk
+
+== How to compile ==
+
+  mkdir SWK
+  cd SWK
+  svn co http://svn.gna.org/svn/gnustep/libs/simplewebkit/trunk
+  cd trunk
+  make
 
 == Status ==
 

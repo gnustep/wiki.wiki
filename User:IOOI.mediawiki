@@ -1,2 +1,3 @@
 === Activities ===
 *[http://wiki.gnustep.org/index.php/Special:Contributions/IOOI my recent contributions]
+*rewriting the [[User:IOOI/GNUstepSoftwareIndex|GNUstepSoftwareIndex]] using [[GNUstepWeb]]

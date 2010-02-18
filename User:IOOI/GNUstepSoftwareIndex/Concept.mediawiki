@@ -3,6 +3,9 @@
 ==Abstract==
 '''GNUstepSoftwareIndex is a News Feed with Archive (i.e. App-Store) for GNUstep related Software.'''
 
+==Licence==
+I propose to use the BSD licence since this GNUstepWeb application is also meant to be a starting point for other GNUstepWeb applications, even unfree one. One of the goals (beside function as a software index) is to kick start the use of GNUstepWeb. So we should impose as less as possible restrictions to users who want to use this application as a starting point. [[User:IOOI|IOOI]] 00:54, 19 February 2010 (CET)
+
 ==Proposed Features==
 * "home page" with latest news (or if you prefer other words: announcements, publications, entries, versions)
 : @[[User:Hns]]: should those "latest news" be automatically generated/derived from the entered data or do you have some editorial system in mind? I would opt for the automatically generated stuff. [[User:IOOI|IOOI]] 00:12, 19 February 2010 (CET)

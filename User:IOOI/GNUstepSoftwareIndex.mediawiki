@@ -1,0 +1,2 @@
+*[[User:IOOI/GNUstepSoftwareIndex/Concept|Concept]]: Discussion of the concept
+*[[User:IOOI/GNUstepSoftwareIndex/Data_Model|Data Model]]

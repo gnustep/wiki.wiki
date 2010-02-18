@@ -1,7 +1,11 @@
+'''''please sign your edit with four tildes (<nowiki> ~~~~</nowiki> )'''''
+
+==Abstract==
 '''GNUstepSoftwareIndex is a News Feed with Archive (i.e. App-Store) for GNUstep related Software.'''
 
-Features:
+==Proposed Features==
 * "home page" with latest news (or if you prefer other words: announcements, publications, entries, versions)
+** @[[User:Hns]]: should those "latest news" be automatically generated/derived from the entered data or do you have some editorial system in mind? I would opt for the automatically generated stuff. [[User:IOOI|IOOI]] 00:12, 19 February 2010 (CET)
 * searchable archive of all publications (this represents the App-Store aspect of SWI)
 * items can be tagged/labeled by categories as "Developer Tool", "Application", "Framework" etc.
 * links to older (and newer) versions of the same application are available

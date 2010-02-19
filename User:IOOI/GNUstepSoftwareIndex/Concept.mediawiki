@@ -9,12 +9,14 @@ I propose to use the BSD licence since this GNUstepWeb application is also meant
 ==Proposed Features==
 * "home page" with latest news (or if you prefer other words: announcements, publications, entries, versions)
 : @[[User:Hns]]: should those "latest news" be automatically generated/derived from the entered data or do you have some editorial system in mind? I would opt for the automatically generated stuff. [[User:IOOI|IOOI]] 00:12, 19 February 2010 (CET)
+: yes, they are just headlines generated from "App-Name", "Version Number", "Short Description" and "Publication Date". The concept is that the whole SWI is the "editorial system"...
 * searchable archive of all publications (this represents the App-Store aspect of SWI)
 * items can be tagged/labeled by categories as "Developer Tool", "Application", "Framework" etc.
 * links to older (and newer) versions of the same application are available
 * each News entry contains a lot of information e.g.
 ** App-Name
 ** version number
+** publication date
 ** author
 ** licence
 ** short description

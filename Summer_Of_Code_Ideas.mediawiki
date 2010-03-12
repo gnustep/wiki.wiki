@@ -10,11 +10,11 @@ If you find a topic that you want to work on, please apply directly through the 
 
 === General Improvements ===
 * Printing Support (make printing work consistantly. Test.)
-* MS Windows support (better integration in the MS Windows look and feel, especially the in-window-menu support, file dialogs, etc)
 * Finish input server [http://svn.gna.org/viewcvs/gnustep/libs/gui/branches/kazunobu_input_management/ support]
 * Finish project center
 * Revamp Objective-C garbage collection and make it compatible with the Apple implementation
 * Cross-compilation from GNU/Linux to embedded devices
+* Cross-compilation to GNU/Linux or Windows from Xcode.
 * [[GNUstepWeb]] (add script language support, etc)
 * [[SimpleWebKit]] help development (event handling, better renderer, parsing quirks)
 * Screen change support ... handle resizing of the screen etc.  It's now common to run in virtual machines or with multiple displays with different sizes, so we need to gracefully handle changes of screen size while an application is running.

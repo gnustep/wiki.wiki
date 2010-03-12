@@ -13,8 +13,6 @@ If you find a topic that you want to work on, please apply directly through the 
 Difficulty: Very High; Experience needed: Expert at C/C++ and Core* Apple libraries)
 
 == General Improvements ==
-
-
 === Finish input server ===
 * See [http://svn.gna.org/viewcvs/gnustep/libs/gui/branches/kazunobu_input_management/ this] for more information
 Difficulty: High; Required Experience: Objective-C, Cocoa

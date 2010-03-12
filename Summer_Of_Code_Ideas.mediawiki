@@ -5,8 +5,12 @@ In the list below you find the ideas that have been proposed as projects for the
 If you find a topic that you want to work on, please apply directly through the SoC page [http://code.google.com/soc/2008/]
 
 
-=== Porting ===
-* Port [http://developer.apple.com/opensource/internet/webkit.html WebKit] (using GCC 4.x with ObjC++ support).  The WebKit team is willing to help whoever wants to take on this project, please see [http://lists.gnu.org/archive/html/discuss-gnustep/2007-03/msg00290.html this email]. (Difficulty: Very High, Experience needed: Expert at C/C++ and Core* Apple libraries)
+== Porting ==
+=== Port [http://developer.apple.com/opensource/internet/webkit.html WebKit] (using GCC 4.x with ObjC++ support) ===  
+* The WebKit team is willing to help whoever wants to take on this project, please see [http://lists.gnu.org/archive/html/discuss-gnustep/2007-03/msg00290.html this email]. 
+* Implementation of CoreFoundation and CoreGraphics functions to support this
+* Implementation of WTF types in WebKit to interface with GNUstep
+Difficulty: Very High; Experience needed: Expert at C/C++ and Core* Apple libraries)
 
 == General Improvements ==
 === Printing Support ===

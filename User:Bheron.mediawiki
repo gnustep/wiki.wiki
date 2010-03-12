@@ -1,4 +1,4 @@
 Real Name: 
     Gregory John Casamento
 GNUstep involvement: 
-    Gorm maintainer/author, author of several key classes in AppKit
+    Gorm maintainer/author, GNUstep lead developer.

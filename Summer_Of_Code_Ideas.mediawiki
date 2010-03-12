@@ -13,12 +13,7 @@ If you find a topic that you want to work on, please apply directly through the 
 Difficulty: Very High; Experience needed: Expert at C/C++ and Core* Apple libraries)
 
 == General Improvements ==
-=== Printing Support ===
-* Make printing work consistently.
-** Alpha support in printing (Cairo?)
-** Printing issues on Windows 
-* Test printing on different platforms.
-Difficulty: Medium; Required Experience: Familiarity with postscript and Objective-C, willingness to learn about the GNUstep backend
+
 
 === Finish input server ===
 * See [http://svn.gna.org/viewcvs/gnustep/libs/gui/branches/kazunobu_input_management/ this] for more information

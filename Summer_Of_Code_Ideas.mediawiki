@@ -42,7 +42,7 @@ Difficulty: Medium; Required Experience: GCC
 
 === Cross-compilation to GNU/Linux or Windows from Xcode ===
 * Compilation of GCC for the target architecture and OS.
-* Compilation of standard libs for the target architecture
+* Compilation of standard libs for the target architecture and OS
 * Knowledge of how to build an SDK for Xcode
 * Compilation of GNUstep for target architecture and OS.
 Difficulty: Medium; Required Experience: GCC, Mac OS X

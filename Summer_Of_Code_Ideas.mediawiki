@@ -8,16 +8,55 @@ If you find a topic that you want to work on, please apply directly through the 
 === Porting ===
 * Port [http://developer.apple.com/opensource/internet/webkit.html WebKit] (using GCC 4.x with ObjC++ support).  The WebKit team is willing to help whoever wants to take on this project, please see [http://lists.gnu.org/archive/html/discuss-gnustep/2007-03/msg00290.html this email]. (Difficulty: Very High, Experience needed: Expert at C/C++ and Core* Apple libraries)
 
-=== General Improvements ===
-* Printing Support (make printing work consistantly. Test.) (Difficulty: Medium, Required Experience: Familiarity with postscript and Objective-C, willingness to learn about the GNUstep backend)
-* Finish input server [http://svn.gna.org/viewcvs/gnustep/libs/gui/branches/kazunobu_input_management/ support]
-* Finish project center
-* Revamp Objective-C garbage collection and make it compatible with the Apple implementation
-* Cross-compilation from GNU/Linux to embedded devices
-* Cross-compilation to GNU/Linux or Windows from Xcode.
-* [[GNUstepWeb]] (add script language support, etc)
-* [[SimpleWebKit]] help development (event handling, better renderer, parsing quirks)
-* Screen change support ... handle resizing of the screen etc.  It's now common to run in virtual machines or with multiple displays with different sizes, so we need to gracefully handle changes of screen size while an application is running.
+== General Improvements ==
+=== Printing Support ===
+* Make printing work consistently.
+** Alpha support in printing (Cairo?)
+** Printing issues on Windows 
+* Test printing on different platforms.
+Difficulty: Medium; Required Experience: Familiarity with postscript and Objective-C, willingness to learn about the GNUstep backend
+
+=== Finish input server ===
+* See [http://svn.gna.org/viewcvs/gnustep/libs/gui/branches/kazunobu_input_management/ this] for more information
+Difficulty: High; Required Experience: Objective-C, Cocoa
+
+=== Finish Project Center ===
+* Improve integrated editor to have better support for tabs and emacs/vi like editing
+* Improve built-in debugger support on Windows and other platforms aside from Linux
+* Correct issues which exist on Windows such as:
+** make executable cannot be located unless the user changes it in PC directly.
+Difficulty: Medium; Required Experience: Objective-C, Cocoa
+
+=== Revamp Objective-C garbage collection and make it compatible with the Apple implementation ===
+* Help finish implementation of Garbage Collection in the libobjc2 runtime (tracing is the only thing left to do, per David Chisnall)
+Difficulty: High; Required Experience: C
+
+=== Cross-compilation from GNU/Linux to embedded devices ===
+* Compilation of GCC for the target architecture
+* Compilation of GNUstep frameworks for target architecture
+Difficulty: Medium; Required Experience: GCC
+
+=== Cross-compilation to GNU/Linux or Windows from Xcode ===
+* Compilation of GCC for the target architecture and OS.
+* Compilation of standard libs for the target architecture
+* Knowledge of how to build an SDK for Xcode
+* Compilation of GNUstep for target architecture and OS.
+Difficulty: Medium; Required Experience: GCC, Mac OS X
+
+=== [[GNUstepWeb]] ===
+* add script language support, etc
+Difficulty: Medium; Required Experience: Web Development, Cocoa/ObjC
+
+=== [[SimpleWebKit]] ===
+* help fix the following things: 
+** event handling
+** better renderer
+** parsing quirks
+Difficulty: Medium; Required Experience: Cocoa/ObjC
+
+=== Screen change support ===
+* handle resizing of the screen etc.  It's now common to run in virtual machines or with multiple displays with different sizes, so we need to gracefully handle changes of screen size while an application is running.
+Difficulty: Medium; Required Experience: Cocoa/ObjC
 
 === AppKit (GUI) ===
 * Complete theming support ... go through each control in the gui and make sure it draws itself using the theming engine, adding methods to the theming engine as required. Update/improve Thematic.app to match by providing wysiwyg editine/cretion of themes for each control.

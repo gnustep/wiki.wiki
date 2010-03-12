@@ -85,7 +85,7 @@ Difficulty: Medium; Required Experience: Cocoa/ObjC
 * Implement CoreFoundation on Base
 * Now that Apple have XML based keyed coding, implement a version of Distributed Objects to talk directly to Apple applications (Nicolaus has done some work towards this in mySTEP).
 
-=== Core Data ===
+== Core Data ==
 * Saso Kiselkov started implementing this [http://gscoredata.nongnu.org/ framework] and now hosted here [http://svn.gna.org/viewcvs/gnustep/libs/gscoredata/] as part of GNUstep. However, NSManagedObjectContext & NSPersistentStoreCoordinator have yet to be tackled according to his web page. Presumably NSPersistentDocument also needs to be implemented.
 * DataBuilder.app needs some final graphics improvements. And, should become able to read and write model files from Xcode.
 

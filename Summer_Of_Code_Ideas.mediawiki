@@ -98,13 +98,19 @@ Difficulty: Medium; Required Experience: Cocoa/ObjC
 
 * Debug and Complete FlexiSheet, making sure it works on Cocoa as expected and noting incompatibilities with GNUstep. Those should be either fixed for both platforms (FlexiSheet portability of code improvement) or noted as a bug or missing feature in GNUstep.
 ** printing
-** formatting
-** undo
-* implement (Extract from Addresses) an iSync compatible framework, its corresponding management application and then integrating it with AddressBook (which already has part of such framework). The goal would be to have synchronization of Addresses (but in future, perhaps calendar, Vespucci bookmarks) gnustep to gnustep, gnustep to mac and gnustep to .Mac/MobileMe by having such account.
+** cell formatting
+** improved undo
+** searching
+
+* implementation (Extract from Addresses) of an iSync compatible framework, its corresponding management application and then integrating it with AddressBook (which already has part of such framework). The goal would be to have synchronization of Addresses (but in future, perhaps calendar, Vespucci bookmarks) gnustep to gnustep, gnustep to mac and gnustep to .Mac/MobileMe by having such account.
 * porting of Applications from OpenStep or Cocoa abandonware. This needs to be checked on application-per-application: License and dependencies can be a problem as defining the scope of the project well.
+
 * Some miscellaneous applications that run a Cocoa GUI could be ported to GNUstep:
 ** ''Vim GUI'' : at least two cocoa-based gui projects already exist - [http://www.ohloh.net/p/vim-cocoa vim-cocoa] and [http://macvim.org/OSX mac-vim]
-** [http://www.videolan.org/vlc VLC media player] : a Cocoa based interface exists for VLC.
+** [http://www.videolan.org/vlc VLC media player] : a Cocoa based interface exists for VLC
+** propose your own
+
+* for more ideas check [http://gap.nongnu.org/developers/wishlist.html GAP wishlist]
 
 
 

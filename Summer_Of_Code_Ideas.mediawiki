@@ -51,6 +51,9 @@ Difficulty: Medium; Required Experience: Web Development, Cocoa/ObjC
 ** parsing quirks
 Difficulty: Medium; Required Experience: Cocoa/ObjC
 
+* NSTextTable implementation in -gui and debugging of SWK against it (and Cocoa's reference) for the display of HTML tables
+Difficulty: Medium to High; Access to Mac preferred for comparison of Table behaviour.
+
 === Screen change support ===
 * handle resizing of the screen etc.  It's now common to run in virtual machines or with multiple displays with different sizes, so we need to gracefully handle changes of screen size while an application is running.
 Difficulty: Medium; Required Experience: Cocoa/ObjC

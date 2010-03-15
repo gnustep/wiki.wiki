@@ -105,7 +105,7 @@ Difficulty: Medium; Required Experience: Cocoa/ObjC
 * Some miscellaneous applications that run a Cocoa GUI could be ported to GNUstep:
 ** ''Vim GUI'' : at least two cocoa-based gui projects already exist - [http://www.ohloh.net/p/vim-cocoa vim-cocoa] and [http://macvim.org/OSX mac-vim]
 ** [http://www.videolan.org/vlc VLC media player] : a Cocoa based interface exists for VLC.
-** ''[http://www.sbrain.org/nethack3d NetHack3D]'' is a Cocoa port of [http://www.nethack.org NetHack] with 3D graphics.
+
 
 
 

@@ -18,6 +18,8 @@ Take a look at Étoilé [http://etoileos.com/dev/projects/ Open Projects page].
 
 === Mentors ===
 
+* Nicolas Roard
+* Adam Fedor
 * Quentin Mathé
 * David Chisnall
 * Fred Kiefer

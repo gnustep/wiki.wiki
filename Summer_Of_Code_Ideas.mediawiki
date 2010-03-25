@@ -104,6 +104,8 @@ Difficulty: Medium; Required Experience: Cocoa/ObjC
 * implementation (Extract from Addresses) of an iSync compatible framework, its corresponding management application and then integrating it with AddressBook (which already has part of such framework). The goal would be to have synchronization of Addresses (but in future, perhaps calendar, Vespucci bookmarks) gnustep to gnustep, gnustep to mac and gnustep to .Mac/MobileMe by having such account.
 * porting of Applications from OpenStep or Cocoa abandonware. This needs to be checked on application-per-application: License and dependencies can be a problem as defining the scope of the project well.
 
+* Implement a Dictionary tool based on dict.leo.org
+
 * Some miscellaneous applications that run a Cocoa GUI could be ported to GNUstep:
 ** ''Vim GUI'' : at least two cocoa-based gui projects already exist - [http://www.ohloh.net/p/vim-cocoa vim-cocoa] and [http://macvim.org/OSX mac-vim]
 ** [http://www.videolan.org/vlc VLC media player] : a Cocoa based interface exists for VLC

@@ -23,6 +23,6 @@ Take a look at Étoilé [http://etoileos.com/dev/projects/ Open Projects page].
 * Quentin Mathé
 * David Chisnall
 * Fred Kiefer
-* Riccado Mottola
+* Riccardo Mottola
 
 [[Category:Summer Of Code]]

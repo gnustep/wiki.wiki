@@ -42,6 +42,12 @@ To do the latter, simply type:
 
 and follow the prompts, and when it prompts for a new passphrase, simply hit enter.
 
+=== Windows notes ===
+
+In theory you should be able to check out a developer copy of GNUstep using TortiseSVN along with pagent (part of PuTTY) - however, no matter what I tried, TortiseSVN won't stop asking for my private key password.
+
+Instead I installed openssh using cygwin, and set it us as described above. This works well, the only annoyance is you have to keep a cygwin shell open for doing svn operations.
+
 == Some background on repository layout ==
 
 To familiarize yourself with the layout, I would recommend looking at the [http://svn.gna.org/viewcvs/gnustep/ web-access to svn]

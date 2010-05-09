@@ -1,7 +1,7 @@
 === May 10 2010 ===
 * '''GNUstep [[Make]]  2.4.0 stable release'''
 : ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-make-2.4.0.tar.gz Download Make])
-* '''GNUstep [[Base]]  1.20.0 unstable release'''
+* '''GNUstep [[Base]]  1.20.0 stable release'''
 : ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-base-1.20.0.tar.gz Download Base])
 
 === Feb 06, 2010 ===

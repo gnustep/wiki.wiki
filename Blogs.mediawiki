@@ -5,10 +5,6 @@ Here is the list of blogs concerning GNUstep and blogs of GNUstep people:
 ! Description
 ! Owner (#gnustep IRC nick)
 |-
-| [http://camaelon.blogspot.com/ Random thoughts of a Camaelon]
-| programming stuff, free software and gnustep things
-| Nicolas Roard (rIO)
-|-
 | [http://heronsperch.blogspot.com/ Heron's Perch]
 | Mostly Apple, GNUstep and stuff about me personally
 | Gregory Casamento (bheron)
@@ -28,4 +24,8 @@ Here is the list of blogs concerning GNUstep and blogs of GNUstep people:
 | [http://multixden.blogspot.com/ The Art is Long]
 | The Den of Multix (aka grey gandalf)
 | Riccardo  (grey_gandalf)
+|-
+| [http://camaelon.blogspot.com/ Random thoughts of a Camaelon]
+| programming stuff, free software and gnustep things
+| Nicolas Roard (rIO)
 |}

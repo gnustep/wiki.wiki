@@ -1,3 +1,7 @@
+=== May 18 2010 ===
+* '''[[Gorm]]  1.2.12 release'''
+: ([http://www.gnustep.org/experience/Gorm.html More Information])
+
 === May 13 2010 ===
 * '''GNUstep [[Startup]]  0.25.0 release'''
 : ([http://www.gnustep.org/experience/Startup.html More Information])

@@ -1,3 +1,8 @@
+=== May 25, 2010 ===
+
+* '''[[Terminal.app]] 0.9.7 release'''
+This 0.9.7 is a maintenance release which guarantees compilation on the latest GNUstep release and contains some minor code cleaning.
+
 === May 20 2010 ===
 * '''[[IconManager.app]]  0.2 release'''
 : ([ftp://ftp.gnustep.org/pub/gnustep/contrib/IconManager-0.2.tar.gz Download here])

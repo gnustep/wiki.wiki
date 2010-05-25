@@ -1,7 +1,7 @@
 {{Application|
 shortdescription = Terminal emulation. |
-currentversion = [http://savannah.nongnu.org/download/gap/Terminal-0.9.6.tar.gz 0.9.6] |
-releasedate =  Jan 14, 2010 |
+currentversion = [http://savannah.nongnu.org/download/gap/Terminal-0.9.7.tar.gz 0.9.7] |
+releasedate =  May 25, 2010 |
 license = GPL2 |
 overview = Terminal is terminal emulator for GNUstep. Multiple windows, scroll buffer and all the expected features are present.  |
 features = Multiple It also offers services to other apps using command line tools as backends (i.e. word counting, inserting date/time, looking up words with dict ...)|

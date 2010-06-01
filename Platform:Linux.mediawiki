@@ -21,7 +21,7 @@ apt will also suggest a lot of apps to install.
 === Install from source: Dependencies ===
 If you want to compile from source install the following [[Dependencies]] packages (applies to both Debian and Ubuntu):
 
-<tt>gobjc, libx11-dev, libx11-xft, libxmu-dev, libtiff4-dev, libpng12-dev, libungif4-dev, libart-2.0-dev, libxml2-dev, libxslt1-dev, libssl-dev, libgmp3-dev, libffcall1-dev</tt> (universe), and <tt>svn</tt> if you want to download the svn version.
+<tt>gobjc, libx11-dev, libx11-xft, libxmu-dev, libtiff4-dev, libpng12-dev, libungif4-dev, libart-2.0-dev, libxml2-dev, libxslt1-dev, libssl-dev, libgmp3-dev, libffcall1-dev, libcairo2-dev</tt> (universe), and <tt>svn</tt> if you want to download the svn version.
 
 Optional: <tt>libaspell-dev</tt> for [[GSspell.service]]
 

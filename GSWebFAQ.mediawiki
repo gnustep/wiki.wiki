@@ -1,0 +1,15 @@
+=== Problems with encoding ===
+
+WO 4 uses 8-bit ISO Latin 1 encoding and WO 5 uses an 8-bit representation of Unicode characters (NSUTF8StringEncoding).
+Our code uses <pre> [NSString  defaultCStringEncoding]; </pre> as default. One way of changing the encoding in your application is to call
+
+<pre>
+[WOMessage setDefaultEncoding: NSUTF8StringEncoding];
+</pre>
+
+before you begin generating pages.
+
+----
+
+[[Category:GNUstepWeb]]
+[[Category:Development]]

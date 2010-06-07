@@ -2,7 +2,8 @@
 Using the binary [http://www.gnustep.org/experience/Windows.html installer] (created using Nullsoft's [http://nsis.sourceforge.net/Main_Page NSIS]) is the easiest way to get the GNUstep development libraries to your PC.
 
 == Install instructions ==
-* Download installers from [ftp://ftp.gnustep.org/pub/gnustep/binaries/windows the ftp site] (i.e. gnustep-system-0.X.X-setup.exe + gnustep-core-0.X.X-setup.exe) and run them.
+* Download installers from [ftp://ftp.gnustep.org/pub/gnustep/binaries/windows the ftp site] (i.e. gnustep-msys-system-0.X.X-setup.exe + gnustep-core-0.X.X-setup.exe) and run them.
+* Also download gnustel-devel-X.X.X-setup.exe if you want to compile applications.
 * select install binaries
 Now you have an MSYS environment (minimal GNU with shell and basic programs). You can start the shell via "Start &rarr; Programs &rarr; GNUstep &rarr; Shell" and begin programming.
 

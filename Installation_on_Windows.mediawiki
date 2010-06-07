@@ -16,6 +16,14 @@ alternatively download the gnustep-example package from [ftp://ftp.gnustep.org/p
 </small>
 Have much fun!
 
+== Installer Troubleshooting ==
+
+# I installed gnustep-msys-system and tried to start Shell, but nothing happened (or I got an error).
+There could be a number of issues here
+* Try to reinstall (uninstall gnustep-msys-system and install again)
+* Do you have a previous CYGWIN install? Remove it and any CYGWIN environment variable
+* You might need to rebase the msys.dll.  Instructions coming soon...
+
 = Install Windows GNUstep Manually =
 Building and installing GNUstep on windows is a "lengthy but painless process." Below is the detailed recipe.
 

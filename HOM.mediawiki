@@ -39,7 +39,7 @@ Now let's see how to use HOM methods on that array and what the results will be:
 Returns members of the array if they respond YES to the argument message -- which necessarily returns a BOOL.
 
   NSArray *array2 = [[array select] hasPrefix: @"t"];
-  NSLog([array2 description]);
+  NSLog(@"%@", array2);
 
 This will give us all numbers starting with a ''t''
 
@@ -50,7 +50,7 @@ This will give us all numbers starting with a ''t''
 The inverse of ''-select''; it returns the elements responding NO.
 
   NSArray *array3 = [[array2 reject] hasSuffix: @"e"];
-  NSLog([array3 description]);
+  NSLog(@"%@", array3);
 
 will return all numbers in ''array2'' that do '''not''' end with an ''e''
 
@@ -61,7 +61,7 @@ will return all numbers in ''array2'' that do '''not''' end with an ''e''
 Executes the argument message and returns an array of the responses to the argument message.
 
   NSArray *array4 = [[array3 collect] stringByAppendingString: @" books"];
-  NSLog([array4 description]);
+  NSLog(@"%@", array4);
 
 will add ''books'' to all objects in ''array3''
 
@@ -73,7 +73,7 @@ Executes the argument message.
 
   NSArray *array5 = [[array collect] mutableCopy];
   [[array5 do] appendString: @" eggplants"];
-  NSLog([array5 description]);
+  NSLog(@"%@", array5);
 
 will create a mutable copy of ''array'' and append ''eggplants'' to each object.
 

@@ -42,11 +42,17 @@ To do the latter, simply type:
 
 and follow the prompts, and when it prompts for a new passphrase, simply hit enter.
 
-=== Windows notes ===
+=== Subversion on Windows ===
 
-In theory you should be able to check out a developer copy of GNUstep using TortiseSVN along with pagent (part of PuTTY) - however, no matter what I tried, TortiseSVN won't stop asking for my private key password.
+[http://tortoisesvn.tigris.org/ TortiseSVN] is the preferred Subversion client on Windows.
 
-Instead I installed openssh using cygwin, and set it us as described above. This works well, the only annoyance is you have to keep a cygwin shell open for doing svn operations.
+For developers checking out devmodules, follow these instructions to get your system to remember your private key password (see the sections "PuTTY Configuration" and Pageant and "TortoiseSVN Usage").
+
+http://matttrent.com/blog/2005/aug/21/how-use-ssh-agent-windows-tortoisesvn/
+
+You will need the tools Putty, Puttygen, and Pageant from [http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html].
+
+Subversion could also be obtained from Cygwin, however the Cygwin subversion client is currently broken for me (and less convenient than TortiseSVN.)
 
 == Some background on repository layout ==
 

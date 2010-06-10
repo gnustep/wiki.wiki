@@ -1,3 +1,6 @@
+=== Jun 8 2010 ===
+* [http://gap.nongnu.org/graphos/index.html Graphos] 0.1 released.
+
 === Jun 2 2010 ===
 * [http://gap.nongnu.org/batmon/index.html BatMon] 0.5 released. Support for ACPI information in /sys.
 

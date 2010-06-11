@@ -64,9 +64,13 @@ Unlike Apple's non-fragile ABI, it is possible to mix code compiled for our frag
 === Can I use Apple's Runtime APIs? ===
 -------------------------------
 
+You not only can, but should!
+
 With OS X 10.5, Apple introduced a new set of APIs for interacting with the runtime.  These hid the implementation details - previously all public - behind a set of public functions, implemented on both the modern and legacy runtimes.
 
 These functions are supported by the GNUstep runtime and can also be used with the GCC runtime if you link against Étoilé's ObjectiveC2 framework.
+
+From release 1.20.0 of the base library onwards the new runtime APIs are built in to the GNUstep base library (the Étoilé ObjectiveC2 framework is incorporated into base and extended/improved) so that the new APIs can be used with both old and new runtimes.
 
 === What About Garbage Collection? ===
 ------------------------------

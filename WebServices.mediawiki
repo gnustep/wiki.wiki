@@ -1,7 +1,7 @@
 {{stub}}
 
 {{Framework|
-shortdescription = Framework for a GNUstep program to interact with WebServices |
+shortdescription = Framework for a GNUstep program to interact with web services |
 
 currentversion = [ftp://ftp.gnustep.org/pub/gnustep/libs/WebServices-0.4.0.tar.gz 0.4.0] |
 

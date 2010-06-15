@@ -1,0 +1,22 @@
+{{stub}}
+
+{{Framework|
+shortdescription = Framework for a GNUstep program to interact with WebServices |
+
+currentversion = [ftp://ftp.gnustep.org/pub/gnustep/libs/WebServices-0.4.0.tar.gz 0.4.0] |
+
+releasedate = Jun 14, 2010 |
+
+license = LGPL |
+
+overview = <add overview> |
+
+features = 
+* XRPC and SOAP|
+
+maintainer = Richard Frith-Macdonald |
+
+relatedlinks = |
+
+category = [[Category:Networking Frameworks]]
+}}

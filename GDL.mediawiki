@@ -61,6 +61,7 @@ If you identify something that you need, please let us know at or even better ge
 === Maintainer ===
 
 * [mailto:ayers@fsfe.org David Ayers]
+* [mailto:dave@turbocat.de David Wetzel]
 * [mailto:ratmice@gmail.com Matt Rice]
 
 [[Category:Database Frameworks]]

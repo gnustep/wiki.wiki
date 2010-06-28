@@ -1,5 +1,3 @@
 '''David Wetzel'''
 
 '''E-mail''': dave at turbocat dot de
-
-'''Voice''': +49 33056 82834 (Central Europe)

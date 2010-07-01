@@ -1,3 +1,7 @@
+=== Jun 30 2010 ===
+* [[GWorkspace.app]] 0.8.8 released.
+Bug fixes, portability issues, improved build system, code cleanup.
+
 === Jun 14 2010 ===
 * [[WebServices]] 0.4 released.
 

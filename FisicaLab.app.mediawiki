@@ -1,6 +1,6 @@
 {{Application|
 shortdescription = FísicaLab.app is an educational application to solve physics problems. This application needs GSL (GNU Scientific Library) |
-currentversion = 0.2 |
+currentversion = [http://mirror.its.uidaho.edu/pub/savannah/fisicalab/FisicaLab-0.2.tar.gz 0.2] |
 releasedate = 6 July, 2010 |
 license = GPLv3 |
 overview = 

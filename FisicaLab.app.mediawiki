@@ -1,18 +1,21 @@
 {{Application|
 shortdescription = FísicaLab.app is an educational application to solve physics problems. This application needs GSL (GNU Scientific Library) |
-currentversion = 0.1 |
-releasedate = March, 2009 |
+currentversion = 0.2 |
+releasedate = 6 July, 2010 |
 license = GPLv3 |
 overview = 
-[[Image:Fisicalab.jpg|frame|FisicaLab solving an static problem]]
+[[Image:FisicaLabXfceEng1.png|frame|FisicaLab solving an dynamic problem]]
 FísicaLab consist in a chalkboard to set the problems and a palette with elements like mobiles, blocks, forces,... that let the user set the problems.   |
 features = FísicaLab can solve the fallowing problems
-* Kinematic of particles in 2D
-* Static of particles in 2D
-* Dynamic of particles in 2D |
+* Kinematic of particles in 2D.
+* Kinematic of particles, circular motin, in 2D.
+* Static of particles in 2D.
+* Static of rigid bodies in 2D.
+* Dynamic of particles in 2D.
+* Heat, calorimetry, ideal gas and expansion. |
 maintainer = [mailto:german@xelalug.org Germán Arias] |
 relatedlinks = 
-* [http://www.nongnu.org/fisicalab/index.en.html FísicaLab's Official Web Site] |
+* [http://www.nongnu.org/fisicalab/ FísicaLab's Official Web Site] |
 category = 
 [[Category: Science Applications]]
 [[Category: Education Applications]] 

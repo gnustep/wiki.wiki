@@ -1,3 +1,6 @@
+=== Jul 6 2010 ===
+* [http://www.nongnu.org/fisicalab/ FisicaLab 0.2] released. This is an educational application to solve physic problems.
+
 === Jun 30 2010 ===
 * [[GWorkspace.app]] 0.8.8 released.
 Bug fixes, portability issues, improved build system, code cleanup.

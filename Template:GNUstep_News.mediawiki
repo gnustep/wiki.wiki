@@ -1,3 +1,8 @@
+=== Jul 15 2010 ===
+New installers for [http://www.gnustep.org/experience/Windows.html Windows]:
+* [http://ftpmain.gnustep.org/pub/gnustep/binaries/windows/gnustep-msys-system-0.25.1-setup.exe gnustep-msys-system-0.25.1-setup.exe]
+* [http://ftpmain.gnustep.org/pub/gnustep/binaries/windows/gnustep-devel-1.1.1-setup.exe gnustep-devel-1.1.1-setup.exe]
+
 === Jul 6 2010 ===
 * [http://www.nongnu.org/fisicalab/ FisicaLab 0.2] released. This is an educational application to solve physic problems.
 

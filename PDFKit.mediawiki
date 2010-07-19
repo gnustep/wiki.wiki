@@ -1,0 +1,12 @@
+{{Framework|
+shortdescription = A Framework for accessing and rendering PDF content. |
+currentversion = [http://savannah.nongnu.org/download/gap/PDFKit-0.9.tar.gz 0.9] |
+releasedate = July 18, 2010 |
+license = GPL2 |
+overview = PDFKit is a wrapper over the [http://www.foolabs.com/xpdf/ xpdf] library v. 3.0.2.
+
+It is used by GWorkspace for the PDF content inspector. |
+maintainer = * GNUstep Application Team |
+relatedlinks = [http://www.foolabs.com/xpdf xpdf] |
+category = [[Category:Graphics Frameworks]] 
+}}

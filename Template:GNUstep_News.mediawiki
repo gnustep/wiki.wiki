@@ -1,3 +1,6 @@
+=== Jul 18 2010 ===
+* [[PDFKit]] new 0.9.0 release
+
 === Jul 15 2010 ===
 New installers for [http://www.gnustep.org/experience/Windows.html Windows]:
 * [http://ftpmain.gnustep.org/pub/gnustep/binaries/windows/gnustep-msys-system-0.25.1-setup.exe gnustep-msys-system-0.25.1-setup.exe]

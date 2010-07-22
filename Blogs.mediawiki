@@ -28,4 +28,8 @@ Here is the list of blogs concerning GNUstep and blogs of GNUstep people:
 | [http://camaelon.blogspot.com/ Random thoughts of a Camaelon]
 | programming stuff, free software and gnustep things
 | Nicolas Roard (rIO)
+|-
+|[http://gnustep.wordpress.com/ GNUstep en Español!]
+| guías, noticias, blog del creador de FisicaLab
+| German Arias (unknown)
 |}

@@ -1,3 +1,9 @@
+=== Jan 26, 2010 ===
+
+* '''[[LaternaMagica.app]] 0.3 release'''
+User interface improvements, massive export tool.
+:([http://gap.nongnu.org/laternamagica/index.html Homepage])
+
 === Aug 09 2010 ===
 * [[Price.app]] 1.0.0 release
 

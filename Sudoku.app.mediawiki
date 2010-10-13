@@ -20,7 +20,7 @@ You can input external sudokus for solution.|
 maintainer=
 * [mailto:markoriedelde@yahoo.de Marko Riedel] |
 
-related links= |
+relatedlinks= |
 
 category=[[Category:Games Applications]]
 }}

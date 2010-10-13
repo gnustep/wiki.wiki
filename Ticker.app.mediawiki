@@ -4,7 +4,7 @@
 
 shortdescription = An RSS monitor for RSS and Atom feeds that lets you monitor many feeds at once and supports feed access through a web (HTTP) proxy. |
 
-currentversion = [http://www.gnustep.it/marko/Ticker/Ticker.tgz 0.1] |
+currentversion = [http://wiki.gnustep.org/images/c/cd/Ticker-0.1.tar.gz 0.1] |
 
 releasedate = Apr 7, 2006 |
 
@@ -16,8 +16,7 @@ features = < ... > |
 
 maintainer = [mailto:markoriedelde@yahoo.de Marko Riedel] |
 
-relatedlinks = 
-* [http://www.gnustep.it/marko/Ticker/index.html Official Page] |
+relatedlinks = |
 
 category = [[Category:Network Applications]]
 }}

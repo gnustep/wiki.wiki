@@ -1,9 +1,9 @@
 {{stub}}
 
 {{Application|
-shortdescription=Sudoku solver and generator. |
+shortdescription= [[Image:Sudoku.png|frame|Sudoku on Gnome]] | Sudoku solver and generator. |
 
-currentversion=[http://www.gnustep.it/marko/Sudoku/Sudoku6.tgz 0.6] |
+currentversion=[http://wiki.gnustep.org/images/d/d5/Sudoku-0.6.tar.gz 0.6] |
 
 releasedate=August 02, 2007 |
 
@@ -20,8 +20,7 @@ You can input external sudokus for solution.|
 maintainer=
 * [mailto:markoriedelde@yahoo.de Marko Riedel] |
 
-relatedlinks=
-* [http://www.gnustep.it/marko/Sudoku/index.html Official Page] |
+related links= |
 
 category=[[Category:Games Applications]]
 }}

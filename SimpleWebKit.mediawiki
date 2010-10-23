@@ -58,6 +58,8 @@ These are
  
 We have compiled Simple WebKit and SWK Browser with Cocoa so that it runs natively on a Mac.
 
+SWK Browser has been ported to GNUstep as well and runs using NIB loading without any additional code change.
+
 Download it here: [http://www.quantum-step.com/download/SWKBrowser.app.zip]
 
 == Screenshots ==

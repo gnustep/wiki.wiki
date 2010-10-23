@@ -10,9 +10,17 @@ license =  GPLv2 or later|
 overview = Vespucci is a browser for the World Wide Web. |
 
 features =
+
+* multiple-document support, with recend document list
+* standard back/forward buttons
+* bookmars, in Safar-compatible format (it can read safari bookmarks directly)
+* Workspace integration
+* webloc link file support (just copy over the file from Mac)
+* Open URL service
+
 Vespucci can be built against Apple's WebKit (currently on Macintosh only) and against GNUstep's [[SimpleWebKit]] |
 
-maintainer = riccardo@kaffe.org |
+maintainer = rmottola@users.sf.net |
 
 relatedlinks = 
 * [http://gap.nongnu.org/vespucci/index.html Vespucci in GAP] |

@@ -33,6 +33,8 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 |-
 | Lars S.-Helldorf || Yes  || Yes  || Yes  || Yes  || event organizer || t.b.d.
 |-
+| Nikolaus Schaller || Yes || ? || Yes || Yes || QuantumSTEP || t.b.d.
+|-
 | t.b.d. || t.b.d. || t.b.d. || t.b.d. || t.b.d. || t.b.d. ||
 |}
 

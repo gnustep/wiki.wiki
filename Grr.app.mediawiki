@@ -2,13 +2,16 @@
 
 shortdescription = Grr is a RSS Reader application |
 
-currentversion = [http://www.unix-ag.uni-kl.de/~guenther/gnustep/downloads/grr/Grr-0.8-beta-Feb-22-2007.tar.bz2 0.8beta-07-02-22]|
+currentversion = [http://savannah.nongnu.org/download/gap/Grr-0.9.0.tar.gz 0.9.0]|
 
-releasedate = feb 22 2007 |
+releasedate = Nov 01 2010 |
 
 license = GPL |
 
-overview = Grr is a reader for RSS news feeds. It is part of the Étoilé project. |
+overview = Grr is a reader for RSS news feeds. It(since version 0.9.0) is part of the GNUstep Application project. Previous versions were part of Étoilé. 
+
+Grr depends on RSSkit, the latest version of which is [http://savannah.nongnu.org/download/gap/RSSKit-0.3.tar.gz 0.3.0].
+|
 
 features = From the website:
 * Parsing RSS Feeds
@@ -22,11 +25,15 @@ features = From the website:
 * Managing (Adding, removing) feeds
 * Parsing ATOM feeds. (I heard rumours that RSS readers need this feature now.)|
 
-maintainer = Günther Noack |
+maintainer = 
+* GNUstep Application Project Team
+* Riccardo Mottola 
+* Günther Noack |
 
-relatedlinks = *[http://www.unix-ag.uni-kl.de/~guenther/rssreader.html Grr website]
-* [http://www.etoile-project.org/etoile/mediawiki/index.php?title=Grr Grr at Étoilé]
-* [http://www.etoile-project.org/ Étoilé project]|
+relatedlinks = 
+* [http://gap.nongnu.org/grr/index.html Grr at GAP] 
+* [http://gap.nongnu.org/ GNUstep Application Project]
+* [http://www.unix-ag.uni-kl.de/~guenther/rssreader.html Original Grr website]|
 
 category = [[Category:Network Applications]]
 }}

@@ -26,6 +26,7 @@ Miscellaneous things:
 
 == Events ==
 
+* [[FOSDEM 2011]]
 * [[FOSDEM 2010]]
 * [[FOSDEM 2009]]
 * [[FOSDEM 2008]]

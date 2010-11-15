@@ -1,9 +1,23 @@
-Here there are some themes for your GNUstep Apps. You can found more at [http://www.nongnu.org/gap/themes/index.html GAP].
+Here there are some themes for your GNUstep Apps.
 
 [http://wiki.gnustep.org/images/6/6d/Silver.theme.tar.bz2 Silver 2.0]
 
 [http://wiki.gnustep.org/images/a/aa/Industrial.theme.tar.bz2 Industrial 1.0]
 
 [http://wiki.gnustep.org/images/3/36/MyGnome.theme.tar.bz2 MyGnome 1.0]
+
+== GNUstep SVN Themes ==
+
+[http://dl.dropbox.com/u/3377727/GnomeTheme-Glossy.png GnomeTheme]
+
+WinUXTheme
+
+== Gap Themes ==
+You find more at [http://www.nongnu.org/gap/themes/index.html GAP].
+
+== Etoile Themes ==
+[[Camaelon]]
+
+[http://etoileos.com/etoile/mockups/narcissus/ Narcissus]
 
 [[Category:Themes]]

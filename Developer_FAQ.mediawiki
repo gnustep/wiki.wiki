@@ -240,9 +240,9 @@ Many of the classes are well implemented, if not thoroughly tested. See the GNUs
 There are several backends currently available:
 
 * '''xlib:''' This backend runs on X11 and uses standard xlib calls for implementing drawing. It works well, but is limited in many areas due to the limitations of xlib drawing. 
-* '''art:''' This is a very good backend that draws using the libart package and freetype with near PostScript quality and functionality. It is currently the standard backend (as long as the required libraries are installed). 
+* '''art:''' This is a very good backend that draws using the libart package and freetype with near PostScript quality and functionality.
 * '''w32:''' This backend works on Windows and uses basic Windows drawing 
-* '''cairo:''' An up-and-coming backend. It still relies on unpublished functions in the cairo library so using it is not for the beginner. 
+* '''cairo:''' A backend based on the cairo graphics library. It is the standard backend (as long as the required libraries are installed).
 
 == GNUstep DisplayGhostScript Server ==
 

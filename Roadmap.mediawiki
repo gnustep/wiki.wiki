@@ -20,9 +20,9 @@ The GNUstep Roadmap represents where the team sees GNUstep going in future relea
 ** Correct any severe bugs which remain in the codebase (none known at this time)
 ** popup/pulldown menu operation ... sometimes (often) popup menus seem to fail to track the mouse, so you can't select their buttons. cursor bug?
 *** [https://savannah.gnu.org/bugs/?6152 Correct a few long standing, but minor, focus problems] 
-*** [https://savannah.gnu.org/bugs/?10825 Support for NSColor colorWithPatternImage:] 
-** Complete themeing in GUI (and windows theme)
-** In-window menu support for Windows
+*** [https://savannah.gnu.org/bugs/?10825 Support for NSColor colorWithPatternImage:] (done)
+** Complete [[Themability|themeing]] in GUI (and windows theme) (in progress)
+** In-window menu support for Windows (working)
 ** Nib support in gui, complete keyed archiving support. (In progress)
 *** Phase 1: Nib reading (Percent complete: 100%)
 

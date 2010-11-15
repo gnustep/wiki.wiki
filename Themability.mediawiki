@@ -26,5 +26,7 @@ Then GUI should not use drawing by using bezier paths nor DPS operators, it shou
 
 It is not easy for the average user who doesn't know how to code.   Whereas with KDE/GNOME/etc it's a matter of creating a few textures and pixmaps etc.
 
+== Available Themes ==
+For a growing list of available themes see [[Themes]]
 
 [[Category:Themes]]

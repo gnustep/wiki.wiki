@@ -1,10 +1,13 @@
-Here there are some themes for your GNUstep Apps.
+Here there are some themes for your GNUstep Apps. Mainly these themes are for people that use desktops like Gnome, KDE, XFCE,... Just untar the package and copy it on ~/GNUstep/Library/Themes at your home directory. You can set the theme with [[SystemPreferences.app]].
 
 [http://wiki.gnustep.org/images/6/6d/Silver.theme.tar.bz2 Silver 2.0]
+[[Image: Silver.jpg | 250px]]
 
 [http://wiki.gnustep.org/images/a/aa/Industrial.theme.tar.bz2 Industrial 1.0]
+[[Image: Industrial.jpg | 250px]]
 
 [http://wiki.gnustep.org/images/3/36/MyGnome.theme.tar.bz2 MyGnome 1.0]
+[[Image: Mygnome.jpg | 250px]]
 
 == GNUstep SVN Themes ==
 

@@ -40,7 +40,7 @@ For more information, see the following [http://www.gnustep.org/information/stat
 
 == Why should I learn Objective-C? ==
 
-[[Objective-C]] gives you the full power of a true object-oriented language with exactly one syntax addition to C and a dozen additional keywords. Its power lies in its elegance and simplicity.
+[[Objective-C]] gives you the full power of a true object-oriented language with exactly one syntax addition to C and a dozen additional keywords. Its power lies in its elegance and simplicity. Don't like [[Objective-C]]? You can use Java (See [http://www.gnustep.it/jigs/index.html JIGS]) or Ruby (See [http://www.gnustep.org/experience/RIGS.html RIGS]).
 
 
 == Why should I use GNUstep? ==
@@ -50,7 +50,7 @@ GNUstep provides an excellent, mature framework for writing good applications. T
 
 == Why not just use GNOME/KDE, X11, and C/C++? ==
 
-GNUstep works with GNOME, KDE, as well as many X11-based window managers. GNUstep runs on top of X11. You can still do programming in C (since Objective-C is a pure superset of C), and GCC version 4.1 and newer even supports the mixing of C++ and Objective-C. GNUstep frees you to develop cross-platform applications without the work of developing an OS independent framework from scratch. It gives you lots of functionality, including Font Panels, Unicode strings, and even Distributed Objects.
+GNUstep works with GNOME, KDE (See [[IconManager.app]]), as well as many X11-based window managers. GNUstep runs on top of X11. You can still do programming in C (since Objective-C is a pure superset of C), and GCC version 4.1 and newer even supports the mixing of C++ and Objective-C. GNUstep frees you to develop cross-platform applications without the work of developing an OS independent framework from scratch. It gives you lots of functionality, including Font Panels, Unicode strings, and even Distributed Objects.
 
 
 == License ==

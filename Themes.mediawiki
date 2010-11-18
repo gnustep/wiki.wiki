@@ -11,9 +11,9 @@ Here there are some themes for your GNUstep Apps. Mainly these themes are for pe
 
 == GNUstep SVN Themes ==
 
-[http://dl.dropbox.com/u/3377727/GnomeTheme-Glossy.png GnomeTheme]
+[http://dl.dropbox.com/u/3377727/GnomeTheme-Glossy.png GnomeTheme] is a plugin to make a GNUstep theme based on the active Gnome theme. 
 
-WinUXTheme
+WinUXTheme is the theme for Windows. You can active this on installation or with [[SystemPreferences.app]].
 
 == Gap Themes ==
 You find more at [http://www.nongnu.org/gap/themes/index.html GAP].

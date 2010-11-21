@@ -1,3 +1,7 @@
+=== Nov 21 2010 ===
+
+* '''[[GSPdf.app]]  0.4 release''' : Zooming and Panning, better scrolling placement, bugfixes.
+
 === Nov 12, 2010 ===
 
 * The call for [[FOSDEM_2011#Call_for_participation|FOSDEM 2011 participation]] is out

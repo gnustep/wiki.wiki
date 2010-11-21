@@ -4,13 +4,16 @@
 
 shortdescription = GSPdf is a Postscript and Pdf Viewer for GNUstep. |
 
-currentversion =  [http://savannah.nongnu.org/download/gap/GSPdf-0.3.tar.gz 0.3]|
+currentversion =  [http://savannah.nongnu.org/download/gap/GSPdf-0.4.tar.gz 0.4]|
 
-releasedate = Jul 4, 2009 |
+releasedate = Nov 21, 2010 |
 
 license = GPL 2.0 |
 
-overview = GSPdf is a Pdf and PostScript file viewer. It is based on GhostScript which it calls at runtime to rasterize the pages. |
+overview = GSPdf is a Pdf and PostScript file viewer. It is based on GhostScript which it calls at runtime to rasterize the pages.
+
+GSPdf works perfectly as a native application for Print Preview. Once installed, GNUstep will recognize it and use it without furhter setup-
+ |
 
 features = Reliable postscript thanks to GS. |
 

@@ -17,7 +17,7 @@ Here is the list of blogs concerning GNUstep and blogs of GNUstep people:
 | programming stuff, free software and gnustep things
 | Nicolas Roard (rIO)
 |-
-| [http://etoileos.com/news/]
+| [http://etoileos.com/news/ Étoilé news]
 | Etoile news and programming topics
 | David Chisnall (theraven)
 |-

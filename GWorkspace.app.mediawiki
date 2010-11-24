@@ -39,7 +39,7 @@ A contents Inspector for VCF files.
 * [http://www.gnustep.it/enrico/gworkspace/inspectors/VCFViewer.tar.gz Download VCFViewer] |
 
 maintainer =
-* [mailto:enrico@dteudo.net Enrico Sersale] |
+* [mailto:rmottola@users.sf.net Riccardo Mottola] |
 
 relatedlinks =
 * [http://www.gnustep.org/experience/GWorkspace.html GWorkspace's Official Web Site]

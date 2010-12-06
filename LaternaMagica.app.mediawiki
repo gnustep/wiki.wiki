@@ -29,5 +29,5 @@ maintainer =
 relatedlinks = 
 * [http://gap.nongnu.org/laternamagica/index.html PRICE's Official Web Site]
 * [http://gap.nongnu.org GAP Website] |
-category = [[Category:Graphics_Applications]]
+category = [[Category:Graphics_Applications]][[Category:GAP]]
 }}

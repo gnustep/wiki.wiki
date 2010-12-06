@@ -19,5 +19,5 @@ maintainer=
 relatedlinks=
 * http://www.nongnu.org/gap/lapispuzzle/index.html|
 
-category=[[Category:Games_Applications]]
+category=[[Category:Games_Applications]][[Category:GAP]]
 }}

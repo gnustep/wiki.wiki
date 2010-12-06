@@ -18,5 +18,5 @@ maintainer = [mailto:multix@ngi.it Riccardo Mottola] |
 
 relatedlinks = [http://gap.nongnu.org/remotedesk/index.html Official Page] |
 
-category = [[Category:Network Applications]]
+category = [[Category:Network Applications]][[Category:GAP]]
 }}

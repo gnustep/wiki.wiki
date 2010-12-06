@@ -17,5 +17,5 @@ maintainer = < ... > |
 
 relatedlinks = <...> |
 
-category = [[Category:Audio Applications]]|[[Category:Etoile]]
+category = [[Category:Audio Applications]][[Category:Etoile]]
 }}

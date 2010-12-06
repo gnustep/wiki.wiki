@@ -1,1 +1,3 @@
 SimpleAgenda main window with one visible appointment
+
+[[Category: Screenshot]]

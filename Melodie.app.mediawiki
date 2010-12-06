@@ -9,7 +9,9 @@ releasedate =  < ... > |
 
 license = GPL |
 
-overview = < ... > |
+overview = < ... > 
+
+[[Image:Etoile-0.4-about-vs-melodie.png|frame]]|
 
 features = < ... > |
 

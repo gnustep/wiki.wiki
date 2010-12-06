@@ -8,7 +8,10 @@ releasedate = July 20, 2007 |
 
 license = LGPL |
 
-overview = It stores addresses, phone numbers, pictures, instant messaging information, email, homepages and whatever. |
+overview = It stores addresses, phone numbers, pictures, instant messaging information, email, homepages and whatever.
+
+[[Image:Addresses_show.png]]
+ |
 
 features =  |
 

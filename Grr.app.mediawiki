@@ -35,5 +35,5 @@ relatedlinks =
 * [http://gap.nongnu.org/ GNUstep Application Project]
 * [http://www.unix-ag.uni-kl.de/~guenther/rssreader.html Original Grr website]|
 
-category = [[Category:Network Applications]]
+category = [[Category:Network Applications]][[Category:GAP]]
 }}

@@ -11,5 +11,5 @@ maintainer =
 relatedlinks =
 * http://gap.nongnu.org/terminal/
 * http://www.nongnu.org/backbone/ |
-category = [[Category:Workspace Applications]]
+category = [[Category:Workspace Applications]][[Category:GAP]]
 }}

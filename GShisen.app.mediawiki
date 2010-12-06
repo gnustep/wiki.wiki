@@ -22,5 +22,5 @@ maintainer =
 relatedlinks =
 * http://gap.nongnu.org/gshisen/index.html|
 
-category = [[Category:Games_Applications]]
+category = [[Category:Games_Applications]][[Category:GAP]]
 }}

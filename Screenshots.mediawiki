@@ -2,6 +2,11 @@
 
 === User Applications ===
 
+<gallery>
+Image:SimpleAgenda.png|[[SimpleAgenda.app]]
+Image:EmacsApp.png|[[Emacs.app]]
+</gallery>
+
 === GNUstep on Windows ===
 
 === GNUstep inside other Environments ===
@@ -9,3 +14,7 @@
 === Themes ===
 
 === Étoilé ===
+
+<gallery>
+Image:Etoile-0.4-about-vs-melodie.png|[[Melodie.app]]
+</gallery>

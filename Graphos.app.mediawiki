@@ -9,5 +9,5 @@ features = < ... > |
 maintainer = Riccardo Mottola |
 relatedlinks =
 [http://gap.nongnu.org/graphos/index.html Graphos in GAP]  |
-category = [[Category:Graphics Applications]]
+category = [[Category:Graphics Applications]][[Category:GAP]]
 }}

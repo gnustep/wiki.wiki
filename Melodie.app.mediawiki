@@ -1,0 +1,21 @@
+{{stub}}
+
+{{Application|
+shortdescription = Melodie is the Etoile music player/manager. |
+
+currentversion =  < ... >|
+
+releasedate =  < ... > |
+
+license = GPL |
+
+overview = < ... > |
+
+features = < ... > |
+
+maintainer = < ... > |
+
+relatedlinks = <...> |
+
+category = [[Category:Audio Applications]]|[[Category:Etoile]]
+}}

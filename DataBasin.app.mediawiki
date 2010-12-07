@@ -10,7 +10,7 @@ maintainer = Riccardo Mottola |
 overview =
 
 DataBasin is a tool to access and work with SalesForce.com. It allows to perform queries remotely, export and import data.
-
+[[Image:databasin_01_debian.png|frame|v0.1 session on Debian]]
 To connect to SFDC, DataBasin uses the WebServices exposed by the SFDC API and exposes them as methods of the DBSoap class. Currently not all methods are implemented yet. To send and receive the SOAP messages, DB uses the websevices (GSWS) available from GNUstep libraries and which is a mandatory requisite.
 
 |

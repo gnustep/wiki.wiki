@@ -11,7 +11,9 @@ releasedate = Dic 2, 2008 |
 
 license = GPL 2 |
 
-overview = Two-paned application, having on the left side a browser for the local files and at right a browser for the remote host. |
+overview = Two-paned application, having on the left side a browser for the local files and at right a browser for the remote host.
+[[Image:databasin_01_debian.png|Frame]]
+|
 
 features = The application offers support for all three different connection modes described in the RFC: active, passive and default (rarely used). |
 

@@ -1,5 +1,5 @@
 {{Application|
-shortdescription = DataBasin is a data access tool and for SalesForce.com based on the SOAP API interfaces.
+shortdescription = DataBasin is a data access tool and for SalesForce.com based on the SOAP API interfaces.|
 
 currentversion = [http://savannah.nongnu.org/download/gap/DataBasin-0.2.tar.gz 0.2] |
 releasedate = Nov 27, 2010 |

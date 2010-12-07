@@ -57,6 +57,7 @@ We are looking for people who want to give a talk, moderate a discussion, hold a
 ** t.b.d.
 ** t.b.d. (Yeah, David, I know you want to give some talks ;-))
 
+* Nikolaus Schaller: Latest progress of Simple WebKit and QuantumSTEP, 45 min
 
 === Schedule ===
 

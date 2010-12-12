@@ -35,6 +35,8 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 |-
 | Nikolaus Schaller || Yes || Yes || Yes || Yes || QuantumSTEP || Loiuse, Rue Veydt
 |-
+| Quentin Mathé || Yes || Yes || Yes || Yes || Étoilé || t.b.d
+|-
 | t.b.d. || t.b.d. || t.b.d. || t.b.d. || t.b.d. || t.b.d. ||
 |}
 
@@ -58,6 +60,10 @@ We are looking for people who want to give a talk, moderate a discussion, hold a
 ** t.b.d. (Yeah, David, I know you want to give some talks ;-))
 
 * Nikolaus Schaller: Latest progress of Simple WebKit and QuantumSTEP, 45 min
+
+* Quentin Mathé:
+** Fast and Flexible UI Development with EtoileUI (overview and what's new since the previous FOSDEM), 45 to 60 mn
+** Étoilé Status Update, 30 to 45 mn
 
 === Schedule ===
 

@@ -13,7 +13,7 @@ maintainer = [mailto:stoyan255@ukr.net Serg Stoyan] is the current maintainer of
 relatedlinks = 
 * [[ProjectCenter FAQ]]
 * [[Developer Guides]]
-* [http://www.gnustep.it/pierre-yves/index.html Using ProjectCenter & Gorm]
+* [http://www.gnustep.org/experience/PierresDevTutorial/index.html Using ProjectCenter & Gorm tutorial]
 * [[Gorm]] |
 category = [[Category:Development_Applications]]
 }}

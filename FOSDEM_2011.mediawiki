@@ -183,5 +183,5 @@ http://wikitravel.org/en/Brussel
 [[Category:FOSDEM]]
 
 {| style="background: #ff958e;"
-| If you want to participate, you need to create an account and send a mail with your user name to ''<tt>webmasters [AT] gnustep.org</tt>'' to request write-access. We are sorry for the inconvenience, but this procedure has become necessary to prevent SPAM'ing of this site.
+| If you want to participate, you need to [[Special:Userlogin|create an account]] and send a mail with your user name to ''<tt>webmasters [AT] gnustep.org</tt>'' to request write-access. We are sorry for the inconvenience, but this procedure has become necessary to prevent SPAM'ing of this site.
 |}

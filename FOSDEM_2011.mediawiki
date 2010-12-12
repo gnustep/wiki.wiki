@@ -65,6 +65,16 @@ We are looking for people who want to give a talk, moderate a discussion, hold a
 ** Fast and Flexible UI Development with EtoileUI (overview and what's new since the previous FOSDEM), 45 to 60 mn
 ** Étoilé Status Update, 30 to 45 mn
 
+=== Wishlist for talks/discussions/sessions ===
+
+Enter talks/discussions/sessions here you would be interested in.
+
+* CoreBase and CoreGraphics/Opal in GNUstep
+* GNUstep Progresses and Roadmap
+* DBusKit
+* EtoileText (… I'm especially curious about the possibility to leverage OMeta to write the tree transform rules)
+* LanguageKit Progresses
+
 === Schedule ===
 
 {| border="1"

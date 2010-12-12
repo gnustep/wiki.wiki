@@ -1,6 +1,7 @@
 === Dic 12 2010 ===
 
-* [[ProjectCenter.app]] 0.6.9 release.
+* [[ProjectCenter.app]] 0.6.0 release.
+
 === Nov 21 2010 ===
 
 * '''[[GSPdf.app]]  0.4 release''' : Zooming and Panning, better scrolling placement, bugfixes.

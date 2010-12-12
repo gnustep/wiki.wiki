@@ -1,4 +1,4 @@
-=== Dic 12 2010 ===
+=== Dec 12 2010 ===
 
 * [[ProjectCenter.app]] 0.6.0 release.
 

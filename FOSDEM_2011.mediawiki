@@ -37,6 +37,8 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 |-
 | Quentin Mathé || Yes || Yes || Yes || Yes || Étoilé || t.b.d
 |-
+| Niels Grewe || Yes || Yes || Yes || Yes || Étoilé || t.b.d.
+|-
 | t.b.d. || t.b.d. || t.b.d. || t.b.d. || t.b.d. || t.b.d. ||
 |}
 
@@ -65,6 +67,7 @@ We are looking for people who want to give a talk, moderate a discussion, hold a
 ** Fast and Flexible UI Development with EtoileUI (overview and what's new since the previous FOSDEM), 45 to 60 mn
 ** Étoilé Status Update, 30 to 45 mn
 
+* Niels Grewe: DBusKit (30min or lightning talk)
 === Wishlist for talks/discussions/sessions ===
 
 Enter talks/discussions/sessions here you would be interested in.

@@ -11,7 +11,7 @@ license = GPL |
 
 overview = < ... > 
 
-[[Image:Etoile-0.4-about-vs-melodie.png|frame]]|
+[[Image:Etoile-0.4-about-vs-melodie.png|thumb]]|
 
 features = < ... > |
 

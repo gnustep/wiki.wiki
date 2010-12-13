@@ -1,4 +1,8 @@
 === Development tools ===
+<gallery>
+Image:Projectcenter-060.png|[[ProjectCenter]]
+
+</gallery>
 
 === User Applications ===
 

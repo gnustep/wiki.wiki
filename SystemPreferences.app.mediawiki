@@ -8,7 +8,7 @@ overview = System preferences is a tool to adjust the most important GNUstep set
 features = Set color theme, timezone, media mount points, fonts, modifier keys and some advanced settings |
 maintainer = Enrico Sersale |
 relatedlinks =
-* http://www.gnustep.it/enrico/system-preferences/ 
+* [http://www.gnustep.org/experience/systempreferences.html SystemPreferences at the GNUstep project]
 * [http://gnustep.blogspot.com/2008/01/system-preferences-and-theme.html SystemPreferences and theme]
 |
 category = [[Category:Workspace Applications]]

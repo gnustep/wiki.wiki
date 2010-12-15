@@ -12,7 +12,9 @@ features =
 * Highlight syntaxis to edit Strings, Plist, GNUmakefile and ChangeLog files.
 * Auto indentation.
 * Double click above a parentheses to select all code inside these.
-* Emacs compatibility (this means that you can see correctly the indentation of a file you wrote on Emacs). |
+* Emacs compatibility (this means that you can see correctly the indentation of a file you wrote on Emacs).
+* Go to Line Panel.
+* Preferences Panel to change some colors and configuration. |
 maintainer = [mailto:german@xelalug.org Germán A. Arias] |
 relatedlinks = < ... > |
 category = [[Category: Development Applications]]

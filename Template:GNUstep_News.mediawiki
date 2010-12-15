@@ -1,5 +1,9 @@
 === Dec 12 2010 ===
 
+* [[Gemas.app]] 0.1 release.
+
+=== Dec 12 2010 ===
+
 * [[ProjectCenter.app]] 0.6.0 release.
 
 === Nov 21 2010 ===

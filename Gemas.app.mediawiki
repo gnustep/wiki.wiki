@@ -1,0 +1,17 @@
+{{Application|
+shortdescription = A simple code editor for GNUstepers |
+currentversion = < 0.1 > |
+releasedate = Not yet |
+license = GPLv3 |
+overview = [[Image:GemasWM.jpg|Gemas.app running on WindowMaker|250px]]
+[[Image:GemasGnome.jpg|Gemas.app running on Gnome|250px]]
+
+This is a simple code editor with Higlight syntaxis and auto indentation. |
+features = 
+* Highlight syntaxis for languages C, C++, Obj-C, Obj-C++, GSmarkup.
+* Highlight syntaxis to edit Strings, Plist, GNUmakefile and ChangeLog files.
+* Auto indentation. |
+maintainer = [mailto:german@xelalug.org Germán A. Arias] |
+relatedlinks = < ... > |
+category = [[Category: Development Applications]]
+}}

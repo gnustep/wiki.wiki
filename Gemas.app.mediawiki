@@ -1,16 +1,18 @@
 {{Application|
 shortdescription = A simple code editor for GNUstepers |
-currentversion = < 0.1 > |
-releasedate = Not yet |
+currentversion = [ftp://ftp.gnustep.org/pub/gnustep/contrib/Gemas-0.1.tar.gz 0.1] |
+releasedate = 15 December, 2010 |
 license = GPLv3 |
 overview = [[Image:GemasWM.jpg|Gemas.app running on WindowMaker|250px]]
 [[Image:GemasGnome.jpg|Gemas.app running on Gnome|250px]]
 
-This is a simple code editor with Higlight syntaxis and auto indentation. |
+This is a simple code editor with highlight syntaxis and auto indentation. Gemas depends on [ftp://ftp.gnustep.org/pub/gnustep/contrib/HighlighterKit-0.1.tar.gz HighlighterKit] framework of Saso Kiselkov.|
 features = 
 * Highlight syntaxis for languages C, C++, Obj-C, Obj-C++, GSmarkup.
 * Highlight syntaxis to edit Strings, Plist, GNUmakefile and ChangeLog files.
-* Auto indentation. |
+* Auto indentation.
+* Double click above a parentheses to select all code inside these.
+* Emacs compatibility (this means that you can see correctly the indentation of a file you wrote on Emacs). |
 maintainer = [mailto:german@xelalug.org Germán A. Arias] |
 relatedlinks = < ... > |
 category = [[Category: Development Applications]]

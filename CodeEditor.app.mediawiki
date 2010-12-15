@@ -1,6 +1,9 @@
 {{Application|
 
-shortdescription = CodeEditor is a text and code editor. |
+shortdescription = This application is unmantained and show problems with the current GNUstep. You can use [[Gemas.app]] instead.
+
+
+CodeEditor is a text and code editor. |
 
 currentversion = [http://savannah.nongnu.org/projects/codeeditor/ 0.4.4] |
 

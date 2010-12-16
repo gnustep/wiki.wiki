@@ -5,6 +5,7 @@
 ** Get Help|Get Help
 ** Report Bugs|Report Bugs
 ** sitesupport-url|sitesupport
+** Screenshots|Screenshots
 
 * developers
 ** Project Development

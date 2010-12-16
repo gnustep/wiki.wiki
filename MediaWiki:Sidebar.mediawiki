@@ -13,7 +13,7 @@
 ** GNUstep API
 *** Foundation|Base API (Foundation)
 *** AppKit|GUI API (AppKit)
-** Frameworks|Frameworks
+** Category:Frameworks|Frameworks
 
 * navigation
 ** mainpage|mainpage

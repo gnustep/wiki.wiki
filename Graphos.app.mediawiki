@@ -1,4 +1,3 @@
-{{stub}}
 {{Application|
 shortdescription = Vector editor for GNUstep. |
 currentversion = [http://savannah.nongnu.org/download/gap/Graphos-0.1.tar.gz 0.1] |

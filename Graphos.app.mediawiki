@@ -4,8 +4,20 @@ shortdescription = Vector editor for GNUstep. |
 currentversion = [http://savannah.nongnu.org/download/gap/Graphos-0.1.tar.gz 0.1] |
 releasedate = Jun 08, 2010 |
 license = GPL |
-overview = [[Image:Graphos_v01_art_1.jpg|thumb]]< ... > |
-features = < ... > |
+overview = [[Image:Graphos_v01_art_1.jpg|thumb]]
+Graphos is a vector drawing application centered around bezier paths.
+
+Graphos roots are directly set in GDraw, written by Enrico Sersale and released in 2000. Version 0.1 of Graphos is a direct descendant of GDraw: the interface is almost unchanged, but the application has been refactored, reorganized, debugged, rewritten and updated.
+
+The main changes were the transition from post-script to NSBezierPath drawing, total rearrangement of the objects into Drawable Objects and their Editors organized hierarchically and the porting to Macintosh.
+Finally, after the rearrangement was complete, it was possible to create the Circle tool of which there was no working version in the GDraw tarball I was able to get.
+
+The Undo function was redone from scratch and Graphos 0.1 supports one level of undo for creating and editing of objects.  |
+features = 
+* Bezier paths
+* Boxes
+* Circles
+|
 maintainer = Riccardo Mottola |
 relatedlinks =
 [http://gap.nongnu.org/graphos/index.html Graphos in GAP]  |

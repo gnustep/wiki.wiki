@@ -8,7 +8,7 @@ overview = [[Image:GemasWM.jpg|Gemas.app running on WindowMaker|230px]]
 [[Image:GemasWindows.jpg|Gemas.app running on Windows XP|230px]]
 
 
-This is a simple code editor with highlight syntax and auto indentation. Gemas depends on [ftp://ftp.gnustep.org/pub/gnustep/contrib/HighlighterKit-0.1.tar.gz HighlighterKit] framework of Saso Kiselkov.|
+This is a simple code editor with highlight syntax and auto indentation. Gemas depends on [ftp://ftp.gnustep.org/pub/gnustep/contrib/HighlighterKit-0.1.tar.gz HighlighterKit] framework of Saso Kiselkov. On Windows, when you launch Gemas, it open a new document for Objective-C. If you want other type of document, create the appropriate new document from menu. This is because currently you can't change the highlight syntax once you open a document.|
 features = 
 * Highlight syntax for languages C, C++, Obj-C, Obj-C++, GSmarkup.
 * Highlight syntax to edit Strings, Plist, GNUmakefile and ChangeLog files.

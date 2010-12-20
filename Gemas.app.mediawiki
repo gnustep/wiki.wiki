@@ -1,10 +1,12 @@
 {{Application|
 shortdescription = A simple code editor for GNUstepers |
-currentversion = [ftp://ftp.gnustep.org/pub/gnustep/contrib/Gemas-0.1.tar.gz 0.1] |
+currentversion = [ftp://ftp.gnustep.org/pub/gnustep/contrib/Gemas-0.1.tar.gz 0.1] ([ftp://ftp.gnustep.org/pub/gnustep/binaries/windows/Gemas-0.1-setup.exe Windows Installer], includes HighlighterKit too)|
 releasedate = 15 December, 2010 |
 license = GPLv3 |
-overview = [[Image:GemasWM.jpg|Gemas.app running on WindowMaker|250px]]
-[[Image:GemasGnome.jpg|Gemas.app running on Gnome|250px]]
+overview = [[Image:GemasWM.jpg|Gemas.app running on WindowMaker|230px]]
+[[Image:GemasGnome.jpg|Gemas.app running on Gnome|230px]]
+[[Image:GemasWindows.jpg|Gemas.app running on Windows XP|230px]]
+
 
 This is a simple code editor with highlight syntax and auto indentation. Gemas depends on [ftp://ftp.gnustep.org/pub/gnustep/contrib/HighlighterKit-0.1.tar.gz HighlighterKit] framework of Saso Kiselkov.|
 features = 

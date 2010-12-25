@@ -1,3 +1,7 @@
+=== Dec 24 2010 ===
+
+* [[Graphos.app]] 0.2 release
+
 === Dec 15 2010 ===
 
 * [[Gemas.app]] 0.1 release.

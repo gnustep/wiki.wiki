@@ -39,6 +39,8 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 |-
 | Niels Grewe || Yes || Yes || Yes || Yes || Étoilé || t.b.d.
 |-
+| David Chisnall || Yes || Yes || Yes || Yes || Étoilé || t.b.d
+|-
 | t.b.d. || t.b.d. || t.b.d. || t.b.d. || t.b.d. || t.b.d. ||
 |}
 

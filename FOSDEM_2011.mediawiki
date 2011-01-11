@@ -43,6 +43,8 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 |-
 | Sebastian Reitenbach || Yes || Yes || Yes || Yes || OpenBSD packages || t.b.d.
 |-
+| Nicolas Roard || No || Yes || Yes || Yes || Étoilé || t.b.d
+|-
 | t.b.d. || t.b.d. || t.b.d. || t.b.d. || t.b.d. || t.b.d. ||
 |}
 

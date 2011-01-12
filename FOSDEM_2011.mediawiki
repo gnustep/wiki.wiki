@@ -76,6 +76,10 @@ We are looking for people who want to give a talk, moderate a discussion, hold a
 ** Étoilé Status Update, 30 to 45 mn
 
 * Niels Grewe: DBusKit (30min or lightning talk)
+
+* Nicola Pero:
+** Objective-C support in GCC 4.6, 30 min
+
 === Wishlist for talks/discussions/sessions ===
 
 Enter talks/discussions/sessions here you would be interested in.

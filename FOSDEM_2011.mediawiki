@@ -45,6 +45,8 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 |-
 | Nicolas Roard || Yes || No || Yes || Yes || Étoilé || t.b.d
 |-
+| Nicola Pero || Yes || No || Yes || Yes || GNUstep || t.b.d
+|-
 | t.b.d. || t.b.d. || t.b.d. || t.b.d. || t.b.d. || t.b.d. ||
 |}
 

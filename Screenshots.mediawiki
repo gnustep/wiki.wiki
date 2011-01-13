@@ -17,6 +17,9 @@ Image:Databasin_01_debian.png|[[DataBasin.app]]
 === GNUstep on Windows ===
 
 === GNUstep inside other Environments ===
+<gallery>
+Image:Menu-separators.png|[[GNUstep using the GNOME theme]]
+</gallery>
 
 === Themes ===
 

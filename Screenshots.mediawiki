@@ -15,6 +15,9 @@ Image:Databasin_01_debian.png|[[DataBasin.app]]
 </gallery>
 
 === GNUstep on Windows ===
+<gallery>
+Image:BeanInkWindows.png|[[Bean and Ink on Windows]]
+</gallery>
 
 === GNUstep inside other Environments ===
 <gallery>

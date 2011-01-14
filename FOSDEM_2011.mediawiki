@@ -33,7 +33,7 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 |-
 | Lars S.-Helldorf || Yes  || Yes  || Yes  || Yes  || event organizer || t.b.d.
 |-
-| Nikolaus Schaller || Yes || Yes || Yes || Yes || QuantumSTEP || Loiuse, Rue Veydt
+| Nikolaus Schaller || Yes || Yes || Yes || Yes || QuantumSTEP || Louise, Rue Veydt
 |-
 | Quentin Mathé || Yes || Yes || Yes || Yes || Étoilé || t.b.d
 |-
@@ -43,7 +43,7 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 |-
 | Sebastian Reitenbach || Yes || Yes || Yes || Yes || OpenBSD packages || t.b.d.
 |-
-| Nicolas Roard || Yes || No || Yes || Yes || Étoilé || t.b.d
+| Nicolas Roard || Yes || No || Yes || Yes || Étoilé || Argus Hotel, Rue Capitaine Crespel
 |-
 | Nicola Pero || Yes || No || Yes || Yes || GNUstep || t.b.d
 |-

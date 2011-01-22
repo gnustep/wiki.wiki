@@ -6,4 +6,18 @@ This page links all the [http://fosdem.org/ FOSDEM] (anualy Free and Open Source
 
 [http://oldwiki.gnustep.org/index.php?pagename=fosdem%202004 FOSDEM 2004]
 
+[[FOSDEM_2005 | FOSDEM 2005]]
+
+[[FOSDEM_2006 | FOSDEM 2006]]
+
+[[FOSDEM_2007 | FOSDEM 2007]]
+
+[[FOSDEM_2008 | FOSDEM 2008]]
+
+[[FOSDEM_2009 | FOSDEM 2009]]
+
+[[FOSDEM_2010 | FOSDEM 2010]]
+
+[[FOSDEM_2011 | FOSDEM 2011]]
+
 [[Category:FOSDEM]]

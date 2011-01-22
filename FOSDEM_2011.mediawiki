@@ -47,6 +47,8 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 |-
 | Nicola Pero || Yes || No || Yes || Yes || GNUstep || t.b.d
 |-
+| Fred Kiefer || Yes || Yes || Yes || Yes || GNUstep || Argus Hotel
+|-
 | t.b.d. || t.b.d. || t.b.d. || t.b.d. || t.b.d. || t.b.d. ||
 |}
 

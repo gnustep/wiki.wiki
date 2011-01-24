@@ -100,31 +100,85 @@ Enter talks/discussions/sessions here you would be interested in.
 |-
 | colspan="5" style="background:#ddd;" | '''Saturday, Feb 05, 2011'''
 |-
-| 13:00 - xx:xx || GNUstep Developers || '''"GNUstep Developer's Meeting"'''
+| 13:00 - 13:30 || GNUstep Developers || '''GNUstep Developer's Meeting'''
 
 Meet the GNUstep developers face to face, discuss current afairs of GNUstep, share news about the latest development and plans on GNUstep, improve collaboration between the several GNUstep related projects
 
- || meeting, discussion || -
+|| meeting, discussion || -
 |-
-| 13:00 - xx:xx || Quentin Mathé || '''Étoilé: What has been done over the past year and what's next?'''
+| 13:30 - 14:15 || Quentin Mathé || '''Étoilé: What has been done over the past year and what's next?'''
 
 In this presentation, we will take a look at the Étoilé progresses over the past year. We will summarize our work on both our core frameworks and GNUstep to which we have contributed a lot recently. We will also discuss the project status in a broader way, and what can be expected in 2011.
 
-|| talk || - 
+|| talk || t.b.d.
 |-
-| 13:00 - xx:xx || Quentin Mathé || '''Fast and Flexible UI Development with EtoileUI'''
+| 14:15 - 14:45 || David Chisnall || '''LanguageKit - supporting Smalltalk and JavaScript dialects on the Objective-C runtime - what's hard, what's easy, and why developers and users should care.'''
+
+The GNUstep Objective-C runtime was designed to make it relatively easy to support other dynamic languages, sharing an object model with Objective-C.  This talk will discuss some of the features and how they are used by LanguageKit, a framework designed to make it easy to implement domain-specific languages with static compilation, JIT and interpreter modes.
+
+|| talk || t.b.d.
+|-
+| 14:45 - 15:00 || David Chisnall || '''EtoileText'''
+
+EtoileText is a framework designed for supporting structured text with semantic annotations.  It was used to generate the XHTML for the ePub edition of my latest book, the Objective-C Phrasebook, from LaTeX sources.  This talk will discuss the core design of EtoileText, its use, and plans for its future evolution.
+
+|| talk || t.b.d.
+|-
+| 15:00 - 16:00 || Quentin Mathé || '''Fast and Flexible UI Development with EtoileUI'''
 
 EtoileUI is a high-level UI toolkit for Étoilé where elements visible on screen are abstract nodes to which pluggable aspects can be bound. The same uniform tree structure is used to describe any kind of structured content (composite document, application User Interface etc.) and the role of each node can be entirely changed at runtime by altering the aspects bound to it. All User Interface concerns such as layouts, tools, action handlers, styles, model objects etc. are pluggable aspects which can be easily reused and recombined.
 
-In this presentation, we will give a general introduction to the EtoileUI framework available on any GNUstep platform and also Mac OS X (EtoileUI is Cocoa compatible). We will discuss which problems EtoileUI tries to solve, and how it moves away from the monolithic widget model used by most other UI toolkits to support treating the User Interface as a permanent prototype. We will share our progresses since the last FOSDEM and highlight various points which were not covered in the last year presentation. Finally we will present new features which have been added recently and talk about our next plans a bit.
+In this presentation, we will give a general introduction to the EtoileUI framework available on any GNUstep platform and also Mac OS X (EtoileUI is Cocoa compatible). We will discuss which problems EtoileUI tries to solve, and how it moves away from the monolithic widget model used by most other UI toolkits to support treating the User Interface as a permanent prototype. We will share our progresses since the last FOSDEM and highlight various points which were not covered in the last year presentation. Finally we will present new features which have been added recently and talk about our next plans a bit. [http://etoileos.com/etoile/features/etoileui/]
 
-|| talk || - 
+|| talk || t.b.d.
 |-
-| xx:xx - xx:xx || t.b.d. who is holding the event || '''t.b.d. The Title of the Event'''
+| 16:00 - 16:30 || David Chisnall || '''Discussing UIKit / iOS implementation plans'''
 
-t.b.d. some longer description here
+iOS is increasingly popular as a platform, even dwarfing OS X.  GNUstep already has support for a number of the core APIs in iOS.  This is an open discussion session, which will begin with a very short talk explaining what is still missing from allowing easy ports from iOS to other platforms with GNUstep, followed by an open discussion session.
 
- || t.b.d. what is it (talk, discussion, lecture, demo ...) || t.b.d. link to slides
+|| talk, discussion || t.b.d.
+|-
+| 16:30 - 17:15 || Nikolaus Schaller || '''Latest progress of Simple WebKit and QuantumSTEP'''
+
+The talk will cover two loosely connected areas of recent development. One is about a WebView compatible HTML/CSS/JavaScript Engine written completely in Objective-C to ease maintainance and improvements. This is called "Simple Web Kit" or "Small Web Kit". The talk will show and explain technical details of the latest developments in HTML and CSS processing.
+The other part is about QuantumSTEP, a lightweight variant of GNUstep with focus on X11/Linux based Embedded devices. A demonstration will cover MIPS based Netbooks and ARM based smartphones.
+
+|| talk || t.b.d.
+|-
+| 17:15 - 17:45 || Niels Grewe || '''DBusKit: Integrating GNUstep applications with "foreign" desktop environments.'''
+
+GNUstep has always encouraged good integration between different applications and provides technologies like distributed objects or the services-mechanism to do achieve this in elegant ways. Since these technologies are limited to the Objective-C ecosystem, integration with other desktop and programming environments has been lagging behind comparatively. This talk examines the present status and future directions of DBusKit, an Objective-C framework that provides access to the D-Bus IPC system, allowing better integration of GNUstep applications into environments that rely on D-Bus for IPC.
+
+|| talk || t.b.d.
+|-
+| 17:45 - 18:15 || Nicola Pero || '''Objective-C support in GCC 4.6'''
+
+This presentation introduces the state of Objective-C support in GCC 4.6
+and discusses the new Objective-C features available.
+
+|| talk || t.b.d.
+|-
+| 18:15 - 18:30 || Sebastian Reitenbach || '''GNUstep on OpenBSD, a short overview'''
+
+The talk will focus on what was there, half a year ago and what will OpenBSD 4.9 have in the ports tree. The following questions will be answered:
+* why GNUstep on OpenBSD?
+* what works (where, i.e. which platforms), and what's not?
+* why its not working on some platforms?
+* whats planned, or needed to have more progress/GNUstep ports added?
+
+|| talk || t.b.d.
+|-
+| 18:30 - 19:00 || Gregory Casamento || '''The latest on GORM an Theming'''
+
+
+
+|| talk || t.b.d.
+|-
+| contingency plan || GNUstep Developers || '''Frameworks lightning talks'''
+
+
+
+|| talk || t.b.d.
 |}
 
 == Suggested Hotels ==

@@ -27,29 +27,31 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 5. Feb
 ! Sunday
 6. Feb
+! Monday
+7. Feb
 ! Special comments / topics
 ! Hotel
 
 |-
-| Lars S.-Helldorf || Yes  || Yes  || Yes  || Yes  || event organizer || t.b.d.
+| Lars S.-Helldorf || Yes  || Yes  || Yes  || Yes  || Yes  || event organizer || Argus Hotel
 |-
-| Nikolaus Schaller || Yes || Yes || Yes || Yes || QuantumSTEP || Louise, Rue Veydt
+| Nikolaus Schaller || Yes || Yes || Yes || Yes || ?  || QuantumSTEP || Louise, Rue Veydt
 |-
-| Quentin Mathé || Yes || Yes || Yes || Yes || Étoilé || t.b.d
+| Quentin Mathé || Yes || Yes || Yes || Yes || ?  || Étoilé || t.b.d
 |-
-| Niels Grewe || Yes || Yes || Yes || Yes || Étoilé || Argus Hotel
+| Niels Grewe || Yes || Yes || Yes || Yes || ?  || Étoilé || Argus Hotel
 |-
-| David Chisnall || Yes || Yes || Yes || Yes || Étoilé || t.b.d
+| David Chisnall || Yes || Yes || Yes || Yes || ?  || Étoilé || t.b.d
 |-
-| Sebastian Reitenbach || Yes || Yes || Yes || Yes || OpenBSD packages || t.b.d.
+| Sebastian Reitenbach || Yes || Yes || Yes || Yes || ?  || OpenBSD packages || t.b.d.
 |-
-| Nicolas Roard || Yes || No || Yes || Yes || Étoilé || Argus Hotel, Rue Capitaine Crespel
+| Nicolas Roard || Yes || No || Yes || Yes || ?  || Étoilé || Argus Hotel, Rue Capitaine Crespel
 |-
-| Nicola Pero || Yes || No || Yes || Yes || GNUstep || t.b.d
+| Nicola Pero || Yes || No || Yes || Yes || ?  || GNUstep || t.b.d
 |-
-| Fred Kiefer || Yes || Yes || Yes || Yes || GNUstep || Argus Hotel
+| Fred Kiefer || Yes || Yes || Yes || Yes || ?  || GNUstep || Argus Hotel
 |-
-| t.b.d. || t.b.d. || t.b.d. || t.b.d. || t.b.d. || t.b.d. ||
+| t.b.d. || t.b.d. || t.b.d. || t.b.d. || t.b.d. || t.b.d. || t.b.d. ||
 |}
 
 == Dev-Room Presentations and Events ==

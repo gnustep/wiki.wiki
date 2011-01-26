@@ -172,7 +172,7 @@ The talk will focus on what was there, half a year ago and what will OpenBSD 4.9
 
 || talk || t.b.d.
 |-
-| 18:30 - 19:00 || Gregory Casamento || '''The latest on Gorm an Theming'''
+| 18:30 - 19:00 || Gregory Casamento || '''The latest on Gorm an GNUstep theming'''
 
 
 

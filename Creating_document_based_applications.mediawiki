@@ -3,7 +3,7 @@ Note: First version; subject to further revisions and changes.
 
 == Introduction ==
 
-[[OpenStep]] supports document-based applications, simplifing the process of creating applications whose behaviour is familiar to many users. [[GNUstep]] also provides this functionality to the developer. This guide aims to provide an overview of what is required in the creation and design of such an application.
+[[OpenStep]] supports document-based applications, simplifying the process of creating applications whose behaviour is familiar to many users. [[GNUstep]] also provides this functionality to the developer. This guide aims to provide an overview of what is required in the creation and design of such an application.
 
 It is assumed you are familiar with GNUstep, and have some understanding as how to create [[Gorm]]'s interface files (often referred to as nibs), as well as some understanding of how they work.
 
@@ -21,7 +21,7 @@ This class acts a controller. It maintains a list of documents (instances of you
 
 ==== NSWindowController ====
 
-As mentioned above, NSWindowController instances are individually associated with one NSWindow instance, in such a way that a document maintains a list of window controllers that are reponsible for rendering the views associated with a document.
+As mentioned above, NSWindowController instances are individually associated with one NSWindow instance, in such a way that a document maintains a list of window controllers that are responsible for rendering the views associated with a document.
 
 You will most likely not have to subclass NSWindowController. Instead, you associate a nib file (the Gorm output) with the subclass of NSDocument, and NSDocumentController will load this nib file for each document that is created or loaded.
 
@@ -64,7 +64,7 @@ Taking a look at the single dictionary entry in the NSTypes array, the following
 * '''NSName:''' The generic file type (string). This is completely arbitrary, and can be anything you like. For the purpose of conventions, it may be more appropriate not to use the "NS" or "GS" prefix (the latter of which I not sure), and instead use either your own, or no prefix at all.
 * '''NSHumanReadableName:''' The human readable name of your document type (string)? TODO: explain where this is used.
 * '''NSUnixExtensions:''' An array of strings, each containing a file extension connected to this document type on "unix" platforms. TODO: explain how "unix" is interpreted by GNUstep.
-* '''NSDOSExtensions:''' An array of strings, each containing a file extenstion connected to this document type on "DOS" platforms (could be loosely interpreted as any MS platforms GNUstep runs on, i.e. Windows 2000/XP).
+* '''NSDOSExtensions:''' An array of strings, each containing a file extension connected to this document type on "DOS" platforms (could be loosely interpreted as any MS platforms GNUstep runs on, i.e. Windows 2000/XP).
 * '''NSRole:''' A string, either "Viewer" or "Editor", depending on how your document operates on this file type.
 * '''NSIcon:''' A icon name associated with this document type. TODO: Investigate how this works.
 
@@ -155,13 +155,13 @@ Firstly, take note that we inherit from NSDocument. As a result, we need to over
 
 ==== loadDataRepresentation:ofType: and dataRepresentationOfType: ====
 
-The methods, loadDataRepresent:ofType: and dataRepresentationOfType: are used by NSDocumentController to load and save our files. The first method is called when the user trys to open a document (NSDocumentController gets the file name and copies it's data using an open panel). The method is passed the raw data in this file, as well as a string representing its type. It is important to note that this type string is the same one used in your property list. It is used by NSDocumentController to tell you what type it thinks you should open the data with. If this is not possible, or if there is an error trying to parse the data, your method returns FALSE/NO. Otherwise, you should store a local, meaningful representation of the data, which you can insert into your document window a little later (and return TRUE/YES).
+The methods, loadDataRepresent:ofType: and dataRepresentationOfType: are used by NSDocumentController to load and save our files. The first method is called when the user tries to open a document (NSDocumentController gets the file name and copies it's data using an open panel). The method is passed the raw data in this file, as well as a string representing its type. It is important to note that this type string is the same one used in your property list. It is used by NSDocumentController to tell you what type it thinks you should open the data with. If this is not possible, or if there is an error trying to parse the data, your method returns FALSE/NO. Otherwise, you should store a local, meaningful representation of the data, which you can insert into your document window a little later (and return TRUE/YES).
 
 For example, in terms of the TextEdit example:
  - (BOOL) loadDataRepresentation:(NSData*) representation ofType:(NSString*)type
  {
     /*Check type information */
-    if ([type equalTo:GSTextDocumentType]==NO)
+    if (![type isEqual:GSTextDocumentType])
         return NO;
     /* Clean out our old representation if it still exists */
     if (self->fileContents) RELEASE(self->fileContents); <br>
@@ -186,7 +186,7 @@ For example:
 
  - (NSData*) dataRepresentationOfType:(NSString*)type
  {
-     if ([type equalTo:GSTextDocumentType]==NO)
+     if (![type isEqual:GSTextDocumentType])
          return nil; <br>
      NSData stringData =  [[textView string] dataUsingEncoding:NSASCIIStringEncoding];  
      return stringData; 
@@ -196,7 +196,7 @@ If a more sophisticated save implementation is needed, consult the documentation
 
 ==== windowNibName ====
 
-This method must be overriden to return the a string of the name of your nib file (without the file extension). More complex implementations will use other methods to load the interface files. TODO: information on what methods need to be overriden.
+This method must be overridden to return the a string of the name of your nib file (without the file extension). More complex implementations will use other methods to load the interface files. TODO: information on what methods need to be overridden.
 
 ==== windowControllerDidLoadNib: ====
 
@@ -231,7 +231,7 @@ You should use separate implementation files and add the .m file to GNUmakefile.
 
 This class can also be optionally subclassed, to implement functionality specific to a window controller for a document type. You may need to override makeWindowControllers: in the NSDocument subclass in order to make sure your specific window controller is instantiated.
 
-You should use separate implemenation files and add the .m file to GNUmakefile.
+You should use separate implementation files and add the .m file to GNUmakefile.
 
 == Optional Additions ==
 

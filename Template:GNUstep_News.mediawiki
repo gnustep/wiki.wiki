@@ -1,3 +1,7 @@
+=== Feb 4th 2011 ===
+
+* The schedule for the [http://fosdem.org/2011/schedule/track/world_of_gnustep_devroom GNUstep devroom at FOSDEM] is final: [[FOSDEM_2011#Schedule]]
+
 === Dec 24 2010 ===
 
 * [[Graphos.app]] 0.2 release

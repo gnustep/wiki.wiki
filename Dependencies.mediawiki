@@ -89,7 +89,7 @@ GNUstep-back currently supports three separate back-ends (xlib, art and cairo). 
 * GNUstep-gui   
 
 ''' Required for X11 back-ends '''
-* [ http://www.x.org/wiki/ libxt-dev] --development kit for X11 toolkit intrinsics library
+* [http://www.x.org/wiki/ libxt-dev] --development kit for X11 toolkit intrinsics library
 
 In Ubuntu and Debian installing the libxt-dev development kit will automatically pull in libice-dev, libsm-dev
 

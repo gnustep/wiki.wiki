@@ -153,6 +153,7 @@ The other part is about QuantumSTEP, a lightweight variant of GNUstep with focus
 
 GNUstep has always encouraged good integration between different applications and provides technologies like distributed objects or the services-mechanism to do achieve this in elegant ways. Since these technologies are limited to the Objective-C ecosystem, integration with other desktop and programming environments has been lagging behind comparatively. This talk examines the present status and future directions of DBusKit, an Objective-C framework that provides access to the D-Bus IPC system, allowing better integration of GNUstep applications into environments that rely on D-Bus for IPC.
 
+[http://www.halbordnung.de/~thebeing/gnustep/dbuskit.pdf Slides]
 || talk || t.b.d.
 |-
 | 17:45 - 18:15 || Nicola Pero || '''Objective-C support in GCC 4.6'''

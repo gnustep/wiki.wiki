@@ -175,7 +175,8 @@ The main task with the website is to figure out which bits are out-of-date (or w
 ** ./test-gnustep
 
 The results get posted to http://www.gnustep.org/developers/testfarm.html 
-The test script will automatically update using SVN if possible.
+The test script will automatically update using SVN if possible. See more documentation
+in the test-gnustep script
 
 == GNU Objective C Compiler and Runtime ==
 

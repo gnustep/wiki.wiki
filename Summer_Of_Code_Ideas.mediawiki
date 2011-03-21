@@ -73,7 +73,6 @@ Difficulty: Medium; Required Experience: Cocoa/ObjC
 
 == Foundation (Base) ==
 * Improve testsuite to have regression tests cover much more of base library.
-* NSDateComponents, NSCalendar & NSLocale implementation.
 * Implement Apple's scripting/apple-events classes as a subproject of the base library.
 * Complete separation of gnustep specific extensions from Apple APIs and implement new Apple methods missing from existing classes for compatibility.
 * Complete implementation of Apple's latest URL handling classes based on NSStream... testing on mswindows as well as unix.

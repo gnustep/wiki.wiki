@@ -25,4 +25,6 @@ Take a look at Étoilé [http://etoileos.com/dev/projects/ Open Projects page].
 * Fred Kiefer
 * Riccardo Mottola
 
+
+[[Summer Of Code 2011]]
 [[Category:Summer Of Code]]

@@ -107,6 +107,9 @@ Difficulty: Medium; Required Experience: Cocoa/ObjC
 
 * Implement a Dictionary tool based on dict.leo.org
 
+* Implement a portable pure obj-c + Foundation GoogleTalk instant messenging (XMPP) kit or alternatively look at    	
+xmppframework as inspiration and/or porting base
+
 * Some miscellaneous applications that run a Cocoa GUI could be ported to GNUstep:
 ** ''Vim GUI'' : at least two cocoa-based gui projects already exist - [http://www.ohloh.net/p/vim-cocoa vim-cocoa] and [http://macvim.org/OSX mac-vim]
 ** [http://www.videolan.org/vlc VLC media player] : a Cocoa based interface exists for VLC

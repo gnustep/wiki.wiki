@@ -1,3 +1,8 @@
+=== Apr 11 2011 ===
+
+*New installers for [http://www.gnustep.org/experience/Windows.html Windows]. Updated openssl package
+* [http://ftpmain.gnustep.org/pub/gnustep/binaries/windows/gnustep-msys-system-0.27.1-setup.exe gnustep-msys-system-0.27.1-setup.exe]
+
 === Feb 19 2011 ===
 
 *New installers for [http://www.gnustep.org/experience/Windows.html Windows]. Note the Mingw & Msys files are now in new directories, so it may

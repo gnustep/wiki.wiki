@@ -1,3 +1,13 @@
+=== Apr 14 2011 ===
+* '''GNUstep [[Make]]  2.6.0 stable release'''
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-make-2.6.0.tar.gz Download Make])
+* '''GNUstep [[Base]]  1.22.0 stable release'''
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-base-1.22.0.tar.gz Download Base])
+* '''GNUstep [[Gui]]  0.20.0 stable release'''
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-gui-0.20.0.tar.gz Download Gui])
+* '''GNUstep [[Back]]  0.20.0 stable release'''
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-baack-0.20.0.tar.gz Download Back])
+
 === Apr 11 2011 ===
 
 *New installers for [http://www.gnustep.org/experience/Windows.html Windows]. Updated openssl package

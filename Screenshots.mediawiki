@@ -22,6 +22,7 @@ Image:BeanInkWindows.png|[[Bean and Ink on Windows]]
 === GNUstep inside other Environments ===
 <gallery>
 Image:Menu-separators.png|[[GNUstep using the GNOME theme]]
+Image:silver.jpg|[[[[Gemas.app]] using the [http://wiki.gnustep.org/images/6/6d/Silver.theme.tar.bz2 Silver] theme]]
 </gallery>
 
 === Themes ===

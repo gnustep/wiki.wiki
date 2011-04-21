@@ -1,3 +1,9 @@
+=== Apr 20 2011 ===
+
+*New installers for [http://www.gnustep.org/experience/Windows.html Windows]. Updated libraries from latest GNUstep release
+* [http://ftpmain.gnustep.org/pub/gnustep/binaries/windows/gnustep-msys-system-0.28.0-setup.exe gnustep-msys-system-0.28.0-setup.exe]
+* [http://ftpmain.gnustep.org/pub/gnustep/binaries/windows/gnustep-core-0.28.0-setup.exe gnustep-core-0.28.0-setup.exe]
+
 === Apr 15 2011 ===
 * '''[[DBusKit]] 0.1 release'''
 : ([http://download.gna.org/gnustep/dbuskit-0.1.tar.bz2 Download DBusKit])

@@ -1,6 +1,11 @@
+=== Apr 23 2011 ===
+
+* New installers for [http://www.gnustep.org/experience/Windows.html Windows]. Fix issue with icu library
+* [http://ftpmain.gnustep.org/pub/gnustep/binaries/windows/gnustep-msys-system-0.28.1-setup.exe gnustep-msys-system-0.28.1-setup.exe]
+
 === Apr 20 2011 ===
 
-*New installers for [http://www.gnustep.org/experience/Windows.html Windows]. Updated libraries from latest GNUstep release
+* New installers for [http://www.gnustep.org/experience/Windows.html Windows]. Updated libraries from latest GNUstep release
 * [http://ftpmain.gnustep.org/pub/gnustep/binaries/windows/gnustep-msys-system-0.28.0-setup.exe gnustep-msys-system-0.28.0-setup.exe]
 * [http://ftpmain.gnustep.org/pub/gnustep/binaries/windows/gnustep-core-0.28.0-setup.exe gnustep-core-0.28.0-setup.exe]
 

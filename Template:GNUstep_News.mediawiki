@@ -1,3 +1,10 @@
+=== May 5 2011 ===
+* '''[[Gemas.app]] 0.2 release'''
+: ([ftp://ftp.gnustep.org/pub/gnustep/contrib/Gemas-0.2.tar.gz Download Gemas])
+: ([ftp://ftp.gnustep.org/pub/gnustep/binaries/windows/Gemas-0.2-setup.exe Download Gemas for Windows])
+* '''[[IconManager.app]] 0.3 release'''
+: ([ftp://ftp.gnustep.org/pub/gnustep/contrib/IconManager-0.3.tar.gz Download IconManager])
+
 === Apr 23 2011 ===
 
 * New installers for [http://www.gnustep.org/experience/Windows.html Windows]. Fix issue with icu library

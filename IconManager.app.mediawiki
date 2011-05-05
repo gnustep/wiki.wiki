@@ -1,7 +1,7 @@
 {{Application|
 shortdescription = IconManager is a tool to handle AppIcons and MiniWindows |
-currentversion = [ftp://ftp.gnustep.org/pub/gnustep/contrib/IconManager-0.2.tar.gz 0.2] |
-releasedate = 20 May, 2010  |
+currentversion = [ftp://ftp.gnustep.org/pub/gnustep/contrib/IconManager-0.3.tar.gz 0.3] |
+releasedate = 5 May, 2011  |
 license = GPLv3 |
 overview = [[Image:IconManagerXfce.png|frame|IconManager on Xfce]]
 [[Image:IMPreferences.png|frame|IMPreferences.app]]

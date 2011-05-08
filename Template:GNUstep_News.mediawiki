@@ -1,3 +1,8 @@
+=== May 7 2011 ===
+* '''GNUstep [[Back]]  0.20.1 stable release''' - Fix issue with Cairo font handling causing a startup delay
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-back-0.20.1.tar.gz Download Back])
+
+
 === May 5 2011 ===
 * '''[[Gemas.app]] 0.2 release'''
 : ([ftp://ftp.gnustep.org/pub/gnustep/contrib/Gemas-0.2.tar.gz Download Gemas])

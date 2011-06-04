@@ -1,3 +1,7 @@
+=== Jun 4 2011 ===
+* '''GNUstep [[Make]]  2.6.1 stable release'''
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-make-2.6.1.tar.gz Download Make])
+
 === May 11 2011 ===
 * '''GNUstep [[Startup]]  0.26.1 stable release''' - Add missing libobjc library
 : ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-startup-0.26.1.tar.gz Download Startup])

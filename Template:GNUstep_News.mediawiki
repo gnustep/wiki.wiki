@@ -1,5 +1,5 @@
 === Jun 4 2011 ===
-* '''GNUstep [[Make]]  2.6.1 stable release'''
+* '''GNUstep [[Make]]  2.6.1 stable release''' - Fix issue compiling with clang
 : ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-make-2.6.1.tar.gz Download Make])
 
 === May 11 2011 ===

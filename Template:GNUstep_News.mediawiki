@@ -1,3 +1,6 @@
+=== Jun 10 2011 ===
+
+* First pre-release of ''One Step to GNUstep'', the ready to use VM setup for GNUstep ideal for developers and users, available [http://www.rstonehouse.co.uk/extras/GNUstep-VM-0.9/ here].
 === Jun 4 2011 ===
 * '''GNUstep [[Make]]  2.6.1 stable release''' - Fix issue compiling with clang
 : ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-make-2.6.1.tar.gz Download Make])

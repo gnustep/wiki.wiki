@@ -1,3 +1,8 @@
+=== Jun 16 2011 ===
+* '''[[FisicaLab.app]] 0.2.1 release'''
+: ([http://download.savannah.gnu.org/releases/fisicalab/FisicaLab-0.2.1.tar.gz Download FisicaLab])
+: ([http://download.savannah.gnu.org/releases/fisicalab/FisicaLab-0.2.1-setup.exe Download FisicaLab for Windows (32 bits)])
+
 === Jun 10 2011 ===
 
 * First pre-release of ''One Step to GNUstep'', the ready to use VM setup for GNUstep ideal for developers and users, available [http://www.rstonehouse.co.uk/extras/GNUstep-VM-0.9/ here].

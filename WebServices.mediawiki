@@ -3,9 +3,9 @@
 {{Framework|
 shortdescription = Framework for a GNUstep program to interact with web services |
 
-currentversion = [ftp://ftp.gnustep.org/pub/gnustep/libs/WebServices-0.4.0.tar.gz 0.4.0] |
+currentversion = [ftp://ftp.gnustep.org/pub/gnustep/libs/WebServices-0.5.2.tar.gz 0.5.2] |
 
-releasedate = Jun 14, 2010 |
+releasedate = Jun 20, 2010 |
 
 license = LGPL |
 

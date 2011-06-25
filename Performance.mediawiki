@@ -1,9 +1,9 @@
 {{Framework|
 shortdescription = Help improve the performance of GNUstep applications. |
 
-currentversion = [http://downloads.planetmirror.com/pub/gnustep/gnustep/libs/Performance-0.2.4.tar.gz 0.2.4] |
+currentversion = [http://downloads.planetmirror.com/pub/gnustep/gnustep/libs/Performance-0.3.0.tar.gz 0.3.0] |
 
-releasedate = Dec 30, 2006 |
+releasedate = Apr 01, 2011 |
 
 license = LGPL |
 

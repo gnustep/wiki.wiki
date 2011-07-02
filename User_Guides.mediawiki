@@ -13,6 +13,7 @@ Installation can be easy or complex, depending on the system you use. If you enc
 * [[GNUstep SVN Installation Guide]]
 
 * [http://svn.gna.org/svn/etoile/trunk/Etoile/INSTALL.Ubuntu GNUstep and Étoilé dependency list]
+* [[Building GNUstep with Clang]]
 
 == Using GNUstep ==
 

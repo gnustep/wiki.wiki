@@ -4,19 +4,17 @@
 
 shortdescription = The well-known minesweeper game. |
 
-currentversion = 0.2|
+currentversion = [http://savannah.nongnu.org/download/gap/GMines-0.2.tar.gz 0.2]|
 
-releasedate = 2011-07-11 |
+releasedate = 2011-07-10 |
 
 license = GPLv2+ |
 
 overview = Minimal implementation of 8x8 minesweeper game. |
 
-features =  |
+features = |
 
-original author = Marko Riedel |
-
-maintainer = GAP Team |
+maintainer = The [[GAP]] Team. The original author was Marko Riedel |
 
 relatedlinks = http://gap.nongnu.org/gmines/ |
 

@@ -2,9 +2,9 @@
 {{Application|
 shortdescription = The well-known mastermind game. |
 
-currentversion = [http://www.gnustep.it/marko/GMastermind/GMastermind2.tgz 0.5] |
+currentversion = [http://savannah.nongnu.org/download/gap/GMastermind-0.6.tar.gz 0.6] |
 
-releasedate = Feb 04, 2005 |
+releasedate = July 15, 2011 |
 
 license = GPL2 |
 
@@ -14,11 +14,12 @@ features =  Two panels, one containing guesses and one containing sources of the
 [[Image:GMastermind.jpg]]
 |
 
-maintainer = 
-* [mailto:markoriedelde@yahoo.de Marko Riedel] |
+maintainer =
+* GAP team
+* original author: [mailto:markoriedelde@yahoo.de Marko Riedel] |
 
 relatedlinks = 
-* [http://www.gnustep.it/marko/GMastermind/ Official Page] |
+* [http://gap.nongnu.org/gmastermind/ Official Page] |
 
 category = [[Category:Games Applications]]
 }}

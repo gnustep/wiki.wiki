@@ -3,9 +3,9 @@
 {{Application|
 shortdescription= [[Image:Sudoku.png|frame|Sudoku on Gnome]] | Sudoku solver and generator. |
 
-currentversion=[http://wiki.gnustep.org/images/d/d5/Sudoku-0.6.tar.gz 0.6] |
+currentversion=[http://savannah.nongnu.org/download/gap/Sudoku-0.7.tar.gz 0.7] |
 
-releasedate=August 02, 2007 |
+releasedate= July 15, 2011 |
 
 license=GPL2 |
 
@@ -18,9 +18,10 @@ features= Includes automatic markup.
 You can input external sudokus for solution.|
 
 maintainer=
-* [mailto:markoriedelde@yahoo.de Marko Riedel] |
+* GAP Team
+* original author: [mailto:markoriedelde@yahoo.de Marko Riedel] |
 
-relatedlinks= |
-
-category=[[Category:Games Applications]]
+relatedlinks=
+* http://www.nongnu.org/gap/sudoku/index.html |
+category=[[Category:Games_Applications]][[Category:GAP]]
 }}

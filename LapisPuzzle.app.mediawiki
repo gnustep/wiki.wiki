@@ -2,9 +2,9 @@
 {{Application|
 shortdescription=LapisPuzzle is a [http://en.wikipedia.org/wiki/Tetris Tetris]-like game where each player is effected by the others game play. When one player clears blocks, the other gets more put on! Attractive graphics as well.|
 
-currentversion=[http://savannah.nongnu.org/download/gap/LapisPuzzle-1.1.0.tar.gz 1.1.0]|
+currentversion=[http://savannah.nongnu.org/download/gap/LapisPuzzle-1.2.tar.gz 1.2]|
 
-releasedate= April 8, 2008 |
+releasedate= July 15, 2011 |
 
 license=GPL 2.0|
 

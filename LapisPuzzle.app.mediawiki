@@ -17,7 +17,7 @@ maintainer=
 * originally written by [mailto:object@gmail.com Banlu Kemiyatorn]|
 
 relatedlinks=
-* http://www.nongnu.org/gap/lapispuzzle/index.html|
+* http://gap.nongnu.org/lapispuzzle/index.html|
 
 category=[[Category:Games_Applications]][[Category:GAP]]
 }}

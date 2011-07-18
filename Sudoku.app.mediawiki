@@ -22,6 +22,6 @@ maintainer=
 * original author: [mailto:markoriedelde@yahoo.de Marko Riedel] |
 
 relatedlinks=
-* http://www.nongnu.org/gap/sudoku/index.html |
+* http://gap.nongnu.org/sudoku/index.html |
 category=[[Category:Games_Applications]][[Category:GAP]]
 }}

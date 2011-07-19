@@ -1,0 +1,27 @@
+{{stub}}
+{{Application|
+shortdescription = Simulates a jigsaw puzzle and illustrates the use of clipping paths. |
+
+currentversion = [http://savannah.nongnu.org/download/gap/Jigsaw-0.8.tar.gz 0.8] |
+
+releasedate = July 18, 2011 |
+
+license = GPL2 |
+
+overview = You need a medium-sized TIFF file to play this game.
+Left-click and drag to move a piece or cluster.
+Ctrl-left-click and drag to connect knobs to slots.
+Right-click to disassemble a cluster.
+Ctrl-right-click to extract a piece from a cluster. |
+
+features =  |
+
+maintainer = 
+* GAP Team
+* original author: [mailto:markoriedelde@yahoo.de Marko Riedel] |
+
+relatedlinks = 
+* [http://gap.nongnu.org/jigsaw/ Official Page] |
+
+category = [[Category:Games Applications]]
+}}

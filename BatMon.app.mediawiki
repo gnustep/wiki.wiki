@@ -1,15 +1,15 @@
 {{Application|
 shortdescription = Battery Monitor is a battery monitor for laptops. |
 
-currentversion = [http://savannah.nongnu.org/download/gap/batmon-0.5.tar.gz 0.5] |
+currentversion = [http://savannah.nongnu.org/download/gap/batmon-0.6.tar.gz 0.6] |
 
-releasedate =  Jun 02, 2010 |
+releasedate =  Jul 19, 2011 |
 
 license = GPL 2 |
 
 overview = It displays the current status of the battery (charge/discharge and energy level) as well as some information about the general health of the cell. |
 
-features = Battery Monitor works best on 2.6 Linux kernels with ACPI. However, APM and 2.4 series are supported too as well as FreeBSD.
+features = Battery Monitor works on Linux (ACPI and APM support), NetBSD, OpenBSD and FreeBSD
 
 
 |

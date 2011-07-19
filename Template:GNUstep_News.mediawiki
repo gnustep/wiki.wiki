@@ -1,3 +1,7 @@
+=== Jul 18 2011 ===
+
+* '''[[BatMon.app]]''' 0.6 release
+
 === Jul 15 2011 ===
 
 * '''[[GMastermind.app]]''' 0.6 release

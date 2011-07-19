@@ -8,7 +8,11 @@ releasedate = July 16, 2006 (?) |
 
 license = GPL2 |
 
-overview = You need a medium-sized TIFF file to play this game.
+overview = 
+
+'''NOTE: GPuzzle was renamed to Jigsaw, latest version can be found when looking for [[Jigsaw.app]]'''
+
+You need a medium-sized TIFF file to play this game.
 Left-click and drag to move a piece or cluster.
 Ctrl-left-click and drag to connect knobs to slots.
 Right-click to disassemble a cluster.

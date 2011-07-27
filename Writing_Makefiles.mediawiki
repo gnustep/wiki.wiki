@@ -1,2 +1,10 @@
 * [http://www.gnustep.it/nicola/Tutorials/WritingMakefiles/ GNUstep Make tutorial]
 * [http://www.gnustep.org/resources/documentation/Developer/Make/Manual/make_toc.html GNUstep Make manual]
+
+== Releasing ==
+
+To aid the develoepr and the packager, gnustep make has special targets which aid the maintenace.
+
+=== dist ===
+
+Creates the classic tarball, using the sources of the directory project. It uses the makefile information to name and version the package.

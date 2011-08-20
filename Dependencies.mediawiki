@@ -23,6 +23,7 @@ The following is the current (as of December 27, 2006) list of ''direct'' depend
 * [http://sources.redhat.com/libffi/ libffi-dev (libffi)] currently recommended default '''or''' [http://www.haible.de/bruno/packages-ffcall.html ffcall] -- stack-frame handling
 
 ''' Recommended development kit dependencies'''
+* [http://site.icu-project.org/ libicu-dev (icu)] -- for International Components for Unicode
 * [http://xmlsoft.org/ libxml2-dev (xml2)] -- for XML-based property-lists
 * [http://xmlsoft.org/XSLT/ libxslt1-dev (xslt)] -- for style sheet support for use with XML
 * [http://www.gnu.org/software/gnutls/ libgnutls-dev (gnutls)] -- for Transport Layer Security (TLS 1.0 and SSL 3.0) On Ubuntu and debian this will automatically pull in libgcrypt11-dev, liggpg-error-dev, and libtasn1-3-dev

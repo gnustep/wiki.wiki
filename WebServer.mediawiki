@@ -1,9 +1,9 @@
 {{Framework|
 shortdescription = Framework for a GNUstep program to act as an HTTP or HTTPS server. |
 
-currentversion = [http://downloads.planetmirror.com/pub/gnustep/gnustep/libs/WebServer-1.4.3.tar.gz 1.4.3] |
+currentversion = [http://downloads.planetmirror.com/pub/gnustep/gnustep/libs/WebServer-1.4.4.tar.gz 1.4.4] |
 
-releasedate = Aug 04, 2011 |
+releasedate = Sep 09, 2011 |
 
 license = LGPL |
 

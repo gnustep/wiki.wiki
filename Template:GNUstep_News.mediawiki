@@ -1,3 +1,9 @@
+=== Sep 18 2011 ===
+* '''GNUstep [[Startup]]  0.26.2 stable release''' - Update make, base and back libraries
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-startup-0.26.2.tar.gz Download Startup])
+* '''GNUstep [[Base]]  1.22.1 stable release'''
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-base-1.22.1.tar.gz Download Base])
+
 === Jul 27 2011 ===
 
 * '''[[PDFKit]]''' 0.9.1 maintenance release

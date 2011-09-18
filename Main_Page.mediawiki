@@ -6,7 +6,7 @@
 
 Sounds interesting? Have a look at the more in-depth [[Introduction to GNUstep|introduction]]!
 
-* '''Download Stable Core Packages :''' [http://ftpmain.gnustep.org/pub/gnustep/core/gnustep-make-2.6.1.tar.gz Make v2.6.1], [http://ftpmain.gnustep.org/pub/gnustep/core/gnustep-base-1.22.0.tar.gz Base v1.22.0], [http://ftpmain.gnustep.org/pub/gnustep/core/gnustep-gui-0.20.0.tar.gz GUI v0.20.0], [http://ftpmain.gnustep.org/pub/gnustep/core/gnustep-back-0.20.1.tar.gz Back v0.20.1]
+* '''Download Stable Core Packages :''' [http://ftpmain.gnustep.org/pub/gnustep/core/gnustep-make-2.6.1.tar.gz Make v2.6.1], [http://ftpmain.gnustep.org/pub/gnustep/core/gnustep-base-1.22.1.tar.gz Base v1.22.1], [http://ftpmain.gnustep.org/pub/gnustep/core/gnustep-gui-0.20.0.tar.gz GUI v0.20.0], [http://ftpmain.gnustep.org/pub/gnustep/core/gnustep-back-0.20.1.tar.gz Back v0.20.1]
 
 * '''Download Unstable Core packages : ''' (NOTE: Now only in the SVN software repository)
 

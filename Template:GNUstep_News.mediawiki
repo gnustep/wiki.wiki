@@ -1,3 +1,7 @@
+=== Sep 22 2011 ===
+* '''GNUstep [[Base]]  1.23.0 stable release'''
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-base-1.23.0.tar.gz Download Base])
+
 === Sep 18 2011 ===
 * '''GNUstep [[Startup]]  0.26.2 stable release''' - Update make, base and back libraries
 : ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-startup-0.26.2.tar.gz Download Startup])

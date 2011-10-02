@@ -18,7 +18,10 @@ If your problem is that some API from OSX 10.5 or later is unimplemented, please
 
 == Sending Fixes ==
 
-Actually fixing problems is even more appreciated than sending in bug reports. To do this, first fix the bug and make sure it works. Then send in a diff file containing the differences between the old version of the file(s) you changed and the new version. Use the diff (<tt>diff -u oldfile newfile > file.patch</tt>) program to do this. Then add a ChangeLog entry in front of this and send the whole thing to the bug database.
+Actually fixing problems is even more appreciated than sending in bug reports. To do this, first fix the bug and make sure it works. Then send in a diff file containing the differences between the old version of the file(s) you changed and the new version. Use the diff (<tt>diff -u oldfile newfile > file.patch</tt>) program to do this.
+For new APIs, provide header changes as well as source code changes, with macros bracketing the changes to specify which version of OSX they correspond to (see existing headers or examples) and comments in the headers documenting the behaviors of new methods etc.
+For both bugfixes and new functionality, please provide testcases (see the existing testsuite for examples) which demonstrate the correct behavior of the code.
+Then add a ChangeLog entry in front of this and send the whole thing to the bug database.
 
 If you use emacs, it is easy to add a ChangeLog entry. Just edit the file you changed, and move the cursor to the function or method you changed, then type <tt>M-x add-change-log-entry</tt> and emacs automatically formats an entry in the ChangeLog file with the information on the file and function you changed. You just need to add a comment about what was fixed. Note: Don't send a diff of the ChangeLog file, just send a copy of your ChangeLog entry normally. Here is an example ChangeLog:
 

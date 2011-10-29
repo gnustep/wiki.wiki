@@ -44,4 +44,5 @@ Voila! Your GNUstep-based application can now be shipped without the user having
 
 Happy GSCoding ;-)
 
+[[Category:Deployment]]
 [[Category:Microsoft Windows]]

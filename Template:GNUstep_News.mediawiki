@@ -1,3 +1,9 @@
+=== Nov 08 2011 ===
+* '''[[GNUMail]]  1.2.0 (Maintenance release)'''
+: ([http://download.gna.org/gnustep-nonfsf/GNUMail-1.2.0.tar.gz Download GNUMail])
+* '''[[Pantomime]]  1.2.0 (Maintenance release)'''
+: ([http://download.gna.org/gnustep-nonfsf/Pantomime-1.2.0.tar.gz Download Pantomime])
+
 === Sep 30 2011 ===
 * '''[[GWorkspace]]  0.9.0'''
 : ([ftp://ftp.gnustep.org/pub/gnustep/usr-apps/gworkspace-0.9.0.tar.gz Download GWorkspace])

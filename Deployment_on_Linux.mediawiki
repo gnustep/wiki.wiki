@@ -54,7 +54,7 @@ Place a file named GlobalDefaults.plist into ~/standalone/ to change the Theme, 
 	<key>GSTheme</key>
 	<string>Silver</string>
 	<key>NSMenuInterfaceStyle</key>
-	<string>NSMacintoshInterfaceStyle</string>
+	<string>NSWindows95InterfaceStyle</string>
 	<key>NSUseRunningCopy</key>
 	<string>YES</string>
 	<key>GSSuppressAppIcon</key>

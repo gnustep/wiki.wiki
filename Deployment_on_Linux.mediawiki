@@ -6,7 +6,7 @@ Deploying a GNUstep-using application is easy if it is intended for inclusion in
 In this case its best to bundle GNUstep with your application binary. First off you need to decide on the oldest linux distribution you want to support, since compiled binaries often do not run on older linux versions than they were built on. I am using Ubuntu 10.04 LTS for this purpose.
 
 When you have installed this distribution you first need to take care of the dependencies of GNUstep itself, that you do not want your resulting installation to depend on. For example most distributions ship without libffi, so if you want to use a libffi-enabled GNUstep you need to statically link it or ship it in your download. 
-'''This guide assumes you've built static versions of libffi, libpng, liftiff and libxml2 and installed them into: ~/build/'''
+'''This guide assumes you've built static versions of libffi, libpng, liftiff and libxml2 and installed them into: ~/build/''' (on AMD64 you *must* build all libraries --with-pic else they won't work)
 
 Now you need to compile standalone versions of GNUstep. These instructions depend on at least revision 34026 of GNUstep to work - as of October 2011 there have been no releases of GNUstep with the necessary features and fixes therefore you need the SVN version. It is also a good idea to configure GNUstep to use only the bare minimum of the features that you need - e.g getting problems because GNUstep depends on libjpeg although you aren't using it can be avoided.
 

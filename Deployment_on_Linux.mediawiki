@@ -34,7 +34,7 @@ Build GNUstep gui:
   ./configure --with-tiff-include=${HOME}/build/include/ --with-tiff-library=${HOME}/build/lib/ --disable-jpeg
   make && make install
 
-Build GNUstep back (you need to install development packages for X11 and libart - depending on cairo is probably a bad idea):
+Build GNUstep back (you need to install development packages for X11 and libart):
   ./configure
   make && make install
 

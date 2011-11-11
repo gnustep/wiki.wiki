@@ -1,4 +1,4 @@
-Deploying a GNUstep-using application is easy if it is intended for inclusion in linux distributions or if you are deploying in an controlled environment, e.g. in the enterprise. However there are a number of reasons why you would need to create end-user deployable packages that already include GNUstep:
+Deploying a GNUstep-using application is easy if it is intended for inclusion in linux distributions or if you are deploying in an controlled environment, e.g. in the enterprise. However, there are a number of reasons why you would need to create end-user deployable packages that already include GNUstep:
  • your application depends on features that are not included yet in linux distributions (libobjc2, llvm, /recent/ GNUstep versions)
     or on a patched GNUstep version or you want to be sure your application is only used with a specific GNUstep theme...
  • you want to offer your self-contained binary version of your application for download without having your users need to install GNUstep (e.g. commercial apps)

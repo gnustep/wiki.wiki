@@ -1,3 +1,9 @@
+=== Nov 22 2011 ===
+
+* New installers for [http://www.gnustep.org/experience/Windows.html Windows]. Updated MingW toolchain, gcc 4.6, libobjc2. GNUstep core libraries from SVN.
+* [http://ftpmain.gnustep.org/pub/gnustep/binaries/windows/gnustep-msys-system-0.28.0-setup.exe gnustep-msys-system-0.29.0-setup.exe]
+* [http://ftpmain.gnustep.org/pub/gnustep/binaries/windows/gnustep-core-0.28.0-setup.exe gnustep-core-0.29.0-setup.exe]
+
 === Nov 08 2011 ===
 * '''[[GNUMail]]  1.2.0 (Maintenance release)'''
 : ([http://download.gna.org/gnustep-nonfsf/GNUMail-1.2.0.tar.gz Download GNUMail])

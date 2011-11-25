@@ -26,7 +26,8 @@ Source GNUstep envionment:
 Optional: Install libobjc2 if you need a modern runtime e.g. for blocks support. You need to configure and install GNUstep make a second time after installing libobjc2 if you decide on using it, in order for it to get picked up. Note that libobjc2 > 1.5.1 doesn't install itself into the GNUstep environment by default anymore, so you need to take care it gets installed into ~/standalone/: PREFIX=~/standalone/ make install
 
 Build GNUstep base:
-  PATH=$PATH:~/build/bin ./configure --with-config-file=./ --with-default-config=standalone.conf --with-include-dir=${HOME}/build/include/ --with-library-dir=${HOME}/build/lib/ --with-ffi-include=${HOME}/build/include/ --with-ffi-library=${HOME}/build/lib/
+  PATH=$PATH:~/build/bin ./configure --with-config-file=./ --with-default-config=standalone.conf --with-include-dir=${HOME}/build/include/ 
+      --with-library-dir=${HOME}/build/lib/ --with-ffi-include=${HOME}/build/include/ --with-ffi-library=${HOME}/build/lib/
   make && make install
 
 

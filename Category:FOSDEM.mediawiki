@@ -20,4 +20,6 @@ This page links all the [http://fosdem.org/ FOSDEM] (anualy Free and Open Source
 
 [[FOSDEM_2011 | FOSDEM 2011]]
 
+[[FOSDEM_2012 | FOSDEM 2012]]
+
 [[Category:FOSDEM]]

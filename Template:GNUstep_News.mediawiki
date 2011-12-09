@@ -1,3 +1,7 @@
+=== Dec 8, 2011 ===
+
+* [[FOSDEM_2012|FOSDEM 2012 participation]]
+
 === Nov 22 2011 ===
 
 * New installers for [http://www.gnustep.org/experience/Windows.html Windows]. Updated MingW toolchain, gcc 4.6, libobjc2. GNUstep core libraries from SVN.

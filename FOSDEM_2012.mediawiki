@@ -54,6 +54,8 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 |-
 | Gerold Rupprecht || || || || ?  || GNUstep || 
 |-
+| Richard Frith-Macdonald || || || || ?  || GNUstep || 
+|-
 | N.N. ||  t.b.d. || t.b.d. || t.b.d. || t.b.d. || t.b.d. ||
 |}
 

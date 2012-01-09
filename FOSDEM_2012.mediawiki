@@ -88,25 +88,25 @@ Enter talks/discussions/sessions here you would be interested in.
 {| border="1"
 !width="65pt"| Time Slot !! width="130pt"| Author !! width="360pt"| Title / Abstract !! width="130pt"| Kind !! width="40pt" | Slides
 |-
-| colspan="5" style="background:#ddd;" | '''Saturday, Feb 04, 2011'''
+| colspan="5" style="background:#ddd;" | '''Saturday, Feb 05, 2011'''
 |-
-| 11:00 - 11:30 || GNUstep Developers || '''GNUstep Developer's Meeting'''
+| 13:00 - 13:30 || GNUstep Developers || '''GNUstep Developer's Meeting'''
 
 Meet the GNUstep developers face to face, discuss current afairs of GNUstep, share news about the latest development and plans on GNUstep, improve collaboration between the several GNUstep related projects
 
 || meeting, discussion || -
+|-
+| xx:xx - xx:xx || David Chisnall || '''New Features of Objective-C'''
+
+With iOS 5 and OS X 10.7, Apple introduced a number of new Objective-C features.  With the release of version 1.6 of the GNUstep Objective-C runtime and version 3.0 of clang these are now all available to GNUstep developers.  The new features include better data hiding, automatic reference counting, and a number of other features.  This talk will cover these features, as well as some of the extensions beyond Apple's version and the improvements in Objective-C performance since FOSDEM last year.
+
+|| talk || t.b.d. link to slides
 |-
 | xx:xx - xx:xx || t.b.d. who is holding the event || '''t.b.d. The Title of the Event'''
 
 t.b.d. some longer description here
 
 || t.b.d. what is it (talk, discussion, lecture, demo ...) || t.b.d. link to slides
-|-
-| contingency plan || GNUstep Developers || '''Frameworks lightning talks'''
-
-
-
-|| talk || t.b.d.
 |}
 
 == Suggested Hotels ==

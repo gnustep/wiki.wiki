@@ -36,7 +36,7 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 |-
 | Nikolaus Schaller || No || Yes || Yes || No  || QuantumSTEP + Openmoko / GTA04.org || Argus
 |-
-| Quentin Mathé  || || || ||   || Étoilé || 
+| Quentin Mathé  || Yes || Yes || Yes ||  No || Étoilé || 
 |-
 | Niels Grewe  || || || ||   || Étoilé || 
 |-
@@ -99,6 +99,18 @@ Meet the GNUstep developers face to face, discuss current afairs of GNUstep, sha
 | xx:xx - xx:xx || David Chisnall || '''New Features of Objective-C'''
 
 With iOS 5 and OS X 10.7, Apple introduced a number of new Objective-C features.  With the release of version 1.6 of the GNUstep Objective-C runtime and version 3.0 of clang these are now all available to GNUstep developers.  The new features include better data hiding, automatic reference counting, and a number of other features.  This talk will cover these features, as well as some of the extensions beyond Apple's version and the improvements in Objective-C performance since FOSDEM last year.
+
+|| talk || t.b.d. link to slides
+|-
+| xx:00 - xx:30 || Quentin Mathé || '''Étoilé: What has been done over the past year and what's next?'''
+
+In this presentation, we will take a look at the Étoilé progresses over the past year. We will summarize our work on both our core frameworks and GNUstep. We will also discuss the project status in a broader way, and what can be expected in 2012.
+
+|| talk || t.b.d. link to slides
+|-
+| xx:00 - xx:00 || Quentin Mathé || '''CoreObject : An Object Store built for Revision Control and Desktop Environment Needs'''
+
+''Short description to be written''
 
 || talk || t.b.d. link to slides
 |-

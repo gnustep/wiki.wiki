@@ -90,27 +90,72 @@ Enter talks/discussions/sessions here you would be interested in.
 |-
 | colspan="5" style="background:#ddd;" | '''Saturday, Feb 05, 2011'''
 |-
-| 10:00 - 10:30 || GNUstep Developers || '''GNUstep Developer's Meeting'''
+| 10:30 - 11:00 || GNUstep Developers || '''GNUstep Developer's Meeting'''
 
 Meet the GNUstep developers face to face, discuss current afairs of GNUstep, share news about the latest development and plans on GNUstep, improve collaboration between the several GNUstep related projects
 
 || meeting, discussion || -
 |-
-| xx:xx - xx:xx || David Chisnall || '''New Features of Objective-C'''
+| 11:00 - 11:30 || Sebastian Reitenbach || '''OpenBSD GNUstep ports update'''
 
-With iOS 5 and OS X 10.7, Apple introduced a number of new Objective-C features.  With the release of version 1.6 of the GNUstep Objective-C runtime and version 3.0 of clang these are now all available to GNUstep developers.  The new features include better data hiding, automatic reference counting, and a number of other features.  This talk will cover these features, as well as some of the extensions beyond Apple's version and the improvements in Objective-C performance since FOSDEM last year.
+Topics covered:
+* Why the hell on OpenBSD
+* How easy it is to create a new GNUstep port
+* What's new compared to last year
+* Problems I encountered over the last year
+* Goals for the next year
 
 || talk || t.b.d. link to slides
 |-
-| xx:00 - xx:30 || Quentin Mathé || '''Étoilé: What has been done over the past year and what's next?'''
+| 11:45 - 12:15 || Sebastian Reitenbach || '''OpenGroupware - Phoenix from the ashes'''
+
+Topics covered:
+* short history of OpenGroupware, overview of its features
+* porting effort from gnustep-make 1 to gnustep-make 2, and from libFoundation to gnustep-base
+* OpenGroupware is now based on SOPE fork from the SOGo team, lots of bugs in SOPE got fixed
+* talk about some new features
+* OpenGroupware-5.5rc1 (I hope to agree with Adam to release it even before the FOSDEM)
+* short Demo
+
+|| talk || t.b.d. link to slides
+|-
+| 12:30 - 13:15 || Sebastian Reitenbach || '''A GNUstep Applications Overview'''
+
+* it will feature GAP (GNUstep Application Project)
+  * introduce the project, and its goals
+  * cover some of the applications found there
+* it will also include the usual known suspects: GWorkspace, ProjectCenter, Gorm, ...
+* it will also cover some other nice GNUstep applications found scattered all over the web, for example:
+  * CDPlayer, Burn, GNUMail, SimpleAgenda, Zipper and more
+* show/demonstrate some of the applications live
+
+|| talk || t.b.d. link to slides
+|-
+| 13:30 - 14:00 || Quentin Mathé || '''Étoilé: What has been done over the past year and what's next?'''
 
 In this presentation, we will take a look at the Étoilé progresses over the past year. We will summarize our work on both our core frameworks and GNUstep. We will also discuss the project status in a broader way, and what can be expected in 2012.
 
 || talk || t.b.d. link to slides
 |-
-| xx:00 - xx:00 || Quentin Mathé || '''CoreObject : An Object Store built for Revision Control and Desktop Environment Needs'''
+| 14:15 - 15:00 || Richard Frith-Macdonald || '''Enterprise Control, Configuration and Logging/Alarming using GNUstep-base'''
+
+1. An overview of the problem of dealing with multiple server processes on multiple hosts and sites.  How to provide fault tolerance and how to scale up without losing control.
+2. A discussion of the use of the basic technologies such as Distributed Objects and property lists etc to implement these systems.
+3. Control ... how we start/stop server processes, prevent duplication of processes, support automated restart, and query the state of processes.
+4. Configuration ... how we provide specific configuration to each process under central control, yet allow those servers to operate independently.
+5. Logging/Alarming ... how we provide and manage simple and consistent audit/debug logging facilities for server processes, and how we integrate with SNMP.
+
+|| talk || t.b.d. link to slides
+|-
+| 15:15 - 16:00 || Quentin Mathé || '''CoreObject : An Object Store built for Revision Control and Desktop Environment Needs'''
 
 ''Short description to be written''
+
+|| talk || t.b.d. link to slides
+|-
+| 16:15 - 17:15 || David Chisnall || '''New Features of Objective-C'''
+
+With iOS 5 and OS X 10.7, Apple introduced a number of new Objective-C features.  With the release of version 1.6 of the GNUstep Objective-C runtime and version 3.0 of clang these are now all available to GNUstep developers.  The new features include better data hiding, automatic reference counting, and a number of other features.  This talk will cover these features, as well as some of the extensions beyond Apple's version and the improvements in Objective-C performance since FOSDEM last year.
 
 || talk || t.b.d. link to slides
 |-

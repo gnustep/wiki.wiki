@@ -12,7 +12,11 @@ license = GPL 2 |
 
 overview = Ink is a basic editor for rtf(d) and plain text. Its main purpose is to demonstrate how to build a document-centered application by subclassing [[NSDocument]]. |
 
-features = |
+features = 
+* printing
+* spell checker
+
+|
 
 maintainer = Fred Kiefer |
 

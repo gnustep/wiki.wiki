@@ -88,7 +88,7 @@ Enter talks/discussions/sessions here you would be interested in.
 {| border="1"
 !width="65pt"| Time Slot !! width="130pt"| Author !! width="360pt"| Title / Abstract !! width="130pt"| Kind !! width="40pt" | Slides
 |-
-| colspan="5" style="background:#ddd;" | '''Saturday, Feb 05, 2011'''
+| colspan="5" style="background:#ddd;" | '''Saturday, Feb 04, 2012'''
 |-
 | 10:30 - 11:00 || GNUstep Developers || '''GNUstep Developer's Meeting'''
 
@@ -122,11 +122,11 @@ Topics covered:
 | 12:30 - 13:15 || Sebastian Reitenbach || '''A GNUstep Applications Overview'''
 
 * it will feature GAP (GNUstep Application Project)
-** introduce the project, and its goals
-** cover some of the applications found there
+  * introduce the project, and its goals
+  * cover some of the applications found there
 * it will also include the usual known suspects: GWorkspace, ProjectCenter, Gorm, ...
 * it will also cover some other nice GNUstep applications found scattered all over the web, for example:
-** CDPlayer, Burn, GNUMail, SimpleAgenda, Zipper and more
+  * CDPlayer, Burn, GNUMail, SimpleAgenda, Zipper and more
 * show/demonstrate some of the applications live
 
 || talk || t.b.d. link to slides

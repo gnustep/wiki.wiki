@@ -4,9 +4,9 @@
 
 shortdescription = Ink is the GNUstep editor. |
 
-currentversion = [ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-examples-1.1.0.tar.gz GNUStep Examples 1.1.0]|
+currentversion = [ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-examples-1.3.0.tar.gz GNUStep Examples 1.3.0]|
 
-releasedate = Sep 11, 2006 |
+releasedate = Feb 02, 2010 |
 
 license = GPL 2 |
 

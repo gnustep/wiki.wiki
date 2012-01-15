@@ -122,11 +122,11 @@ Topics covered:
 | 12:30 - 13:15 || Sebastian Reitenbach || '''A GNUstep Applications Overview'''
 
 * it will feature GAP (GNUstep Application Project)
-  * introduce the project, and its goals
-  * cover some of the applications found there
+** introduce the project, and its goals
+** cover some of the applications found there
 * it will also include the usual known suspects: GWorkspace, ProjectCenter, Gorm, ...
 * it will also cover some other nice GNUstep applications found scattered all over the web, for example:
-  * CDPlayer, Burn, GNUMail, SimpleAgenda, Zipper and more
+** CDPlayer, Burn, GNUMail, SimpleAgenda, Zipper and more
 * show/demonstrate some of the applications live
 
 || talk || t.b.d. link to slides

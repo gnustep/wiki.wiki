@@ -46,15 +46,13 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 |-
 | Nicolas Roard  || || || || ?  || Étoilé || 
 |-
-| Nicola Pero  || || || || ?  || GNUstep || 
-|-
 | Fred Kiefer  || || || || ?  || GNUstep (GUI, Cairo) || 
 |-
 | Riccardo Mottola  || || || || ?  || GNUstep, GAP || 
 |-
 | Gerold Rupprecht || || || || ?  || GNUstep || 
 |-
-| Richard Frith-Macdonald || || || || ?  || GNUstep || 
+| Richard Frith-Macdonald || || || || ?  || GNUstep || Argus
 |-
 | N.N. ||  t.b.d. || t.b.d. || t.b.d. || t.b.d. || t.b.d. ||
 |}

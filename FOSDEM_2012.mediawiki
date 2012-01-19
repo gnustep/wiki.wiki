@@ -151,17 +151,22 @@ In this presentation, we will take a look at the Étoilé progresses over the pa
 
 || talk || t.b.d. link to slides
 |-
-| 16:15 - 17:15 || David Chisnall || '''New Features of Objective-C'''
+| 16:15 - 17:00 || David Chisnall || '''New Features of Objective-C'''
 
 With iOS 5 and OS X 10.7, Apple introduced a number of new Objective-C features.  With the release of version 1.6 of the GNUstep Objective-C runtime and version 3.0 of clang these are now all available to GNUstep developers.  The new features include better data hiding, automatic reference counting, and a number of other features.  This talk will cover these features, as well as some of the extensions beyond Apple's version and the improvements in Objective-C performance since FOSDEM last year.
 
 || talk || t.b.d. link to slides
 |-
-| xx:xx - xx:xx || t.b.d. who is holding the event || '''t.b.d. The Title of the Event'''
+| 17:15 - 18:00 || Dr. H. Nikolaus Schaller || '''QuantumSTEP: new frameworks and future directions'''
 
-t.b.d. some longer description here
+QuantumSTEP is a technology study framework and application
+suite that is partially based on GNUstep. It aims at consequently
+using Objective-C on embedded and portable devices. This talk
+describes the latest additions to the frameworks: CoreLocation,
+MKMapKit, CoreWLAN, CoreTelephony and demonstrates how
+they work on the new GTA04 hardware.
 
-|| t.b.d. what is it (talk, discussion, lecture, demo ...) || t.b.d. link to slides
+|| talk || t.b.d. link to slides
 |}
 
 == Suggested Hotels ==

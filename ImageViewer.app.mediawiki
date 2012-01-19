@@ -10,9 +10,15 @@ releasedate = Aug 1, 2003 |
 
 license = GPL 2 |
 
-overview = < ... > |
+overview = Image viewing application
+|
 
-features = < ... > |
+features = 
+* can open single files
+* or all files in directories (also recursively)
+* "List and view directories Pictures" Service 
+* Image Inspector
+|
 
 maintainer = Philippe Robert |
 

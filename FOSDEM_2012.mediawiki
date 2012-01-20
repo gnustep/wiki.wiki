@@ -94,7 +94,7 @@ Meet the GNUstep developers face to face, discuss current afairs of GNUstep, sha
 
 || meeting, discussion || -
 |-
-| 11:30 - 12:00 || Sebastian Reitenbach || '''OpenBSD GNUstep ports update'''
+| 11:15 - 11:45 || Sebastian Reitenbach || '''OpenBSD GNUstep ports update'''
 
 Topics covered:
 * Why the hell on OpenBSD
@@ -105,7 +105,7 @@ Topics covered:
 
 || talk || t.b.d. link to slides
 |-
-| 12:15 - 12:45 || Sebastian Reitenbach || '''OpenGroupware - Phoenix from the ashes'''
+| 12:00 - 12:30 || Sebastian Reitenbach || '''OpenGroupware - Phoenix from the ashes'''
 
 Topics covered:
 * short history of OpenGroupware, overview of its features
@@ -117,7 +117,7 @@ Topics covered:
 
 || talk || t.b.d. link to slides
 |-
-| 13:00 - 13:45 || Sebastian Reitenbach || '''A GNUstep Applications Overview'''
+| 12:45 - 13:30 || Sebastian Reitenbach || '''A GNUstep Applications Overview'''
 
 * it will feature GAP (GNUstep Application Project)
 ** introduce the project, and its goals
@@ -129,7 +129,7 @@ Topics covered:
 
 || talk || t.b.d. link to slides
 |-
-| 14:00 - 14:15 || Fred Kiefer? || '''GNUstep GUI: Recent Developments - Graphics and Text?'''
+| 13:45 - 14:15 || Fred Kiefer? || '''GNUstep GUI: Recent Developments - Graphics and Text?'''
 
 * New features in the text system this year
 * Resolution Independence/scale factor support

@@ -88,13 +88,13 @@ Enter talks/discussions/sessions here you would be interested in.
 |-
 | colspan="5" style="background:#ddd;" | '''Saturday, Feb 04, 2012'''
 |-
-| 10:30 - 11:00 || GNUstep Developers || '''GNUstep Developer's Meeting'''
+| 11:00 - 11:15 || GNUstep Developers || '''GNUstep Developer's Meeting'''
 
 Meet the GNUstep developers face to face, discuss current afairs of GNUstep, share news about the latest development and plans on GNUstep, improve collaboration between the several GNUstep related projects
 
 || meeting, discussion || -
 |-
-| 11:00 - 11:30 || Sebastian Reitenbach || '''OpenBSD GNUstep ports update'''
+| 11:30 - 12:00 || Sebastian Reitenbach || '''OpenBSD GNUstep ports update'''
 
 Topics covered:
 * Why the hell on OpenBSD
@@ -105,7 +105,7 @@ Topics covered:
 
 || talk || t.b.d. link to slides
 |-
-| 11:45 - 12:15 || Sebastian Reitenbach || '''OpenGroupware - Phoenix from the ashes'''
+| 12:15 - 12:45 || Sebastian Reitenbach || '''OpenGroupware - Phoenix from the ashes'''
 
 Topics covered:
 * short history of OpenGroupware, overview of its features
@@ -117,7 +117,7 @@ Topics covered:
 
 || talk || t.b.d. link to slides
 |-
-| 12:30 - 13:15 || Sebastian Reitenbach || '''A GNUstep Applications Overview'''
+| 13:00 - 13:45 || Sebastian Reitenbach || '''A GNUstep Applications Overview'''
 
 * it will feature GAP (GNUstep Application Project)
 ** introduce the project, and its goals
@@ -129,13 +129,23 @@ Topics covered:
 
 || talk || t.b.d. link to slides
 |-
-| 13:30 - 14:00 || Quentin Mathé || '''Étoilé: What has been done over the past year and what's next?'''
+| 14:00 - 14:15 || Fred Kiefer? || '''GNUstep GUI: Recent Developments - Graphics and Text?'''
+
+* New features in the text system this year
+* Resolution Independence/scale factor support
+* Other graphics improvements
+* Planned/upcoming features
+* Demo
+
+|| talk || t.b.d. link to slides
+|-
+| 14:30 - 15:00 || Quentin Mathé || '''Étoilé: What has been done over the past year and what's next?'''
 
 In this presentation, we will take a look at the Étoilé progresses over the past year. We will summarize our work on both our core frameworks and GNUstep. We will also discuss the project status in a broader way, and what can be expected in 2012.
 
 || talk || t.b.d. link to slides
 |-
-| 14:15 - 15:00 || Richard Frith-Macdonald || '''Enterprise Control, Configuration and Logging/Alarming using GNUstep-base'''
+| 15:15 - 16:00 || Richard Frith-Macdonald || '''Enterprise Control, Configuration and Logging/Alarming using GNUstep-base'''
 
 1. An overview of the problem of dealing with multiple server processes on multiple hosts and sites.  How to provide fault tolerance and how to scale up without losing control.
 2. A discussion of the use of the basic technologies such as Distributed Objects and property lists etc to implement these systems.
@@ -145,20 +155,20 @@ In this presentation, we will take a look at the Étoilé progresses over the pa
 
 || talk || t.b.d. link to slides
 |-
-| 15:15 - 16:00 || Quentin Mathé || '''CoreObject : An Object Store built for Revision Control and Desktop Environment Needs'''
+| 16:15 - 17:00 || Quentin Mathé || '''CoreObject : An Object Store built for Revision Control and Desktop Environment Needs'''
 
 This talk will introduce CoreObject, an Object Store built from the ground up to support features such as selective undo, live collaboration without locking, branching, etc. not found in Object-Oriented Databases until now. CoreObject is not based on Operational Transformations but a new Object Graph Diffing and Merging model, that makes possible to integrate these revision control features into a database and ensure they scale to large object histories.
 From a desktop environment perspective, revision tracks are available to create interactive views on the history and support multiple undo/redo granularity levels. CoreObject also comes with a collection of reusable object models to solve recurrent use cases in document management, organization and edition.
 
 || talk || t.b.d. link to slides
 |-
-| 16:15 - 17:00 || David Chisnall || '''New Features of Objective-C'''
+| 17:15 - 18:00 || David Chisnall || '''New Features of Objective-C'''
 
 With iOS 5 and OS X 10.7, Apple introduced a number of new Objective-C features.  With the release of version 1.6 of the GNUstep Objective-C runtime and version 3.0 of clang these are now all available to GNUstep developers.  The new features include better data hiding, automatic reference counting, and a number of other features.  This talk will cover these features, as well as some of the extensions beyond Apple's version and the improvements in Objective-C performance since FOSDEM last year.
 
 || talk || t.b.d. link to slides
 |-
-| 17:15 - 18:00 || Dr. H. Nikolaus Schaller || '''QuantumSTEP: new frameworks and future directions'''
+| 18:15 - 19:00 || Dr. H. Nikolaus Schaller || '''QuantumSTEP: new frameworks and future directions'''
 
 QuantumSTEP is a technology study framework and application
 suite that is partially based on GNUstep. It aims at consequently

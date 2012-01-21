@@ -129,12 +129,11 @@ Topics covered:
 
 || talk || t.b.d. link to slides
 |-
-| 13:45 - 14:15 || Fred Kiefer? || '''GNUstep GUI: Recent Developments - Graphics and Text?'''
+| 13:45 - 14:15 || Fred Kiefer || '''GNUstep GUI: Recent Developments - Graphics and Text'''
 
 * New features in the text system this year
 * Resolution Independence/scale factor support
 * Other graphics improvements
-* Planned/upcoming features
 * Demo
 
 || talk || t.b.d. link to slides

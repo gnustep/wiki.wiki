@@ -38,7 +38,7 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 |-
 | Quentin Mathé  || Yes || Yes || Yes ||  No || Étoilé || 
 |-
-| Niels Grewe  || || || ||   || Étoilé || 
+| Niels Grewe  || || || ||   || Étoilé, DBusKit || 
 |-
 | David Chisnall  || || || ||   || Étoilé || 
 |-
@@ -46,7 +46,7 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 |-
 | Nicolas Roard  || || || || ?  || Étoilé || 
 |-
-| Fred Kiefer  || || || || ?  || GNUstep (GUI, Cairo) || 
+| Fred Kiefer  || YES || YES || YES || NO  || GNUstep (GUI, Cairo) || Hotel Aqua
 |-
 | Riccardo Mottola  || || || || ?  || GNUstep, GAP || 
 |-

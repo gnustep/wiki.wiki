@@ -42,7 +42,7 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 |-
 | David Chisnall  || || || ||   || Étoilé || 
 |-
-| Sebastian Reitenbach || Yes || Yes || Yes || No || OpenBSD packages || Hotel The Moon
+| Sebastian Reitenbach || Yes || Yes || Yes || No || OpenBSD packages, GAP, OpenGroupware || Hotel The Moon
 |-
 | Nicolas Roard  || || || || ?  || Étoilé || 
 |-

@@ -50,7 +50,7 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 |-
 | Riccardo Mottola  || || || || ?  || GNUstep, GAP || 
 |-
-| Gerold Rupprecht || || || || ?  || GNUstep || 
+| Gerold Rupprecht || ? || Yes || Yes || ?  || GNUstep || 
 |-
 | Richard Frith-Macdonald || Yes  ||  Yes || Yes || No  || GNUstep || Argus
 |-

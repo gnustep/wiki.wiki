@@ -46,7 +46,7 @@ The following is a list of people of GNUstep fame who have confirmed (or denied)
 |-
 | Nicolas Roard  || || || || ?  || Étoilé || 
 |-
-| Fred Kiefer  || YES || YES || YES || NO  || GNUstep (GUI, Cairo) || Hotel Aqua
+| Fred Kiefer  || Yes || Yes || Yes || No  || GNUstep (GUI, Cairo) || Hotel Aqua
 |-
 | Riccardo Mottola  || || || || ?  || GNUstep, GAP || 
 |-

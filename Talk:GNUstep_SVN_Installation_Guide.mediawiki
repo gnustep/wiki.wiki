@@ -1,0 +1,7 @@
+I found the GNUstep.sh file at the following location after svn installation on Ubuntu 10.04 LTS version today 2012-01-30
+/usr/local/share/GNUstep/Makefiles/GNUstep.sh
+
+should we change to the shown path? Anyone know if the default has changed?
+
+Thanks,
+Gerold

@@ -1,0 +1,112 @@
+=== Dec 8, 2011 ===
+
+* [[FOSDEM_2012|FOSDEM 2012 participation]]
+
+=== Nov 22 2011 ===
+
+* New installers for [http://www.gnustep.org/experience/Windows.html Windows]. Updated MingW toolchain, gcc 4.6, libobjc2. GNUstep core libraries from SVN.
+* [http://ftpmain.gnustep.org/pub/gnustep/binaries/windows/gnustep-msys-system-0.29.0-setup.exe gnustep-msys-system-0.29.0-setup.exe]
+* [http://ftpmain.gnustep.org/pub/gnustep/binaries/windows/gnustep-core-0.29.0-setup.exe gnustep-core-0.29.0-setup.exe]
+
+=== Nov 08 2011 ===
+* '''[[GNUMail]]  1.2.0 (Maintenance release)'''
+: ([http://download.gna.org/gnustep-nonfsf/GNUMail-1.2.0.tar.gz Download GNUMail])
+* '''[[Pantomime]]  1.2.0 (Maintenance release)'''
+: ([http://download.gna.org/gnustep-nonfsf/Pantomime-1.2.0.tar.gz Download Pantomime])
+
+=== Sep 30 2011 ===
+* '''[[GWorkspace]]  0.9.0'''
+: ([ftp://ftp.gnustep.org/pub/gnustep/usr-apps/gworkspace-0.9.0.tar.gz Download GWorkspace])
+
+=== Sep 22 2011 ===
+* '''GNUstep [[Base]]  1.23.0 stable release'''
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-base-1.23.0.tar.gz Download Base])
+
+=== Sep 18 2011 ===
+* '''GNUstep [[Startup]]  0.26.2 stable release''' - Update make, base and back libraries
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-startup-0.26.2.tar.gz Download Startup])
+* '''GNUstep [[Base]]  1.22.1 stable release'''
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-base-1.22.1.tar.gz Download Base])
+
+=== Jul 27 2011 ===
+
+* '''[[PDFKit]]''' 0.9.1 maintenance release
+
+=== Jul 18 2011 ===
+
+* '''[[BatMon.app]]''' 0.6 release
+
+=== Jul 15 2011 ===
+
+* '''[[GMastermind.app]]''' 0.6 release
+* '''[[LapisPuzzle.app]]''' 1.2 release
+* '''[[Sudoku.app]]''' 0.7 release
+
+=== Jul 10 2011 ===
+
+* '''[[GMines.app]]''' 0.2 release
+
+=== Jun 16 2011 ===
+* '''[[FisicaLab.app]] 0.2.1 release'''
+: ([http://download.savannah.gnu.org/releases/fisicalab/FisicaLab-0.2.1.tar.gz Download FisicaLab])
+: ([http://download.savannah.gnu.org/releases/fisicalab/FisicaLab-0.2.1-setup.exe Download FisicaLab for Windows (32 bits)])
+
+=== Jun 10 2011 ===
+
+* First pre-release of ''One Step to GNUstep'', the ready to use VM setup for GNUstep ideal for developers and users, available [http://www.rstonehouse.co.uk/extras/GNUstep-VM-0.9/ here].
+=== Jun 4 2011 ===
+* '''GNUstep [[Make]]  2.6.1 stable release''' - Fix issue compiling with clang
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-make-2.6.1.tar.gz Download Make])
+
+=== May 11 2011 ===
+* '''GNUstep [[Startup]]  0.26.1 stable release''' - Add missing libobjc library
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-startup-0.26.1.tar.gz Download Startup])
+
+=== May 7 2011 ===
+* '''GNUstep [[Back]]  0.20.1 stable release''' - Fix issue with Cairo font handling causing a startup delay
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-back-0.20.1.tar.gz Download Back])
+
+=== May 5 2011 ===
+* '''[[Gemas.app]] 0.2 release'''
+: ([ftp://ftp.gnustep.org/pub/gnustep/contrib/Gemas-0.2.tar.gz Download Gemas])
+: ([ftp://ftp.gnustep.org/pub/gnustep/binaries/windows/Gemas-0.2-setup.exe Download Gemas for Windows])
+* '''[[IconManager.app]] 0.3 release'''
+: ([ftp://ftp.gnustep.org/pub/gnustep/contrib/IconManager-0.3.tar.gz Download IconManager])
+
+=== Apr 23 2011 ===
+
+* New installers for [http://www.gnustep.org/experience/Windows.html Windows]. Fix issue with icu library
+* [http://ftpmain.gnustep.org/pub/gnustep/binaries/windows/gnustep-msys-system-0.28.1-setup.exe gnustep-msys-system-0.28.1-setup.exe]
+
+=== Apr 20 2011 ===
+
+* New installers for [http://www.gnustep.org/experience/Windows.html Windows]. Updated libraries from latest GNUstep release
+* [http://ftpmain.gnustep.org/pub/gnustep/binaries/windows/gnustep-msys-system-0.28.0-setup.exe gnustep-msys-system-0.28.0-setup.exe]
+* [http://ftpmain.gnustep.org/pub/gnustep/binaries/windows/gnustep-core-0.28.0-setup.exe gnustep-core-0.28.0-setup.exe]
+
+=== Apr 15 2011 ===
+* '''[[DBusKit]] 0.1 release'''
+: ([http://download.gna.org/gnustep/dbuskit-0.1.tar.bz2 Download DBusKit])
+
+=== Apr 14 2011 ===
+* '''GNUstep [[Make]]  2.6.0 stable release'''
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-make-2.6.0.tar.gz Download Make])
+* '''GNUstep [[Base]]  1.22.0 stable release'''
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-base-1.22.0.tar.gz Download Base])
+* '''GNUstep [[Gui]]  0.20.0 stable release'''
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-gui-0.20.0.tar.gz Download Gui])
+* '''GNUstep [[Back]]  0.20.0 stable release'''
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-back-0.20.0.tar.gz Download Back])
+
+=== Apr 11 2011 ===
+
+*New installers for [http://www.gnustep.org/experience/Windows.html Windows]. Updated openssl package
+* [http://ftpmain.gnustep.org/pub/gnustep/binaries/windows/gnustep-msys-system-0.27.1-setup.exe gnustep-msys-system-0.27.1-setup.exe]
+
+=== Feb 19 2011 ===
+
+*New installers for [http://www.gnustep.org/experience/Windows.html Windows]. Note the Mingw & Msys files are now in new directories, so it may
+not work at all with older Windows installers:
+* [http://ftpmain.gnustep.org/pub/gnustep/binaries/windows/gnustep-msys-system-0.27.0-setup.exe gnustep-msys-system-0.27.0-setup.exe]
+* [http://ftpmain.gnustep.org/pub/gnustep/binaries/windows/gnustep-core-0.27.0-setup.exe gnustep-core-0.27.0-setup.exe]
+* [http://ftpmain.gnustep.org/pub/gnustep/binaries/windows/gnustep-devel-1.3.0-setup.exe gnustep-devel-1.3.0-setup.exe]

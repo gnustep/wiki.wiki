@@ -1,4 +1,4 @@
-=== Feb 03 2011 ===
+=== Feb 03 2012 ===
 * '''GNUstep [[Make]]  2.6.2 stable release'''
 : ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-make-2.6.2.tar.gz Download Make])
 * '''GNUstep [[Base]]  1.24.0 stable release'''

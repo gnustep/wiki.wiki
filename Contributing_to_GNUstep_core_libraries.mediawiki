@@ -14,6 +14,10 @@ The design/coding is probably the most fun bit
 
 All new code in the core libraries needs corresponding test cases in the testsuite ... that makes sure that when anyone else tries to change the code, they see if they have broken anything.
  
+=== [[Coding style]] ===
+
+All headers, source files, and test cases should conform to the coding style standards of the GNUstep project.  A consistent style is very important in a collaborative project where other people will want to read your code (and where you may want to read theirs).
+
 === [[Writing documentation]] ===
 
 We need documentation of the new classes and how they work ... you can write descriptions of how they work as you are implementing features/methods.

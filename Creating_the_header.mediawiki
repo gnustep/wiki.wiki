@@ -20,4 +20,6 @@ We use the GNUstep coding standards for line length, the use of white space and 
 
 We put documentation in comments before each class and before each method (historically the documentation was often put in the source files, but in the header is better).
 
-Have a look at gnustep-base/Headers/Foundation/NSXMLParser.h as an example.
+We hide instance variables by using a private pointer to the actual instance variables (unless we are certain we will never need to add more instance variables in later releases).
+
+Have a look at gnustep-base/Headers/Foundation/NSOperation.h as an example.

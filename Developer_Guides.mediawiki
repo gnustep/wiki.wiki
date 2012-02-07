@@ -45,6 +45,10 @@ This article will tell you how to deploy GNUstep applications on Windows.
 
 Translation of GNUstep applications involves a number of steps, including translation of GNUstep Base and GNUstep GUI.
 
+=== [[Contributing to GNUstep core libraries]] ===
+
+Contributing to the core libraries is what everyone loves you for the most ... but it's quite a step to go from simple bug fixes/patches to major new code contributions.  Here's how.
+
 == Graphical Applications ==
 
 === Simple Graphical Application Design ===

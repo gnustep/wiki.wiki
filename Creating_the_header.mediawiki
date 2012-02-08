@@ -22,4 +22,6 @@ We put documentation in comments before each class and before each method (histo
 
 We hide instance variables by using a private pointer to the actual instance variables (unless we are certain we will never need to add more instance variables in later releases).
 
+We use #if...#else...#endif to deal with Objective-C language variations ... most people don't use the more recent additions Apple have made to the Objective-C language, and you must assume that the header file will be read by a compiler which doesn't support those features, so you need to have alternatives which will work with other compiler versions.
+
 Have a look at gnustep-base/Headers/Foundation/NSOperation.h as an example.

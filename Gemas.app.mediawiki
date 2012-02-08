@@ -4,7 +4,7 @@ currentversion = [ftp://ftp.gnustep.org/pub/gnustep/contrib/Gemas-0.2.tar.gz 0.2
 releasedate = 5 May, 2011 |
 license = GPLv3 |
 overview = [[Image:GemasWM.jpg|Gemas.app running on WindowMaker|230px]]
-[[Image:Silver.jpg|Gemas.app running on Gnome|230px]]
+[[Image:Gemas.jpg|Gemas.app running on Gnome|230px]]
 [[Image:GemasWindows.jpg|Gemas.app running on Windows XP|230px]]
 
 

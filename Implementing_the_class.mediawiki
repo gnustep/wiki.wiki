@@ -29,3 +29,8 @@ Then, when you actually implement the method for GNUstep, you can run the test c
 If you make each batch of changes available immediately, other people might try them out on other operating systems or different processor architectures.
 If you have provided test cases in the test suite, people will be able to see if the code behaves the same way on their systems as on yours.
 Portability issues can be addressed quickly, and problems can be spotted and fixed quickly.
+
+
+=== Avoid using new language features ===
+
+We use #if...#else...#endif to deal with Objective-C language variations ... most people don't use the more recent additions Apple have made to the Objective-C language, and you must assume that the source code will be built by a compiler which doesn't support those features, so you need to have alternatives which will work with other compiler versions.

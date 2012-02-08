@@ -47,7 +47,7 @@ Translation of GNUstep applications involves a number of steps, including transl
 
 === [[Contributing to GNUstep core libraries]] ===
 
-Contributing to the core libraries is what everyone loves you for the most ... but it's quite a step to go from simple bug fixes/patches to major new code contributions.  Here's how.
+Contributing to the core libraries is what everyone loves you for the most ... but it's quite a step to go from simple bug fixes/patches to major new code contributions.  Follow the link above to see how.
 
 == Graphical Applications ==
 

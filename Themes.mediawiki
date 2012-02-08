@@ -1,7 +1,7 @@
 Here there is a theme for your GNUstep Apps. Mainly this theme are for people that use desktops like Gnome, KDE, Xfce,... Just untar the package and copy it on ~/GNUstep/Library/Themes at your home directory. You can set the theme with [[SystemPreferences.app]].
 
 
-[http://wiki.gnustep.org/images/6/6d/Silver.theme.tar.bz2 Silver 2.1]
+[http://wiki.gnustep.org/images/6/6d/Silver.theme.tar.bz2 Silver 2.5]
 
 [[Image: Silver.jpg | 250px]]
 

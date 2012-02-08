@@ -34,3 +34,8 @@ Portability issues can be addressed quickly, and problems can be spotted and fix
 === Avoid using new language features ===
 
 We use #if...#else...#endif to deal with Objective-C language variations ... most people don't use the more recent additions Apple have made to the Objective-C language, and you must assume that the source code will be built by a compiler which doesn't support those features, so you need to have alternatives which will work with other compiler versions.
+
+
+=== Avoid system specific code ===
+
+We always write for portability ... GNUstep has to run on many operating systems and different types of CPU.  In particular you need to ensure that any code which uses UNIX system/library functions also has a variant which works under ms-windows.

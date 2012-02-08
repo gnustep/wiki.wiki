@@ -1,6 +1,6 @@
 == Start small ==
 
-The most important thing to keep in mind when implementing new functionality's to do it in small sections ... break the task up.  You should release little and often so that others can review changes and offer helpful advice early.
+The most important thing to keep in mind when implementing new functionality is to do it in small sections ... break the task up.  You should release little and often so that others can review changes and offer helpful advice early.
 
 === Implement small groups of methods ===
 
@@ -17,6 +17,7 @@ Then pick small groups of methods with related functionality to implement, so th
 Ideally, you should do this '''before''' implementing:
 
 You can write one or more test cases for each method, and if you have access to an OSX system, you can run those test cases there to check that the OSX behaviour if the method actually is what you expect.
+If you don't have an OSX system, you can still ask other people to run your testcases for you, and email the results back to you.
  
 You can add a comment to the header file, before each method you are about to implement.  The comment would describe what you think the method should be doing.  If you've implemented test cases and tried them on OSX, you will by now '''know''' what the method is supposed to do.
 

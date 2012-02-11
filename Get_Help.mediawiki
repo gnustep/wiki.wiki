@@ -35,7 +35,7 @@ To subscribe to, unsubscribe from or view the archives of any of the mailing lis
 * [http://lists.gnu.org/mailman/listinfo/gnustep-marketing gnustep-marketing@gna.org]
 : Marketing and promotion of the GNUstep project and its applications.
 
-* [http://lists.gnu.org/mailman/listinfo/gnustep-webmasters gnustep-webmasters@gnustep.org]
+* [http://lists.gnu.org/mailman/listinfo/gnustep-webmasters gnustep-webmasters@gnu.org]
 : For comments and discussions about GNUstep web pages.
 
 == IRC ==

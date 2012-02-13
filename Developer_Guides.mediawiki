@@ -49,6 +49,8 @@ Translation of GNUstep applications involves a number of steps, including transl
 
 Contributing to the core libraries is what everyone loves you for the most ... but it's quite a step to go from simple bug fixes/patches to major new code contributions.  Follow the link above to see how.
 
+When you read the information on [[Contributing to GNUstep core libraries]], please keep in mind that while it was written primarily form the point of view of contributing  code to the gnustep-base library, the principles all apply to the gnustep-gui library (and other library code too).  Also, a lot of the information is also relevant to contributions to application/tool code, not just library code.
+
 == Graphical Applications ==
 
 === Simple Graphical Application Design ===

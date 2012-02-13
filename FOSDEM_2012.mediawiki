@@ -103,7 +103,7 @@ Topics covered:
 * Problems I encountered over the last year
 * Goals for the next year
 
-|| talk || t.b.d. link to slides
+|| talk || [[Image:OpenBSD-ports-FOSDEM-2012.pdf]]
 |-
 | 12:00 - 12:30 || Sebastian Reitenbach || '''OpenGroupware - Phoenix from the ashes'''
 
@@ -115,7 +115,7 @@ Topics covered:
 * OpenGroupware-5.5rc1 (I hope to agree with Adam to release it even before the FOSDEM)
 * short Demo
 
-|| talk || t.b.d. link to slides
+|| talk || [[Image:OpenGroupware-FOSDEM-2012.pdf]]
 |-
 | 12:45 - 13:30 || Sebastian Reitenbach || '''A GNUstep Applications Overview'''
 
@@ -136,7 +136,7 @@ Topics covered:
 * Other graphics improvements
 * Demo
 
-|| talk || t.b.d. link to slides
+|| talk || [[Image:Gnustep-gui-FOSDEM-2012.pdf]]
 |-
 | 14:30 - 15:00 || Quentin Mathé || '''Étoilé: What has been done over the past year and what's next?'''
 

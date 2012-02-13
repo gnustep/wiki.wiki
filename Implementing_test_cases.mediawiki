@@ -13,3 +13,7 @@ Look in  $GNUSTEP_MAKEFILES/TestFramework  for examples of how to use the framew
 For gnustep-base test cases, look in the Tests/base subdirectory in the gnustep-base package
 
 For gnustep-gui test cases, look in the Tests/gui subdirectory in the gnustep-gui package
+
+When getting started, it makes particular sense to look at the functions in $GNUSTEP_MAKEFILES/TestFramework/ObjectTesting.h (and look at examples of their use in the base and gui test cases).  These functions allow you to test a lot of basic stuff without having to write any test cases of your own:
+
+For instance, test_alloc() can be used to test that your class supports instance allocation and deallocation properly and test_NSObject() can be used to check that your class correctly implements the methods of the NSObject protocol).

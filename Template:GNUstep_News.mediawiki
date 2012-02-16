@@ -1,3 +1,15 @@
+=== Feb 14 2012 ===
+* '''Silver theme  2.5'''
+: ([http://wiki.gnustep.org/images/6/6d/Silver.theme.tar.bz2 Silver theme])
+
+=== Feb 14 2012 ===
+* '''[[Gemas.app]]  0.3'''
+: ([http://download.gna.org/gnustep-nonfsf/Gemas-0.3.tar.gz Download Gemas])
+* '''[[HighlighterKit]]  0.1.2'''
+: ([http://download.gna.org/gnustep-nonfsf/HighlighterKit-0.1.2.tar.gz Download HighlighterKit])
+* '''HKThemes  1.0'''
+: ([http://download.gna.org/gnustep-nonfsf/HKThemes-1.0.tar.gz Download HKThemes])
+
 === Feb 03 2012 ===
 * '''GNUstep [[Gui]]  0.22.0 stable release'''
 : ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-gui-0.22.0.tar.gz Download Gui])

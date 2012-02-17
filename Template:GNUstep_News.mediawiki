@@ -1,3 +1,7 @@
+=== Feb 17 2012 ===
+* '''Windows Installer update'''
+: ([http://www.gnustep.org/experience/Windows.html GNUstep-Core 0.29.1])
+
 === Feb 14 2012 ===
 * '''Silver theme  2.5'''
 : ([http://wiki.gnustep.org/images/6/6d/Silver.theme.tar.bz2 Silver theme])

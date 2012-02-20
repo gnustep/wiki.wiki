@@ -176,7 +176,7 @@ describes the latest additions to the frameworks: CoreLocation,
 MKMapKit, CoreWLAN, CoreTelephony and demonstrates how
 they work on the new GTA04 hardware.
 
-|| talk || t.b.d. link to slides
+|| talk || http://download.goldelico.com/quantumstep/FOSDEM%202012.pdf
 |}
 
 == Suggested Hotels ==

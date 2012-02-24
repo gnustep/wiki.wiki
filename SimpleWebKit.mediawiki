@@ -92,11 +92,11 @@ http://svn.gna.org/viewcvs/gnustep/libs/simplewebkit/trunk
 !Notes
 |-
 |Forms
-|
+|style="background:orange" |
 |Basic form elements (fieds, buttons) work.
 |-
 |Frames
-|
+|style="background:orange" | Basic
 | Basic frames work.
 |+
 |Image maps
@@ -104,11 +104,11 @@ http://svn.gna.org/viewcvs/gnustep/libs/simplewebkit/trunk
 |
 |-
 | Lists
-|
+|style="background:orange" |
 | Parsed, displayed, not formatted correctly. Ordered lists do not count.
 |-
 |Tables
-|
+|style="background:red" |
 |Partially supported only on Cocoa. Formatting is rough. GNUstep and myStep lack support.
 |}
 

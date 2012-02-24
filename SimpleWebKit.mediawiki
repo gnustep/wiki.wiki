@@ -40,6 +40,117 @@ http://svn.gna.org/viewcvs/gnustep/libs/simplewebkit/trunk
 
 == Status ==
 
+{| border="1"
+|+ Web Standards
+!
+! Status
+! Notes
+|-
+| Cookies
+|
+|
+|-
+|CSS1
+|
+|
+|-
+|CSS2
+|
+|
+|-
+|HTML4
+|
+|
+|-
+|HTML5
+|
+|
+|-
+|HTTP 1.1
+|
+|
+|-
+|HTTP Authentication
+|
+|
+|-
+|HTTPS
+|
+|
+|-
+|JavaScript
+|
+|Parsing relatively complete. Engine not working.
+|-
+|}
+
+
+{| border="1"
+|+ Important HTML features
+!
+!Status
+!Notes
+|-
+|Forms
+|
+|Basic form elements (fieds, buttons) work.
+|-
+|Frames
+|
+| Basic frames work.
+|+
+|Image maps
+|
+|
+|-
+| Lists
+|
+| Parsed, displayed, not formatted correctly. Ordered lists do not count.
+|-
+|Tables
+|
+|Partially supported only on Cocoa. Formatting is rough. GNUstep and myStep lack support.
+|}
+
+{| border="1"
+|+ CSS
+! !! Status !! Notes
+|-
+|@import || ||
+|-
+|Selectors || ||
+|-
+|background-attachment	|| ||
+|+
+|background-color || ||	
+|+
+|background-image || ||	
+|+
+|background-position || ||	
+|+
+|background-repeat || ||	
+|+
+|background (shorthand) || ||	
+|+
+|border-collapse || ||	
+|+
+|border-color || ||	
+|+
+|border-spacing	|| ||	
+|+
+|border-style	|| ||	
+|+
+|border-[top|right|bottom|left]	|| ||	
+|+
+|border-*-color	|| ||	
+|+
+|border-*-style	|| ||	
+|+
+|border-*-width	|| ||	
+|+
+|bottom
+|+
+|}
 Features of the Subversion (SVN) trunk code:
 * parses (X)HTML into a DOM tree
 * renders approx. 98% of the HTML 4.0 tags in a reasonable way (e.g. < font color="#667788">, < center>, < h2>, works)

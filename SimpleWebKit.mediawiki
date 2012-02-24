@@ -1,3 +1,15 @@
+{{Framework|
+shortdescription = A native web rendering engine, WebKit API compatible and drop-in replacement. |
+currentversion = [unreleased] |
+releasedate = not released yet |
+license = GPLv2+ |
+overview =  Native WebKit implementation. |
+features =
+|
+maintainer = * Nikolaus Schaller |
+relatedlinks =  QuantumSTEP: [http://www.quantum-step.com] |
+category = [[Category:Networking Frameworks]] 
+}}
 === SimpleWebKit ===
 
 == Background Information ==
@@ -131,8 +143,3 @@ Some first screen shots (made from SWK Browser on a Mac)
 * CSS style sheets are translated into a DOMCSS tree
 * @import ed sheets are loaded as needed
 * the CSS is not yet applied to the HTML -> NSAttributedString translation
-
-== Contact ==
-
-Author: Nikolaus Schaller
-QuantumSTEP: http://www.quantum-step.com

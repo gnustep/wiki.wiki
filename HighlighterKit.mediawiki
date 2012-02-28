@@ -1,13 +1,14 @@
-{{stub}}
 {{Framework|
-shortdescription = Framework needed by Project Manager. |
-currentversion = [http://download.gna.org/pmanager/0.2/HighlighterKit-0.1.tar.bz2 0.1] |
-releasedate = Jul 16, 2006 |
+shortdescription = Framework needed by Gemas and Project Manager. |
+currentversion = [http://download.gna.org/gnustep-nonfsf/HighlighterKit-0.1.2.tar.gz 0.1.2] |
+releasedate = Feb 17, 2012 |
 license = MIT / FDL |
-overview = HighlighterKit provides a framework for highlighting and coloring syntax in code editors. The Project Manager IDE makes use of it, yet it can be included in other applications. |
-features = < ... > |
-maintainer = S. Kiselkov |
+overview = HighlighterKit provides a framework for highlighting and coloring syntax in code editors. The Project Manager IDE and code editor [[Gemas.app]] makes use of it, yet it can be included in other applications. |
+features = * Configurable font.
+* The theme for the syntax highlighter is also configurable. |
+maintainer = * S. Kiselkov (Original author)
+* [mailto:german@xelalug.org Germán A. Arias] (Current maintainer)|
 relatedlinks =
-* http://home.gna.org/pmanager/ |
+* http://gna.org/projects/gnustep-nonfsf |
 category = [[Category:TextProcessing Frameworks]]
 }}

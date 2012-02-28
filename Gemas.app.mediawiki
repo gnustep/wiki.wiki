@@ -1,7 +1,7 @@
 {{Application|
 shortdescription = A simple code editor for GNUstepers |
 currentversion = [http://download.gna.org/gnustep-nonfsf/Gemas-0.3.tar.gz 0.3] ([http://download.gna.org/gnustep-nonfsf/windows/Gemas-0.3-setup.exe Windows Installer])|
-releasedate = 14 Feb, 2012 |
+releasedate = Feb 14, 2012 |
 license = GPLv3 |
 overview = [[Image:GemasWM.jpg|Gemas.app running on WindowMaker|230px]]
 [[Image:Gemas.jpg|Gemas.app running on Gnome|230px]]

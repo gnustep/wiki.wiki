@@ -16,7 +16,8 @@ features =
 * Double click above a parentheses to select all code inside these.
 * Emacs compatibility (this means that you can see correctly the indentation of a file you wrote on Emacs).
 * Go to Line Panel.
-* Preferences Panel to change colors, editor size, font, Highlighter theme, ... |
+* Preferences Panel to change colors, editor size, font, Highlighter theme, ...
+* Menu options ''App'' and ''Tool'' to create a simple App or Tool |
 maintainer = [mailto:german@xelalug.org Germán A. Arias] |
 relatedlinks = [http://www.gnustep.org/softwareindex/showdetail.php?app=123 Gemas at Software Index] |
 category = [[Category: Development Applications]]

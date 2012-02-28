@@ -5,7 +5,7 @@ releasedate = 14 Feb, 2012 |
 license = GPLv3 |
 overview = [[Image:GemasWM.jpg|Gemas.app running on WindowMaker|230px]]
 [[Image:Gemas.jpg|Gemas.app running on Gnome|230px]]
-[[Image:GemasWindows.jpg|Gemas.app running on Windows XP|230px]]
+[[Image:GemasWindows.jpg|Gemas.app running on Windows 7|230px]]
 
 
 This is a simple code editor with highlight syntax and auto indentation. Gemas depends on [[HighlighterKit]] framework of Saso Kiselkov. On Windows, when you launch Gemas, it open a new document for Objective-C. If you want other type of document, create the appropriate new document from menu. This is because currently you can't change the highlight syntax once you open a document.|

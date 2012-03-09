@@ -152,7 +152,7 @@ In this presentation, we will take a look at the Étoilé progresses over the pa
 4. Configuration ... how we provide specific configuration to each process under central control, yet allow those servers to operate independently.
 5. Logging/Alarming ... how we provide and manage simple and consistent audit/debug logging facilities for server processes, and how we integrate with SNMP.
 
-|| talk || t.b.d. link to slides
+|| talk || [[Image:EC-FOSDEM-2012.pdf]]
 |-
 | 16:15 - 17:00 || Quentin Mathé || '''CoreObject : An Object Store built for Revision Control and Desktop Environment Needs'''
 

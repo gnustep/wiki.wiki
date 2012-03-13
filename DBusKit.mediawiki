@@ -1,7 +1,7 @@
 {{Framework|
 shortdescription = DBusKit is a framework that interfaces Objective-C applications with the D-Bus IPC service. |
 currentversion = 0.1 |
-releasedate = April 15 201 |
+releasedate = April 15 2011 |
 license = LGPL |
 overview = The DBusKit framework offers tight integration of D-Bus services into
 Objective-C applications. It handles all low-level details of

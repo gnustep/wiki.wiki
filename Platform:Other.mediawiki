@@ -129,7 +129,7 @@ References: http://lists.gnu.org/archive/html/discuss-gnustep/2005-02/msg00124.h
 
 Current version is 1.0
 
-Find the instructions to install and the CD itself at [http://www.aiei.ch/gnustep/ GNUSTEP LiveCD Homepage]
+Find the instructions to install and the CD itself at [http://livecd.gnustep.org/ GNUSTEP LiveCD Homepage]
 
 [[Image:GNUstepCDandCover.jpg]]
 

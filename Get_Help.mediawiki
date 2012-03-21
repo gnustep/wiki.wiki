@@ -42,7 +42,7 @@ To subscribe to, unsubscribe from or view the archives of any of the mailing lis
 
 Some, but not all, GNUstep developers can also be reached through IRC at [irc://irc.freenode.net/gnustep]. If that link doesn't work for you, connect manually to <tt>irc.freenode.net</tt> (or <tt>irc.gnu.org</tt> or <tt>irc.debian.org</tt>, same network) and <tt>/join #GNUstep</tt>.
 
-Examples of IRC clients you can use: [http://www.xchat.org/ xchat] (UNICES and Windows), [http://www.pidgin.im/ Pidgin] (UNICES and Windows), [http://www.mirc.com/ mirc] (Windows) or [http://www.aeruder.net/talksoup/ TalkSoup] on GNUstep's [http://www.aiei.ch/gnustep/ LiveCD for Intel] or irssi from a bash shell.
+Examples of IRC clients you can use: [http://www.xchat.org/ xchat] (UNICES and Windows), [http://www.pidgin.im/ Pidgin] (UNICES and Windows), [http://www.mirc.com/ mirc] (Windows) or [http://www.aeruder.net/talksoup/ TalkSoup] on GNUstep's [http://livecd.gnustep.org/ LiveCD for Intel] or irssi from a bash shell.
 
 == Newsgroups ==
 

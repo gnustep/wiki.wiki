@@ -1,0 +1,24 @@
+== Summer Of Code 2012 ==
+
+The [http://code.google.com/intl/en/soc/ Summer of Code] is a Google program that offers student developers stipends to create new freely available programs or to help currently established projects. It would be an excellent opportunity for GNUstep to fund some developments. 
+
+'''We need more [[#Mentors | mentor(s)]] to manage the volunteers…''' More information on the [http://www.google-melange.com/document/show/gsoc_program/google/gsoc2012/faqs SoC FAQ]
+
+=== Joint Application ===
+
+This year GNUstep is going to participate again under the [http://www.gnu.org/software/soc-projects/ideas-2012.html GNU] umbrella application for GSoC. Within that we are going to have a joined project of [http://www.gnustep.org GNUstep], [http://www.etoileos.com Étoilé], amd[http://www.nongnu.org/gap/ GAP]. 
+
+=== GNUstep and GAP Ideas ===
+
+* '''[[Summer Of Code Ideas | General Ideas]]''' for summer of code projects.
+
+=== Étoilé Ideas ===
+
+Take a look at Étoilé [http://etoileos.com/dev/projects/ Open Projects page].
+
+=== Mentors ===
+
+* David Chisnall
+* Fred Kiefer
+
+[[Category:Summer Of Code]]

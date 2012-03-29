@@ -2,7 +2,7 @@ GNUstep is a mentoring organization of the Google Summer of Code.
 
 In the list below you find the ideas that have been proposed as projects for the next Summer of Code.  If you have a project that would be interesting, feel free to add it here.
 
-If you find a topic that you want to work on, please apply directly through the SoC page [http://code.google.com/soc/2008/]
+If you find a topic that you want to work on, please apply directly through the SoC page [http://code.google.com/soc/]
 
 
 == Porting ==

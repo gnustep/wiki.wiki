@@ -7,7 +7,7 @@ using the FTP protocol (RFC 765). |
 
 currentversion = [http://download.savannah.gnu.org/releases/gap/FTP-0.3.tar.gz 0.3] |
 
-releasedate = Apr 6, 2011 |
+releasedate = Apr 6, 2012 |
 
 license = GPL 2 |
 

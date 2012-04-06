@@ -1,3 +1,7 @@
+=== Apr 06 2012 ===
+* '''[[FTP.app]] 0.3'''
+: New release
+
 === Mar 29 2012 ===
 * '''GNUstep participates in Google Summer of Code 2012'''
 : ([[Summer of Code 2012]])

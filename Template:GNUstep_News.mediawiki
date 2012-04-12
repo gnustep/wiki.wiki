@@ -1,3 +1,7 @@
+=== Apr 09 2012 ===
+* '''[[FisicaLab.app]] 0.2.2'''
+: New release (bugfix for latest GNUstep packages)
+
 === Apr 06 2012 ===
 * '''[[FTP.app]] 0.3'''
 : New release

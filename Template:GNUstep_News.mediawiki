@@ -1,5 +1,5 @@
 === Apr 23 2012 ===
-* '''[[PRICE.app]] 1.1.0''
+* '''[[PRICE.app]] 1.1.0'''
 : New release (new filters, enhancements, bug and portability fixes)
 
 === Apr 09 2012 ===

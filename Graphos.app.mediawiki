@@ -1,7 +1,7 @@
 {{Application|
 shortdescription = Vector editor for GNUstep. |
-currentversion = [http://savannah.nongnu.org/download/gap/Graphos-0.2.tar.gz 0.2] |
-releasedate = Dec 24, 2010 |
+currentversion = [http://savannah.nongnu.org/download/gap/Graphos-0.3.tar.gz 0.3] |
+releasedate = May 01, 2012 |
 license = GPL |
 overview = [[Image:Graphos_v01_art_1.jpg|thumb]]
 Graphos is a vector drawing application centered around bezier paths.
@@ -16,6 +16,8 @@ features =
 * Bezier paths
 * Boxes
 * Circles
+
+V. 0.3 sports an improved, modeless, real-time inspector. New file format.
 
 V. 0.2 sports a new, modernized inspector.
 

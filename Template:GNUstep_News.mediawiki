@@ -1,3 +1,7 @@
+=== May 01 2012 ===
+* '''[[Graphos.app]] 0.3'''
+: New release (modeless inspector, new improved file format...)
+
 === Apr 23 2012 ===
 * '''[[PRICE.app]] 1.1.0'''
 : New release (new filters, enhancements, bug and portability fixes)

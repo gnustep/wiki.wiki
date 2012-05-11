@@ -4,20 +4,28 @@
 
 shortdescription = Tool for inspecting the contents of a compressed archive. |
 
-currentversion = [http://xanthippe.dyndns.org/Zipper/Zipper-1.3.tar.gz 1.3] |
+currentversion = [http://savannah.nongnu.org/download/gap/Zipper-1.4.tar.gz 1.4] |
 
-releasedate = April 17, 2008 |
+releasedate = May 10, 2012 |
 
-license = Public Domain |
+license = GPL v2 or later |
 
-overview = Zipper consists only of a single window, displaying the contents of the selected archive. Currently, you can view and extract .tar, .tar.gz, .tar.bz2, .rar, .lha, .lhz and .zip archives. |
+overview = Zipper consists only of a single window, displaying the contents of the selected archive. Currently, you can view and extract .tar, .tar.gz, .tar.bz2, .rar, .lha, .lhz and .zip archives. 
 
-features = |
+Sinve Version 1.4, Zipper moved to GAP in accordance to the original Author and changed its license to GPL v2+
+|
+
+features = 
+
+* Multi-document
+* ZIP, TAR (and BSD tar), LHA, 7Zip 
+* TAR creation
+* GWorkspace integration|
 
 maintainer = [mailto:mailto:dirk@xanthippe.ping.de Dirk Olmes] |
 
 relatedlinks =
-* http://xanthippe.dyndns.org/Zipper/ |
+* http://gap.nongnu.org/zipper/index.html |
 
 category = [[Category:Archiver Applications]]
 }}

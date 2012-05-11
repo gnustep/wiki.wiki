@@ -1,3 +1,7 @@
+=== May 10 2012 ===
+* '''[[Zipper.app]] 1.4'''
+: First release from the GAP team.
+
 === May 01 2012 ===
 * '''[[Graphos.app]] 0.3'''
 : New release (modeless inspector, new improved file format...)

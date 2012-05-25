@@ -25,6 +25,7 @@ features =
 ** Quick Delete
 ** execute select on records identified by Id or Unique identifier
 * Describe Object (and export to CSV)
+* Table based object-inspector
 |
 relatedlinks = *[http://www.nongnu.org/gap/databasin/index.html DataBasin.app Website]
 *[http://www.nongnu.org/gap/index.html GNUstep Application Project]|

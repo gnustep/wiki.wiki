@@ -1,3 +1,7 @@
+=== May 24 2012 ===
+* '''[[DataBasin.app]] 0.5'''
+: New release, improved functions and bug fixes.
+
 === May 10 2012 ===
 * '''[[Zipper.app]] 1.4'''
 : First release from the GAP team.

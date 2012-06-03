@@ -2,6 +2,9 @@
 * '''[[GSPdf.app]] 0.5'''
 : New maintenance release
 
+* '''[[Terminal.app]] 0.9.8'''
+: Maintenance release
+
 === May 24 2012 ===
 * '''[[DataBasin.app]] 0.5'''
 : New release, improved functions and bug fixes.

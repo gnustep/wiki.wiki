@@ -1,3 +1,7 @@
+=== Jun 03 2012 ===
+* '''[[GSPdf.app]] 0.5'''
+: New maintenance release
+
 === May 24 2012 ===
 * '''[[DataBasin.app]] 0.5'''
 : New release, improved functions and bug fixes.

@@ -5,6 +5,10 @@
 * '''[[Terminal.app]] 0.9.8'''
 : Maintenance release
 
+=== May 31 2012 ===
+* '''[[GWorkspace.app]] 0.9.1'''
+: New release
+
 === May 24 2012 ===
 * '''[[DataBasin.app]] 0.5'''
 : New release, improved functions and bug fixes.

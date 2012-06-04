@@ -1,9 +1,9 @@
 {{Application|
 shortdescription = GWorkspace is the official GNUstep workspace manager. |
 
-currentversion = [ftp://ftp.gnustep.org/pub/gnustep/usr-apps/gworkspace-0.9.0.tar.gz 0.9.0] |
+currentversion = [ftp://ftp.gnustep.org/pub/gnustep/usr-apps/gworkspace-0.9.1.tar.gz 0.9.1] |
 
-releasedate = September 30, 2011 |
+releasedate = May 31, 2012 |
 
 license = GPL 2.0 or later|
 
@@ -36,10 +36,10 @@ A contents Inspector to see the contents of rpm packages.
 ===== VCFViewer =====
 
 A contents Inspector for VCF files.
-* [http://www.gnustep.it/enrico/gworkspace/inspectors/VCFViewer.tar.gz Download VCFViewer] |
+* [[Addresses.app]] includes the content inspector in the Goodies |
 
 maintainer =
-* [mailto:rmottola@users.sf.net Riccardo Mottola] |
+* [mailto:rm@gnu.org Riccardo Mottola] |
 
 relatedlinks =
 * [http://www.gnustep.org/experience/GWorkspace.html GWorkspace's Official Web Site]

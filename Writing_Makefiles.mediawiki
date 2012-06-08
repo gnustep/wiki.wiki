@@ -7,7 +7,7 @@ For further reading:
 
 == Releasing ==
 
-To aid the develoepr and the packager, gnustep make has special targets which aid the maintenace.
+To aid the developer and the packager, gGNUstep make has special targets which aid the maintenance.
 
 Some parameters need to be set in the GNUmakefile for this to work properly.
 

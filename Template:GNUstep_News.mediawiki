@@ -1,3 +1,7 @@
+=== Jun 09 2012 ===
+* '''[[MPDCon.app]] 1.2'''
+: First release from GAP
+
 === Jun 03 2012 ===
 * '''[[GSPdf.app]] 0.5'''
 : New maintenance release

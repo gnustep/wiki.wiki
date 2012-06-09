@@ -1,8 +1,8 @@
 {{stub}}
 {{Application|
 shortdescription = A GNUstep MPD client. |
-currentversion = [http://heanet.dl.sourceforge.net/sourceforge/mpdcon/MPDCon-1.1.99.tar.gz 1.1.99] |
-releasedate = Mar 13, 2006 |
+currentversion = [http://savannah.nongnu.org/download/gap/MPDCon-1.2.tar.gz 1.2] |
+releasedate = June 09, 2012 |
 license = GPL2 |
 overview = A client for the Music Player Daemon (MPD) |
 features = 
@@ -10,7 +10,7 @@ features =
 * Playlist and Collections 
 
 |
-maintainer = Daniel Luederwald |
+maintainer = Daniel Luederwald (initial Author), now GAP Team |
 relatedlinks =
 * http://www.musicpd.org/MPDCon.shtml |
 category = [[Category:Audio Applications]]

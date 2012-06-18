@@ -1,3 +1,7 @@
+=== Jun 13 2012 ===
+* '''[[ProjectCenter.app]] 0.6.1'''
+: Minor update release
+
 === Jun 09 2012 ===
 * '''[[MPDCon.app]] 1.2'''
 : First release from GAP

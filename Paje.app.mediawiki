@@ -1,7 +1,7 @@
 {{Application|
 shortdescription = Pajé is an interactive and scalable trace-based visualization tool which can be used for a large variety of visualizations including performance monitoring of parallel applications, monitoring the execution of processors in a large scale PC cluster or representing the behavior of distributed applications. |
-currentversion = [http://forge.objectweb.org/project/download.php?group_id=157&file_id=5560 1.4.0] |
-releasedate = March 13, 2006 |
+currentversion = [http://downloads.sourceforge.net/project/paje/Releases/Paje-1.98.tar.gz 1.98] |
+releasedate = December 20, 2011 |
 license = LGPL |
 overview = Users of Pajé can tailor the visualization to their needs, without having to know any insight nor to modify any component of Pajé. This can be done by defining the type hierarchy of objects to be visualized as well as how these objects should be visualized. This feature allows the use of Pajé for a wide variety of visualizations such as the use of resources by applications in a large-size cluster or the behavior of distributed Java applications. |
 features = |

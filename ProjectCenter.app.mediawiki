@@ -4,7 +4,7 @@ currentversion = [http://ftpmain.gnustep.org/pub/gnustep/dev-apps/ProjectCenter-
 releasedate = June 13, 2012 |
 license = GPL |
 overview =
-Over a decade ago, NeXT Computer Inc. revolutionized application development by making two great developer tools available for their operation system OPENSTEP: Project Builder and Interface Builder. These applications made application development much easier and faster and took NeXT ahead of the other computer manufacturers and operating system vendors.
+Over a decade ago, NeXT Computer Inc. revolutionized application development by making two great developer tools available for their operating system OPENSTEP: Project Builder and Interface Builder. These applications made application development much easier and faster and took NeXT ahead of the other computer manufacturers and operating system vendors.
 
 Supporting the project types 'Application', 'Bundle', 'Library', 'Tool', and 'Aggregate', ProjectCenter automatically creates the project makefiles and aids you in the process of editing, project compilation, package building and debugging. In the future, built-in CVS support will be available, too. |
 features =

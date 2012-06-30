@@ -2,7 +2,7 @@
 
 shortdescription = Grr is a RSS Reader application |
 
-currentversion = [http://savannah.nongnu.org/download/gap/Grr-1.0.0.tar.gz 1.0.0]|
+currentversion = [http://savannah.nongnu.org/download/gap/Grr-1.0.tar.gz 1.0]|
 
 releasedate = Jun 30 2012 |
 

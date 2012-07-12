@@ -1,0 +1,6 @@
+==Purpose==
+Objects that adopt this protocol(usually collections) will provide methods for the creation of a modifiable version of themselves.
+
+==See also==
+
+*[https://developer.apple.com/library/mac/#documentation/Cocoa/Reference/Foundation/Protocols/NSMutableCopying_Protocol/Reference/Reference.html Apple Protocol Reference For NSMutableCopying]

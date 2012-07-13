@@ -1,6 +1,6 @@
 === Jul 14 2012 ===
 * '''Windows Installer update'''
-: ([http://www.gnustep.org/experience/Windows.html 0.3.0 Release])
+: ([http://www.gnustep.org/experience/Windows.html 0.30.0 Release])
 
 === Jun 30 2012 ===
 * '''[[Grr]] 1.0.0''' and RSSkit

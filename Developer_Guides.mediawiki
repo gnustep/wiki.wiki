@@ -14,6 +14,9 @@ The aim of this manual is to introduce you to the Objective-C language and the G
 
 While Objective-C is not a difficult language to learn or use, some of the terms may be unfamiliar, especially to those that have not programmed using an object-oriented programming language before. Whenever possible, concepts will be explained in simple terms rather than in more advanced programming terms, and comparisons to other languages will be used to aid in illustration.
 
+===[[GNUStep Macros]]===
+See a define, but don't know what it's for, you are not alone.  See this article for a reference to various macros, or otherwise unusual language extensions that you may see when reading the GNUStep Code.
+
 === [http://www.roard.com/docs/lmf2.article/en.html (GUI) Programming under GNUstep] ===
 
 This tutorial will introduce you to the [[AppKit]] classes and how to use [[Gorm]] to create graphical interfaces.

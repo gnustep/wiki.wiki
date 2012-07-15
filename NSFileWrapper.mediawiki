@@ -1,0 +1,7 @@
+The NSFile Wrapper object provides a generic interface to a file descriptor,  given as a path or preferably a URL.
+==Example usage==
+see [[NSOpenPanel]].
+
+==See Also==
+*[[NSOpenPanel]]
+*[[NSSavePanel]]

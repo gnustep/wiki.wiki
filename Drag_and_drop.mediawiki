@@ -1,0 +1,4 @@
+Drag and Drop is the interaction between two NSApplication's views such that the '''source''' sends the information to the [[Pasteboard]] and the other recieves it from the [[Pasteboard]].
+
+==Usage==
+See [[Pasteboard]]

@@ -26,10 +26,6 @@ Collections are any
 |[[NSDictionary]]
 |Map/Hashtable
 |Arbitrary Association,Serializable
-|-
-!Total
-|
-|15.00
 |}
 
 ==Mutability==

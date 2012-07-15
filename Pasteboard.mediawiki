@@ -1,0 +1,8 @@
+The GNUStep clipboard is a generic wrapper for information to be shared between applications.
+
+==Usage==
+*[https://developer.apple.com/library/mac/#documentation/Cocoa/Conceptual/PasteboardGuide106/Introduction/Introduction.html Apple on Copy and Paste]
+
+*[https://developer.apple.com/library/mac/#documentation/Cocoa/Conceptual/DragandDrop/DragandDrop.html Apple on Drag and Drop]
+
+*[https://developer.apple.com/library/mac/#documentation/Cocoa/Conceptual/SysServices/introduction.html Apple on "Services"]

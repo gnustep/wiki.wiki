@@ -1,0 +1,3 @@
+The NSOpen Panel is an [[NSPanel]], so it is usually owned by an [[NSWindow]]. When creating a [[Document Based Application]], its invocation is handled automatically,otherwise it must manually be created.
+==Usage==
+[https://developer.apple.com/library/mac/#documentation/FileManagement/Conceptual/FileSystemProgrammingGUide/UsingtheOpenandSavePanels/UsingtheOpenandSavePanels.html Apple on NSOpenPanel & NSSavePanel]

@@ -1,4 +1,4 @@
-Currently a Computer Science student, long time macintosh user (as of 1995, so don't give me that mac fanboy crap)–  but became interested in GNUStep after apple started making some quationable design decisions.  Alwyas been interested in having a system to (at least partially) call his own.
+Currently a Computer Science student, long time macintosh user (as of 1995, so don't give me that mac fanboy crap)–  but became interested in GNUStep after apple started making some questionable design decisions.  Always been interested in having a system to (at least partially) call his own.
 
 ==Languages==
 *English,French

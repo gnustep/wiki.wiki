@@ -15,6 +15,20 @@ Currently a Computer Science student, long time macintosh user (as of 1995, so d
 *XML
 *VB(Only because I used some in a course)
 
+==Comp Sci Interests==
+*DSP
+*BSP
+*Graphics (3D & 2D)
+*Audio Processing
+*Video Processing
+*Games
+===Likes using, but has others write===
+*Databases
+*Compression
+*Physics Engines
+*Drawing Libraries
+*Web rendering Agents
+
 ==Turn Ons==
 *Clean, crisp code.
 *Descriptive varible names.

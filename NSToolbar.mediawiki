@@ -1,0 +1,5 @@
+Unlike Interface Builder gorm does not currently support a widget for the creation of toolbars, so they must be created programatically.
+Toolbars are owned by windows, and contains an [NSArray] of [[NSToolbarItem]]s.
+
+==Usage==
+[https://developer.apple.com/library/mac/#documentation/Cocoa/Conceptual/Toolbars/Toolbars.html Apple on NSToolbar].

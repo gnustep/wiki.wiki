@@ -1,0 +1,8 @@
+NSBox, not to be confused with the foundation type [[NSRect]] is the most simple subclass of [[NSView]].  It implements a single filled rectangle with a border.
+
+==Usage==
+*[https://developer.apple.com/library/mac/#documentation/Cocoa/Conceptual/Box/Box.html Apple on NSBox]
+
+==See Also==
+*[[NSView]]
+*[[NSRect]]

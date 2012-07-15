@@ -1,0 +1,51 @@
+Collections are any
+
+{| style="border-style: collapse; border-width: 1px; border-style: solid; border-color: #000"
+
+! align="left"| Class
+! Generic Name
+! Capability
+! Purpose
+
+|-
+|[[NSArray]]
+|Array List / Linked List
+|Rapid Access, Slow Mutation
+|A reizable list of items. '''NB''' Each node of the the list is just a reference, the list need not be of a single type.
+|-
+|[[NSSet]]
+|Unordered List
+|Slow Access, Rapid Mutation
+|
+|-
+|[[NSIndexedSet]]
+|Indexed Unordered List
+|Fast Access, Fast Mutation
+|
+|-
+|[[NSDictionary]]
+|Map/Hashtable
+|Arbitrary Association,Serializable
+|-
+!Total
+|
+|15.00
+|}
+
+==Mutability==
+For each immutable class there is a mutable equivalent, to make a collection mutable use "mutableCopy:".
+Alternatly when creating the object create an instace of the mutable version instead.
+
+==Serialization==
+Dictionaries may only serialize known classes to plist files, they are:
+*NSDictionary(must cointain only serializable classes)
+*NSNumber
+*NSArray(must cointain only serializable classes)
+*NSString
+
+Non plist files may also be serialized with an [[NSKeyedArchiver]].
+
+==Weak and Strong==
+[[Garbage collection]] and [[ARC]] use weak and strong, it gets complicated: read
+[https://developer.apple.com/library/mac/documentation/Cocoa/Conceptual/GarbageCollection/Introduction.html Apple on Garbage Collection]
+[https://developer.apple.com/library/mac/#releasenotes/ObjectiveC/RN-TransitioningToARC/Introduction/Introduction.html Apple on ARC]

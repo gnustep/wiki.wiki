@@ -1,0 +1,1 @@
+NSEPSImageRep like [[NSBitmapImageRep]] is an internal [[NSImage]] storage unit where the image representation isstored as an [http://en.wikipedia.org/wiki/Encapsulated_PostScript Encapsulated PostScript].

@@ -5,3 +5,4 @@ see [[NSOpenPanel]].
 ==See Also==
 *[[NSOpenPanel]]
 *[[NSSavePanel]]
+*[https://developer.apple.com/library/mac/#documentation/Cocoa/Reference/ApplicationKit/Classes/NSFileWrapper_Class/Reference/Reference.htm Apple on NSFileWrapper]

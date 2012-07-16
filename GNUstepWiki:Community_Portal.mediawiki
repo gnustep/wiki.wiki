@@ -3,17 +3,17 @@ __TOC__
 == Development ==
 
 The most important things for the GNUstep developer to know are:
-* [https://savannah.gnu.org/bugs/?group=gnustep The bug tracker] 
+* [https://savannah.gnu.org/bugs/?group=gnustep The bug tracker] -This is out of date moved to GNA.org
 * [[Using Subversion]] to access the source-code repository
 * The [[Get Help#Mailing Lists|mailing lists]] to communicate with other developers
-* [https://savannah.gnu.org/task/?group=gnustep The tasks tracker] for things that need to be done
+* [https://savannah.gnu.org/task/?group=gnustep The tasks tracker] for things that need to be done  -This is out of date moved to GNA.org
 * Everything listed in [[Developer Guides]] ;)
 
 Miscellaneous things:
 * The [[Roadmap]]
 * [[Ideas]] on future development
 * [[:Category:Project procedures|GNUstep release checklist, quality assurance, etc.]] 
-* [https://savannah.gnu.org/patch/?group=gnustep The patches page]
+* [https://savannah.gnu.org/patch/?group=gnustep The patches page] -This is out of date, moved to GNA.org
 * Notes on [[User knowledge requirements]]
 
 == Marketing ==

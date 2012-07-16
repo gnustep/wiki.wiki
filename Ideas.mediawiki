@@ -67,3 +67,6 @@ Use Yen-Ju Chen's [[MyLibrary.app]] as the help center and the answer to Nextste
 == Better integration into Gnome/KDE/Windows desktops: AppWrapper.app ==
 
 A script of some sort that, once run, collects information about the user's preferences. Is Gnome, KDE or Windows running?  Which apps can handle which MIME types?  Which icons do they have? This information is saved in separate application bundles and make_services is run.  Documents for which there is no GNUstep app installed will fallback on Gnome/KDE/Windows alternatives and for other files, the user has the choice. Generated App bundles should be flagged to make updating of apps easier, e.g. when the user installs other apps.
+
+==XIB codec using NSKeyedArchiver==
+Here is a [[XIB]] file I have begun decodeing, it really is quite a simple format, what is more important is insuring that the NSObjects encode and decode themselves using the correct attribute names.

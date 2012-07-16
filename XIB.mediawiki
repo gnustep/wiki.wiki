@@ -1,4 +1,4 @@
-As of MacOS 10.3 Apple moved away from the binary encoded nib files, and towards the xml encoded XIB files, for their interface definitions
+As of MacOS 10.3 Apple moved away from the binary encoded nib files, and towards the xml encoded XIB files, for their interface definitions.
 
 The xib file format is actually quite easy to understand, it is the responsability of the object encodeing and decoding, it to insure that it's attributes are read correctly.
 
@@ -6,3 +6,6 @@ Here is a [http://www.multiupload.nl/B2A8HXDBI0 commented example] of a XIB file
 
 
 Todo figure out how "</bytes>" is escaped when encoding a byte stream.
+
+==See Also==
+[http://developer.apple.com/library/mac/#documentation/Cocoa/Conceptual/KeyValueCoding/Articles/Overview.html KVC] - Encoded objects must be KVC complient

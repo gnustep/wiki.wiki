@@ -1,0 +1,8 @@
+==Description==
+Superclass: NSCoder
+
+
+
+==Uses==
+*Encoding XIB Files.
+==Usage==

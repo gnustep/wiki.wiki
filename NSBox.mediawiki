@@ -6,3 +6,5 @@ NSBox, not to be confused with the foundation type [[NSRect]] is the most simple
 ==See Also==
 *[[NSView]]
 *[[NSRect]]
+
+[[Category:AppKit]]

@@ -39,7 +39,7 @@ Dictionaries may only serialize known classes to plist files, they are:
 *NSArray(must cointain only serializable classes)
 *NSString
 
-Non plist files may also be serialized with an [[NSKeyedArchiver]].
+see also [[NSKeyedArchiver]].
 
 ==Weak and Strong==
 [[Garbage collection]] and [[ARC]] use weak and strong, it gets complicated: read

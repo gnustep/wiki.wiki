@@ -20,6 +20,7 @@ You can find the automatically generated API documentation [http://www.gnustep.o
 * [[Workspace|Workspace]] bindings for applications
 * [[Drag and drop]] operations
 * [[Service|Services]] shared among applications
+* [[XIB]] WYSIWIG GUI definition language – To be implemented
 
 == Notes and Snippets ==
 

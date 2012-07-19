@@ -3,5 +3,6 @@ What would you like to have in GNUstep?
 * [[Application wish list]]
 * [[Framework wish list]]
 * [[GNUstep wish list]]
+* [[Wiki Wishlist]]
 
 See also [[Ideas]].

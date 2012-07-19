@@ -1,4 +1,4 @@
-For now read the apple developper doccumentation on the text subsystem.
+For now read the apple developer doccumentation on the text subsystem.
 ==See also==
 *[https://developer.apple.com/library/mac/#documentation/Cocoa/Conceptual/TextStorageLayer/TextStorageLayer.html#//apple_ref/doc/uid/10000087i Apple on Text Storage]
 *[https://developer.apple.com/library/mac/#documentation/Cocoa/Conceptual/TextAttributes/TextAttributes.html#//apple_ref/doc/uid/10000088i Apple on NSAttributedString]

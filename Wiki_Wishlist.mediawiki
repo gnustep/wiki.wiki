@@ -1,0 +1,27 @@
+==How to Use==
+Below add anything that is not yet an oficial teask, but you want to see done with the wiki.
+==Wishlist==
+
+===Extensions===
+*[http://www.mediawiki.org/wiki/Extension:SyntaxHighlight_GeSHi Code colorization extension]
+*[http://www.mediawiki.org/wiki/Extension:BrokenLinks Dead link checking]
+*[http://www.mediawiki.org/wiki/Extension:WikEd wikiEd]
+
+===Table formating===
+
+Tables on the wiki are not well formatted, please change the stylesheet to destinguish between columns, and headers, and add pading and borders.
+
+e.g.
+{|
+!Table 
+!Header
+|-
+|Table
+|Cell
+|-
+|Table
+|Cell
+|-
+!Table
+!Footer
+|}

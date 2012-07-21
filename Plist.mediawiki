@@ -1,0 +1,4 @@
+Plists allow certain types to be archived and later restored, they are usually used for storing prefernces.
+
+==Special Plists===
+* [[Info Plist]] - Contains bundle information for MacOS Applications.

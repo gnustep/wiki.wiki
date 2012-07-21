@@ -1,0 +1,16 @@
+A representation of an audio object, may be initialized with serveral differenet kinds of files, as well as with serveral system defined audio files.
+
+===System sounds===
+System sounds are located under
+$GNUSTEP_ROOT/System/Lbrary/Sounds/name.wav
+
+*Basso
+*Blow
+*Frog
+*Glass
+*Hero
+*Ping
+*Pop
+*Sosumi
+*Submarine
+*Tink

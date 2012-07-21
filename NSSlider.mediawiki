@@ -1,0 +1,1 @@
+The NSSlider performs a linear interpolation between '''min''' and '''max''' based on its position from left to right, where right is '''max'''.

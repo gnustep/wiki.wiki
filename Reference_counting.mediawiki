@@ -1,0 +1,53 @@
+Reference counting is used to automatically deallocate objects when they are no longer needed.
+
+==Using reference counting==
+By convention when using an autorelased object you must "retain" before using it, and release it when you are done with it. For consistency you may "retain the object you want at the beginign of your method, and release it at the end, though in a tight loop you may wish to only retain once.
+
+===Example===
+<code>
+
+-(void)myMethod:(NSObject*)myObject
+{
+
+[myObject retain]
+//my code
+[myObject release]
+
+}
+</code>
+===Tight Loop===
+<code>
+
+-(void)myMethod:(NSObject*)myObject
+{
+
+[myObject retain]
+for(int64_t i = 0; i<LONG_LONG_MAX; i++)
+
+{
+
+[self mySubMethod:myObject]
+
+}
+
+[myObject release]
+
+}
+
+-(void)mySubMethod:(NSObject*)myObject
+{
+
+//Remove retain/relase overhead
+
+//[myObject* retain]
+
+//my code
+
+//[myObject* release]
+
+}
+</code>
+
+
+==See also==
+[http://en.wikipedia.org/wiki/Reference_counting Wikipedia on reference counting]

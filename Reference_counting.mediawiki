@@ -4,7 +4,7 @@ Reference counting is used to automatically deallocate objects when they are no 
 By convention when using an autorelased object you must "retain" before using it, and release it when you are done with it. For consistency you may "retain the object you want at the beginign of your method, and release it at the end, though in a tight loop you may wish to only retain once.
 
 ===Example===
-<code>
+<source lang="objc">
 
 -(void)myMethod:(NSObject*)myObject
 {
@@ -14,7 +14,7 @@ By convention when using an autorelased object you must "retain" before using it
 [myObject release]
 
 }
-</code>
+</source>
 ===Tight Loop===
 <code>
 

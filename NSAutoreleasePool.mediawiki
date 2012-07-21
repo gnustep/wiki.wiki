@@ -1,0 +1,1 @@
+The autorelease pool is responsible for freeing objects with a [[reference counting|reference count]] of zero.

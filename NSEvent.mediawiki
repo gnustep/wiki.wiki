@@ -1,0 +1,3 @@
+A container for user input information. When an event such as a key or mousedown occurs, an event will be dispatched by the NSInputServer.
+==See Also==
+[https://developer.apple.com/library/mac/#documentation/Cocoa/Reference/ApplicationKit/Classes/nsevent_Class/Reference/Reference.html Apple On NSEvent]

@@ -1,4 +1,8 @@
 === Jul 27 2012 ===
+* '''GNUstep CoreBase  0.1.0 initial release'''
+: ([ftp://ftp.gnustep.org/pub/gnustep/libs/gnustep-corebase-0.1.tar.gz Download CoreBase])
+
+=== Jul 27 2012 ===
 * '''[[AddressManager.app]] 0.4.8''' 
 : New release
 

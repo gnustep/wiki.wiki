@@ -8,6 +8,12 @@
 
 '''GNUstep Stuff''': [http://www.gnustepweb.org GNUstepWeb] and gdl2
 
-<syntaxhighlight>
-[a b:c];
+<syntaxhighlight lang="php">
+<?php
+    $v = "string";    // sample initialization
+?>
+html text
+<?
+    echo $v;         // end of php code
+?>
 </syntaxhighlight>

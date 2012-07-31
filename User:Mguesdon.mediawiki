@@ -7,13 +7,3 @@
 
 
 '''GNUstep Stuff''': [http://www.gnustepweb.org GNUstepWeb] and gdl2
-
-<source lang="php">
-<?php
-    $v = "string";    // sample initialization
-?>
-html text
-<?
-    echo $v;         // end of php code
-?>
-</source>

@@ -8,7 +8,7 @@
 
 '''GNUstep Stuff''': [http://www.gnustepweb.org GNUstepWeb] and gdl2
 
-<syntaxhighlight lang="php">
+<source lang="php">
 <?php
     $v = "string";    // sample initialization
 ?>
@@ -16,4 +16,4 @@ html text
 <?
     echo $v;         // end of php code
 ?>
-</syntaxhighlight>
+</source>

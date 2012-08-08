@@ -97,8 +97,8 @@ GNUstep *does* work on OS X 10.4 and later, too, but it will not work out of the
 
 To successfully build and run GNUstep on Mac OS X 10.4 and later, you need (at least) to configure aspell with --disable-nls (the nonls variant of aspell should do for MacPorts). Next, you need a freetype configured with --without-old-mac-fonts (unfortunately no help from MacPorts here and the freetype shipped with Mac OS X 10.5 will not work either). Apart from that, configure GNUstep-base with --disable-tls and GNUstep-back with --disable-glx and use either the libart (the default) or xlib backend. Eventually, I may have forgotten some other libraries in this list, but you will notice that when looking at the crash report being produced in ~/Library/Logs/CrashReporter. Look for a line containing /usr/lib/libobjc.A.dylib.
 
-=== Power PC ===
-This section is for building the GNUstep extensions only. Use this if, for instance, if you want to build something based on GNUstep, such as GSWeb or GNUMail. If you want to build the complete GNUstep system independant of Mac OS X, see the Darwin/PowerPC section.
+=== Extensions Install ===
+This section is for building the GNUstep extensions only. Use this if, for instance, if you want to build something based on GNUstep, such as GSWeb or GNUMail. If you want to build the complete GNUstep system independant of Mac OS X, see the Full Install section above or Darwin/PowerPC section.
 
 Currently tested on MacOSX 10.1.5, 10.2, 10.3
 
@@ -127,9 +127,7 @@ Then type:
 
 On Mac OS X 10.1.5, there is no libxml. Either install libxml2 or configure base with --disable-xml. 
 
-See also the [[Platform:BSD#Darwin|Darwin / PowerPC]] section. 
-
-
+See also the [[Platform:BSD#Darwin|Darwin / PowerPC]] section.
 
 = NetBSD =
 Installing GNUstep from pkgsrc is really straight-forward for NetBSD if you're using a recent pkgsrc distribution. NetBSD/i386 has no known problems right now, however there are reports of crashout problems for gdomap on NetBSD/sparc which may be related to ffi/ffcall issues.

@@ -7,7 +7,7 @@ releasedate = July 27, 2012 |
 
 license = LGPL v2.1 |
 
-overview = GNUstep CoreBase implements the CoreFoundation framwork. It requires the packages GNUstep [[make]] and [[base]] packages, as well as [http://www.icu-project.org Interntional Components for Unicode (ICU)] to build. |
+overview = GNUstep CoreBase implements the CoreFoundation framwork. It requires the GNUstep [[make]] and [[base]] packages, as well as [http://www.icu-project.org Interntional Components for Unicode (ICU)] to build. |
 
 features = |
 

@@ -1,3 +1,7 @@
+=== Sep 4 2012 ===
+* '''GNUstep CoreBase  0.1.1 release'''
+: ([ftp://ftp.gnustep.org/pub/gnustep/libs/gnustep-corebase-0.1.1.tar.gz Download CoreBase])
+
 === Aug 21 2012 ===
 * '''Windows Installer snapshot (unstable) update'''
 : ([http://www.gnustep.org/experience/Windows.html 0.31.0 Release])

@@ -1,5 +1,8 @@
 The GNUStep clipboard is a generic wrapper for information to be shared between applications.
 
+==Notes==
+The GNUStep clipboard is not bridged to the gnome clipboard, and may or may not be bridged to the windows clipboard.  They are one and the same on MacOS as a native system call is used.
+
 ==Usage==
 *[https://developer.apple.com/library/mac/#documentation/Cocoa/Conceptual/PasteboardGuide106/Introduction/Introduction.html Apple on Copy and Paste]
 

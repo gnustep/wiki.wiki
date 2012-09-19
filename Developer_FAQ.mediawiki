@@ -2,6 +2,14 @@
 
 Please send corrections to gnustep-maintainer@gnu.org. Also look at the [[User FAQ]] for more user oriented questions.
 
+==Getting started==
+===[[Installation]]===
+How to install GNUStep
+===Installation [[Troubleshooting]]===
+What to do when installation screws up.
+=== [[Configuration]]===
+What to do once GNUStep is installed.
+
 == Compatibility ==
 
 === Is it easy to port OPENSTEP programs to GNUstep? ===

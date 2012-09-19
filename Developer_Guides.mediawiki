@@ -4,6 +4,9 @@ This page is intended as a collection of guides for developers.
 
 {{Stub}}
 
+=== [[Installation]] ===
+How to get started using GNUStep, because it is not immediately obvious, and we appologize for that.
+
 === [[GNUstep Suite|GNUstep Libraries and Tools]] ===
 
 A general overview of GNUstep.

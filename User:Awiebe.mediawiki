@@ -1,3 +1,5 @@
+[http://stackoverflow.com/users/888715/awiebe  http://stackexchange.com/users/flair/795711.png]
+
 Currently a Computer Science student, long time macintosh user (as of 1995, so don't give me that mac fanboy crap)–  but became interested in GNUStep after apple started making some questionable design decisions.  Always been interested in having a system to (at least partially) call his own.
 
 ==Languages==

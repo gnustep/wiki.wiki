@@ -52,8 +52,8 @@ Slackware packages have been created and can be found in:
 SlackBuild scripts can be found at:
 * [http://slackbuilds.org/result/?search=gnustep SlackBuilds.org GNUstep scripts]
 
-== SuSE ==
-Packages for GNUstep releases can be found on the Open Build Service ([https://build.opensuse.org/ OBS]).
+== OpenSuse ==
+Packages for GNUstep releases can be found on the Open Build Service ([https://build.opensuse.org/project/show?project=X11%3AGNUstep OBS]).
 
 === Version 11.3 ===
 The package of pixman that comes with OpenSuse 11.3 seems to be broken for some graphic drivers. You may either downgrade or upgrade to another version of pixman (plus cairo) or use a different GNUstep backend.

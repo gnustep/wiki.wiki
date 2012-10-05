@@ -1,3 +1,7 @@
+=== Oct 2 2012 ===
+* '''[[FisicaLab.app]]  0.3.0'''
+: ([http://www.nongnu.org/fisicalab/descargas_eng.html Download FisicaLab])
+
 === Sep 4 2012 ===
 * '''GNUstep CoreBase  0.1.1 release'''
 : ([ftp://ftp.gnustep.org/pub/gnustep/libs/gnustep-corebase-0.1.1.tar.gz Download CoreBase])

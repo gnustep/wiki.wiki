@@ -9,6 +9,10 @@ Here there is a theme for your GNUstep Apps. Mainly this theme are for people th
 
 [http://dl.dropbox.com/u/3377727/GnomeTheme-Glossy.png GnomeTheme] is a plugin to make a GNUstep theme based on the active Gnome theme. Is under development.
 
+The GnomeTheme has recently been renamed Gtk.theme since it really is a Gtk theme.  It is available in GNUstep's SVN repository under the plugins directory.   Check it out here:
+
+http://svn.gna.org/svn/gnustep/plugins/themes/Gtk
+
 WinUXTheme is the theme for Windows. You can active this on installation or with [[SystemPreferences.app]].
 
 == Gap Themes ==

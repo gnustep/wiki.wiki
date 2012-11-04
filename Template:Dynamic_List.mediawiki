@@ -1,1 +1,4 @@
+<div style="border-style:solid;
+border-width:3px; text-align:center;">
 This is a list which is constantly changing and may never be considered complete.
+</div>

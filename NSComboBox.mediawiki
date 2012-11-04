@@ -1,1 +1,3 @@
 Comperable to an [[NSPopUpButton]] a combobox also allows for textual input.
+==XIB Fileds==
+{{:NSControlXIB}}

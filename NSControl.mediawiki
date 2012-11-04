@@ -1,5 +1,6 @@
 NSControl ithe the a very important framework in [[AppKit]], it is the superclass for items that recieve user input messages from the window(see [http://developer.apple.com/library/ios/#documentation/general/conceptual/Devpedia-CocoaApp/Responder.html Responder Object ]
-
+==XIBFields==
+{{:NSControlXIB}}
 ==See also==
 *[http://developer.apple.com/library/ios/#documentation/general/conceptual/Devpedia-CocoaApp/Responder.html  Apple on responder chains]
 *[http://developer.apple.com/library/ios/#documentation/general/conceptual/Devpedia-CocoaApp/Responder.html  Apple on event handeling]

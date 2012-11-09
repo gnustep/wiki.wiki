@@ -32,7 +32,7 @@ Installation tips =
 |
 
 relatedlinks = 
-* Apple has [http://developer.apple.com/legacy/mac/library/documentation/LegacyTechnologies/WebObjects/WebObjects_4.5/webobjects.html#//apple_ref/doc/uid/TP40006775 legacy WebObjects 4.5 documentation] available. 
+* Apple has [http://developer.apple.com/legacy/mac/library/documentation/LegacyTechnologies/WebObjects/WebObjects_4.5/webobjects.html#//apple_ref/doc/uid/TP40006775 legacy WebObjects 4.5 documentation] available. Find all other legacy documentation [http://developer.apple.com/legacy/mac/library/navigation/index.html here], just filter for WebObjects.
 * David Wetzel runs a low-volume mailing list called [http://lists.turbocat.net/mailman/listinfo.cgi/gswhackers gswhackers].
 * [[Creating A Simple GSWeb Application]] is very easy. |
 

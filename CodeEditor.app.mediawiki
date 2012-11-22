@@ -1,3 +1,4 @@
+{{Unmaintained}}
 {{Application|
 
 shortdescription = This application is unmantained and show problems with the current GNUstep. You can use [[Gemas.app]] instead.

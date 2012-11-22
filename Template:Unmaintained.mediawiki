@@ -1,0 +1,6 @@
+<div style="border-style:solid;
+border-width:2px;border-color:red">
+<h1>Unmaintained</h1>
+This project is either unmaintained, or its status is unknown.
+Please do not remove this until the status of this project has been determined.
+</div>

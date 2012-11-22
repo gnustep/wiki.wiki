@@ -1,3 +1,4 @@
+{{Unmaintained}}
 {{stub}}
 {{Application|
 shortdescription = Simulates a jigsaw puzzle and illustrates the use of clipping paths. |

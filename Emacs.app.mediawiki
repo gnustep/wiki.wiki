@@ -1,3 +1,4 @@
+{{dated}}
 {{Application|
 
 shortdescription = [[Image:EmacsApp.png|thumb|Emacs.app browsing the manual]]

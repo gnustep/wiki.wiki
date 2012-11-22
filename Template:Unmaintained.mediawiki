@@ -1,5 +1,5 @@
 <div style="border-style:solid;
-border-width:2px;border-color:red">
+border-width:2px;border-color:red; background-color:beige">
 <h1>Unmaintained</h1>
 This project is either unmaintained, or its status is unknown.
 Please do not remove this until the status of this project has been determined.

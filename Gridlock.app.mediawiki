@@ -1,3 +1,4 @@
+{{Unmaintained}}
 {{Application|
 shortdescription = Gridlock is a collection of over 30 grid-based strategy games, including Ataxx, Reversi, Checkers, Gomoku, Connect Four, and more. |
 

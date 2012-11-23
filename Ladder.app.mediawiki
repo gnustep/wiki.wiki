@@ -1,3 +1,4 @@
+{{Unmaintained}}
 {{stub}}
 {{Application|
 shortdescription=Ladder is a graphically pleasing implementation of Go. It uses [http://www.gnu.org/software/gnugo/gnugo.html GNU Go] as it's engine and you must have a recent version of GNU Go installed in order to run it.|

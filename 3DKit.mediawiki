@@ -1,3 +1,4 @@
+{{Unmaintained}}
 {{Framework|
 shortdescription = The GNU 3DKit provides an object oriented graphics API for writing 3D graphics applications using GNUstep or Cocoa. |
 currentversion =  0.4 |

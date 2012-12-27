@@ -24,7 +24,7 @@ cd core/make
 make && sudo -E make install
 . /usr/GNUstep/System/Library/Makefiles/GNUstep.sh # Add to .bashrc
 
-sudo aptitude install gobjc   # Otherwise we get "cc1obj not found
+sudo aptitude install gobjc   # Otherwise we get "cc1obj not found"
 cd ../../libobjc2
 mkdir build
 cd build

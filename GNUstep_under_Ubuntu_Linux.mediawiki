@@ -2,6 +2,7 @@
 # Patryk Laurent (http://pakl.net/)
 # Dec 28, 2012
 
+<pre>
 # Dependencies
 sudo aptitude install build-essential git subversion ninja cmake
 # Dependencies for GNUStep Base
@@ -151,3 +152,4 @@ cat > Fraction.m << EOF
 @end
 
 EOF
+</pre>

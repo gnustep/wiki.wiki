@@ -1,6 +1,6 @@
-# Objective C 2.0 on a fresh install of Ubuntu 12.10 Server
-# Patryk Laurent (http://pakl.net/)
-# Dec 28, 2012
+Objective C 2.0 on a fresh install of Ubuntu 12.10 Server
+Patryk Laurent (http://pakl.net/)
+Dec 28, 2012
 
 <pre>
 # Dependencies

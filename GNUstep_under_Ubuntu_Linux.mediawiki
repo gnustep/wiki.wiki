@@ -1,4 +1,3 @@
-<pre>
 # Objective C 2.0 on a fresh install of Ubuntu 12.10 Server
 # Patryk Laurent (http://pakl.net/)
 # Dec 28, 2012
@@ -23,7 +22,7 @@ cd build
 cmake ..
 make -j8   # 8=your number of build CPUs
 
-echo "export PATH=$PATH:~/llvm/build/bin" >> ~/.bashrc
+echo "export PATH=\$PATH:~/llvm/build/bin" >> ~/.bashrc
 echo "export CC=clang"  >> ~/.bashrc
 echo "export CXX=clang++" >> ~/.bashrc
 source ~/.bashrc
@@ -152,4 +151,3 @@ cat > Fraction.m << EOF
 @end
 
 EOF
-</pre>

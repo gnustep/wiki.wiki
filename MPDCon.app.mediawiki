@@ -20,6 +20,6 @@ features =
 |
 maintainer = Daniel Luederwald (initial Author), now GAP Team |
 relatedlinks =
-* http://www.musicpd.org/MPDCon.shtml |
+* http://mpd.wikia.com/wiki/Client:MPDCon |
 category = [[Category:Audio Applications]]
 }}

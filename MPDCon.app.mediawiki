@@ -1,15 +1,21 @@
 {{stub}}
 {{Application|
 shortdescription = A GNUstep MPD client. |
-currentversion = [http://savannah.nongnu.org/download/gap/MPDCon-1.3.tar.gz 1.3] |
-releasedate = October 21, 2012 |
+currentversion = [http://savannah.nongnu.org/download/gap/MPDCon-1.4.tar.gz 1.4] |
+releasedate = December 30, 2012 |
 license = GPLv2 |
 overview = A client for the Music Player Daemon (MPD) |
 features = 
 * connects to an MPD server
 * Playlist and Collections
 * Lyrics Inspector connecting to lyrics.wikia.com
+  * retrieved lyrics are cached in local SQLite3 database
 * Song Inspector
+* Rating of songs in the Playlist
+  * ratings are saved in SQLite3 database
+* Playlist Inspector
+  * allows configuring a random feed to the playlist
+  * the random feed may be based on the song ratings
 
 |
 maintainer = Daniel Luederwald (initial Author), now GAP Team |

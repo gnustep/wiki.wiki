@@ -2,9 +2,9 @@
 
 shortdescription = Lightweight database abstraction layer. |
 
-currentversion = [http://downloads.planetmirror.com/pub/gnustep/gnustep/libs/SQLClient-1.5.3.tar.gz 1.5.3] |
+currentversion = [ftp://ftp.gnustep.org/pub/gnustep/libs/SQLClient-1.6.0.tar.gz 1.6.0] |
 
-releasedate = Sep 30, 2009 |
+releasedate = Nov 10, 2012 |
 
 license = LGPL |
 

@@ -173,12 +173,15 @@ This may be overkill - if you don't need all the applications etc, you can insta
 
 
 = OpenBSD =
-Please take a look at http://mail.rochester.edu/~asveikau/gnustep-openbsd/
 
-As of May 2007, GNUstep is in the OpenBSD ports tree.  If you are running a snapshot of the base system from after this date, you can grab the latest version of the ports tree and build it from /usr/ports/x11/gnustep.  This includes the core GNUstep components and some others, such as Gorm.  
+Since many years, GNUstep is available in the OpenBSD ports tree. Packages are available for amd64, i386, and powerpc.
+The packages are based on the latest releases. Since some time, using libobjc2, but compiled with the system gcc.
+For easy installation, a meta package is provided. 
 
-The port will not work with OpenBSD 4.1 (release or -STABLE) due to changes in the ports system. 
+    sudo pkg_add -i gnustep-desktop
 
-Binary packages should be available for OpenBSD 4.2 and later.  
+Above command will install the meta package, and all the packages from the x11/gnustep part of the ports tree.
+
+
 
 [[Category:Development]]

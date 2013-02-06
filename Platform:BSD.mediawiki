@@ -180,7 +180,7 @@ For easy installation, a meta package is provided.
 
     sudo pkg_add -i gnustep-desktop
 
-Above command will install the meta package, and all the packages from the x11/gnustep part of the ports tree.
+Above command will install the meta package, and all the packages from the [http://www.openbsd.org/cgi-bin/cvsweb/ports/x11/gnustep/ x11/gnustep] part of the ports tree.
 
 
 

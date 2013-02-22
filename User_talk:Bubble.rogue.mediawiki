@@ -5,8 +5,8 @@ this is rogue bubble's wiki page on the GNUstep site. My real name is Johan.
 <b>Newbie Talk :</b><br>
 I will explain here how I got into GNUstep and what a newbie can do :
 
-For beginners of GNUstep, read the [[Developer FAQ]] and [[Developer Guides]] and read some code. For the FAQ and 
-Programming Manuals see the developers menu on the left frame of this wiki.
+For beginners of GNUstep, read the [[Developer FAQ]] and [[Developer Guides]] and read some code. Check out
+the programming manuals.
 
 I started with the GMines-0.2 program on this site and made a simple tile engine
 for it to make a simple nethack with graphics (http://nethack.org) program out of it.

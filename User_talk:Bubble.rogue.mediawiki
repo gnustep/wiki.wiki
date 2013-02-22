@@ -16,7 +16,7 @@ The project is hosted here : http://code.google.com/p/ghack,
 check out the git repository for the latest code. There are also source archives available at the 
 project's download page.)
 
-<img src="http://ghack.googlecode.com/files/screenshot-ghack-1.png" alt="Ghack first screenshot">
+<img src="http://ghack.googlecode.com/files/screenshot-ghack-1.png">
 
 <b>Hacker Talk :</b><br>
 

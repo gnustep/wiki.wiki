@@ -1,0 +1,22 @@
+{{stub}}
+
+{{Application|
+
+shortdescription = Graphical nethack. |
+
+currentversion = [http://code.google.com/p/ghack/download/list/Ghack-0.1.8.tar.gz 0.1]|
+
+releasedate = 2013-02-21 |
+
+license = GPLv2 |
+
+overview = Minimal tile engine graphics support. |
+
+features = Xpm buffer reader |
+
+maintainer = bubble.rogue |
+
+relatedlinks = http://www.nethack.org |
+
+category = [[Category:Games Applications]]
+}}

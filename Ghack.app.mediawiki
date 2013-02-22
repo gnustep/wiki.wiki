@@ -4,7 +4,7 @@
 
 shortdescription = Graphical nethack. |
 
-currentversion = [http://code.google.com/p/ghack/download/list/Ghack-0.1.8.tar.gz 0.1]|
+currentversion = [http://code.google.com/p/ghack/downloads/list/Ghack-0.1.8.tar.gz 0.1]|
 
 releasedate = 2013-02-21 |
 

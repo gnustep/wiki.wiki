@@ -30,3 +30,6 @@ Gasthof zur Mühle, Leutasch, Austria (Train Station "Mittenwald"), http://www.g
 
 == Date ==
 please register your preferred weekends through http://www.doodle.com/bt2cddgwn2hd39f9
+
+== History ==
+[[European_GNUstep_Developer%27s_Meeting]]

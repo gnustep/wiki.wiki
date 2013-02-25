@@ -32,4 +32,7 @@ Gasthof zur Mühle, Leutasch, Austria (Train Station "Mittenwald"), http://www.g
 please register your preferred weekends through http://www.doodle.com/bt2cddgwn2hd39f9
 
 == History ==
-[[European_GNUstep_Developer%27s_Meeting]]
+1. AlpenSTEP: [[European_GNUstep_Developer%27s_Meeting]]
+2. FreiburgSTEP: http://lists.gnu.org/archive/html/discuss-gnustep/2009-02/msg00107.html
+3. OrobienSTEP: http://multixden.blogspot.de/2009/01/orobienstep-09.html
+4. LindauSTEP: no link known

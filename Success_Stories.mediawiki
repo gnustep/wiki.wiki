@@ -1,3 +1,6 @@
+= Brilliant Service =
+[http://www.brilliantservice.co.jp/viking/ Brilliant Service] is a vendor in Japan working on creating a platform for a Head Mounted Display.   Their press release is [http://hmdviking.blogspot.jp/ here].
+
 = Apportable =
 [http://www.apportable.com Apportable] is a mobile platform for porting applications from iOS to Android.   Apportable has used [http://www.apportable.com/open_source GNUstep] to port many well known apps from the iOS app store to all kinds of Android based devices.
 

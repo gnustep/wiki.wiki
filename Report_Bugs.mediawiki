@@ -43,3 +43,8 @@ Add double_release checking.
 
 * src/Foundation/objc-load.h: Include objc-api file.
 </pre>
+
+== One thing at a time ==
+
+Please try to ensure that, you only address one issue at a time (ie try to ensure that different issues are kept clearly separate, not bundled together) and address complex issues in stages, completing one stage before going on to the next.
+This keeps things managable, and allows other people to understand/address the issues efficiently and quickly.

@@ -24,6 +24,8 @@ I wrote my own compiler suite for GameBoyAdvance (ARM7 processor), 6502 processo
 
 I will put my own research for extending Objective-C and the GNUstep UI with SmallTalk in there.
 
+There is an iOS version in the works, available as a separate tarballat the download page.
+
 <b>GNUrbis et GNOrbis : </b><br>
 
 For gnome's sake, I have an ObjC orb on the docks, which will probably be integrated with the compiler.

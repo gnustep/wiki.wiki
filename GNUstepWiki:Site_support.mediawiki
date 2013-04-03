@@ -4,3 +4,4 @@ While GNUstep is a fairly large project, with 10-20 active developers and perhap
 
 * Donate via the [https://www.fsf.org/donate/directed-donations/gnustep.html FSF]
 * Donate via [http://www.spi-inc.org/projects/gnustep SPI, Inc]. GNUstep is now associated with SPI and can accept donations through them!
+* Buy GNUstep shirts from [http://72.43.231.222/items.asp?Cc=GNUstep Hacker Threads]

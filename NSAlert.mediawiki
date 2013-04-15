@@ -1,0 +1,47 @@
+{{stub}}
+NSAlert is a modal dialog or [[sheet]].
+
+<syntaxhighlight lang="c_max">
+
+<code>
+
+/**
+NS Alert Example*/
+
+NSAlert* a = [ NSAlert alertWithMessageText:@"title" defaultButton:@"ok" alternateButton:@"cancel" otherButton:nil informativeTextWithFormat:@"more information ];
+
+//Run as a dialog
+NSInteger returnCode = [a runModal];
+switch(returnCode)
+{
+case 1:
+
+//ok
+break;
+
+case 2:
+
+//cancel
+break;
+}
+
+//Attach to window
+[a beginSheetModalForWindow:windowP modalDelegate:self didEndSelector:@selector(alertDidEnd:) contextInfo:nil];
+
+- (void) alertDidEnd:(NSAlert *)alert returnCode:(NSInteger)returnCode contextInfo:(void *)contextInfo
+{
+switch(returnCode)
+{
+case 1:
+//ok
+break;
+case 2:
+//cancel
+break;
+}
+}
+</p>
+
+</syntaxhighlight>
+==See also==
+* [https://developer.apple.com/library/mac/#documentation/Cocoa/Reference/ApplicationKit/Classes/NSAlert_Class/Reference/Reference.html Apple on NSAlert]

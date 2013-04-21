@@ -4,9 +4,9 @@
 
 shortdescription = Tool for inspecting the contents of a compressed archive. |
 
-currentversion = [http://savannah.nongnu.org/download/gap/Zipper-1.4.tar.gz 1.4] |
+currentversion = [http://savannah.nongnu.org/download/gap/Zipper-1.5.tar.gz 1.5] |
 
-releasedate = May 10, 2012 |
+releasedate = April 21, 2013 |
 
 license = GPL v2 or later |
 
@@ -18,11 +18,11 @@ Sinve Version 1.4, Zipper moved to GAP in accordance to the original Author and 
 features = 
 
 * Multi-document
-* ZIP, TAR (and BSD tar), LHA, 7Zip 
-* TAR creation
+* ZIP, TAR (and BSD tar), LHA, 7Zip, ACE, ARJ, ZOO
+* TAR, LHA, 7Zip, ZIP and ZOO creation
 * GWorkspace integration|
 
-maintainer = [mailto:mailto:dirk@xanthippe.ping.de Dirk Olmes] |
+maintainer = GNUstep Application Project team |
 
 relatedlinks =
 * http://gap.nongnu.org/zipper/index.html |

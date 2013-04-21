@@ -1,3 +1,7 @@
+=== Apr 21 2013 ===
+* '''[[Zipper.app]] 1.5'''
+: ([http://gap.nongnu.org/zipper Zipper Homepage])
+
 === Apr 02 2013 ===
 * '''GNUstep [[Gui]]  0.23.1 stable release'''
 : ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-gui-0.23.1.tar.gz Download Gui])

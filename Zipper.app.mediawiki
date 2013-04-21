@@ -12,7 +12,7 @@ license = GPL v2 or later |
 
 overview = Zipper consists only of a single window, displaying the contents of the selected archive. Currently, you can view and extract .tar, .tar.gz, .tar.bz2, .rar, .lha, .lhz and .zip archives. 
 
-Sinve Version 1.4, Zipper moved to GAP in accordance to the original Author and changed its license to GPL v2+
+Since Version 1.4, Zipper moved to GAP in accordance to the original Author and changed its license to GPL v2+
 |
 
 features = 

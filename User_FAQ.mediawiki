@@ -21,7 +21,9 @@ The primary targets for GNUstep are free UNIX system-based platforms such as GNU
 That being said, the whole environment has been ported to [http://www.mingw.org MinGW environment]
 and the non-gui libraries are reported to work well.
 
-The GUI library uses the win32 backend library to work under Windows. The backend library is a thin layer that converts the GNUstep methods to handle drawing of GUI elements to calls to the Windows API. This project is currently in beta.
+The GUI library uses the cairo backend library to work under Windows. The backend library is a thin layer that converts the GNUstep methods to handle drawing of GUI elements to calls to the Windows API.
+
+GNUstep also has a theme which lets it use native windows widgets wherever possible so it can better blend into the Windows environment.
 
 === What is GNUstep's position towards KDE and the GNOME project? ===  
 

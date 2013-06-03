@@ -20,40 +20,9 @@ To make a decision, here is some background on GCD and blocks
 In fact, I did try to get libdispatch working on Kubuntu 13. I found that the gcc package must be installed in order to get the objc.h header to compile against, and I had to put the location of objc.h in <GNUstep root>/Makefiles/config.make, as well as adding clang in there. Being new to GNUstep I had a couple of other issues, and I started having the "bad smell" feeling that goes with graunching two ABIs. In addition, expert posts to the gnustep-discuss newsgroup this year consistently recommended installing from source, so to the the source we go.
 
 == libobjc2 and gnustep-base installation from source ==
-Ivan Vucica has a handy install script for download: https://bitbucket.org/ivucica/
+Ivan Vucica has a handy install script [https://bitbucket.org/ivucica/gnustep-ubuntu GNUstep libobjc2 on Ubuntu.sh]for download. 
 * I recommend you have a fresh Debian or Ubuntu installation. If not, you should remove all gnustep packages, libobjc* packages, libdispatch* packages, and libblocksruntime* packages.
-* I ran installs on both Gentoo Linux and Kubuntu 13. Gentoo takes a while to setup, but can be simpler for something like this because there is no other cruft around.
-* A gentoo install note on clang: I chose to use clang for everyting related to GNUstep, and gcc for the rest of the system. See end of this article for the config files
-
-------------------------------------
-Gentoo configuration
-<code>
-$ cat /etc/portage/package.env
-gnustep-base/libobjc2   clang
-dev-libs/boehm-gc       clang
-dev-libs/libatomic_ops  clang
-dev-libs/nettle         clang
-gnustep-base/gnustep-make       clang
-dev-libs/libtasn1       clang
-net-libs/gnutls         clang
-gnustep-base/gnustep-base       clang
-app-arch/libarchive     clang
-dev-util/cmake          clang
-dev-libs/compiler-rt    clang
-gnustep-base/gnustep-gui        clang
-gnustep-base/gnustep-back-cairo clang
-virtual/gnustep-back            clang
-gnustep-apps/projectcenter      clang
-
-$ cat /etc/portage/env/clang 
-CC=clang
-CXX=clang++
-#CFLAGS="-march=core2 -O2 -pipe "
-CFLAGS="-march=core2 -O2 -pipe -fblocks "
-#CFLAGS="-march=core2 -O2 -pipe -pthread -fblocks"
-</code>
-
-
-
-
-�
+* I ran installs on both Gentoo/Funtoo Linux and Kubuntu 13. Funtoo takes a while to setup, but can be simpler for something like this because there is no other cruft around. Some Funtoo clang config files at the bottom.
+And now with reference to Ivan's script, here are issues I found:-
+* Kubuntu 13 doesn't seem to have an openssl-dev package so left it out.
+*

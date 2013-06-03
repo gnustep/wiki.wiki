@@ -20,9 +20,9 @@ To make a decision, here is some background on GCD and blocks
 In fact, I did try to get libdispatch working on Kubuntu 13. I found that the gcc package must be installed in order to get the objc.h header to compile against, and I had to put the location of objc.h in <GNUstep root>/Makefiles/config.make, as well as adding clang in there. Being new to GNUstep I had a couple of other issues, and I started having the "bad smell" feeling that goes with graunching two ABIs. In addition, expert posts to the gnustep-discuss newsgroup this year consistently recommended installing from source, so to the the source we go.
 
 == libobjc2 and gnustep-base installation from source ==
-Ivan Vucica has a handy install script [https://bitbucket.org/ivucica/gnustep-ubuntu GNUstep libobjc2 on Ubuntu.sh]for download. 
+Ivan Vucica has a handy install script [https://bitbucket.org/ivucica/gnustep-ubuntu GNUstep libobjc2 on Ubuntu.sh]- click on the "source" link to get the script. 
 * I recommend you have a fresh Debian or Ubuntu installation. If not, you should remove all gnustep packages, libobjc* packages, libdispatch* packages, and libblocksruntime* packages.
-* I ran installs on both Gentoo/Funtoo Linux and Kubuntu 13. Funtoo takes a while to setup, but can be simpler for something like this because there is no other cruft around. Some Funtoo clang config files at the bottom.
+* I ran installs on both Gentoo/Funtoo Linux and Kubuntu 13. Funtoo takes a while to setup, but can be simpler for something like this because there is no other cruft around. So far as clang on Funtoo, there is a guide for this, and I chose to use clang for all the programs related to this project and gcc for everything else, i.e. I used clang for libobjc2, gnustep-*, libdispatch. Gentoo config files at the end of this post.
 And now with reference to Ivan's script, here are issues I found:-
 * Kubuntu 13 doesn't seem to have an openssl-dev package so left it out.
-*
+* libobjc2 uses cmake now. I tried to "make" as per the script, and it failed. I

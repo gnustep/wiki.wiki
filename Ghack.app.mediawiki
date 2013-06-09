@@ -4,19 +4,19 @@
 
 shortdescription = Graphical nethack. |
 
-currentversion = [http://code.google.com/p/ghack/downloads 0.1]|
+currentversion = [https://github.com/v-zor/ninjacode.git 0.2]|
 
-releasedate = 2013-02-21 |
+releasedate = 2013-06-09 |
 
 license = GPLv2 |
 
-overview = Minimal tile engine graphics support. |
+overview = Minimal tile engine graphics support and mouse movement of player character. |
 
 features = Xpm buffer reader |
 
 maintainer = bubble.rogue |
 
-relatedlinks = http://www.nethack.org |
+relatedlinks = http://www.nethack.org http://code.google.com/p/ghack version 0.1|
 
 category = [[Category:Games Applications]]
 }}

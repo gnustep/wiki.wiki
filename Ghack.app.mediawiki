@@ -16,7 +16,7 @@ features = Xpm buffer reader |
 
 maintainer = v-zor |
 
-relatedlinks = http://www.nethack.org http://code.google.com/p/ghack version 0.1|
+relatedlinks = http://www.nethack.org (http://code.google.com/p/ghack version 0.1) |
 
 category = [[Category:Games Applications]]
 }}

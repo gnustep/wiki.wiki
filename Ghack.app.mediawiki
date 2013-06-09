@@ -14,7 +14,7 @@ overview = Minimal tile engine graphics support and mouse movement of player cha
 
 features = Xpm buffer reader |
 
-maintainer = bubble.rogue |
+maintainer = v-zor |
 
 relatedlinks = http://www.nethack.org http://code.google.com/p/ghack version 0.1|
 

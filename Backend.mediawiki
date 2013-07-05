@@ -3,10 +3,10 @@
 GNUstep's '''backend''' provides a small set of functions used by the [[AppKit|GUI]] library to interface to the actual window system (X11, etc). It also has a drawing engine which emulates common PostScript functions.
 
 The package [[back|gnustep-back]] provides the following backends
-* art &ndash; default backend on unixlike systems. Uses the vector-based PostScriptlike 2d graphics library libArt.
-* winlib &ndash; default backend on windows systems. Calls the Windows API.
+* cairo &ndash; default backend using the cairo 2D graphics library.
+* winlib &ndash; default backend on windows systems. Cairo and Windows API variants. 
+* art &ndash; old (deprecated) backend on unixlike systems. Uses the vector-based PostScriptlike 2d graphics library libArt.
 * xlib &ndash; old (deprecated) X11 backend.
-* cairo &ndash; experimental backend using the cairo 2D graphics library. Whilst being not ready for daily work it is planned to replace the current default backends and let cairo care about the underlying graphics system (xlib/xrender, win32, opengl...)
 
 You can choose the backend to be used by e.g.
   defaults write NSGlobalDomain GSBackend libgnustep-cairo

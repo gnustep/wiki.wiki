@@ -1,3 +1,6 @@
+= Adobe Crossbridge =
+[http://adobe-flash.github.io/crossbridge/ Adobe Crossbridge] CrossBridge is the open-source version of Adobe FlasCC (formerly the Alchemy project).
+
 = Brilliant Service =
 [http://www.brilliantservice.co.jp/viking/ Brilliant Service] is a vendor in Japan working on creating a platform for a Head Mounted Display.   They are using GNUstep as the basis for the Objective-C based programming environment.  Their press release is [http://hmdviking.blogspot.jp/ here].
 

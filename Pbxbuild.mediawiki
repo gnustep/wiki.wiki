@@ -4,6 +4,6 @@ It reads <tt>.xcodeproj</tt> or <tt>.xcode</tt> files and parses them to determi
 
 Hans Baier created pbxbuild in 2006, and it's distributed  with the GNUstep tools.
 
-PPbxbuild is now deprecated.
+PPbxbuild is now deprecated ([http://gnustep.8.n7.nabble.com/pbxbuild-is-now-deprecated-td24464.html])
 
 [[Category:Development]]

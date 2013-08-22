@@ -2,6 +2,9 @@
 * '''GNUstep Examples 1.4.0 stable release'''
 : ([ftp://ftp.gnustep.org/pub/gnustep/usr-apps/gnustep-examples-1.4.0.tar.gz Download Examples]). Various updates.
 
+* '''[[MathArray]] Version 1.3'''
+: ([ftp://ftp.gnustep.org/pub/gnustep/contrib/MathArray-1.3.0.tar.gz Download MathArray]). Fixes to work on modern compilers.
+
 === Aug 10 2013 ===
 * '''GNUstep [[Startup]]  0.30.0 stable release'''
 : ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-startup-0.30.0.tar.gz Download Startup]). Includes latest core packages

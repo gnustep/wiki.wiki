@@ -1,5 +1,6 @@
+The NSWindow class creates a drawing surface and fills the background based on its style mask.
 ==XIB Fields==
-Class = NSWindowTemplate
+'''N.B.''' Unarchiver class = NSWindowTemplate
 
 {|
 ! align="left"| Name

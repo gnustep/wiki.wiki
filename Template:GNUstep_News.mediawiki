@@ -1,3 +1,8 @@
+=== Sep 16 2013 ===
+
+* '''[[PDFKit]] version 0.9.3'''
+: This release solves portability issues (64bit-x86, PPC, Sparc...), problems with Clang, improved packaging, security patches
+
 === Aug 22 2013 ===
 * '''GNUstep Examples 1.4.0 stable release'''
 : ([ftp://ftp.gnustep.org/pub/gnustep/usr-apps/gnustep-examples-1.4.0.tar.gz Download Examples]). Various updates.

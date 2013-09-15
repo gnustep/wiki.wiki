@@ -1,7 +1,7 @@
 {{Framework|
 shortdescription = A Framework for accessing and rendering PDF content. |
-currentversion = [http://savannah.nongnu.org/download/gap/PDFKit-0.9.2.tar.gz 0.9.2] |
-releasedate = June 21, 2012 |
+currentversion = [http://savannah.nongnu.org/download/gap/PDFKit-0.9.3.tar.gz 0.9.3] |
+releasedate = September 16, 2013 |
 license = GPL2 |
 overview =  Kit for displaying PDFs in a View, based on xpdf. |
 features =

@@ -1,0 +1,22 @@
+'''Silver''' is a theme with silvered controls and scrollbars at right side.
+
+The current '''Silver''' theme, for stable [[GNUstep]] packages, is the version 2.5, that can be downloaded here [http://download.gna.org/gnustep-nonfsf/silver.theme-2.5.tar.gz Silver.theme].
+
+The last release is the version 3.0. But you will need [[GNUstep]] from SVN to see all new features. You can download the package [http://download.gna.org/gnustep-nonfsf/Silver.theme-3.0.tar.gz here]. Below are some screenshots of this new version.
+
+<gallery>
+Image:Silver1.jpg|[[Gorm.app]]
+Image:Silver2.jpg|[[Gorm.app]]
+Image:Silver3.jpg|[[ProjectCenter.app]]
+</gallery>
+
+<gallery>
+Image:Silver4.jpg|[[ProjectCenter.app]]
+Image:Silver5.jpg|[[Gemas.app]]
+Image:Silver6.jpg|[[Ink.app]]
+</gallery>
+
+<gallery>
+Image:Silver7.jpg|[[Ink.app]]
+Image:Silver8.jpg|[[Ink.app]]
+</gallery>

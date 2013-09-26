@@ -7,16 +7,17 @@ The last release is the version 3.0. But you will need [[GNUstep]] from SVN to s
 <gallery>
 Image:Silver1.jpg|[[Gorm.app]]
 Image:Silver2.jpg|[[Gorm.app]]
-Image:Silver3.jpg|[[ProjectCenter.app]]
+Image:Silver9.jpg|[[Gorm.app]]
 </gallery>
 
 <gallery>
+Image:Silver3.jpg|[[ProjectCenter.app]]
 Image:Silver4.jpg|[[ProjectCenter.app]]
 Image:Silver5.jpg|[[Gemas.app]]
-Image:Silver6.jpg|[[Ink.app]]
 </gallery>
 
 <gallery>
+Image:Silver6.jpg|[[Ink.app]]
 Image:Silver7.jpg|[[Ink.app]]
 Image:Silver8.jpg|[[Ink.app]]
 </gallery>

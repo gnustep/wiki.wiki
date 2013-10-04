@@ -1,4 +1,4 @@
-Here there is a theme for your GNUstep Apps. Mainly this theme are for people that use desktops like Gnome, KDE, Xfce,... Just untar the package and copy it on ~/GNUstep/Library/Themes at your home directory. You can set the theme with [[SystemPreferences.app]].
+Here there is a theme for your GNUstep Apps. Mainly this theme are for people that use desktops like Gnome, KDE, Xfce,... You can set the theme with [[SystemPreferences.app]].
 
 * [[Silver.theme]] Theme with silvered controls and scrollbars at right side.
 

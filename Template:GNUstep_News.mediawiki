@@ -1,3 +1,8 @@
+=== Oct 15 2013 ===
+
+* '''[[Graphos.app]] version o.5'''
+: New release, with improved editors and selection , important fixes for the Text objects
+
 === Sep 16 2013 ===
 
 * '''[[PDFKit]] version 0.9.3'''

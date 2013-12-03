@@ -1,13 +1,13 @@
-{{stub}}
 {{Application|
 shortdescription = A GNUstep MPD client. |
-currentversion = [http://savannah.nongnu.org/download/gap/MPDCon-1.4.tar.gz 1.4] |
-releasedate = December 30, 2012 |
+currentversion = [http://savannah.nongnu.org/download/gap/MPDCon-1.5.tar.gz 1.5] |
+releasedate = December 03, 2013 |
 license = GPLv2 |
 overview = A client for the Music Player Daemon (MPD) |
 features = 
 * connects to an MPD server
 * Playlist and Collections
+  * browse collection by tag or filesystem layout
 * Lyrics Inspector connecting to lyrics.wikia.com
   * retrieved lyrics are cached in local SQLite3 database
 * Song Inspector

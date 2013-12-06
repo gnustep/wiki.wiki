@@ -10,7 +10,7 @@ Sounds interesting? Have a look at the more in-depth [[Introduction to GNUstep|i
 
 * '''Download Unstable Core packages : ''' (NOTE: Now only in the SVN software repository)
 
-* '''Developer applications:''' [[Gorm.app|Gorm 1.2.18]], [[ProjectCenter.app| ProjectCenter 0.6.1]]
+* '''Developer applications:''' [[Gorm.app|Gorm 1.2.20]], [[ProjectCenter.app| ProjectCenter 0.6.1]]
 
 New Objective-C 2.0 [[ObjC2_FAQ|FAQ]]
 

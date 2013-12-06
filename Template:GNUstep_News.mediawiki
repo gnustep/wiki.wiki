@@ -1,5 +1,8 @@
-=== Oct 15 2013 ===
+=== Dec 06 2013 ===
+* '''Windows Installer update'''
+: ([http://www.gnustep.org/experience/Windows.html 0.33.0 Release])
 
+=== Oct 15 2013 ===
 * '''[[Graphos.app]] version o.5'''
 : New release, with improved editors and selection , important fixes for the Text objects
 

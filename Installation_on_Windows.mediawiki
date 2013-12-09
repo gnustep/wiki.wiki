@@ -9,7 +9,7 @@ Now you have an MSYS environment (minimal GNU with shell and basic programs). Yo
 
 <small>To start you could download the gnustep examples package:
  svn co svn://svn.gna.org/svn/gnustep/modules/usr-apps/examples 
-alternatively download the gnustep-example package from [ftp://ftp.gnustep.org/pub/gnustep/core/ here] and unpack with <code>tar zxf gnustep-examples-1.1.0.tar.gz</code>. To compile/run an example type:
+alternatively download the gnustep-example package from [ftp://ftp.gnustep.org/pub/gnustep/core/ here] and unpack with <code>tar zxf gnustep-examples-1.3.0.tar.gz</code>. To compile/run an example type:
  cd examples/gui/GSTest
  make
  openapp ./GSTest.app

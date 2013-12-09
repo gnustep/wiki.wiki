@@ -13,7 +13,7 @@ To subscribe to, unsubscribe from or view the archives of any of the mailing lis
 : For infos and announcements related to GNUstep libraries and applications.
 
 * [http://lists.gnu.org/mailman/listinfo/apps-gnustep apps-gnustep@gnu.org]
-: For discussions related to GNUstep applications.
+: For discussions related to GNUstep applications. This list is rarely read, so it is better to use discuss-gnustep.
 
 * [http://lists.gnu.org/mailman/listinfo/help-gnustep help-gnustep@gnu.org]
 : For help with GNUstep libraries and applications. This list is rarely read, so it is better to use discuss-gnustep.

@@ -1,7 +1,7 @@
 {{Application|
 shortdescription = A GNUstep MPD client. |
-currentversion = [http://savannah.nongnu.org/download/gap/MPDCon-1.5.tar.gz 1.5] |
-releasedate = December 03, 2013 |
+currentversion = [http://savannah.nongnu.org/download/gap/MPDCon-1.5.1.tar.gz 1.5.1] |
+releasedate = December 10, 2013 |
 license = GPLv2 |
 overview = A client for the Music Player Daemon (MPD) |
 features = 

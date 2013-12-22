@@ -80,7 +80,7 @@ GNUstep has supported garbage collection via the Boehm GC for some years.  Effor
 === Where can I get it ===
 ------------------------------
 
-You may obtain the code for this release from subversion at the following
+You may obtain the code for the modern Objective-C runtime from subversion at the following
 subversion branch:
 
 svn://svn.gna.org/svn/gnustep/libs/libobjc2/releases/1.7

@@ -76,3 +76,17 @@ From release 1.20.0 of the base library onwards the new runtime APIs are built i
 ------------------------------
 
 GNUstep has supported garbage collection via the Boehm GC for some years.  Efforts are underway to bring this to closer compatibility with Apple's new implementation.
+
+=== Where can I get it ===
+------------------------------
+
+You may obtain the code for this release from subversion at the following
+subversion branch:
+
+svn://svn.gna.org/svn/gnustep/libs/libobjc2/releases/1.8
+
+Alternatively, a tarball is available from:
+
+[http://download.gna.org/gnustep/libobjc2-1.8.txz txz]
+[http://download.gna.org/gnustep/libobjc2-1.8.tar.bz2 bz2]
+[http://download.gna.org/gnustep/libobjc2-1.8.tgz tgz]

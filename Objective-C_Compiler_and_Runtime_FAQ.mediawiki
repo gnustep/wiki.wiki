@@ -83,10 +83,10 @@ GNUstep has supported garbage collection via the Boehm GC for some years.  Effor
 You may obtain the code for this release from subversion at the following
 subversion branch:
 
-svn://svn.gna.org/svn/gnustep/libs/libobjc2/releases/1.8
+svn://svn.gna.org/svn/gnustep/libs/libobjc2/releases/1.7
 
 Alternatively, a tarball is available from:
 
-[http://download.gna.org/gnustep/libobjc2-1.8.txz txz]
-[http://download.gna.org/gnustep/libobjc2-1.8.tar.bz2 bz2]
-[http://download.gna.org/gnustep/libobjc2-1.8.tgz tgz]
+[http://download.gna.org/gnustep/libobjc2-1.7.txz txz]
+[http://download.gna.org/gnustep/libobjc2-1.7.tar.bz2 bz2]
+[http://download.gna.org/gnustep/libobjc2-1.7.tgz tgz]

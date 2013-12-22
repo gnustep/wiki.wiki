@@ -9,6 +9,9 @@ Make sure to have the libraries mentioned as [[Dependencies]] installed &ndash; 
   svn co http://svn.gna.org/svn/gnustep/modules/core
 See also [[Using Subversion]].
 
+Or use git to check out each core component separately. E.g. for make:
+  git svn clone http://svn.gna.org/svn/gnustep/tools/make/trunk make
+
 == Makefile Package ==
 You should install these packages as root.
 <pre>

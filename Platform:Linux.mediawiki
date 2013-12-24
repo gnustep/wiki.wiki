@@ -1,6 +1,10 @@
 {{stub}}
 
 
+== Archlinux ==
+
+[https://www.archlinux.org/packages/?q=GNUstep Packages]
+
 == Debian / Ubuntu ==
 === Debian ===
 Since Debian ''Sarge'' (3.1) you can use '''apt-get''' to obtain GNUstep packages.
@@ -26,6 +30,11 @@ See [[GNUstep_under_Ubuntu_Linux]] for detailed instructions for Ubuntu (should 
 Optional: <tt>libaspell-dev</tt> for [[GSspell.service]]
 
 Please follow the instructions on [[GNUstep_SVN_installation_guide]].
+
+== Fedora ==
+
+This section needs updating. 
+Fedora 14 users can install GNUstep via rpm. See the [http://fedoraproject.org/wiki/Features/GNUstep Features] page.
 
 == Gentoo ==
 To install GNUstep libs and scripts, do

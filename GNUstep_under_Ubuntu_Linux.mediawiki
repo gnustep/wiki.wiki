@@ -163,6 +163,7 @@ EOF
 
 # ------------------------------------------------------
 # ADDITIONAL OPTIONAL STEPS FOR INSTALLING GUI AND BACK
+# (i.e., if you're running Ubuntu Desktop)
 # ------------------------------------------------------
 
 sudo aptitude install libjpeg-dev libtiff-dev

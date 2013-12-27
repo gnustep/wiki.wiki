@@ -1,5 +1,8 @@
 Objective C 2.0 on a fresh install of Ubuntu 12.10 Server
 
+* Also works on Ubuntu 13.10 Desktop.
+* Instructions for installing GUI and the (Cairo) backend have been appended.
+
 <pre>
 # Objective C 2.0 on a fresh install of Ubuntu 12.10 Server
 
@@ -155,4 +158,44 @@ cat > Fraction.m << EOF
 @end
 
 EOF
+
+
+# ------------------------------------------------------
+# ADDITIONAL OPTIONAL STEPS FOR INSTALLING GUI AND BACK
+# ------------------------------------------------------
+
+sudo aptitude install libjpeg-dev libtiff-dev
+sudo aptitude install libcairo-dev libx11-dev:i386 libxt-dev
+
+cd ~/core/back
+./configure
+make -j8
+sudo -E make install
+
+
+cd ~/core/gui
+./configure
+make -j8
+sudo -E make install
+
+You can compile the following code with:
+
+clang `gnustep-config --objc-flags` `gnustep-config --objc-libs`  -fobjc-runtime=gnustep -fblocks  -lobjc -ldispatch -lgnustep-base -lgnustep-gui  guitest.m
+
+
+cat > guitest.m << EOF
+#import <AppKit/AppKit.h>
+
+int main()
+{
+NSApplication *app;  // Without these 2 lines, seg fault may occur
+app = [NSApplication sharedApplication];
+
+NSAlert * alert = [[NSAlert alloc] init];
+[alert setMessageText:@"Hello alert"];
+[alert runModal];
+}
+EOF
+
+
 </pre>

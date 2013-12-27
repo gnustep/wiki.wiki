@@ -6,6 +6,7 @@ Objective C 2.0 on a fresh install of Ubuntu 12.10 Server
 <pre>
 # Objective C 2.0 on a fresh install of Ubuntu 12.10 Server
 
+sudo apt-get install aptitude
 # Dependencies
 sudo aptitude install build-essential git subversion ninja cmake
 # Dependencies for GNUStep Base
@@ -167,13 +168,12 @@ EOF
 sudo aptitude install libjpeg-dev libtiff-dev
 sudo aptitude install libcairo-dev libx11-dev:i386 libxt-dev
 
-cd ~/core/back
+cd ~/core/gui
 ./configure
 make -j8
 sudo -E make install
 
-
-cd ~/core/gui
+cd ~/core/back
 ./configure
 make -j8
 sudo -E make install

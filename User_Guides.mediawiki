@@ -24,7 +24,7 @@ Installation can be easy or complex, depending on the system you use. If you enc
 * [[Get Help|Mailing Lists, IRC and Newsgroups]]
 * [[Cross Compiling]]
 * [http://gnustep.files.wordpress.com/2010/11/objective-c_gnustep.pdf Manual de Objective-C y GNUstep (PDF en español)]
-* [[Changing GNUStep Theme]]
+* [[Themes|Changing GNUstep Theme]]
 
 == Other Info ==
 

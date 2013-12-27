@@ -43,6 +43,8 @@ make && sudo -E make install
 echo ". /usr/GNUstep/System/Library/Makefiles/GNUstep.sh" >> ~/.bashrc
 source ~/.bashrc
 
+sudo /sbin/ldconfig  # Step required under Ubuntu 13.10
+
 cd ~/core/base/
 ./configure
 make -j8

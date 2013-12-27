@@ -5,6 +5,7 @@ Objective C 2.0 on a fresh install of Ubuntu 12.10 Server
 * Instructions for installing GUI and the (Cairo) graphics backend have been appended.
 
 General Notes:
+* Note: -fobjc-arc is not included in the guitest.m compilation line because the resulting binary will not run correctly right now.
 * When compiling, it is good to tell clang both the family and version of the runtime: -fobjc-runtime=gnustep-1.7
 * The current version number can be had by looking at the latest ANNOUNCE filename in http://svn.gna.org/svn/gnustep/libs/libobjc2/trunk/ (e.g., ANNOUNCE.1.7)
 
@@ -184,7 +185,8 @@ sudo -E make install
 
 You can compile the following code with:
 
-clang `gnustep-config --objc-flags` `gnustep-config --objc-libs`  -fobjc-runtime=gnustep -fblocks -fobj-arc -lobjc -ldispatch -lgnustep-base -lgnustep-gui  guitest.m
+clang `gnustep-config --objc-flags` `gnustep-config --objc-libs`  -fobjc-runtime=gnustep -fblocks -lobjc -ldispatch -lgnustep-base -lgnustep-gui  guitest.m
+
 
 
 cat > guitest.m << EOF

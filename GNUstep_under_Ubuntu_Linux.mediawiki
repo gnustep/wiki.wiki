@@ -193,6 +193,7 @@ app = [NSApplication sharedApplication];
 
 NSAlert * alert = [[NSAlert alloc] init];
 [alert setMessageText:@"Hello alert"];
+[alert addButtonWithTitle:@"All done"];
 [alert runModal];
 }
 EOF

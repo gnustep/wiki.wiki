@@ -67,6 +67,7 @@ clang `gnustep-config --objc-flags` `gnustep-config --objc-libs` -fobj-arc -fobj
 
 clang `gnustep-config --objc-flags` `gnustep-config --objc-libs` -fobj-arc -fobjc-runtime=gnustep -fblocks  -lobjc -ldispatch -lgnustep-base  Fraction.m helloGCD_objc.m
 
+Note that with newer releases of the compiler, -fobj-arc may not be recognized and is not required.
 
 
 

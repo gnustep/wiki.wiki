@@ -6,7 +6,7 @@ Objective C 2.0 on a fresh install of Ubuntu 12.10 Server
 
 General Notes:
 * When compiling, it is generally good to tell clang both the family and version of the runtime: -fobjc-runtime=gnustep-1.7
-  * The current version number can be had by looking at the latest ANNOUNCE filename in http://svn.gna.org/svn/gnustep/libs/libobjc2/trunk/ (e.g., ANNOUNCE.1.7)
+  (The current version number can be had by looking at the latest ANNOUNCE filename in http://svn.gna.org/svn/gnustep/libs/libobjc2/trunk/ (e.g., ANNOUNCE.1.7))
 
 <pre>
 # Objective C 2.0 on a fresh install of Ubuntu 12.10 Server

@@ -2,23 +2,23 @@ Objective C 2.0 on a fresh install of Ubuntu 12.10 Server
 
 * Uses llvm/clang source to ensure all the latest features are available.
 * Also works on Ubuntu 13.10 Desktop.
-* Instructions for installing GUI and the (Cairo) graphics backend have been appended.
+* Includes GUI at the end
 
 General Notes:
-* Note: -fobjc-arc is not included in the guitest.m compilation line because the resulting binary will not run correctly right now.
-* When compiling, it is good to tell clang both the family and version of the runtime: -fobjc-runtime=gnustep-1.7
-* The current version number can be had by looking at the latest ANNOUNCE filename in http://svn.gna.org/svn/gnustep/libs/libobjc2/trunk/ (e.g., ANNOUNCE.1.7)
+* When compiling, it is generally good to tell clang both the family and version of the runtime: -fobjc-runtime=gnustep-1.7
+  * The current version number can be had by looking at the latest ANNOUNCE filename in http://svn.gna.org/svn/gnustep/libs/libobjc2/trunk/ (e.g., ANNOUNCE.1.7)
 
 <pre>
 # Objective C 2.0 on a fresh install of Ubuntu 12.10 Server
 
 sudo apt-get install aptitude
 # Dependencies
-sudo aptitude install build-essential git subversion ninja cmake
+sudo aptitude -y install build-essential git subversion ninja cmake
 # Dependencies for GNUStep Base
-sudo aptitude install libffi-dev libxml2-dev libgnutls-dev libicu-dev 
+sudo aptitude -y install libffi-dev libxml2-dev libgnutls-dev libicu-dev 
 # Dependencies for libdispatch
-sudo aptitude install libblocksruntime-dev libkqueue-dev libpthread-workqueue-dev autoconf libtool
+sudo aptitude -y install libblocksruntime-dev libkqueue-dev libpthread-workqueue-dev autoconf libtool
+
 cd ~
 git clone git://github.com/nickhutchinson/libdispatch.git
 svn co http://svn.gna.org/svn/gnustep/modules/core
@@ -48,12 +48,12 @@ make -j8
 sudo -E make install
 
 cd ~/core/make
-./configure --enable-debug-by-default --with-layout=gnustep
+./configure --enable-debug-by-default --with-layout=gnustep --enable-objc-nonfragile-abi
 make && sudo -E make install
 echo ". /usr/GNUstep/System/Library/Makefiles/GNUstep.sh" >> ~/.bashrc
 source ~/.bashrc
 
-sudo /sbin/ldconfig  # Step required under Ubuntu 13.10
+sudo /sbin/ldconfig
 
 cd ~/core/base/
 ./configure
@@ -73,9 +73,9 @@ sudo ldconfig
 
 You can compile the following code with:
 
-clang `gnustep-config --objc-flags` `gnustep-config --objc-libs` -fobjc-runtime=gnustep -fblocks -fobj-arc -lobjc  blocktest.m 
+clang `gnustep-config --objc-flags` `gnustep-config --objc-libs` -fobjc-runtime=gnustep -fblocks -fobjc-arc -lobjc  blocktest.m 
 
-clang `gnustep-config --objc-flags` `gnustep-config --objc-libs` -fobj-arc -fobjc-runtime=gnustep -fblocks -fobj-arc -lobjc -ldispatch -lgnustep-base  Fraction.m helloGCD_objc.m
+clang `gnustep-config --objc-flags` `gnustep-config --objc-libs` -fobj-arc -fobjc-runtime=gnustep -fblocks -fobjc-arc -lobjc -ldispatch -lgnustep-base  Fraction.m helloGCD_objc.m
 
 
 
@@ -170,8 +170,8 @@ EOF
 # (i.e., if you're running Ubuntu Desktop)
 # ------------------------------------------------------
 
-sudo aptitude install libjpeg-dev libtiff-dev
-sudo aptitude install libcairo-dev libx11-dev:i386 libxt-dev
+sudo aptitude install -y libjpeg-dev libtiff-dev
+sudo aptitude install -y libcairo-dev libx11-dev:i386 libxt-dev
 
 cd ~/core/gui
 ./configure
@@ -185,7 +185,7 @@ sudo -E make install
 
 You can compile the following code with:
 
-clang `gnustep-config --objc-flags` `gnustep-config --objc-libs`  -fobjc-runtime=gnustep -fblocks -lobjc -ldispatch -lgnustep-base -lgnustep-gui  guitest.m
+clang `gnustep-config --objc-flags` `gnustep-config --objc-libs`  -fobjc-runtime=gnustep -fblocks -lobjc -fobjc-arc -ldispatch -lgnustep-base -lgnustep-gui  guitest.m
 
 
 

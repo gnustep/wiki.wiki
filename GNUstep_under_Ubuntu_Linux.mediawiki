@@ -3,8 +3,7 @@ Objective C 2.0 on a fresh install of Ubuntu
 * Works on Ubuntu 12.10 Server
 * Works on Ubuntu 13.10 Desktop 
 * (for Ubuntu 12.04 Desktop see bottom of the page for help)
-* General Note: When compiling, it is generally good to tell clang both the family and version of the runtime: -fobjc-runtime=gnustep-1.7
-(The current version number can be had by looking at the latest ANNOUNCE filename in http://svn.gna.org/svn/gnustep/libs/libobjc2/trunk/ (e.g., ANNOUNCE.1.7))
+
 
 <pre>
 # Objective C 2.0 on a fresh install of Ubuntu 12.10 Server
@@ -205,7 +204,12 @@ EOF
 
 </pre>
 
-Ubuntu 12.04 Help
+
+* General Note: When compiling, it is generally good to tell clang both the family and version of the runtime: -fobjc-runtime=gnustep-1.7
+(The current version number can be had by looking at the latest ANNOUNCE filename in http://svn.gna.org/svn/gnustep/libs/libobjc2/trunk/ (e.g., ANNOUNCE.1.7))
+
+
+<b>Ubuntu 12.04 Help</b>
 
 In Ubuntu 12.04 Desktop, I found that running make -j8 in llvm failed with a "syntax error in VERSION script" error.  
 

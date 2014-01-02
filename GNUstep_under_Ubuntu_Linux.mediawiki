@@ -4,6 +4,7 @@ Objective C 2.0 on a fresh install of Ubuntu
 * Works on Ubuntu 13.10 Desktop 
 * (if you're trying Ubuntu 12.04 Desktop, see bottom of the page for help)
 
+After this, you can try to install EtoileOS: see [[EtoileOS under Ubuntu Linux]].
 
 <pre>
 # Objective C 2.0 on a fresh install of Ubuntu 12.10 Server

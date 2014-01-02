@@ -1,7 +1,7 @@
 Objective C 2.0 on a fresh install of Ubuntu 12.10 Server
 
 * Uses llvm/clang source to ensure all the latest features are available.
-* Also works on Ubuntu 13.10 Desktop.
+* Also works on Ubuntu 13.10 Desktop (see bottom of page for Ubuntu 12.04 help)
 * Includes GUI at the end
 * When compiling, it is generally good to tell clang both the family and version of the runtime: -fobjc-runtime=gnustep-1.7
 (The current version number can be had by looking at the latest ANNOUNCE filename in http://svn.gna.org/svn/gnustep/libs/libobjc2/trunk/ (e.g., ANNOUNCE.1.7))
@@ -203,4 +203,20 @@ NSAlert * alert = [[NSAlert alloc] init];
 EOF
 
 
+</pre>
+
+Ubuntu 12.04 Help
+
+In Ubuntu 12.04 Desktop, I found that running make -j8 in llvm failed with a "syntax error in VERSION script" error.  
+
+I was able to overcome it by doing the following steps <b>after getting the error</b>:
+
+<pre>
+# After make -j8 returned a syntax error in VERSION script error
+cd ~/llvm/build
+make clean
+cd ~/llvm/build/tools/lto
+make -j8
+cd ~/llvm/build
+make -j8
 </pre>

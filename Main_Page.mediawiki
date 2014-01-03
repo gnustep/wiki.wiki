@@ -29,6 +29,7 @@ There are some [[Themes]] for the GNUstep apps.
 
 == Older News ==
 
+[[Application_News_2012|2012]],
 [[Application_News_2011|2011]],
 [[Application_News_2010|2010]],
 [[Application_News_2009|2009]],

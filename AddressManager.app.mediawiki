@@ -24,3 +24,9 @@ relatedlinks =
 
 category = [[Category:Mail Applications]] [[Category:PIM Applications] [[Category:GAP]]
 }}
+
+SCM repository: http://cvs.savannah.gnu.org/viewvc/gap/system-apps/Addresses/?root=gap
+
+Git clone command:
+ git cvsimport -v -d :pserver:anonymous@cvs.sv.gnu.org:/sources/gap \
+   -C addresses -r cvs -k gap/system-apps/Addresses

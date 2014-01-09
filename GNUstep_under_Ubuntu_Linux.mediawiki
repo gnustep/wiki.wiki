@@ -1,14 +1,16 @@
-Objective C 2.0 on a fresh install of Ubuntu 
+The most simple way to get an up-to-date installation of GNUstep on Debian or Ubuntu is to add the [https://launchpad.net/~gnustep-dev/+archive/weekly GNUstep weekly PPA] to your distribution sources, provided by the GNUstep Developers team on Launchpad. On how to do this in detail, see the PPA page.
 
-* Works on Ubuntu 12.10 Server
-* Works on Ubuntu 13.10 Desktop 
-* (if you're trying Ubuntu 12.04 Desktop, see bottom of the page for help)
+== Compiling manually ==
+
+* Uses clang and libobjc2 for all the new features like ARC, Blocks, etc.
+* Works with a fresh install and likely with a more completed installation.
+* Works on Ubuntu 12.10 Server.
+* Works on Ubuntu 13.10 Desktop.
+* If you're trying Ubuntu 12.04 Desktop, see bottom of the page for help.
 
 After this, you can try to install EtoileOS: see [[EtoileOS under Ubuntu Linux]].
 
 <pre>
-# Objective C 2.0 on a fresh install of Ubuntu 12.10 Server
-
 sudo apt-get install aptitude
 # Dependencies
 sudo aptitude -y install build-essential git subversion ninja cmake

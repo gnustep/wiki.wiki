@@ -1,3 +1,7 @@
+=== Jan 09 2014  ===
+* '''Windows Installer update'''
+: ([http://www.gnustep.org/experience/Windows.html 0.34.0 Release])
+
 === Dec 24 2013 ===
 * '''GNUstep core release'''
 : ([http://www.gnustep.org/resources/downloads.php Christmas2013 Release])

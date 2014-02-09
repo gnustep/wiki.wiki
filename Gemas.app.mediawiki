@@ -13,6 +13,7 @@ features =
 * Highlight syntax for languages C, C++, Obj-C, Obj-C++, GSmarkup.
 * Highlight syntax to edit Strings, Plist, GNUmakefile, ChangeLog files and Plain text.
 * Auto indentation.
+* Autocomplete.
 * Double click above a parentheses to select all code inside these.
 * Emacs compatibility (this means that you can see correctly the indentation of a file you wrote on Emacs).
 * Go to Line Panel.

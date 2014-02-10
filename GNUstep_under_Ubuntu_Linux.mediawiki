@@ -229,9 +229,9 @@ patryk@telperion:~/llvm/build$
 
 The solution is to download and compile CMake yourself, using the existing CMake 2.8.7 and then replacing it.
 
-* Download the latest CMake version from the CMake web site, and uncompress iin a folder
-* Create a _build directory in the CMake sources foldert 
-* From the _build directory, run the following commands to build and install CMake from sources:
+# Download the latest CMake version from the CMake web site (http://www.cmake.org/cmake/resources/software.html), and uncompress iin a folder.
+# Create a _build directory in the CMake sources folder. 
+# From the _build directory, run the following commands to build and install CMake from sources:
 
 <pre>
 cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr

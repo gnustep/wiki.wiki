@@ -214,9 +214,47 @@ EOF
 
 <b>Ubuntu 12.04 Help</b>
 
-In Ubuntu 12.04 Desktop, I found that running make -j8 in llvm failed with a "syntax error in VERSION script" error.  
+In Ubuntu 12.04 Desktop, the installed version of CMake is 2.8.7 but you need 2.8.8 or later to compile LLVM.
 
-I was able to overcome it by doing the following steps <b>after getting the error</b>:
+
+<pre>
+patryk@telperion:~/llvm/build$ cmake ..
+CMake Error at CMakeLists.txt:3 (cmake_minimum_required):
+  CMake 2.8.8 or higher is required.  You are running version 2.8.7
+
+
+-- Configuring incomplete, errors occurred!
+patryk@telperion:~/llvm/build$
+</pre>
+
+The solution is to download and compile CMake yourself, using the existing CMake 2.8.7 and then replacing it.
+
+* Download the latest CMake version from the CMake web site, and uncompress iin a folder
+* Create a _build directory in the CMake sources foldert 
+* From the _build directory, run the following commands to build and install CMake from sources:
+
+<pre>
+cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr
+make
+cpack -G DEB
+sudo apt-get remove cmake cmake-data
+sudo dpkg -i cmake*.deb
+</pre>
+
+You probably will also need to upgrade to a newer GCC:
+
+<pre>
+sudo add-apt-repository ppa:ubuntu-toolchain-r/test
+sudo apt-get update
+sudo apt-get install gcc-4.8 g++-4.8
+sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.8 50
+sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.8 50
+</pre>
+
+
+
+If running make -j8 in llvm failed with a "syntax error in VERSION script" error, 
+you may be able to overcome it by doing the following steps <b>after getting the error</b>:
 
 <pre>
 # After make -j8 returned a syntax error in VERSION script error

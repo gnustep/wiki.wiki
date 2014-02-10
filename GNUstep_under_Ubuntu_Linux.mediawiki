@@ -6,7 +6,7 @@ The most simple way to get an up-to-date installation of GNUstep on Debian or Ub
 * Works with a fresh install and likely with a more completed installation.
 * Works on Ubuntu 12.10 Server.
 * Works on Ubuntu 13.10 Desktop.
-* If you're trying Ubuntu 12.04 Desktop, see bottom of the page for help.
+* For Ubuntu 12.04 LTS Desktop, see bottom of the page for important info.
 
 After this, you can try to install EtoileOS: see [[EtoileOS under Ubuntu Linux]].
 
@@ -214,22 +214,11 @@ EOF
 
 <b>Ubuntu 12.04 Help</b>
 
-In Ubuntu 12.04 Desktop, the installed version of CMake is 2.8.7 but you need 2.8.8 or later to compile LLVM.
+On Ubuntu 12.04, the default installed version of CMake is 2.8.7 but you need 2.8.8 or later to compile LLVM.  And the default installed version of GCC and G++ is 4.6 but you need 4.8 or later to compile LLVM.
 
+For CMake, the solution is to download and compile CMake yourself.  Use the existing CMake 2.8.7 and then replace it:
 
-<pre>
-patryk@telperion:~/llvm/build$ cmake ..
-CMake Error at CMakeLists.txt:3 (cmake_minimum_required):
-  CMake 2.8.8 or higher is required.  You are running version 2.8.7
-
-
--- Configuring incomplete, errors occurred!
-patryk@telperion:~/llvm/build$
-</pre>
-
-The solution is to download and compile CMake yourself, using the existing CMake 2.8.7 and then replacing it.
-
-# Download the latest CMake version from the CMake web site (http://www.cmake.org/cmake/resources/software.html), and uncompress iin a folder.
+# Download the latest CMake version from the CMake web site (http://www.cmake.org/cmake/resources/software.html), and uncompress it in a folder.
 # Create a _build directory in the CMake sources folder. 
 # From the _build directory, run the following commands to build and install CMake from sources:
 
@@ -241,7 +230,7 @@ sudo apt-get remove cmake cmake-data
 sudo dpkg -i cmake*.deb
 </pre>
 
-You probably will also need to upgrade to a newer GCC:
+To get GCC and G++ 4.8, do the following:
 
 <pre>
 sudo add-apt-repository ppa:ubuntu-toolchain-r/test
@@ -251,17 +240,4 @@ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.8 50
 sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.8 50
 </pre>
 
-
-
-If running make -j8 in llvm failed with a "syntax error in VERSION script" error, 
-you may be able to overcome it by doing the following steps <b>after getting the error</b>:
-
-<pre>
-# After make -j8 returned a syntax error in VERSION script error
-cd ~/llvm/build
-make clean
-cd ~/llvm/build/tools/lto
-make -j8
-cd ~/llvm/build
-make -j8
-</pre>
+You should be good to go.

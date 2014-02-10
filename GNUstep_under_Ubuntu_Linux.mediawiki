@@ -170,7 +170,7 @@ EOF
 # (i.e., if you're running Ubuntu Desktop)
 # ------------------------------------------------------
 
-sudo aptitude install -y libjpeg-dev libtiff-dev
+sudo aptitude install -y libjpeg-dev libtiff-dev libffi-dev
 sudo aptitude install -y libcairo-dev libx11-dev:i386 libxt-dev
 
 cd ~/core/gui

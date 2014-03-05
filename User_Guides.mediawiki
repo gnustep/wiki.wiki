@@ -38,6 +38,7 @@ Installation can be easy or complex, depending on the system you use. If you enc
 *** [http://www.nongnu.org/gap/ GAP] - GNUstep Application Project
 ** Live CDs
 *** [http://io.debian.net/~tar/gnustep/ GNUstep Live CD Project] - based on Debian
+*** [http://en.altlinux.org/Regular#experimental Regular GNUstep] - ALT Linux based, updated [http://nightly.altlinux.org/sisyphus/flavours/gnustep/ weekly]
 * Developer sites:
 ** [[For_Developers | Developers]] - List of developers
 ** [http://www.gnustep.it/ GNUstep.it] - Italian developer site

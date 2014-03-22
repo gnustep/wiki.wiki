@@ -5,7 +5,7 @@
 
 shortdescription = Computes five different fractals including the Mandelbrot set. |
 
-currentversion = [http://www.gnustep.it/marko/GFractal/GFractal.tgz 0.1]|
+currentversion = [https://web.archive.org/web/20090208152200/http://gnustep.it/marko/GFractal/GFractal.tgz 0.1]|
 
 releasedate = May 2002 |
 
@@ -18,7 +18,7 @@ features = |
 maintainer = Marko Riedel |
 
 relatedlinks =
-* [http://www.gnustep.it/marko/GFractal/index.html Official Page] |
+* [http://web.archive.org/web/20090311135857/http://gnustep.it/marko/GFractal/index.html Official Page (Archived)] |
 
 category = [[Category:Science Applications]]
 }}

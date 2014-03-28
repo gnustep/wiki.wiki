@@ -4,9 +4,9 @@
 
 shortdescription = Graphical nethack. |
 
-currentversion = [https://github.com/enrytheermit/ghack.git 0.2]|
+currentversion = [https://github.com/enrytheermit/ghack.git 0.2.4]|
 
-releasedate = 2013-06-09 |
+releasedate = 2014-03-28 |
 
 license = GPLv2 |
 

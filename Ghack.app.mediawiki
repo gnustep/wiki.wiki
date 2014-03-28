@@ -10,9 +10,9 @@ releasedate = 2014-03-28 |
 
 license = GPLv2 |
 
-overview = Minimal tile engine graphics support and mouseclick movement of player character. Xpm image pixel processor |
+overview = A roguelike for GNUstep |
 
-features = Xpm buffer reader |
+features = Minimal tile engine graphics support and mouseclick movement of player character. Xpm image pixel processor |
 
 maintainer = enrytheermit |
 

@@ -16,7 +16,7 @@ features = Xpm buffer reader |
 
 maintainer = enrytheermit |
 
-relatedlinks = http://nethack.org (http://github.com/v-zor/ninjacode.git 0.2) |
+relatedlinks = http://nethack.org (http://github.com/enrytheermit/ghack.git 0.2) |
 
 category = [[Category:Games Applications]]
 }}

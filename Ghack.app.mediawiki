@@ -29,7 +29,7 @@ features = Minimal tile engine graphics support and mouseclick movement of playe
 
 maintainer = enrytheermit |
 
-relatedlinks = http://nethack.org (http://github.com/enrytheermit/ghack.git 0.2) |
+relatedlinks = http://nethack.org ([http://github.com/enrytheermit/ghack.git source code 0.2]) |
 
 category = [[Category:Games Applications]]
 }}

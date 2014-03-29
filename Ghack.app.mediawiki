@@ -10,23 +10,7 @@ releasedate = 2014-03-28 |
 
 license = GPLv2 |
 
-overview = {{game-alpha| name = Ghack
-|developer = [[User:Bubble.rogue|Bubble.rogue]]
-|theme = Equestria
-|influences = [[nethack]]
-|released = March, 2014
-|relver = 0.2.4
-|updated = March 29, 2014
-|updver = 0.2.4
-|licensing = Source code available
-|language = [[Objective-C GNUstep]]
-|platforms = Windows Linux MacOS X UNIX
-|interface = [[2D]]
-|length = Short
-|site = http://wiki.gnustep.org/index.php/Ghack.app
-}}
-
-Ghack is a nethack for GNUstep. It is made for playing dungeoneering and AI hacks. There will be scripting and a focus on 16x16 xpm graphics. It is licensed under the GPL version 2.
+overview = Ghack is a nethack for GNUstep. It is made for playing dungeoneering and AI hacks. There will be scripting and a focus on 16x16 xpm graphics. It is licensed under the GPL version 2.
 
 Since 0.2.4 the game supports mouse clicks for moving. 
 

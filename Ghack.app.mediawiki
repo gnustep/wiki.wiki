@@ -8,8 +8,6 @@ currentversion = [https://github.com/enrytheermit/ghack.git 0.2.4]|
 
 releasedate = 2014-03-28 |
 
-[http://soft.vub.ac.be/~jceuppen/photos/ghack-0.2.4.png] |
-
 license = GPLv2 |
 
 overview = Ghack is a nethack for GNUstep. It is made for playing dungeoneering and AI hacks. There will be scripting and a focus on 16x16 xpm graphics. It is licensed under the GPL version 2.

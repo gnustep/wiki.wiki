@@ -28,7 +28,7 @@ features = Minimal tile engine graphics support and mouseclick movement of playe
 
 maintainer = enrytheermit |
 
-relatedlinks = [http://nethack.org nethack] [http://github.com/enrytheermit/ghack/tree/master/screenshots screenshots]|
+relatedlinks = [http://nethack.org nethack]|[http://github.com/enrytheermit/ghack/tree/master/screenshots screenshots]|
 
 category = [[Category:Games Applications]]
 }}

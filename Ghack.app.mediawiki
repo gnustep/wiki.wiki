@@ -22,14 +22,13 @@ The game is in early stages of development and will feature races such as elves,
 
 Feedback and response can be sent later on when the game is developed further.
 
-Source code is at http://github.com/enrytheermit/ghack
- |
+Source code is at [http://github.com/enrytheermit/ghack.git github] |
 
 features = Minimal tile engine graphics support and mouseclick movement of player character. Xpm image pixel processor |
 
 maintainer = enrytheermit |
 
-relatedlinks = http://nethack.org ([http://github.com/enrytheermit/ghack.git source code 0.2]) |
+relatedlinks = http://nethack.org |
 
 category = [[Category:Games Applications]]
 }}

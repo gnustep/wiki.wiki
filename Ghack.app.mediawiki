@@ -8,7 +8,7 @@ currentversion = [https://github.com/enrytheermit/ghack.git 0.2.4]|
 
 releasedate = 2014-03-28 |
 
-[[Image:Example.jpg]]
+[[Image:Example.jpg]] |
 
 license = GPLv2 |
 

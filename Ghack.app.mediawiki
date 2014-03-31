@@ -26,7 +26,7 @@ Source code is at [http://github.com/enrytheermit/ghack.git github] |
 
 features = Minimal tile engine graphics support and mouseclick movement of player character. Xpm image pixel processor |
 
-maintainer = enrytheermit |
+maintainer = `Enry the `Ermit |
 
 relatedlinks = 
 * [http://nethack.org nethack]

@@ -43,3 +43,9 @@ Bugs reported by Fred Kiefer:
 
 ===Future===
 Future versions are planned, help is welcome and needed that gnustep-make,base,gui,back in Debian packages are updated to the latest tarball releases.
+
+== ALT Linux GNUstep starterkit ==
+* Blame: Michael Shigorin, Eugene Rostovtsev, Aleksey Novodvorsky of [http://en.altlinux.org/ALT_Linux_Team ALT Linux Team]
+* Releases: March/April 2014 so far, should join quarterly starterkits
+* Platforms: i586/x86_64 (BIOS/UEFI)
+* [http://en.altlinux.org/Starterkits/gnustep Wiki page] (info, screenshots, downloads...)

@@ -1,6 +1,18 @@
 {{stub}}
 
 
+== ALT Linux ==
+
+Includes [http://packages.altlinux.org/en/search?query=gnustep- quite a few packages] within Sisyphus the unstable development repository as of April 2014 with most of them being maintained in stable t7/branch as well; there's no metapackage so far, so
+
+ apt-get install gnustep-base
+
+and start deploying apps you'd like to see:
+
+ apt-get install gnustep-gworkspace gnustep-Affiche
+
+There's an installable [http://en.altlinux.org/Starterkits/gnustep LiveCD] as well.
+
 == Archlinux ==
 
 [https://www.archlinux.org/packages/?q=GNUstep Packages]

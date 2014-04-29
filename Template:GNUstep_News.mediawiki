@@ -1,3 +1,7 @@
+=== Apr 28 2014 ===
+* '''[[DataBasin.app]] release'''
+: ([http://gap.nongnu.org/databasin/index.html 0.7 release])
+
 === Jan 09 2014  ===
 * '''Windows Installer update'''
 : ([http://www.gnustep.org/experience/Windows.html 0.34.0 Release])
@@ -11,7 +15,7 @@
 : ([http://www.gnustep.org/experience/Windows.html 0.33.0 Release])
 
 === Oct 15 2013 ===
-* '''[[Graphos.app]] version o.5'''
+* '''[[Graphos.app]] version 0.5'''
 : New release, with improved editors and selection , important fixes for the Text objects
 
 === Sep 16 2013 ===

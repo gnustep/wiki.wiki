@@ -1,0 +1,1 @@
+An useful GNUstep menu entry for Emacs.

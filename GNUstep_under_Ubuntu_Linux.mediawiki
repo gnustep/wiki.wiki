@@ -1,4 +1,4 @@
-The most simple way to get an up-to-date installation of GNUstep on Debian or Ubuntu is to add the [https://launchpad.net/~gnustep-dev/+archive/weekly GNUstep weekly PPA] to your distribution sources, provided by the GNUstep Developers team on Launchpad. On how to do this in detail, see the PPA page.
+ Objective-C under Ubuntu Linux
 
 == Compiling manually ==
 

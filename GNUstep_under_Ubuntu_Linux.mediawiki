@@ -2,13 +2,19 @@
 
 == Compiling manually ==
 
-* Uses clang and libobjc2 for all the new features like ARC, Blocks, etc.
-* Works with a fresh install and likely with a more completed installation.
-* Works on Ubuntu 12.10 Server.
-* Works on Ubuntu 13.10 Desktop.
-* For Ubuntu 12.04 LTS Desktop, see bottom of the page for important info.
+The compilation instructions below are divided into two steps. 
+The first step compiles the *base* (non-graphical) parts of GNUStep, including setting up the Objective-C compiler. 
+The second step compiles the graphical parts of GNUStep.  
 
-After this, you can try to install EtoileOS: see [[EtoileOS under Ubuntu Linux]].
+Some notes:
+
+* We use clang and libobjc2 for all the new features like ARC, Blocks, etc.
+* Tested on fresh installs of (and likely with a more completed installation of):
+* Ubuntu 12.10 Server.
+* Ubuntu 13.10 Desktop.
+* Ubuntu 12.04 LTS Desktop, see bottom of the page for important info.
+
+After installing everything below, you could install EtoileOS: see [[EtoileOS under Ubuntu Linux]].
 
 <pre>
 sudo apt-get install aptitude
@@ -166,7 +172,7 @@ EOF
 
 
 # ------------------------------------------------------
-# ADDITIONAL OPTIONAL STEPS FOR INSTALLING GUI AND BACK
+# STEP 2:  INSTALLING GUI AND BACK
 # (i.e., if you're running Ubuntu Desktop)
 # ------------------------------------------------------
 
@@ -208,7 +214,7 @@ EOF
 </pre>
 
 
-* General Note: When compiling, it is generally good to tell clang both the family and version of the runtime: -fobjc-runtime=gnustep-1.7
+* General Note: When compiling your own code, it is generally good to tell clang both the family and version of the runtime: -fobjc-runtime=gnustep-1.7
 (The current version number can be had by looking at the latest ANNOUNCE filename in http://svn.gna.org/svn/gnustep/libs/libobjc2/trunk/ (e.g., ANNOUNCE.1.7))
 
 

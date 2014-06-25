@@ -1,5 +1,7 @@
+{{Unmaintained}}
 {{Application|
-shortdescription = ProjectManager is an alternative Integrated Development Environment (IDE) for GNUstep. It aims to provide a simple, but very usable development environment for all a programmer's everyday needs. |
+
+shortdescription = This application is unmantained and show problems with the current GNUstep. You can use [[ProjectCenter.app]] instead.|
 currentversion = [http://download.gna.org/pmanager/0.2/ 0.2] |
 releasedate = July 16, 2006 |
 license = GPL 2.0 |

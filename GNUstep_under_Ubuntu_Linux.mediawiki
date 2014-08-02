@@ -4,13 +4,12 @@
 
 The compilation instructions below are divided into two steps. 
 The first step compiles the *base* (non-graphical) parts of GNUStep, including setting up the Objective-C compiler. 
-The second step compiles the graphical parts of GNUStep.  
+The second step compiles the graphical parts of GNUStep.  After installing everything below, you could install EtoileOS: see [[EtoileOS under Ubuntu Linux]].
 
 If you are using Ubuntu 12.04, your version of CMake and/or g++ may be too old to handle the newer versions of LLVM.  See the bottom of this wiki page for instructions on how to get a newer version of CMake working.
 
-After installing everything below, you could install EtoileOS: see [[EtoileOS under Ubuntu Linux]].
 
-'''Reference manuals''' for GNUStep, including availabl APIs, etc, are available at http://www.gnustep.org/developers/documentation.html
+'''Reference manuals''' for GNUStep, including available APIs, etc, are available at http://www.gnustep.org/developers/documentation.html
 
 <pre>
 sudo apt-get install aptitude

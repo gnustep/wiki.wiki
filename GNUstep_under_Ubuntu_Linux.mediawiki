@@ -8,7 +8,6 @@ The second step compiles the graphical parts of GNUStep.  After installing every
 
 If you are using Ubuntu 12.04, your version of CMake and/or g++ may be too old to handle the newer versions of LLVM.  See the bottom of this wiki page for instructions on how to get a newer version of CMake working.
 
-
 '''Reference manuals''' for GNUStep, including available APIs, etc, are available at http://www.gnustep.org/developers/documentation.html
 
 <pre>

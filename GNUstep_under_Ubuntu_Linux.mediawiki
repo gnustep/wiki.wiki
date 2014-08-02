@@ -1,18 +1,10 @@
  Objective-C under Ubuntu Linux
 
-== Compiling manually ==
+== Compiling Everything from Scratch ==
 
 The compilation instructions below are divided into two steps. 
 The first step compiles the *base* (non-graphical) parts of GNUStep, including setting up the Objective-C compiler. 
 The second step compiles the graphical parts of GNUStep.  
-
-Some notes:
-
-* We use clang and libobjc2 for all the new features like ARC, Blocks, etc.
-* Tested on fresh installs of (and likely with a more completed installation of):
-* Ubuntu 12.10 Server.
-* Ubuntu 13.10 Desktop.
-* Ubuntu 12.04 LTS Desktop, see bottom of the page for important info.
 
 After installing everything below, you could install EtoileOS: see [[EtoileOS under Ubuntu Linux]].
 
@@ -206,7 +198,10 @@ app = [NSApplication sharedApplication];
 NSAlert * alert = [[NSAlert alloc] init];
 [alert setMessageText:@"Hello alert"];
 [alert addButtonWithTitle:@"All done"];
-[alert runModal];
+int result = [alert runModal];
+if (result == NSAlertFirstButtonReturn) {
+  NSLog(@"First button pressed");
+}
 }
 EOF
 
@@ -214,8 +209,17 @@ EOF
 </pre>
 
 
-* General Note: When compiling your own code, it is generally good to tell clang both the family and version of the runtime: -fobjc-runtime=gnustep-1.7
+General Note: When compiling your own code, it is generally good to tell clang both the family and version of the runtime: -fobjc-runtime=gnustep-1.7
 (The current version number can be had by looking at the latest ANNOUNCE filename in http://svn.gna.org/svn/gnustep/libs/libobjc2/trunk/ (e.g., ANNOUNCE.1.7))
+
+Some other notes:
+
+* We use clang and libobjc2 for all the new features like ARC, Blocks, etc.
+* Tested on fresh installs of (and likely with a more completed installation of):
+* Ubuntu 12.10 Server.
+* Ubuntu 13.10 Desktop.
+* Ubuntu 12.04 LTS Desktop, see bottom of the page for important info.
+
 
 
 <b>Ubuntu 12.04 Help</b>

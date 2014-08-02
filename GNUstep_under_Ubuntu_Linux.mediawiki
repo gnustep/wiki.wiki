@@ -10,6 +10,8 @@ If you are using Ubuntu 12.04, your version of CMake and/or g++ may be too old t
 
 After installing everything below, you could install EtoileOS: see [[EtoileOS under Ubuntu Linux]].
 
+'''Reference manuals''' for GNUStep, including availabl APIs, etc, are available at http://www.gnustep.org/developers/documentation.html
+
 <pre>
 sudo apt-get install aptitude
 # Dependencies

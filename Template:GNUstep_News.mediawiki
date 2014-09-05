@@ -1,3 +1,8 @@
+=== Sep 04 2014 ===
+
+* '''[[BatMon.app]] release'''
+: ([http://gap.nongnu.org/batmon/index.html Homepage] 0.8 Release
+
 === Apr 28 2014 ===
 * '''[[DataBasin.app]] release'''
 : ([http://gap.nongnu.org/databasin/index.html 0.7 release])

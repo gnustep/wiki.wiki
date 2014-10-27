@@ -1,7 +1,12 @@
+=== Oct 26 2014 ===
+
+* '''[[GNUMail]] release'''
+: Maintenance release, fixes crashes and SMTP on GNUstep.
+
 === Oct 12 2014 ===
 
 * '''[[Pantomime]] release'''
-: Maintenance release
+: Maintenance release, fixes NetBSD and many other crashers
 
 === Sep 04 2014 ===
 

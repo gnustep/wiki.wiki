@@ -3,6 +3,11 @@
 * '''[[GNUMail]] release'''
 : Maintenance release, fixes crashes and SMTP on GNUstep.
 
+=== Oct 24 2014 ===
+
+* '''[[ProjectCenter]] release'''
+: Editor improvements, crash fixes.
+
 === Oct 12 2014 ===
 
 * '''[[Pantomime]] release'''

@@ -33,7 +33,7 @@ Gnorb project page : http://code.google.com/p/gnorb
 
 <b>Libraries :</b><br>
 
-I wrote gnustep-fuzzy which is a fuzzy logic rule system that applies rule e.g. for drawing to the GNUstep applications. It's at [Fuzzy|the fuzzy page].
+I wrote gnustep-fuzzy which is a fuzzy logic rule system that applies rule e.g. for drawing to the GNUstep applications. It's at [[Fuzzy|the fuzzy page]].
 
 Callback framework based on libsigc++ (no dependencies though, except for the GNUstep makefile), named
 sigcm, hosted at : http://code.google.com/p/sigcm

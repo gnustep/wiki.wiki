@@ -61,7 +61,7 @@ The threading model of this code is multi-threaded so e.g. drawing to screen hap
 * [http://en.wikipedia.org/wiki/Fuzzy_logic wikipedia page on Fuzzy Logic]
 
 ====source code====
-[[Image:gnustep-fuzzy-0.1.tar.gz|gnustep-fuzzy 0.1]]
+[[Image:Gnustep-fuzzy-0.1.tar.gz|thumb|gnustep-fuzzy tarball version 0.1]]
 
 ====author====
 `Enry the `Ermit <johan at yellowcouch dot org>

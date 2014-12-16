@@ -73,6 +73,10 @@ You can change the fuzzy function parameter so that the threshold should not cha
 
 The threading model of this code is multi-threaded so e.g. drawing to screen happens with interrupts and is managed by a threadpool object which alters the state of your GS windows. Threads can be used to let the fuzzy set parse and change nodes when doing other stuff.
 
+<h2>gnustep-fuzzy API</h2>
+
+There are three adapters (manipulators) for a rulesystem as used in the above C function. A rulesystem, painter and parser instance wrapper. These can combine the full features with rulesystem parse methods such as the PaintRuleSystem class.
+
 <h2>references</h2>
 
 ====external links====

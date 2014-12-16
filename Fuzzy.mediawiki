@@ -42,7 +42,7 @@ gnustep-fuzzy uses a paint node which reasons about when it should paint. It can
 
 This is portable C and Objective-C :
 
-
+<pre>
 void makePaintRules(OpalFuzzyPaintRuleSystem* sys)
 // sys is a node with a fuzzy set (or network in it)
 {
@@ -68,7 +68,7 @@ void makePaintRules(OpalFuzzyPaintRuleSystem* sys)
         [f x:.0];
         [sys addFunction:"paint not for 1 second" : f];
 }
-
+</pre>
 You can change the fuzzy function parameter so that the threshold should not change.
 
 The threading model of this code is multi-threaded so e.g. drawing to screen happens with interrupts and is managed by a threadpool object which alters the state of your GS windows. Threads can be used to let the fuzzy set parse and change nodes when doing other stuff.

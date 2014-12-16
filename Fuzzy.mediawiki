@@ -18,6 +18,18 @@ If you implement all rules in a seperate graph node you can reason your way arou
 
 The same as a fuzzy network but with a node for each fuzzy logic set or system of nodes of a fuzzy network. 
 
+<h2>Inference engines</h2>
+
+Inference engines infere rules based on logic such as reasoning with not, and, or and combinations of these logical comparators. You can negate rules and infere less rules this way.
+
+<h2>prolog</h2>
+
+Prolog is a formal logic rule system which induces rules based on the logical input clauses and then reasons about them by parsing logic rules.
+
+<h2>progol</h2>
+
+Progol inferes the most specicic clause by using a graph searching algorithm. It parses e.g. by negation so that input clauses can be ruled out. 
+
 <h2>How does it apply to GNUstep ?</h2>
 
 You can reason about what or how to draw to an X11/Xquartz window or GS subelement in the window such as a view, a button or a bitmap. You would use a fuzzy paint node which is in a distributed node system. If you switch nodes you either paint or wait (for example with an idle node) or reason (e.g. with an interrupt you must redraw your app screen) and so on. e.g. a mouse node would reason if you are about to click a button and access the region the mouse is in to reason further about what the painting algorithm of the window or rootwindow should do.

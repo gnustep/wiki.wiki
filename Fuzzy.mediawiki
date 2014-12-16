@@ -22,6 +22,33 @@ You can reason about what or how to draw to an X11/Xquartz window or GS subeleme
 
 gnustep-fuzzy uses a paint node which reasons about when it should paint. It can idle for seconds (or milliseconds) if you like and inferes the rules of the paint node this way. There is a fuzzy function associated with each rule string and a rule associated with a drawing function e.g. paintOn: or paintIdle1Second:. This system can be further distributed from a fuzzy set to a fuzzy node for each rule.
 
+<h2>rule system code example</h2>
+
+This is portable C and Objective-C :
+
+
+void makePaintRules(OpalFuzzyPaintRuleSystem* sys)
+// sys is a node with a fuzzy set (or network in it)
+{
+        /*sys contains a canvas called _painter and adds here a rule
+          which redraws the screen, this method is paintOn: with the
+          canvas as an argument. There are 3 adapters inside sys : self,   painter  and parser
+        */
+        [sys addRule:"paint extremely fast" : paintOn:];
+       
+        /* f is a functor object which contains the "extremely" reasoning fuzzy function, implemented as return (x*x*x); where x is initialized to 0.0 thereunder. You change the x not the threshold in sys, so if you have a threshold of 0.001, f(x)==0 < threshold, and the rule gets matched by sys.
+The fuzzy parser of rules is now still simple. I mean the non-fuzzy function part.
+        */
+        OpalFuzzyFunction *f = [OpalFuzzyFunctionExtremely new];
+        [f x:.0];
+        [sys addFunction:"paint extremely" : f];
+        /* here's the same thing the paint thread of e.g. Xquartz event handling sleeps for 1 second */
+        [sys addRule:"paint not for 1 second" : paintIdle1SecondOn:];
+        f = [OpalFuzzyFunctionIdle new];
+        [f x:.0];
+        [sys addFunction:"paint not for 1 second" : f];
+}
+
 ====references====
 
 * http://en.wikipedia.org/wiki/Information_Fuzzy_Networks

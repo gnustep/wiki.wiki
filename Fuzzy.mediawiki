@@ -75,7 +75,49 @@ The threading model of this code is multi-threaded so e.g. drawing to screen hap
 
 <h2>gnustep-fuzzy API</h2>
 
-There are three adapters (manipulators) for a rulesystem as used in the above C function. A rulesystem, painter and parser instance wrapper. These can combine the full features with rulesystem parse methods such as the PaintRuleSystem class.
+There are three adapters (manipulators) for a rulesystem as used in the above C function. A rulesystem, painter and parser instance wrapper. These can combine the full features with rulesystem parse methods such as the PaintRuleSystem class:
+
+OpalFuzzyPaintSystem API :
+
+private _painter and _parser variables where the painter is something to paint or draw on, the parser is the paint rulesystem parser and belongs in a OpalFuzzyNode, which itself is a distributed node for painting or paint node.
+
+Here is the interface :
+
+- (id) new:(id)painter withParser:(id)parser;
+- (void)setPaintSystem:(id)paintsystem;
+- (id)painter;
+- (void)setParser:(id)parser;
+- (id)parser;
+
+//this is for painting on itself, it is not used
+- (void)paintOn;
+
+//this paints on the painter adapter
+- (void)paintOn:(id)painter;
+
+//this idles updating with painting/drawing
+- (void)paintIdle1SecondOn:(id)painter;
+
+//this is the general predicate variable mathching then drawing on id o :
+- (id) match:(OpalFuzzyPredicate*)predicate On:(id)o;
+/* The following is from the code itself :
+ * NOTE :
+ * Call the createManipulator method and you can paint on this
+ * painter system with rules from the super class.
+
+ * The PaintManipulator then hashes the method paintOn: in the dictionary
+ * and paints on the _painter of the dispatched class due to a call
+ * of e.g. parseFor:"paint extremely". parseFor is in the super class and has On: for the 
+ * the painter/canvas system to draw on. It gets passed to the match:On: method above.
+ *
+ * The super class parseFor:On: method can also be used as a rule (rules have
+ * a NSString key and a SEL in the form of performSelector:withObject:, so
+ * only a single argument in e.g. parseForOn: implemented with the API.
+ * Manipulator stands for adapter or wrapper design patterns.
+ */
+- (id) createManipulator;
+- (id) createArgumentManipulator;
+- (id) createParserManipulator;
 
 <h2>references</h2>
 

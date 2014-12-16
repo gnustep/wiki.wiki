@@ -83,23 +83,25 @@ private _painter and _parser variables where the painter is something to paint o
 
 Here is the interface :
 <pre>
+// painter and parser private variable get/set
 - (id) new:(id)painter withParser:(id)parser;
 - (void)setPaintSystem:(id)paintsystem;
 - (id)painter;
 - (void)setParser:(id)parser;
 - (id)parser;
 
-//this is for painting on itself, it is not used
+// this is for painting on itself, it is not used
 - (void)paintOn;
 
-//this paints on the painter adapter
+// this paints on the painter adapter
 - (void)paintOn:(id)painter;
 
-//this idles updating with painting/drawing
+// this idles updating with painting/drawing
 - (void)paintIdle1SecondOn:(id)painter;
 
-//this is the general predicate variable mathching then drawing on id o :
+// this is the general predicate variable mathching then drawing on id o :
 - (id) match:(OpalFuzzyPredicate*)predicate On:(id)o;
+
 /* The following is from the code itself :
  * NOTE :
  * Call the createManipulator method and you can paint on this

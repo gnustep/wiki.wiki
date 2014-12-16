@@ -19,7 +19,7 @@ The same as a fuzzy network but with a node for each fuzzy logic set or system o
 You can reason about what or how to draw to an X11/Xquartz window or GS subelement in the window such as a view, a button or a bitmap. You would use a fuzzy paint node which is in a distributed node system. If you switch nodes you either paint or wait (for example with an idle node) or reason (e.g. with an interrupt you must redraw your app screen) and so on.
 
 ====source code====
-[[File:gnustep-fuzzy-0.1.tar.gz|gnustep-fuzzy 0.1]]
+[[Image:gnustep-fuzzy-0.1.tar.gz|gnustep-fuzzy 0.1]]
 
 ====author====
 `Enry the `Ermit <johan@yellowcouch.org>

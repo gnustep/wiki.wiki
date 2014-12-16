@@ -77,11 +77,35 @@ The threading model of this code is multi-threaded so e.g. drawing to screen hap
 
 There are three adapters (manipulators) for a rulesystem as used in the above C function. A rulesystem, painter and parser instance wrapper. These can combine the full features with rulesystem parse methods such as the PaintRuleSystem class:
 
-OpalFuzzyPaintSystem API :
+OpalFuzzyRuleSystem API :
+<hr>
+<pre>
+@interface OpalFuzzyRuleSystem : NSObject
+{
+        CGFloat _threshold;
+
+        // this is a dictionary with rule-paint method key-value pairs
+        OpalFuzzyDB *_rules;
+        // this is a dictionary with rule-fuzzy logic function key-value pairs
+        OpalFuzzyDB *_functions;
+}
+
+// On: is the painting system i.e. where you draw on. preficate gets matched against the rules.
+- (id) match:(OpalFuzzyPredicate*)predicate On:(id)o;
+
+// These are base class adapters :
+- (id) createManipulator;
+- (id) createArgumentManipulator;
+- (id) createParserManipulator;
+</pre>
+<hr>
+
+OpalFuzzyPaintRuleSystem API :
 
 private _painter and _parser variables where the painter is something to paint or draw on, the parser is the paint rulesystem parser and belongs in a OpalFuzzyNode, which itself is a distributed node for painting or paint node.
 
 Here is the interface :
+<hr>
 <pre>
 // painter and parser private variable get/set
 - (id) new:(id)painter withParser:(id)parser;
@@ -121,6 +145,7 @@ Here is the interface :
 - (id) createArgumentManipulator;
 - (id) createParserManipulator;
 </pre>
+<hr>
 
 <h2>references</h2>
 

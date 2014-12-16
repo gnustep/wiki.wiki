@@ -28,4 +28,4 @@ You can reason about what or how to draw to an X11/Xquartz window or GS subeleme
 [[Image:gnustep-fuzzy-0.1.tar.gz|gnustep-fuzzy 0.1]]
 
 ====author====
-`Enry the `Ermit <johan@yellowcouch.org>
+`Enry the `Ermit <johan at yellowcouch dot org>

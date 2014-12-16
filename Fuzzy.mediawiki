@@ -90,6 +90,7 @@ OpalFuzzyRuleSystem API :
         OpalFuzzyDB *_functions;
 }
 
+// parseFor:On: calls match:On:
 -(void) parseFor:(OpalFuzzyPredicate*)predicate On:(id)o;
 // On: is the painting system i.e. where you draw on. preficate gets matched against the rules.
 - (id) match:(OpalFuzzyPredicate*)predicate On:(id)o;

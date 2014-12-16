@@ -1,1 +1,6 @@
 This page is for GNUstep developers. It explains the Fuzzy Logic system for e.g. updating the GNUstep System such as drawing to screen.
+
+<h2>What is Fuzzy Logic<h2>
+
+
+<h2>How does it apply to GNUstep<h2>

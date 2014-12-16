@@ -63,6 +63,8 @@ The threading model of this code is multi-threaded so e.g. drawing to screen hap
 
 <h2>references</h2>
 
+====external links====
+
 * [http://en.wikipedia.org/wiki/Information_Fuzzy_Networks wikipedia page on Fuzzy Networks]
 * [http://en.wikipedia.org/wiki/Fuzzy_logic wikipedia page on Fuzzy Logic]
 

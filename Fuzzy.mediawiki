@@ -82,7 +82,7 @@ OpalFuzzyPaintSystem API :
 private _painter and _parser variables where the painter is something to paint or draw on, the parser is the paint rulesystem parser and belongs in a OpalFuzzyNode, which itself is a distributed node for painting or paint node.
 
 Here is the interface :
-
+/*
 - (id) new:(id)painter withParser:(id)parser;
 - (void)setPaintSystem:(id)paintsystem;
 - (id)painter;
@@ -118,6 +118,7 @@ Here is the interface :
 - (id) createManipulator;
 - (id) createArgumentManipulator;
 - (id) createParserManipulator;
+*/
 
 <h2>references</h2>
 

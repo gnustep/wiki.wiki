@@ -64,4 +64,4 @@ The threading model of this code is multi-threaded so e.g. drawing to screen hap
 [[Image:Gnustep-fuzzy-0.1.tar.gz|gnustep-fuzzy tarball version 0.1+]]
 
 ====author====
-`Enry the `Ermit <johan at yellowcouch dot org>
+`Enry the `Ermit <goon at yellowcouch dot org>

@@ -8,5 +8,5 @@ A fuzzy system is a rule-based systems with inpouts and outputs. Each fuzzy rule
 
 You can reason about what or how to draw to an X11/Xquartz window or GS subelement in the window such as a view, a button or a bitmap. You would use a fuzzy paint node which is in a distributed node system. If you switch nodes you either paint or wait (for example with an idle node) or reason (e.g. with an interrupt you must redraw your app screen) and so on.
 
-===maintainer===
+====maintainer====
 `Enry the `Ermit

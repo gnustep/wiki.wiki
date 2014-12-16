@@ -36,8 +36,7 @@ void makePaintRules(OpalFuzzyPaintRuleSystem* sys)
         */
         [sys addRule:"paint extremely fast" : paintOn:];
        
-        /* f is a functor object which contains the "extremely" reasoning fuzzy function, implemented as return (x*x*x); where x is initialized to 0.0 thereunder. You change the x not the threshold in sys, so if you have a threshold of 0.001, f(x)==0 < threshold, and the rule gets matched by sys.
-The fuzzy parser of rules is now still simple. I mean the non-fuzzy function part.
+        /* f is a functor object which contains the "extremely" reasoning fuzzy function, implemented as return (x*x*x); where x is initialized to 0.0 thereunder. You change the x not the threshold in sys, so if you have a threshold of 0.001, f(x)==0 < threshold, and the rule gets matched by sys. The fuzzy parser of rules is now still simple. I mean the non-fuzzy function part.
         */
         OpalFuzzyFunction *f = [OpalFuzzyFunctionExtremely new];
         [f x:.0];

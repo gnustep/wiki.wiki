@@ -1,6 +1,6 @@
 This page is for GNUstep developers. It explains the Fuzzy Logic system for e.g. updating the GNUstep System such as drawing to screen. See the references if you do not know anything about fuzzy logic systems.
 
-[Image:300px-Fuzzy_logic_temperature_en.svg.png]
+[[Image:300px-Fuzzy_logic_temperature_en.svg.png]]
 
 <h2>What is Fuzzy Logic ?</h2>
 

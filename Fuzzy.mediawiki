@@ -1,4 +1,4 @@
-This page is for GNUstep developers. It explains the Fuzzy Logic system for e.g. updating the GNUstep System such as drawing to screen.
+This page is for GNUstep developers. It explains the Fuzzy Logic system for e.g. updating the GNUstep System such as drawing to screen. See the references if you do not know anything about fuzzy logic systems.
 
 <h2>What is Fuzzy Logic ?</h2>
 
@@ -55,7 +55,7 @@ void makePaintRules(OpalFuzzyPaintRuleSystem* sys)
 
 The threading model of this code is multi-threaded so e.g. drawing to screen happens with interrupts and is managed by a threadpool object which alters the state of your GS windows. Threads can be used to let the fuzzy set parse and change nodes when doing other stuff.
 
-====references====
+<h2>references</h2>
 
 * [http://en.wikipedia.org/wiki/Information_Fuzzy_Networks wikipedia page on Fuzzy Networks]
 * [http://en.wikipedia.org/wiki/Fuzzy_logic wikipedia page on Fuzzy Logic]

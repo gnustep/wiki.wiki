@@ -24,11 +24,11 @@ Inference engines infere rules based on logic such as reasoning with not, and, o
 
 <h2>prolog</h2>
 
-Prolog is a formal logic rule system which induces rules based on the logical input clauses and then reasons about them by parsing logic rules.
+Prolog is a formal logic rule system which induces rules based on the logical input clauses and then reasons about them by parsing logic rules. You can ask the prolog interpreter questions about what he induced logically.
 
 <h2>progol</h2>
 
-Progol inferes the most specicic clause by using a graph searching algorithm. It parses e.g. by negation so that input clauses can be ruled out. 
+Progol inferes the most specicic clause by using a graph searching algorithm. It parses e.g. by negation so that input clauses can be ruled out. Progol deduces i.e. makes the most general logical assumptions.
 
 <h2>How does it apply to GNUstep ?</h2>
 

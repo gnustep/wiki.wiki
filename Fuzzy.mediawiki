@@ -2,7 +2,7 @@ This page is for GNUstep developers. It explains the Fuzzy Logic system for e.g.
 
 <h2>What is Fuzzy Logic ?</h2>
 
-A fuzzy system is a rule-based systems with inputs and outputs. Each fuzzy rule is associated with a mathematical function. The system is a greedy decision tree algorithm. The rules of a fuzzy system are more random than a decision tree so that it is faster. A decision tree traverses at O(log(n)), the depth of the tree and O(n*log(n)) for a n-ary tree approximately.
+A fuzzy system is a rule-based systems with inputs and outputs. Each fuzzy rule is associated with a mathematical function. The system is a greedy decision tree algorithm. The rules of a fuzzy system are more random than a decision tree so that it is faster. A decision tree traverses at O(log(n)), the depth of the tree and O(n*log(n)) for a n-ary tree approximately. Another solution would be to have the return value of a temperature fuzzy logic function increasing with temperature.
 
 [[Image:300px-Fuzzy_logic_temperature_en.svg.png | Figure 1.1]]
 

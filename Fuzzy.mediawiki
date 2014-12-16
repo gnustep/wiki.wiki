@@ -30,13 +30,18 @@ This is portable C and Objective-C :
 void makePaintRules(OpalFuzzyPaintRuleSystem* sys)
 // sys is a node with a fuzzy set (or network in it)
 {
-        /*sys contains a canvas called _painter and adds here a rule
+        /*
+          sys contains a canvas called _painter and adds here a rule
           which redraws the screen, this method is paintOn: with the
           canvas as an argument. There are 3 adapters inside sys : self,   painter  and parser
         */
         [sys addRule:"paint extremely fast" : paintOn:];
        
-        /* f is a functor object which contains the "extremely" reasoning fuzzy function, implemented as return (x*x*x); where x is initialized to 0.0 thereunder. You change the x not the threshold in sys, so if you have a threshold of 0.001, f(x)==0 < threshold, and the rule gets matched by sys. The fuzzy parser of rules is now still simple. I mean the non-fuzzy function part.
+        /* 
+           f is a functor object which contains the "extremely" reasoning fuzzy function, implemented as 
+           return (x*x*x); where x is initialized to 0.0 thereunder. You change the x not the threshold 
+           in sys, so if you have a threshold of 0.001, f(x)==0 < threshold, and the rule gets matched 
+           by sys. The fuzzy parser of rules is now still simple. I mean the non-fuzzy function part.
         */
         OpalFuzzyFunction *f = [OpalFuzzyFunctionExtremely new];
         [f x:.0];

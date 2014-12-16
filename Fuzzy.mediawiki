@@ -2,7 +2,7 @@ This page is for GNUstep developers. It explains the Fuzzy Logic system for e.g.
 
 <h2>What is Fuzzy Logic ?</h2>
 
-A fuzzy system is a rule-based systems with inpouts and outputs. Each fuzzy rule is associated with a mathematical function.
+A fuzzy system is a rule-based systems with inputs and outputs. Each fuzzy rule is associated with a mathematical function.
 
 <h2>How does it apply to GNUstep ?</h2>
 

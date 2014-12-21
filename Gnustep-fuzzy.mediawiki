@@ -1,3 +1,3 @@
 <b>This is a proposal for an approach that is not yet part of GNUstep though there is source code</b>
 
-See http://wiki.gnustep.org/index.php/Fuzzy for the documentation.
+See [[Fuzzy]] for the documentation.

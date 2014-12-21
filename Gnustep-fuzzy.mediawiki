@@ -15,7 +15,7 @@ overview = Gnustep-fuzzy is a library for decision tree and fuzzy logic in GNUst
 
 == Description ==
 
-Gnustep-fuzzy is a library for updating the renderer with fuzzy logic and decision tree code. It will try to update the renderer of QuartzCore or CoreAnimation and CoreGraphics later on.
+Gnustep-fuzzy is a library for updating the renderer with fuzzy logic and decision tree code. It will try to update the renderer of QuartzCore or CoreAnimation and CoreGraphics later on. It can also be used stand-alone for GNUstep games writing as simple AI engine.
 
 == Links ==
 

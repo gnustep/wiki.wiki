@@ -1,3 +1,35 @@
 <b>This is a proposal for an approach that is not yet part of GNUstep though there is source code</b>
+<!--{{stub}}-->
 
-See [[Fuzzy]] for the documentation.
+{{Application|
+
+shortdescription = AI library for rendering GNUstep. |
+
+currentversion = [https://github.com/enrytheermit/gnustep.git 0.1+]|
+
+releasedate = 2014-12-21 |
+
+license = LGPL GPL |
+
+overview = Gnustep-fuzzy is a library for updating the renderer with fuzzy logic and decision tree code.
+
+== Description ==
+
+Gnustep-fuzzy is a library for updating the renderer with fuzzy logic and decision tree code.
+
+== Links ==
+
+Feedback and response can be sent later on when the library is developed further.
+
+Source code is at [http://github.com/enrytheermit/gnustep.git github] |
+
+features = fuzzy logic and decision tree inferer |
+
+maintainer = `Enry the `Ermit |
+
+relatedlinks = 
+* [[Fuzzy Documentation of fuzzy logic on this wiki]]
+* [https://github.com/enrytheermit/gnustep/tree/master/gnustep-fuzzy gnustep-fuzzy at github]|
+
+category = [[Category:Libraries]]
+}}

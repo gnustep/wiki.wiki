@@ -16,7 +16,7 @@ overview = Gnustep-fuzzy is a library for decision tree and fuzzy logic in GNUst
 == Description ==
 
 Gnustep-fuzzy is a library for updating the renderer with fuzzy logic and decision tree code. It will try to update the renderer of QuartzCore or CoreAnimation and CoreGraphics later on. It can also be used stand-alone for GNUstep games writing as simple AI engine.
-
+It is written in portable Objective-C with no dependencies except gnustep-base.
 == Links ==
 
 Feedback and response can be sent later on when the library is developed further.
@@ -28,7 +28,7 @@ features = fuzzy logic and decision tree inferer |
 maintainer = `Enry the `Ermit |
 
 relatedlinks = 
-* [[Fuzzy Documentation of fuzzy logic on this wiki]]
+* [[Fuzzy]] Documentation of fuzzy logic on this wiki
 * [https://github.com/enrytheermit/gnustep/tree/master/gnustep-fuzzy gnustep-fuzzy at github]|
 
 category = [[Category:Libraries]]

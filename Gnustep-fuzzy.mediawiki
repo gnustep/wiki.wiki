@@ -21,7 +21,7 @@ It is written in portable Objective-C with no dependencies except gnustep-base.
 
 Feedback and response can be sent later on when the library is developed further.
 
-Source code is at [http://github.com/enrytheermit/gnustep.git github] |
+Source code is also at [http://github.com/enrytheermit/gnustep.git github] and [[Image:Gnustep-fuzzy-0.1.tar.gz|0.1 development release tarball]]|
 
 features = fuzzy logic and decision tree inferer |
 

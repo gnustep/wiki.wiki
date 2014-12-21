@@ -28,7 +28,7 @@ features = fuzzy logic and decision tree inferer |
 maintainer = `Enry the `Ermit |
 
 relatedlinks = 
-* [[Fuzzy]] Documentation of fuzzy logic on this wiki
+* [[Fuzzy]] Documentation of the library with explanations about the AI on this wiki
 * [https://github.com/enrytheermit/gnustep/tree/master/gnustep-fuzzy gnustep-fuzzy at github]|
 
 category = [[Category:Libraries]]

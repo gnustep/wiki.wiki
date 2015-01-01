@@ -1,9 +1,9 @@
 {{Application|
 shortdescription = GWorkspace is the official GNUstep workspace manager. |
 
-currentversion = [ftp://ftp.gnustep.org/pub/gnustep/usr-apps/gworkspace-0.9.1.tar.gz 0.9.1] |
+currentversion = [ftp://ftp.gnustep.org/pub/gnustep/usr-apps/gworkspace-0.9.3.tar.gz 0.9.3] |
 
-releasedate = May 31, 2012 |
+releasedate = Dec 31, 2014 |
 
 license = GPL 2.0 or later|
 

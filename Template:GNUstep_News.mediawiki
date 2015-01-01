@@ -1,3 +1,8 @@
+=== Dec 31 2014 ===
+
+* '''[[GWorkspace]] release'''
+: Many file operation fixes, memory leaks&crashes fixes, new preference system to hold viewer status
+
 === Oct 26 2014 ===
 
 * '''[[GNUMail]] release'''

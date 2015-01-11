@@ -1,3 +1,10 @@
+=== Jan 09 2015 ===
+* '''[[DataBasin.app]]''' 0.8 release
+: Split out core API into KIT, Improved CSV field output management, bug fixes
+
+=== Jan 08 2015 ===
+* '''[[PRICE.app]]''' 1.3.0 release
+
 === Dec 31 2014 ===
 
 * '''[[GWorkspace]] release'''

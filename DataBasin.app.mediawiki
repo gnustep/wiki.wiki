@@ -1,8 +1,8 @@
 {{Application|
 shortdescription = DataBasin is a data access tool and for SalesForce.com based on the SOAP API interfaces.|
 
-currentversion = [http://savannah.nongnu.org/download/gap/DataBasin-0.7.tar.gz 0.7] |
-releasedate = April 28, 2014 |
+currentversion = [http://savannah.nongnu.org/download/gap/DataBasin-0.8.tar.gz 0.8] |
+releasedate = January 09, 2015 |
 license = DataBasin: GPL / Soap Core: LGPL v3+ |
 
 maintainer = Riccardo Mottola |
@@ -13,7 +13,7 @@ DataBasin is a tool to access and work with SalesForce.com. It allows to perform
 [[Image:databasin_01_debian.png|thumb|v0.1 session on Debian]]
 To connect to SFDC, DataBasin uses the WebServices exposed by the SFDC API and exposes them as methods of the DBSoap class. 
 
-To send and receive the SOAP messages, DB uses the websevices (GSWS) available from GNUstep libraries and which is a mandatory requisite.
+To send and receive the SOAP messages, DB uses the WebServices (GSWS) available from GNUstep libraries and which is a mandatory requisite.
 |
 
 

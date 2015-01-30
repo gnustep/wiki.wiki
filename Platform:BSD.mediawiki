@@ -79,8 +79,7 @@ The most intriguing thing about MidnightBSD is their integration of GNUstep into
 
 
 == PicoBSD ==
-[http://people.freebsd.org/~picobsd/picobsd.html PicoBSD] is a one floppy version of [[#FreeBSD|FreeBSD]] 3.0-current. You won't be able to use it as a platform for GNUstep.
-
+[http://people.freebsd.org/~picobsd/old/picobsd.html PicoBSD] is a one floppy version of [[#FreeBSD|FreeBSD]] 3.0-current. You won't be able to use it as a platform for GNUstep.
 
 == PC-BSD ==
 [http://www.pcbsd.org/ PC-BSD] has as its goals to be an easy to install and use desktop OS, which is built on the [[#FreeBSD|FreeBSD]] operating system.

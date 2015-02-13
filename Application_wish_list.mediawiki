@@ -103,6 +103,9 @@ I'd like to see [http://www.dtek.chalmers.se/groups/dvd/ Ogle] (a DVD player) po
 
 == Networking ==
 
+=== Torrent ===
+A torrent client for GNUstep?
+
 === ICQ ===
 
 And other instant messengers.

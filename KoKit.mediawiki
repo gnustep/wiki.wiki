@@ -7,16 +7,16 @@ releasedate = June 29, 2006 |
 
 license = Dual BSD/LGPL |
 
-overview = |
+overview = This is a dead project, but the CVS repo files might be able to be grabbed from the the archive links. |
 
 features = It currently consists of the following frameworks:
-* '''KoBase''' is the low-level framework in the KoKit framework collection. It provides some simple to use debugging aids, instance counting to discover and track memory leaks, an [[HOM]] implementation and functions for easy C string manipulation.
+* '''[https://web.archive.org/web/20040806133438/http://www.knuddel.org/Projects/Kits/KoBase/ KoBase]''' is the low-level framework in the KoKit framework collection. It provides some simple to use debugging aids, instance counting to discover and track memory leaks, an [[HOM]] implementation and functions for easy C string manipulation.
 
-* '''KoFoundation''' is an extension to GNUstep's [[Foundation]] framework. It adds additional containers, such as LIFO (stack) and FIFO (queue), a signal handler and more.
+* '''[https://web.archive.org/web/20040806190531/http://www.knuddel.org/Projects/Kits/KoFoundation/ KoFoundation]''' is an extension to GNUstep's [[Foundation]] framework. It adds additional containers, such as LIFO (stack) and FIFO (queue), a signal handler and more.
 
 * '''KoAppKit''' is an extension to GNUstep's [[AppKit]] framework. It adds a collection of useful extensions and widgets that make GUI development a bit easier.
 
-* '''KoCrypt''' provides a collection of classes of cryptographic algorithms and categories for quick and easy access.
+* '''[https://web.archive.org/web/20040806133902/http://www.knuddel.org/Projects/Kits/KoCrypt/ KoCrypt]''' provides a collection of classes of cryptographic algorithms and categories for quick and easy access.
 
 * '''KoNet''' is a collection of classes that deal with BSD socket programming. |
 

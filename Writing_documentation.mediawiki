@@ -13,3 +13,8 @@ Autogsdoc also handles automatic cross referencing and formatting to a large ext
 What do you need to document?  Well, for each class or protocol you should provide an overview of what that class or protocol is intended to be used for, and should ideally provide example use cases and simple example code.  For each method in the class you should provide a description of what the method does, what effect different arguments have, what possible return values are, and what exceptions might be raised (if any).
 
 What you ''don't'' need to do is provide information about API versioning in the comments ... there are macros you should use in the header to define visibility of methods in different versions of the API, and autogsdoc should detect those automatically and insert information into the documentation to tell the reader which versions of the API the method is present in.
+
+----
+See also
+* [http://www.gnustep.org/resources/documentation/Developer/Tools/Reference/autogsdoc.html autogsdoc documentation]
+* [http://linux.die.net/man/1/autogsdoc autogsdoc man page]

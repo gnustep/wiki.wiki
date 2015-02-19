@@ -1,7 +1,8 @@
 == Objective-C Compiler and Runtime FAQ ==
 
-
-An Objective-C implementation comes in two components; a compiler and a runtime library.  The compiler is responsible for parsing the source code and produces a binary that contains calls to the functions in the runtime library.  This library is responsible for things like message sending and introspection.
+An Objective-C implementation comes in two components:
+* '''Compiler''' - responsible for parsing the source code and produces a binary that contains calls to the functions in the runtime library
+* '''Runtime Library''' - responsible for things like message sending and introspection
 
 === How Many Runtimes Are there? ===
 ----------------------------
@@ -39,11 +40,11 @@ As of version 4.3, the Free Software Foundation changed the license of GCC to ve
 * LLVM-GCC
 * Clang
 
-The latter two use the Low-Level Virtual Machine (LLVM) for code generation.  This is a BSD-licensed compiler infrastructure used by several other projects.  LLVM-GCC is a hybrid, using Apple's version of GCC for parsing and LLVM for optimisation and native code generation.  Clang is a new front end for LLVM.
+The latter two use the Low-Level Virtual Machine ([http://llvm.org/ LLVM]) for code generation.  This is a BSD-licensed compiler infrastructure used by several other projects.  LLVM-GCC is a hybrid, using Apple's version of GCC for parsing and LLVM for optimisation and native code generation.  Clang is a new front end for LLVM.
 
-Currently, LLVM-GCC is based on Apple's GCC and so does not support the GNU runtime.  There is an effort underway to rewrite LLVM-GCC as a plug in for GCC 4.5, at which point it should support as much Objective-C as GCC currently does.
+Currently, LLVM-GCC is based on Apple's GCC and so does not support the GNU runtime.  There is an effort underway to rewrite LLVM-GCC as a plugin for GCC 4.5, at which point it should support as much Objective-C as GCC currently does.
 
-Unlike GCC, Clang features a clean abstraction layer between the runtime-specific and runtime-agnostic parts of the compiler.  This means that adding support for new features on the GNU runtime is simply a matter of implementing the relevant methods in the CGObjCGNU class.  This means that Clang is able to support almost everything on the GNUstep runtime that it does on either of the Apple runtimes.  Note, however, that Clang only recently reached version 1.0 status.  Current subversion builds are more stable, but things like generating debugging info are still somewhat unreliable.
+Unlike GCC, Clang features a clean abstraction layer between the runtime-specific and runtime-agnostic parts of the compiler.  This means that adding support for new features on the GNU runtime is simply a matter of implementing the relevant methods in the CGObjCGNU class.  This means that Clang is able to support almost everything on the GNUstep runtime that it does on either of the Apple runtimes.
 
 === Which Bits of Objective-C 2 Work? ===
 ---------------------------------
@@ -52,7 +53,7 @@ The answer to this question depends on the combination of compiler and runtime l
 
 If you compile with Clang then you have access to declared properties, fast enumeration, and blocks.  Note that both of these require some support from the runtime.  This must be provided either by the GNUstep runtime or by the ObjectiveC2 framework, which you can acquire from Étoilé subversion.  For blocks to work, you must also compile with -fblocks.
 
-If you compile with the -fobjc-nonfragile-abi flag then you will use the new ABI.  This is only supported with the GNUstep runtime.  This adds:
+If you link with the -fobjc-nonfragile-abi flag then you will use the new ABI.  This is only supported with the GNUstep runtime.  This adds:
 
 * Property introspection
 * Introspection on optional protocol methods
@@ -75,7 +76,7 @@ From release 1.20.0 of the base library onwards the new runtime APIs are built i
 === What About Garbage Collection? ===
 ------------------------------
 
-GNUstep has supported garbage collection via the Boehm GC for some years.  Efforts are underway to bring this to closer compatibility with Apple's new implementation.
+GNUstep has supported garbage collection via the [http://www.hboehm.info/gc/ Boehm GC] for some years.  Efforts are underway to bring this to closer compatibility with Apple's new implementation.
 
 === Where can I get it ===
 ------------------------------

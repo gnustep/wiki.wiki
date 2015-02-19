@@ -1,4 +1,4 @@
-More abou development tools: http://www.gnustep.org/experience/DeveloperTools.html
+More about development tools: http://www.gnustep.org/experience/DeveloperTools.html
 
 == Gorm - Graphical Object Relationship Modeller ==
 
@@ -20,7 +20,7 @@ Also see the following external links:
 
 * ''' [http://www.gnustep.org/experience/Gorm.html Official Gorm page] '''
 
-* '''[http://packages.debian.org/cgi-bin/search_packages.pl?keywords=gorm&searchon=names&version=all&exact=1&release=all  Debian Offical Release]'''
+* '''[https://packages.debian.org/search?suite=default&section=all&arch=any&searchon=names&keywords=gorm  Debian Offical Release]'''
 
 * '''[http://www.freshports.org/devel/gorm FreeBSD Ports]'''
 
@@ -41,13 +41,12 @@ GNUstep is blessed with a number of unit test frameworks:
 
 * GNUstep now also contains a unit testing framework intended as general framework for testing the core GNUstep libraries, called [http://lists.gnu.org/archive/html/gnustep-dev/2005-06/msg00050.html Testsuite]. This may not be suitable for more general unit testing of applications as it's been designed to operate with little of the GNUstep environment actually running. ''Tip: use this if you're describing or fixing bugs or features in base, gui etc.''
 
-* [https://gna.org/projects/etoile Étoilé] contains a port to GNUstep of [http://unitkit.org/ UnitKit 1.1]. This is a straight-forward unit testing environment, suited to the needs of application developers. It also works under X-code on MacOS X.
+* [https://gna.org/projects/etoile Étoilé] contains a port to GNUstep of [https://github.com/etoile/UnitKit UnitKit 1.5]. This is a straight-forward unit testing environment, suited to the needs of application developers. It also works under X-code on MacOS X.
 
 * [http://www.sente.ch/ Sen:te] have provided a unit testing environment called [http://www.sente.ch/software/ocunit/ OCUnit] which apparently works under GNUstep, although there are comments in the mailing lists about difficulty getting it working.
 
 ----
 
 See also:
-* [http://ide.roard.com/wakka.php?wiki=Main GNUstep IDE (idea)]
-* [[Frameworks#Development|Official Development Frameworks]]
+* [[:Category:Frameworks|Official Development Frameworks]]
 * [[:Category:Development Frameworks|Development Frameworks]]

@@ -1,7 +1,7 @@
 {{stub}}
 {{Framework|
-shortdescription = Bridge between the Python and Objective-C. |
-currentversion = [http://pyobjc.sourceforge.net/software/pyobjc-1.4.tar.gz 1.4] |
+shortdescription = Bridge between the Python and Objective-C |
+currentversion = [https://bitbucket.org/ronaldoussoren/pyobjc/get/pyobjc-2.5.1.tar.gz 2.5.1] |
 releasedate = Jun 17, 2006 |
 license = MIT |
 overview = < ... > |

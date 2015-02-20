@@ -4,13 +4,13 @@ What applications do you want for GNUstep? Please check the [[:Category:Applicat
 
 === Database management ===
 
-A desktop software (like [http://www.flex.ro/pgaccess/ PgAccess] for example) to manage database. This program could use the GDL2 (Gnustep Database Library). It could be a good exercice and demonstration of this very good library.
+A desktop software (like [http://sourceforge.net/projects/pgaccess/ PgAccess] for example) to manage database. This program could use the GDL2 (Gnustep Database Library). It could be a good exercise and demonstration of this very good library.
 
 == Development ==
 
 === Project Management app ===
 
-Something like [http://mrproject.codefactory.se/screenshots.php MrProject]. It has to be simple, not overbloated as MS Project.
+Something like [http://www.simpleprojectmanagement.com/planner/home.html Planner]. It has to be simple, not overbloated as MS Project.
 
 === nib2gmodel/nib2gorm without OPENSTEP/MacOSX ===
 GORM can open NIB files created with MacOSX 10.2 and later.  OPENSTEP/MacOSX is still needed for older NIB files.
@@ -81,7 +81,7 @@ a screenshot is here: [http://seashore.sourceforge.net/screenshot.php] which loo
 
 === Pixen (Pixel Art Tool) ===
 
-[http://www.opensword.org/ Pixen] is a decent, open source pixel art tool and there aren't alot of free or professional programs like it. There is also a compliment tool by the same guys for mapping called Reptile.
+[http://www.pixenapp.com/ Pixen] is a decent, open source pixel art tool and there aren't alot of free or professional programs like it. There is also a compliment tool by the same guys for mapping called Reptile.
 
 A port can be found [http://home.gna.org/gsimageapps/ here].
 
@@ -89,7 +89,7 @@ A port can be found [http://home.gna.org/gsimageapps/ here].
 
 === iTunes/Rhythmbox clone ===
 
-It would be nice to see a music or video player with real music/media management like [http://www.gnome.org/projects/rhythmbox/ Rhythmbox] or [http://www.apple.com/itunes/ iTunes]. iTunes has started to support management of movies and videoclips, so maybe media management is the way to go?
+It would be nice to see a music or video player with real music/media management like [https://wiki.gnome.org/Apps/Rhythmbox Rhythmbox] or [http://www.apple.com/itunes/ iTunes]. iTunes has started to support management of movies and videoclips, so maybe media management is the way to go?
 
 === DivX/XViD/DVD/VCD Player ===
 
@@ -122,11 +122,11 @@ Seems to be a popular request :).
 * The WebKit project has also offered their support to anyone who wishes to port WebKit to GNUstep, [http://lists.gnu.org/archive/html/discuss-gnustep/2007-03/msg00290.html see this e-mail].  This framework would allow the creation of a fully functional web browser.
 
 === Web services app ===
-A [http://www.karelia.com/developer/watson/ Watson] / Sherlock clone would be useful to me.
+A [http://www.karelia.com/watson/ Watson] / Sherlock clone would be useful to me.
 
 === Video conferencing software ===
 
-There's [http://www.gnomemeeting.org/ Ekiga] (excellent piece of software) which it no longer dependent on the GNOME libraries to work but looses some functionality.
+There's [http://www.ekiga.org/ Ekiga] (excellent piece of software) which it no longer dependent on the GNOME libraries to work but looses some functionality.
 * Would be nice to have a GNUstep native application that could use the same protocols (SIP and H.323).
 
 == PIM ==
@@ -159,7 +159,7 @@ Porting Bean from the Macintosh 10.4 is currently done in the [[GAP]] GNUstep ap
 
 A spreadsheet application would be great for GNUstep.  A clone of Lotus Improv or Lighthouse Design's Parasheet would be a nice thing for GNUstep to have.
 
-: You could look at porting [http://www.materialarts.com/FlexiSheet/ FlexiSheet]; it's the only Cocoa FOSS spreadsheet I know of. Coincidentally, it has a couple of ideas borrowed from Lotus Improv.
+: You could look at porting [http://sourceforge.net/projects/flexisheet/ FlexiSheet]; it's the only Cocoa FOSS spreadsheet I know of. Coincidentally, it has a couple of ideas borrowed from Lotus Improv.
 
 There has been recent progress for a FlexiSheet revival. GNUmakefiles are done. The current application is in [[GAP]] cvs, no release yet to the general public.
 
@@ -185,7 +185,7 @@ No, nothing like LyX or TeX. I have in mind a ''visual'' page layout editing too
 
 I think a heavy-weight drawing package w/ page layout features would be a better solution here (this is the workflow I'm using on my NeXT Cube now), then it could be tied into an XML-based workflow in a fashion like to Apple's new Keynote, perhaps in a fashion like to Pages-by-Pages. To describe my workflow a bit---I now use Altsys Virtuoso on my NeXT Cube w/ Omega (Unicode-aware TeX variant) for most of my page layout. IME, if a document gets too large to manage w/ Altsys Virtuoso, it might as well go into TeX... Not that I'd mind seeing a replacement for PasteUp.app, I just think that a drawing program is more immediately important / useful.
 
-For simple DTP utility, I'd dearly love to see a re-creation of [http://members.aol.com/willadams/gnustep/apps/type/touchtype.html TouchType.app]
+For simple DTP utility, I'd dearly love to see a re-creation of [http://www.kevra.org/TheBestOfNext/ThirdPartyProducts/ThirdPartySoftware/Utilities/FONTS/AdobeTouchType/AdobeTouchType.html TouchType.app]
 
  - William
 

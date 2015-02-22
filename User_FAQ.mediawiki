@@ -6,13 +6,13 @@ GNUstep is the Free Software Foundation's effort to implement Apple, Inc's (form
 
 === What is Cocoa? ===
 
-Cocoa is an Application Programming Interface (API) for creating applications using the Objective-C language. It was published by Apple, Inc.(Formerly NeXT Software, Inc.).
+[[Cocoa]] is an Application Programming Interface (API) for creating applications using the Objective-C language. It was published by Apple, Inc.(Formerly NeXT Software, Inc.).
 
 Cocoa consists of three parts: the `Foundation Kit', a library of non-graphical objects; the `Application Kit', a library of objects useful in creating graphical applications; and the Quartz display system.
 
 === What platforms does GNUstep run on? ===
 
-See the list of [[Platform compatibility|supported platforms]] for information on what machines GNUstep builds on and what the status of the ports is. Probably a few days porting to any other UNIX system where current gcc compilers and gdb debugger work. 
+See the list of [[Platform compatibility|supported platforms]] for information on what machines GNUstep builds on and what the status of the ports is. GNUstep can be ported to any other UNIX system where current gcc compilers and gdb debugger work. 
 
 === Does GNUstep run on Windows? ===
 
@@ -21,13 +21,13 @@ The primary targets for GNUstep are free UNIX system-based platforms such as GNU
 That being said, the whole environment has been ported to [http://www.mingw.org MinGW environment]
 and the non-gui libraries are reported to work well.
 
-The GUI library uses the cairo backend library to work under Windows. The backend library is a thin layer that converts the GNUstep methods to handle drawing of GUI elements to calls to the Windows API.
+The GUI library uses the [[Backend|Cairo Backend]] library to work under Windows. The backend library is a thin layer that converts the GNUstep methods to handle drawing of GUI elements to calls to the Windows API.
 
 GNUstep also has a theme which lets it use native windows widgets wherever possible so it can better blend into the Windows environment.
 
 === What is GNUstep's position towards KDE and the GNOME project? ===  
 
-You can use GNUstep with GNOME and/or KDE (See [[IconManager.app]]). GNUstep displays on top of X11. You can still do programming in C (since Objective-C is just a super-set of C), and if you're using gcc 4.1 or later, you can mix C++ and Objective-C code in the same file.
+You can use GNUstep with GNOME and/or KDE (See [[IconManager.app]]). GNUstep displays on top of X11. You can still do programming in C (since Objective-C is just a superset of C), and if you're using gcc 4.1 or later, you can [http://web.archive.org/web/20081231010709/http://developer.apple.com/DOCUMENTATION/Cocoa/Conceptual/ObjectiveC/Articles/chapter_14_section_1.html mix C++ and Objective-C code in the same file].
 
 GNUstep, is much more than a window manager or desktop environment. It frees you to develop cross-platform applications without the work of developing an OS independent framework from scratch. It gives you lots of basic functionality, from font panels to Unicode strings to distributed objects.
 
@@ -37,11 +37,11 @@ Many distributions include packaged versions of GNUstep (Debian, etc.). To compi
 
 === How do you run GNUstep? ===
 
-You are presumably under the misapprehension that GNUstep is some sort of program or window manager.  It isn't!  GNUstep is a whole load of things -- primarily a set of libraries for developing software.  At present, it's those libraries, plus various command-line based support tools and service providing daemons, plus various GUI development tools, a GUI desktop/workspace application, etc.  At no stage will you ever 'run' GNUstep -- you will run applications and tools and will use it's services. At some point you may well find packages distributed as 'GNUstep' systems in the way that you get 'GNU/Linux' systems packaged today. For instance, look at the [http://io.debian.net/~tar/gnustep/ GNUstep Live CD].
+You are presumably under the misapprehension that GNUstep is some sort of program or window manager.  It isn't!  GNUstep is a whole load of things -- primarily a set of libraries for developing software.  At present, it's those libraries, plus various command-line based support tools and service providing daemons, plus various GUI development tools, a GUI desktop/workspace application, etc.  At no stage will you ever 'run' GNUstep -- you will run applications and tools and will use it's services. At some point you may well find packages distributed as 'GNUstep' systems in the way that you get 'GNU/Linux' systems packaged today. For instance, look at the [[GNUstep Live CD]].
 
-If you want to see a sample GUI application running you need to build GNUstep and look at the example applications in the gnustep-examples package. Build 'Finger' or 'Ink' and start it with 'openapp Finger.app' or 'openapp Ink.app'
+If you want to see a sample GUI application running you need to build GNUstep and look at the example applications in the [http://www.gnu.org/software/gnustep/experience/examples.html gnustep-examples] package. Build 'Finger' or 'Ink' and start it with 'openapp Finger.app' or 'openapp Ink.app'
 
-For the best look, use WindowMaker (preferred GNUstep window manager) as your window manager. In others desktops (that have its how window manager) you can use [[IconManager.app]]
+For the best look, use Window Maker (preferred GNUstep window manager) as your window manager. In others desktops (that have its how window manager) you can use [[IconManager.app]]
 
 === Is there a web site? ===
 
@@ -53,7 +53,7 @@ It's usable now. Major releases are made about every six months. However, if you
 
 === What is usable? ===   
 
-Most of GNUstep is quite usable and there are many complex applications that work well. However, GNUstep does not completely track the latest changes that Apple makes to their interface and there are still some parts that need some work).  This means many applications will run quite well. Applications that require very complex text handling and some unusual features and/or some of the latest additions to Cocoa may not work as well.  See the Compatibility and layout section for more information.
+Most of GNUstep is quite usable and there are many complex applications that work well. However, GNUstep does not completely track the latest changes that Apple makes to their interface and there are still some parts that need some work.  This means many applications will run quite well. Applications that require very complex text handling and some unusual features and/or some of the latest additions to Cocoa may not work as well. See the [[User FAQ#Compatibility and Layout|Compatibility and Layout]] section for more information.
 
 == Compiling and Installing ==
 
@@ -68,7 +68,7 @@ Check the [http://www.gnustep.org/resources/sources.html Download Section] for l
 
 === How do I start the applications I just installed? ===
 
-First, read http://www.gnustep.org/resources/documentation/User/GNUstep/gnustep-howto_4.html#SEC7 to make sure you have set up your environment correctly. Then from a terminal enter:
+First, read [http://www.gnustep.org/resources/documentation/User/GNUstep/gnustep-howto_4.html#SEC7 GNUstep Howto] to make sure you have set up your environment correctly. Then from a terminal enter:
 
  openapp Application.app
 
@@ -84,7 +84,7 @@ are a common occurence and are due to a mismatch between the gcc compiler and th
 Do you get this obnoxious warning whenever you compile an application, tool, or Objective-C program:
   warning: using `#import' is not recommended
   [...]
-Up until version 3.4 of the GCC compiler, the #import directive was improperly implemented. As a result, the compiler automatically emitted a warning whenever the #import directive was used. As of gcc 3.4, this problem has been fixed, so presumably, this warning is no longer emitted when code is compiled. If you are using an earlier compiler, you can suppress these warnings by adding -Wno-import to your include (cpp) flags.
+Up until version 3.4 of the GCC compiler, the #import directive was improperly implemented. As a result, the compiler automatically emitted a warning whenever the #import directive was used. As of gcc 3.4, this problem has been fixed, so presumably, this warning is no longer emitted when code is compiled. If you are using an earlier compiler, you can suppress these warnings by adding -Wno-import to your CPPFLAGS.
 
 == Compatibility and Layout ==
 
@@ -104,10 +104,9 @@ For a different desktop feel please see [[Themability]].
 
 === What's up with the directory structure? ===
 
-First of all, GNUstep uses a slightly different directory structure than NEXTSTEP or Mac OS X. Part of this is historical, part is because we can't do things the same way (see the section [[User FAQ#Why not use framework bundles?]]). Although currently the structure is very similar to the one used in Mac OS X.
+First of all, GNUstep uses a slightly different directory structure than NEXTSTEP or Mac OS X. Part of this is historical, part is because we can't do things the same way (see the section [[User FAQ#Why not use framework bundles?|Why not use framework bundles]]). Although currently the structure is very similar to the one used in Mac OS X.
 
-It's also possible to configure GNUstep run using the standard FHS directory structured used under GNU/Linux
-and other unices so that it blends better in the host environment.
+It's also possible to configure GNUstep run using the standard FHS directory structure used under GNU/Linux and other unices so that it blends better in the host environment.
 
 === Why not use framework bundles? ===  
 
@@ -129,10 +128,10 @@ The GNUstep GUI code is divided into two libraries ... the gui proper (gnustep-g
 So code in gnustep-gui calls methods of the display server, and code in gnustep-back translates those calls to native calls of the system you are running on.
 
 This means that application developers use the OpenStep/GNUstep/MacOS-X AppKit API to write their applications, and the gnustep-back library uses the native functionality to do the job where possible.
-For instance, you do cut and paste or DnD using the OpenStep API for that, and on an ms-windows system, the actual calls to perform the operations are the native win32 ones.  ie we leave the job to the operating system, so cut and paste from gnustep applications can interact with cut and paste from native win32 applications.
+For instance, you do cut and paste or DnD using the OpenStep API for that, and on an ms-windows system, the actual calls to perform the operations are the native win32 ones. ie we leave the job to the operating system, so cut and paste from gnustep applications can interact with cut and paste from native win32 applications.
 Of course, where the two APIs (OpenStep and win32) operate in very different ways, the conversion between the two is hard, but often the layer between the two is quite thin.
 
-One area where there is not much scope for overlap is drawing within a window ... the way that the OpenStep API operates is so different from ms-widnows or X-windows that high level code for drawing things inside a windows using the native operating system generally cannot fit with OpenStep, so the gui library does all the drawing inside the window with quite low level code rather than trying to map OpenStep 'controls' to native 'widgets'.
+One area where there is not much scope for overlap is drawing within a window ... the way that the OpenStep API operates is so different from ms-windows or X-windows that high level code for drawing things inside a windows using the native operating system generally cannot fit with OpenStep, so the gui library does all the drawing inside the window with quite low level code rather than trying to map OpenStep 'controls' to native 'widgets'.
 
 Since the basic design of the two (frontend and backend) libraries is, to draw OpenStep controls rather than try to map to native controls (because that's generally easier and makes the code very portable), we generally make no use of native widgets.
 However, the gui frontend can dynamically load a theme engine to draw it's controls, and a theme engine is free to try to draw parts of a window using its own code ... so it can use the native controls where that's a practical solution.
@@ -167,9 +166,9 @@ If you get
   GNUSTEP Internal Error:
   The private GNUstep function to establish the argv and environment
   variables was not called.
-  Please report the error to bug-gnustep@gnu.org.
+  Please report the error to [mailto:bug-gnustep@gnu.org]
 
-when compiling the gui library, there could be several things wrong. One is that you installed the gnustep-objc library, but the compiler found another Objecive-C library (like the one that came with gcc). If you are using gcc 3.x, DO NOT use the gnustep-objc library.
+when compiling the gui library, there could be several things wrong. One is that you installed the gnustep-objc library, but the compiler found another Objective-C library (like the one that came with gcc). If you are using gcc 3.x, DO NOT use the gnustep-objc library.
 
 There could also be a mismatch between the base and gui library versions. Make sure you have the latest release of each library installed.
 
@@ -177,7 +176,7 @@ There could also be a mismatch between the base and gui library versions. Make s
 
 It's possible the Alt key is not where you think it is or is defined incorrectly. Try running the GSTest application, KeyboardInput test (located in the examples package at [ftp://ftp.gnustep.org/pub/gnustep/core FTP]) to test it. See [http://www.gnustep.org/resources/documentation/User/Gui/KeyboardSetup.html keyboard setup] for information on how to change the settings.
 
-If you are using WindowMaker, it's possible it is grabing this key and using it for itself. To check, open Window Maker's WPrefs and go to the Mouse Preferences. Then use another value for the "Mouse grab modifier" (bottom right). That will allow you to alt-drag things.
+If you are using [[Window Maker]], it's possible it is grabbing this key and using it for itself. To check, open Window Maker's WPrefs and go to the Mouse Preferences. Then use another value for the "Mouse grab modifier" (bottom right). That will allow you to alt-drag things.
 
 === Problems with gcc3 ===
 
@@ -204,7 +203,7 @@ The other option is the use the art backend, which handles fonts much better. Wh
 
 When using the xlib backend, no characters are displayed in any GNUstep applications.
 
-The xlib backend has font anti-aliasing turned on by default. It's possible that GNUstep can't find any fonts on your system that can be properly anti- aliased. Try
+The xlib backend has font anti-aliasing turned on by default. It's possible that GNUstep can't find any fonts on your system that can be properly anti-aliased. Try
 
   defaults write NSGlobalDomain GSFontAntiAlias NO
 
@@ -244,17 +243,13 @@ shell prompt like any other command-line program.
 openapp is useful to run applications but in standard situations you can also run directly
 the program from within the .app folder.
 
-=== Can GNUstep help with porting applications from MacOS-X? Is there any HOWTO on that? ===
+=== Can GNUstep help with porting applications from MacOS X? Is there any HOWTO on that? ===
 
-See for example Tamsys.
-
-=== How difficult it should be to port it to Linux and GNUstep? ===
-
-Somehow relevant may be discussion on How to port to GNUstep Answered. Unfortunately this link is broken now. Dredge around in the google discussion group, I guess. I couldn't find anything helpful. 
+See for example [http://tamsys.sourceforge.net/gtams/ Tamsys].
 
 === Can I deploy my GNUstep application without requiring people to install GNUstep? ===
 
-No. Compare it to running Java applications without people requiring to install Java runtime environment. 
+No. Compare it to running Java applications without people requiring to install Java runtime environment.
 
 === How can I get more information on Objective-C ? ===
 

@@ -1,75 +1,75 @@
 [[Category:FAQ]]
 
-Please send corrections to gnustep-maintainer@gnu.org. Also look at the [[User FAQ]] for more user oriented questions.
+Please send corrections to [mailto:gnustep-maintainer@gnu.org gnustep-maintainer@gnu.org]. Also look at the [[User FAQ]] for more user oriented questions.
 
-==Getting started==
-===[[Installation]]===
+== Getting Started ==
+=== [[Installation]] ===
 How to install GNUStep
-===Installation [[Troubleshooting]]===
+=== Installation [[User FAQ#Troubleshooting|Troubleshooting]] ===
 What to do when installation screws up.
-=== [[Configuration]]===
+=== [http://gnustep.made-it.com/Configuration/ Configuration] ===
 What to do once GNUStep is installed.
 
 == Compatibility ==
 
-=== Is it easy to port OPENSTEP programs to GNUstep? ===
+=== Is it Easy to Port OPENSTEP Programs to GNUstep? ===
 
-It is probably easy for simple programs. There are some portability tools to make this easier, or rewrite the Makefiles yourself. You will also have to translate the NIB files (if there are any) to GNUstep model files using the nib2gmodel program. See the [[Writing portable code#Porting_from_Cocoa_or_OPENSTEP_.28NS.2A.29_to_GNUstep|portability]] page for details.
+It is probably easy for simple programs. There are some portability tools to make this easier, or rewrite the Makefiles yourself. You will also have to translate the NIB files (if there are any) to GNUstep model files using the nib2gmodel program. See the [[Writing portable code#Porting from Cocoa or OPENSTEP (NS*) to GNUstep|portability]] page for details.
 
-=== How about porting between Cocoa and GNUstep? ===
+=== How About Porting Between Cocoa and GNUstep? ===
 
 It's easier from GNUstep to Cocoa than Cocoa to GNUstep. Cocoa is constantly changing, much faster than GNUstep could hope to keep up. They have added extensions and new classes that aren't available in GNUstep yet. Plus there are some other issues. See the [[Writing portable code#Porting_from_Cocoa_or_OPENSTEP_.28NS.2A.29_to_GNUstep|portability]] page for details.
 
-=== Tools for porting ===
+=== Tools for Porting ===
 
-While the programming interface should be almost transparent between systems (expect for the unimplemented parts, of course), there are a variety of other files and tools that are necessary for porting programs.
+While the programming interface should be almost transparent between systems (except for the unimplemented parts, of course), there are a variety of other files and tools that are necessary for porting programs:
 
 * '''nib2gmodel:''' This program coverts nib files from any system, such as Cocoa or OPENSTEP to a gmodel format file. Gmodel can be read directly by GNUstep or you can convert this to a more GNUstep-native gorm format (using the Gorm interface modeller).
-* '''Renaissance:''' GNUstep Renaissance allows you to describe your user interfaces (that is, the windows in your application, and the buttons, boxes, textfields, etc in the windows) in simple and intuitive XML files, using an open, standard format describing the logic of the interface. It has a number of advantages over the proprietary nib format: portability, open standard, easy localization, themeability, and intelligent autolayout.
-* '''[[Gorm]]:''' The equivalent of the Interface Builder in GNUstep. As of version 1.1.0 Gorm allows reading and writing of Mac OS 10.2 or later Cocoa NIB files.  Please see http://lists.gnu.org/archive/html/discuss-gnustep/2006-09/msg00008.html.
+* '''[[Renaissance]]:''' GNUstep Renaissance allows you to describe your user interfaces (that is, the windows in your application, and the buttons, boxes, textfields, etc in the windows) in simple and intuitive XML files, using an open, standard format describing the logic of the interface. It has a number of advantages over the proprietary nib format: portability, open standard, easy localization, themeability, and intelligent autolayout.
+* '''[[Gorm]]:''' The equivalent of the Interface Builder in GNUstep. As of version 1.1.0 Gorm allows reading and writing of Mac OS 10.2 or later Cocoa NIB files. Please see http://lists.gnu.org/archive/html/discuss-gnustep/2006-09/msg00008.html.
 * '''OpenStep2GNUConverter and nfmake:''' Two programs that allow you to convert PB files to GNUstep makefiles or compile a program on GNUstep directly from PB files. They probably work only for OPENSTEP systems and are a little out-of-date.
-* '''StepTalk:''' A portable scripting environment that lets your do scripting in almost any language you like.
+* '''[[StepTalk]]:''' A portable scripting environment that lets your do scripting in almost any language you like.
 
-=== Can I transfer archived data from GNUstep to Cocoa? ===
+=== Can I Transfer Archived Data from GNUstep to Cocoa? ===
 
 Apple's archiving format is proprietary and not documented, so this poses a problem for anyone wanting to implement compatibility with it. However, even if we reverse engineered the format, there are enough differences between the class and ivar layouts to make this sort of compatibility difficult. Not to mention the fact that we would constantly have to keep up with the changes Apple made. Also Apple's archiving format, as far as we know, would not be compatible between different machines because of endiness issues, although GNUstep doesn't have this problem.
 
 The new keyed archiving using XML file formats is much more portable, and GNUstep is trying to maintain compatibility with Apple for this type of archiving.
 
-=== Does distributed objects work between GNUstep and Cocoa? ===
+=== Do Distributed Objects Work Between GNUstep and Cocoa? ===
 
 See the answer to the previous question (on archive compatibility) for why this won't work either.
 
-=== Is there an Interface Builder for GNUstep? ===
+=== Is There an Interface Builder for GNUstep? ===
 
 There is an Interface Builder for GNUstep called [[Gorm]]. A lot of work has been put into it and it works very well. The project manager [[ProjectCenter]] is also available. There is also [[ProjectManager]].
 
-=== Can I use my original NIB files? ===
-It is currently possible to use newer keyed archiving files which were created on Mac OS 10.2 or later.  
+=== Can I Use My Original NIB Files? ===
+It is currently possible to use newer keyed archiving files which were created on Mac OS 10.2 or later.
 
-Older nibs, such as those from Mac OS 10.1 or from OPENSTEP which don't use keyed archiving aren't readable since Apple/NeXT never documented their nib format.  These nibs must be translated into keyed nibs for use with GNUstep, if you have Mac OS 10.2 or later this is a simple matter of loading them into IB and saving them as keyed nibs.  Alternatively, if you only have OPENSTEP you can use nib2gmodel to translate them into gmodel format.
+Older nibs, such as those from Mac OS 10.1 or from OPENSTEP which don't use keyed archiving aren't readable since Apple/NeXT never documented their nib format. These nibs must be translated into keyed nibs for use with GNUstep, if you have Mac OS 10.2 or later this is a simple matter of loading them into IB and saving them as keyed nibs. Alternatively, if you only have OPENSTEP you can use nib2gmodel to translate them into gmodel format.
 
-=== Can one use the hybrid "Objective-C++" ? ===
+=== Can I Use The Hybrid "Objective-C++" ? ===
 
-Yes.  As of release 4.1 the GNU C Compiler (GCC) supports "Objective-C++".
+Yes. As of release 4.1 the GNU C Compiler (GCC) supports [http://web.archive.org/web/20081231010709/http://developer.apple.com/DOCUMENTATION/Cocoa/Conceptual/ObjectiveC/Articles/chapter_14_section_1.html Objective-C++].
 
-=== Is there a plan to support the Java/YellowBox Bindings? ===
+=== Is There a Plan to Support the Java/YellowBox Bindings? ===
 
-Yes. The GNustep Java library/bridge called JIGS is available now. JIGS is a free (LGPL) Java Interface for GNUstep; it can automatically wrap Objective-C libraries based on GNUstep, making them accessible directly to the Java programmer as if they were Java libraries. As a side effect, it is also possible to use the whole engine in the reverse way: JIGS provides a high level API to allow Objective-C programmers to start java virtual machines inside GNUstep Objective-C code and access java objects in the java virtual machine transparently, as if they were objective-C objects. 
+Yes. The GNustep Java library/bridge called [[JIGS]] is available now. JIGS is a free (LGPL) Java Interface for GNUstep; it can automatically wrap Objective-C libraries based on GNUstep, making them accessible directly to the Java programmer as if they were Java libraries. As a side effect, it is also possible to use the whole engine in the reverse way: JIGS provides a high level API to allow Objective-C programmers to start java virtual machines inside GNUstep Objective-C code and access java objects in the java virtual machine transparently, as if they were objective-C objects. 
 
-=== What if I compile GNUstep under OPENSTEP/MacOS X? ===
+=== What if I Compile GNUstep Under OPENSTEP/MacOS X? ===
 
-GNUstep uses the X-windows display postscript extension. The interface to that is not the same as the interface to the OPENSTEP/MacOS-X windows server. While someone could write a backend library to provide the interface, nobody has bothered to date.
+GNUstep uses the X-windows display postscript extension. The interface to that is not the same as the interface to the OPENSTEP/MacOS X windows server. While someone could write a backend library to provide the interface, nobody has bothered to date.
 
-You can, however, use a GNUstep program with an X11 server running on MacOSX.
+You can, however, use a GNUstep program with an X11 server running on MacOS X.
 
-=== Is the Objective C API for GTK related? ===
+=== Is the Objective C API for GTK Related? ===
 
 No. GNUstep applications provide their GUI via the OpenStep API, which provides fully object-oriented access to GUI manipulation.
 
 The object-oriented nature of the libraries and language make it much easier for new users to create their own subclasses rather than simply using the supplied widgets as in other frameworks. 
 
-=== How about implementing parts of the Application Kit with GTK? ===
+=== How About Implementing Parts of the Application Kit with GTK? ===
 
 Yes and No - The GNUstep architecture provides a single, platform-independent, API for handling all aspects of GUI interaction (implemented in the gstep-gui library), with a backend architecture that permits you to have different display models (display postscript, X-windows, win32, berlin ...) while letting you use the same code for printing as for displaying. Use of GTK in the frontend gui library would remove some of those advantages without adding any.
 
@@ -77,13 +77,15 @@ That being said, a backend library could be implemented using gtk if anyone want
 
 == Compiling and Developing ==
 
-=== How can I get started programming? ===
-Good question.  Please refer to the tutorials for some suggestions.  Also look at Apple's documentation (pointers in the Resources section on the GNUstep web site.)
+=== How Can I Get Started Programming? ===
 
-=== Why doesn't GDB support Objective-C? ===
-As of GDB 6.0, gdb supports debugging of Objective-C code.
+Good question. Please refer to the tutorials for some suggestions. Also look at Apple's documentation [http://www.gnu.org/software/gnustep/resources/documentation/ (pointers in the Resources section on the GNUstep web site.)]
 
-== How can I help with GNUstep? ==
+=== Does GDB Support Objective-C? ===
+
+As of GDB 6.0, debugging of Objective-C code is supported.
+
+== How Can I Help with GNUstep? ==
 
 The first task is probably just to get familiar with it, then there's a lot you can do. Write library code or applications to get a feel for it. See the [[GNUstepWiki:Community_Portal|community portal]] for an overview of what a GNUstep developer should know.
 
@@ -91,16 +93,16 @@ Another simple way to get familiar with GNUstep is to help write documentation. 
 
 Here are the next steps: 
 * Start off by fixing [http://savannah.gnu.org/bugs/?group_id=99 bugs]
-* Look at the [[#How_do_I_update_the_task_list.3F|list of tasks]] for longer term work and check [[Ideas]] for other ideas.
+* Look at the [[#How Do I Update the Task List?|list of tasks]] for longer term work and check [[Ideas]] for other ideas.
 * For a bigger challenge, finish off part of the [[Roadmap]]
 
-=== How do I start writing applications? ===
+=== How Do I Start Writing Applications? ===
 
 You can either look at the links on the GNUstep website for applications that have been started, and email their owners to volunteer to help, or you can start your own project.
 
 Let people know what you are doing. Break your project up into the smallest units you can. Feed back frequent updates to the maintainers. Ask questions in the discussion mailing list.
 
-=== Helping develop GNUstep === 
+=== Helping Develop GNUstep === 
 
 There is plenty of unimplemented stuff in the gui library and backend libraries that volunteers can work on, just browse through the code and see if it conforms to the documentation.
 
@@ -108,17 +110,17 @@ Do remember that any changes beyond a few lines of code (or documentation) requi
 
 Don't start with large-scale reorganization of anything -- instead, get a general idea in mind of what you want to do, and proceed as much as possible with incremental changes that don't break anything - that way you can make those incremental changes available to the rest of the community at frequent intervals.
 
-Don't be afraid to give up - there is no shame in finding out that you have take on too large/complex a project. It's much better to 'resign' and take on a smaller job than to just stop without telling anyone.
+Don't be afraid to give up - there is no shame in finding out that you have taken on too large or complex a project. It's much better to 'resign' and take on a smaller job than to just stop without telling anyone.
 
-Please document the code you add or change (using autogsdoc comments that begin with a slash and two asterices) and maybe write a testcase for it. But PLEASE, do not copy from the Apple documentation or any other copyrighted documentation. 
+Please document the code you add or change (using autogsdoc comments that begin with a slash and two asterisks) and maybe write a testcase for it. But PLEASE, do not copy from the Apple documentation or any other copyrighted documentation. 
 
-Specific tasks are noted in the developers section on the GNUstep website.
+Specific tasks are noted in the [http://www.gnu.org/software/gnustep/developers/ developers section on the GNUstep website].
 
-=== Helping document GNUstep ===
+=== Helping Document GNUstep ===
 
 All class documentation is written directly in the source code itself and translated using the autogsdoc program. See the source code and documentation for autogsdoc for information on documenting the classes.
 
-Newcomers could write documentation for individual classes by comparing the OpenStep specification, the MacOS-X documentation, and the GNUstep source. Documentation should clearly note where individual methods are specific to OpenStep, MacOS-X or are GNustep extensions.
+Newcomers could write documentation for individual classes by comparing the OpenStep specification, the MacOS X documentation, and the GNUstep source. Documentation should clearly note where individual methods are specific to OpenStep, MacOS X or are GNustep extensions.
 
 More experienced people could write documentation on general programming topics, and tutorials for new users. Contributors to the wiki are welcome!
 
@@ -126,38 +128,38 @@ Anyone willing to write documentation, either tutorials for using GNUstep, or re
 
 GNUstep documentation should have copyright assigned to the Free Software Foundation.
 
-=== How do I assign my contribution? ===
+=== How Do I Assign My Contribution? ===
 
-Everyone who contributes more than 20 lines of code or so needs to sign a copyright assignment so that the FSF can have legal control of the copyright. This makes it easier to defend against any copyright infringement suits. Contact the GNUstep maintainer for instructions on how to do this or download and fill out the form http://www.gnustep.org/resources/request-assign.future (instructions are included).
+Everyone who contributes more than 20 lines of code or so needs to sign a copyright assignment so that the FSF can have legal control of the copyright. This makes it easier to defend against any copyright infringement suits. Contact the GNUstep maintainer for instructions on how to do this or download and fill out the [http://www.gnustep.org/resources/request-assign.future form (instructions are included)].
 
-=== How do I update the task list? ===
+=== How Do I Update the Task List? ===
 
-The [http://savannah.gnu.org/pm/?group_id=99 task list] is supposed to tell people what jobs are waiting to be done. Feel free to add to it or update the tasks that are there (you need to create a login for yourself first).
+The [http://savannah.gnu.org/task/?group=gnustep task list] is supposed to tell people what jobs are waiting to be done. Feel free to add to it or update the tasks that are there (you need to create a login for yourself first).
 
-One job of major importance that pretty much anyone can do is to look for jobs to add to the task list. In the case of methods from the OpenStep specification or the MacOS-X documentation not being present in the GNUstep libraries, it is also helpful to add the method prototypes to the library header files.
+One job of major importance that pretty much anyone can do is to look for jobs to add to the task list. In the case of methods from the OpenStep specification or the MacOS X documentation not being present in the GNUstep libraries, it is also helpful to add the method prototypes to the library header files.
 
-Send any changes or additions to bug-gnustep@gnu.org.
+Send any changes or additions to [mailto:bug-gnustep@gnu.org bug-gnustep@gnu.org].
 
-A beginner can look through the MacOS-X documentation, the OpenStep specification and the GNUstep source and contribute task items.
+A beginner can look through the MacOS X documentation, the OpenStep specification and the GNUstep source and contribute task items.
 
 If a class or method is
 
-* in MacOS-X and OpenStep but is not in GNUstep, it's a high priority TODO and should at least be added to the GNUstep headers and a dummy version added to the source with a FIXME comment.
-* in MacOS-X but not OpenStep or GNUstep, it's a low priority TODO. It should be added to the GNUstep headers bracketed in #ifndef STRICT_OPENSTEP
-* in OpenStep but not in MacOS-X or GNUstep, it's a low priority TODO. It should be added to the GNUstep headers bracketed in #ifndef STRICT_MACOS_X
+* in MacOS X and OpenStep but is not in GNUstep, it's a high priority TODO and should at least be added to the GNUstep headers and a dummy version added to the source with a FIXME comment.
+* in MacOS X but not OpenStep or GNUstep, it's a low priority TODO. It should be added to the GNUstep headers bracketed in #ifndef STRICT_OPENSTEP
+* in OpenStep but not in MacOS X or GNUstep, it's a low priority TODO. It should be added to the GNUstep headers bracketed in #ifndef STRICT_MACOS_X
 
 There are a couple of people working on this already, so it's a good idea to get in touch with Adam or Richard to coordinate efforts.
 
-=== How do I start writing tests? ===
+=== How Do I Start Writing Tests? ===
 
 You can write testcases - where the libraries fail tests, you could either fix the problem, or add it to the task list.
 
-To write testcases, you need to use svn to install the latest GNUstep sourcecode you can find. Then checkout the 'gnustep/tools/testsuite' module from svn.
+To write testcases, you need to use svn to install the latest GNUstep source code you can find. Then checkout the 'gnustep/tools/testsuite' module from svn.
 
-=== How can I help with the GNUstep website? ===
+=== How Can I Help with the GNUstep Website? ===
 
 '''Please consider contributing to this Wiki as opposed to the website.'''
-Contact Adam Fedor fedor@gnu.org, the maintainer.
+Contact [mailto:fedor@gnu.org Adam Fedor], the maintainer.
 
 The GNUstep website is kept as a CVS module, but the largest portions of it (the FAQ and the Documentation) are actually generated from files in the individual GNUstep packages.
 
@@ -167,43 +169,42 @@ If you want to work on other parts of the website, you can grab a copy of the we
 
 The main task with the website is to figure out which bits are out-of-date (or wrong) and update/mark-as-outdated as required.
 
-== GNU Objective C Compiler and Runtime ==
+== GNU Objective-C Compiler and Runtime ==
 
-=== What is the Objective C Runtime? ===
+=== What Is the Objective-C Runtime? ===
 
 The [[Objective-C runtime]] Library provides C functions and data structures required to execute an Objective C program.
 
-The GNU Objective C Runtime Library offers everything NeXT's runtime does, including Categories, Protocols, `+poseAs:', thread-safety, class initialization on demand, delayed loading of classes, and initialization of static instances (such as @""-style string objects).
+The GNU Objective-C Runtime Library offers everything NeXT's runtime does, including Categories, Protocols, `+poseAs:', thread-safety, class initialization on demand, delayed loading of classes, and initialization of static instances (such as @""-style string literals).
 
 It also has several differences over NeXT's implementation:
 
-* GNU's runtime provides "selector-types" along with each selector; NeXT's does not. A selector-type is a string that describes the C variable types for the method's return and argument values. Among other uses, selector-types is extremely helpful for fast distributed objects implementations, (see GNUstep Base Library Section, below).
+* GNU's runtime provides "selector-types" along with each selector; NeXT's does not. A selector-type is a string that describes the C variable types for the method's return and argument values. Among other uses, selector-types are extremely helpful for fast distributed objects implementations (see [[#GNUstep Base Library|GNUstep Base Library Section]], below).
 
-* Many of the GNU functions have different names than their corresponding NeXT functions; the GNU names conform to the GNU coding standards. The GNUstep base library contains a compatibility header that works with both runtimes. You should use functions there or use OpenStep Foundation methods/functions instead of the basic runtime functions so that you code can run with either system.
+* Many of the GNU functions have different names than their corresponding NeXT functions; the GNU names conform to the GNU coding standards. The GNUstep base library contains a compatibility header that works with both runtimes. You should use functions there or use OpenStep Foundation methods/functions instead of the basic runtime functions so that your code can run with either system.
 
 Apple has recently added new functionality to their runtime, including built-in exception handling, etc. Hopefully these will be ported to the GNU runtime in the future.
 
-
-=== Where can I get a gcc compiler with Objective C support? ===
+=== Where can I get a gcc compiler with Objective-C support? ===
 *TBA.
-=== How I can compile my own gcc compiler with objective-C support ? ===
+=== How I can compile my own gcc compiler with Objective-C support? ===
 * TBA.
-=== How I check if my gcc compiler has good objective C environment ? ===
+=== How I check if my gcc compiler has good Objective-C environment? ===
 * TBA.
 
 == GNUstep Base Library ==
 
-=== What is the GNUstep Base Library? ===
+=== What Is the GNUstep Base Library? ===
 
 The GNUstep Base Library is a library of general-purpose, non-graphical Objective C objects. For example, it includes classes for strings, object collections, byte streams, typed coders, invocations, notifications, notification dispatchers, moments in time, network ports, remote object messaging support (distributed objects), event loops etc.
 
 It provides functionality that aims to implement the non-graphical portion of the OpenStep standard (the Foundation library).
 
-=== What is its current state of development? ===
+=== What Is Its current State of Development? ===
 
 GNUstep base is currently stable and, to the best of our knowledge, implements all of the OpenStep functionality (except for a few classes that we feel are not useful). It also implements most all of the new Cocoa classes. However we do some things, like scripting, differently, so we don't implement all the Cocoa classes.
 
-=== What are the features of GNU Distributed Objects? ===
+=== What Are the Features of GNU Distributed Objects? ===
 
 GNU Distributed Objects has many of the features of other distributed objects implementations, but, since it is free software, it can be ported to platforms for which other distributed objects implementations are not available.
 
@@ -212,7 +213,7 @@ Here are some differences between GNU distributed objects and Apple's distribute
 
 == GNUstep GUI Library ==
 
-=== What is the GUI Library? ===
+=== What Is the GUI Library? ===
 
 The GNUstep GUI Library is a library of objects useful for writing graphical applications. For example, it includes classes for drawing and manipulating graphics objects on the screen: windows, menus, buttons, sliders, text fields, and events. There are also many peripheral classes that offer operating-system-independent interfaces to images, cursors, colors, fonts, pasteboards, printing. There are also workspace support classes such as data links, open/save panels, context-dependent help, spell checking.
 
@@ -222,10 +223,11 @@ It provides functionality that aims to implement the `AppKit' portion of the Ope
 
 The GNUstep GUI Library is divided into a front- and back-end. The front-end contains the majority of implementation, but leaves out the low-level drawing and event code. A back-end can override whatever methods necessary in order to implement low-level drawing event receiving. Different back-ends will make GNUstep available on various platforms. The default GNU back-end will run on top of X-Window. Other back-ends could allow GNUstep to run on OpenGL and WIN32 graphics/event platforms. Much work will be saved by this clean separation between front- and back-end, because it allows different platforms to share the large amount of front-end code.
 
-=== What is the current state of development of the front-end? ===
+=== What Is the Current State of Development of the front-end? ===
+
 Many of the classes are well implemented, if not thoroughly tested. See the GNUstep web sites and read status information contained in the distribution for the most up-to-date information.
 
-=== What is the current state of development of the back-ends? ===
+=== What Is the Current State of Development of the back-ends? ===
 
 There are several backends currently available:
 
@@ -236,18 +238,18 @@ There are several backends currently available:
 
 == GNUstep DisplayGhostScript Server ==
 
-=== What is the Display Ghostscript Server? ===
+=== What Is the Display Ghostscript Server? ===
 
 It is a free implementation of a Display PostScript server based on the GNU Ghostscript program developed by Aladdin Enterprises and now owned by artofcode LLC.
 
 At one point, GNUstep was using this for display purposes. However the development of DGS has stopped as it is too difficult to maintain and no one wanted to work on it. Now we are using other means of drawing.
 
-=== What is its current state of development? ===
+=== What Is Its Current State of Development? ===
 
 GNU contracted with Aladdin Enterprises to add some key features to GNU Ghostscript so it could be used as a DPS server. This work has mostly been done, although Aladdin did not completely finish the work that they were contracted for. (Because the work took longer than specified and was not completed, Aladdin agreed to waive approximately $10,000 in promised fees for the work that was actually done and delivered.) DGS works fairly well with a single context. Alpha channel and compositing doesn't work.
 
 Further development on DGS has been abandoned in favor of libraries such as Cairo and libart.
 
-=== What is the relationship between the Display Ghostscript Server and X-Window? ===
+=== What Is the Relationship Between the Display Ghostscript Server and X-Window? ===
 
 Display Ghostscript runs on top of X-Window.

@@ -53,7 +53,7 @@ It's usable now. Major releases are made about every six months. However, if you
 
 === What is usable? ===   
 
-Most of GNUstep is quite usable and there are many complex applications that work well. However, GNUstep does not completely track the latest changes that Apple makes to their interface and there are still some parts that need some work.  This means many applications will run quite well. Applications that require very complex text handling and some unusual features and/or some of the latest additions to Cocoa may not work as well. See the [[User FAQ#Compatibility and Layout|Compatibility and Layout]] section for more information.
+Most of GNUstep is quite usable and there are many complex applications that work well. However, GNUstep does not completely track the latest changes that Apple makes to their interface and there are still some parts that need some work.  This means many applications will run quite well. Applications that require very complex text handling and some unusual features and/or some of the latest additions to Cocoa may not work as well. See the [[#Compatibility and Layout|Compatibility and Layout]] section for more information.
 
 == Compiling and Installing ==
 

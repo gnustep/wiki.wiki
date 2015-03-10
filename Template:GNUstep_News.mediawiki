@@ -1,3 +1,7 @@
+=== Mar 05 2015 ===
+
+* '''[[FTP.app]]''' 0.5 release
+
 === Jan 09 2015 ===
 * '''[[DataBasin.app]]''' 0.8 release
 : Split out core API into KIT, Improved CSV field output management, bug fixes

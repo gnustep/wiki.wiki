@@ -1,7 +1,8 @@
 {{Application|
 shortdescription = GNUstep news reader. |
-currentversion = [http://web.telia.com/~u42308495/alex/LuserNET/LuserNET-0.4.2.tar.gz 0.4.2] |
-releasedate = Jun 30, 2005 |
+currentversion = [http://download.gna.org/gnustep-nonfsf/LuserNET-0.4.3.tar.gz 0.4.3] |
+
+releasedate = Mar 29, 2015 |
 license = GPL |
 overview = LuserNET is an NNTP-based news reader for GNUstep. |
 features = From the website:
@@ -11,7 +12,11 @@ features = From the website:
 * Handles multiple servers.
 * Completely asynchronous.
 * Good MIME conformance and handling.
-* Unicode clean. (though the set of supported character sets is somewhat limited)|
+* Unicode clean. (though the set of supported character sets is somewhat limited)
+
+LuserNet was written by Alexander. After 10 years, to save it from bitrotting, it was imported into gnustep-nonfsf, most debian patches were applied and several fixes applied to get it running again. It was then updated to work with current [[Pantomime]].
+
+|
 maintainer = Alexander Malmberg |
 relatedlinks =
 * [http://web.telia.com/~u42308495/alex/LuserNET/LuserNET.html LuserNET website]|

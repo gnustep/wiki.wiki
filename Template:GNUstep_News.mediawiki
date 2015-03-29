@@ -1,6 +1,6 @@
 === Mar 29 2015 ===
 
-* '''[[LuserNet.app]]''' 0.4.3 maintenance release
+* '''[[LuserNet]]''' 0.4.3 maintenance release
 
 === Mar 05 2015 ===
 

@@ -1,11 +1,14 @@
 {{Framework|
 shortdescription = netclasses is an asynchronous networking library |
-currentversion = [http://netclasses.aeruder.net/ 1.06] |
-releasedate = Feb 12, 2006 |
-license = unknown, presumably LGPL2|
-overview =  netclasses is an easy to use, unbloated API for handling asynchronous connections in Objective-C under GNUstep as well as OS X. It can also be used for synchronous connections but this is -not- its primary use. |
+currentversion = [http://savannah.nongnu.org/download/gap/netclasses-1.1.0.tar.gz 1.1.0] |
+releasedate = Apr 04, 2015 |
+license = LGPL 2.1 or later|
+overview =  netclasses is an easy to use, unbloated API for handling asynchronous connections in Objective-C under GNUstep as well as OS X. It can also be used for synchronous connections but this is -not- its primary use. 
+
+netclasses were imported into GAP and released there first with v. 1.1.0
+|
 features =  |
 maintainer = [mailto:aeruder@ksu.edu Andrew Ruder] |
-relatedlinks = * http://netclasses.aeruder.net/ |
+relatedlinks = * http://gap.nongnu.org/talksoup/index.html |
 category = [[Category:Networking_Frameworks]]
 }}

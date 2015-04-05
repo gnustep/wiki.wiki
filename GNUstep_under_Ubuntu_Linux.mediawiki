@@ -61,10 +61,11 @@ make -j8
 sudo -E make install
 
 cd ~/libdispatch
-sh autogen.sh
-./configure CFLAGS="-I/usr/include/kqueue" LDFLAGS="-lkqueue -lpthread_workqueue -pthread -lm"
-make -j8
-sudo -E make install
+git clone git://github.com/nickhutchinson/libdispatch.git && cd libdispatch
+mkdir libdispatch-build && cd libdispatch-build
+../configure
+make
+sudo make install
 sudo ldconfig
 
 # ----------------------------------------------------------------------------------------

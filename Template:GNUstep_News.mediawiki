@@ -1,3 +1,7 @@
+=== Apr 5 2015 ===
+
+* '''[[TalkSoup.app]]''' 1.1 and corresponding [[netclasses]] released from GAP
+
 === Mar 29 2015 ===
 
 * '''[[LuserNET.app]]''' 0.4.3 maintenance release

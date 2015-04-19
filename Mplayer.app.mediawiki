@@ -2,7 +2,8 @@
 {{Application|
 shortdescription = MPlayer is a GNUstep port of [http://mplayerosx.sourceforge.net/ MPlayerOSX]. |
 
-currentversion = [http://www.sonappart.net/gnustep/mplayer/Mplayer-0.4-1.tar.gz 0.4.1] |
+currentversion = [http://web.archive.org/web/20070103202135/http://www.sonappart.net/gnustep/mplayer/Mplayer-0.4-1.tar.gz  0.4.1 (from archive)] ([http://www.sonappart.net/gnustep/mplayer/Mplayer-0.4-1.tar.gz original URL (404)])
+|
 
 releasedate = May 2, 2005 |
 
@@ -22,7 +23,7 @@ features =
 maintainer = * [mailto:fabien@sonappart.net Fabien Vallon] |
 
 relatedlinks =
-* [http://www.sonappart.net/gnustep/mplayer/ Official Page (404)]
+* [http://www.sonappart.net/gnustep/mplayer/ Official Page (404)] ([http://web.archive.org/web/20070613135742/http://www.sonappart.net/gnustep/mplayer/ archived version from 2007])
 * [http://mplayerosx.sourceforge.net/ MPlayer OSX] |
 
 category = [[Category:Video Applications]]

@@ -26,13 +26,13 @@ To subscribe to, unsubscribe from or view the archives of any of the mailing lis
 * [http://lists.gnu.org/mailman/listinfo/bug-gnustep bug-gnustep@gnu.org]
 : A mailing list for submitting bug reports and patches. Reports filed in the bug tracker are also sent here.
 
-* [http://lists.gnu.org/mailman/listinfo/gnustep-packagers gnustep-packagers@gna.org]
+* [http://mail.gna.org/listinfo/gnustep-packagers gnustep-packagers@gna.org]
 : Mailing list for people who package GNUstep itself and related GNUstep apps.
 
-* [http://lists.gnu.org/mailman/listinfo/gnustep-ui gnustep-ui@gna.org]
+* [http://mail.gna.org/listinfo/gnustep-ui gnustep-ui@gna.org]
 : Discussion about the GNUstep User Interface, its look and behaviour.
 
-* [http://lists.gnu.org/mailman/listinfo/gnustep-marketing gnustep-marketing@gna.org]
+* [http://mail.gna.org/listinfo/gnustep-marketing gnustep-marketing@gna.org]
 : Marketing and promotion of the GNUstep project and its applications.
 
 * [http://lists.gnu.org/mailman/listinfo/gnustep-webmasters gnustep-webmasters@gnu.org]

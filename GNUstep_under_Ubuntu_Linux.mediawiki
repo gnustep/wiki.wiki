@@ -200,7 +200,7 @@ EOF
 # COMPILE USING THE FOLLOWING COMMAND LINES, OR CREATE A MAKEFILE
 # ======================================================================
 
-# COMMAND LINE
+# Using COMMAND LINE
 
 clang `gnustep-config --objc-flags` `gnustep-config --objc-libs` -fobjc-runtime=gnustep -fblocks -fobjc-arc -lobjc  blocktest.m
 
@@ -208,7 +208,7 @@ clang `gnustep-config --objc-flags` `gnustep-config --objc-libs` -fobjc-runtime=
 
 clang `gnustep-config --objc-flags` `gnustep-config --objc-libs`  -fobjc-runtime=gnustep -fblocks -lobjc -fobjc-arc -ldispatch -lgnustep-base -lgnustep-gui  guitest.m
 
-# MAKEFILE
+# Using MAKEFILE
 
 cat > GNUmakefile << EOF
 include \$(GNUSTEP_MAKEFILES)/common.make

@@ -197,11 +197,30 @@ EOF
 # COMPILE USING THE FOLLOWING COMMAND LINES, OR CREATE A MAKEFILE
 # ======================================================================
 
+# COMMAND LINE
+
 clang `gnustep-config --objc-flags` `gnustep-config --objc-libs` -fobjc-runtime=gnustep -fblocks -fobjc-arc -lobjc  blocktest.m
 
 clang `gnustep-config --objc-flags` `gnustep-config --objc-libs` -fobjc-runtime=gnustep -fblocks -lobjc -ldispatch -lgnustep-base  Fraction.m helloGCD_objc.m
 
 clang `gnustep-config --objc-flags` `gnustep-config --objc-libs`  -fobjc-runtime=gnustep -fblocks -lobjc -fobjc-arc -ldispatch -lgnustep-base -lgnustep-gui  guitest.m
+
+# MAKEFILE
+
+cat > GNUmakefile << EOF
+include $(GNUSTEP_MAKEFILES)/common.make
+
+APP_NAME = GUITest
+PanelTest_OBJC_FILES = guitest.m
+
+include $(GNUSTEP_MAKEFILES)/application.make
+EOF
+
+make
+openapp ./GUITest.app
+
+
+
 </pre>
 
 General Note: When compiling your own code, it is generally good to tell clang both the family and version of the runtime: -fobjc-runtime=gnustep-1.7

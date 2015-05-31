@@ -4,10 +4,9 @@
 
 The following script installs everything from scratch.  It uses clang and libobjc2 for all the new Objective-C 2 features like ARC, Blocks, etc.  '''Reference manuals''' for GNUStep, including available APIs, etc, are available at http://www.gnustep.org/developers/documentation.html
 
+These instructions were tested on a fresh installation of Ubuntu 14.04 on May 31, 2015.
 
 Note: If you are using Ubuntu 12.04, your version of CMake and/or g++ may be too old to handle the newer versions of LLVM.  See the bottom of this wiki page for instructions on how to get a newer version of CMake working on 12.04.
-
-
 <pre>
 #!/bin/bash
 

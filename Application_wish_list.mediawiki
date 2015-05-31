@@ -125,9 +125,9 @@ Seems to be a popular request :).
 A [http://www.karelia.com/watson/ Watson] / Sherlock clone would be useful to me.
 
 === Video conferencing software ===
-
-There's [http://www.ekiga.org/ Ekiga] (excellent piece of software) which it no longer dependent on the GNOME libraries to work but looses some functionality.
-* Would be nice to have a GNUstep native application that could use the same protocols (SIP and H.323).
+http://en.wikipedia.org/wiki/List_of_SIP_software#Free_and_open-source_license_2
+* There's [http://www.ekiga.org/ Ekiga] (excellent piece of software) which it no longer dependent on the GNOME libraries to work but looses some functionality. Would be nice to have a GNUstep native application that could use the same protocols (SIP and H.323).
+* [http://www.tlphn.com/ Telephone (application)] - a softphone for Mac OS X. It uses Session Initiation Protocol for communication. Written in Objective-C, BSD licence.
 
 == PIM ==
 

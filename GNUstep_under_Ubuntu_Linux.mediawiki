@@ -211,7 +211,7 @@ cat > GNUmakefile << EOF
 include \$(GNUSTEP_MAKEFILES)/common.make
 
 APP_NAME = GUITest
-PanelTest_OBJC_FILES = guitest.m
+GUITest_OBJC_FILES = guitest.m
 
 include \$(GNUSTEP_MAKEFILES)/application.make
 EOF

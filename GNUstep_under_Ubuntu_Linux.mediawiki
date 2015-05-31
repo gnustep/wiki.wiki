@@ -86,6 +86,9 @@ echo "Install is done. Open a new terminal or type source ~/.bashrc"
 
 === Test Code ===
 
+The following is some Objective-C source code from the internet.  
+It demonstrates blocks, Grand Central Dispatch, and the use of GNUStep GUI.
+
 <pre>
 
 cat > blocktest.m << EOF

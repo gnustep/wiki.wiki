@@ -1,23 +1,18 @@
  Objective-C under Ubuntu Linux
 
-== Compiling Everything from Scratch ==
+== Compiling Everything from Scratch (Ubuntu 14.04) ==
 
-The compilation instructions below are divided into two steps. 
-The first step compiles the *base* (non-graphical) parts of GNUStep, including setting up the Objective-C compiler. 
-The second step compiles the graphical parts of GNUStep.  After installing everything below, you could install EtoileOS: see [[EtoileOS under Ubuntu Linux]].
+The following script installs everything from scratch.  It uses clang and libobjc2 for all the new Objective-C 2 features like ARC, Blocks, etc.  '''Reference manuals''' for GNUStep, including available APIs, etc, are available at http://www.gnustep.org/developers/documentation.html
 
-If you are using Ubuntu 12.04, your version of CMake and/or g++ may be too old to handle the newer versions of LLVM.  See the bottom of this wiki page for instructions on how to get a newer version of CMake working.
 
-'''Reference manuals''' for GNUStep, including available APIs, etc, are available at http://www.gnustep.org/developers/documentation.html
+Note: If you are using Ubuntu 12.04, your version of CMake and/or g++ may be too old to handle the newer versions of LLVM.  See the bottom of this wiki page for instructions on how to get a newer version of CMake working on 12.04.
+
 
 <pre>
-sudo apt-get install aptitude
-# Dependencies
-sudo aptitude -y install build-essential git subversion ninja cmake
-# Dependencies for GNUStep Base
-sudo aptitude -y install libffi-dev libxml2-dev libgnutls-dev libicu-dev 
-# Dependencies for libdispatch
-sudo aptitude -y install libblocksruntime-dev libkqueue-dev libpthread-workqueue-dev autoconf libtool
+#!/bin/bash
+
+sudo apt-get update
+sudo apt-get -y install build-essential git subversion ninja cmake libffi-dev libxml2-dev libgnutls-dev libicu-dev libblocksruntime-dev libkqueue-dev libpthread-workqueue-dev autoconf libtool   libjpeg-dev libtiff-dev libffi-dev libcairo-dev libx11-dev:i386 libxt-dev libXft-dev
 
 cd ~
 git clone git://github.com/nickhutchinson/libdispatch.git
@@ -28,6 +23,7 @@ cd llvm/tools
 svn co http://llvm.org/svn/llvm-project/cfe/trunk clang
 
 cd ~/llvm
+rm -rf build
 mkdir build
 cd build
 cmake ..
@@ -36,11 +32,16 @@ make -j8   # 8=your number of build CPUs
 echo "export PATH=\$PATH:~/llvm/build/bin" >> ~/.bashrc
 echo "export CC=clang"  >> ~/.bashrc
 echo "export CXX=clang++" >> ~/.bashrc
-source ~/.bashrc
+export PATH=$PATH:~/llvm/build/bin
+export CC=clang
+export CXX=clang++
+
+. ~/.bashrc
 clang -v
 clang++ -v
 
 cd ~/libobjc2
+rm -rf build
 mkdir build
 cd build
 cmake ..
@@ -51,7 +52,8 @@ cd ~/core/make
 ./configure --enable-debug-by-default --with-layout=gnustep --enable-objc-nonfragile-abi
 make && sudo -E make install
 echo ". /usr/GNUstep/System/Library/Makefiles/GNUstep.sh" >> ~/.bashrc
-source ~/.bashrc
+
+. /usr/GNUstep/System/Library/Makefiles/GNUstep.sh
 
 sudo /sbin/ldconfig
 
@@ -61,23 +63,29 @@ make -j8
 sudo -E make install
 
 cd ~/libdispatch
+rm -rf libdispatch-build
 mkdir libdispatch-build && cd libdispatch-build
 ../configure
 make
 sudo make install
 sudo ldconfig
 
-# ----------------------------------------------------------------------------------------
-# TEST COMPILING SOME CODE FROM THE INTERNET
-# ----------------------------------------------------------------------------------------
+cd ~/core/gui
+./configure
+make -j8
+sudo -E make install
 
-You can compile the following code with:
+cd ~/core/back
+./configure
+make -j8
+sudo -E make install
 
-clang `gnustep-config --objc-flags` `gnustep-config --objc-libs` -fobjc-runtime=gnustep -fblocks -fobjc-arc -lobjc  blocktest.m 
+echo "Install is done. Open a new terminal or type source ~/.bashrc"
+</pre>
 
-clang `gnustep-config --objc-flags` `gnustep-config --objc-libs` -fobjc-runtime=gnustep -fblocks -lobjc -ldispatch -lgnustep-base  Fraction.m helloGCD_objc.m
+=== Test Code ===
 
-
+<pre>
 
 cat > blocktest.m << EOF
 #include <stdio.h>
@@ -98,7 +106,7 @@ cat > helloGCD_objc.m << EOF
 #import "Fraction.h"
 
 int main( int argc, const char *argv[] ) {
-   dispatch_queue_t queue = dispatch_queue_create(NULL, NULL); 
+   dispatch_queue_t queue = dispatch_queue_create(NULL, NULL);
    Fraction *frac = [[Fraction alloc] init];
 
    [frac setNumerator: 1];
@@ -165,34 +173,6 @@ cat > Fraction.m << EOF
 EOF
 
 
-# ------------------------------------------------------
-# STEP 2:  INSTALLING GUI AND BACK
-# (i.e., if you're running Ubuntu Desktop)
-# ------------------------------------------------------
-
-sudo aptitude install -y libjpeg-dev libtiff-dev libffi-dev
-sudo aptitude install -y libcairo-dev libx11-dev:i386 libxt-dev
-sudo aptitude -y install build-essential git subversion ninja cmake
-
-cd ~/core/make
-./configure --enable-debug-by-default --with-layout=gnustep --enable-objc-nonfragile-abi
-make && sudo -E make install
-
-cd ~/core/gui
-./configure
-make -j8
-sudo -E make install
-
-cd ~/core/back
-./configure
-make -j8
-sudo -E make install
-
-You can compile the following code with:
-
-clang `gnustep-config --objc-flags` `gnustep-config --objc-libs`  -fobjc-runtime=gnustep -fblocks -lobjc -fobjc-arc -ldispatch -lgnustep-base -lgnustep-gui  guitest.m
-
-
 
 cat > guitest.m << EOF
 #import <AppKit/AppKit.h>
@@ -212,22 +192,19 @@ int main()
 }
 EOF
 
+# ======================================================================
+# COMPILE USING THE FOLLOWING COMMAND LINES, OR CREATE A MAKEFILE
+# ======================================================================
 
+clang `gnustep-config --objc-flags` `gnustep-config --objc-libs` -fobjc-runtime=gnustep -fblocks -fobjc-arc -lobjc  blocktest.m
+
+clang `gnustep-config --objc-flags` `gnustep-config --objc-libs` -fobjc-runtime=gnustep -fblocks -lobjc -ldispatch -lgnustep-base  Fraction.m helloGCD_objc.m
+
+clang `gnustep-config --objc-flags` `gnustep-config --objc-libs`  -fobjc-runtime=gnustep -fblocks -lobjc -fobjc-arc -ldispatch -lgnustep-base -lgnustep-gui  guitest.m
 </pre>
-
 
 General Note: When compiling your own code, it is generally good to tell clang both the family and version of the runtime: -fobjc-runtime=gnustep-1.7
 (The current version number can be had by looking at the latest ANNOUNCE filename in http://svn.gna.org/svn/gnustep/libs/libobjc2/trunk/ (e.g., ANNOUNCE.1.7))
-
-Some other notes:
-
-* We use clang and libobjc2 for all the new features like ARC, Blocks, etc.
-* Tested on fresh installs of (and likely with a more completed installation of):
-* Ubuntu 12.10 Server.
-* Ubuntu 13.10 Desktop.
-* Ubuntu 12.04 LTS Desktop, see bottom of the page for important info.
-
-
 
 <b>Ubuntu 12.04 Help</b>
 

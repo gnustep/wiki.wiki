@@ -40,7 +40,7 @@ As of version 4.3, the Free Software Foundation changed the license of GCC to ve
 * LLVM-GCC
 * Clang
 
-The latter two use the Low-Level Virtual Machine ([http://llvm.org/ LLVM]) for code generation.  This is a BSD-licensed compiler infrastructure used by several other projects.  LLVM-GCC is a hybrid, using Apple's version of GCC for parsing and LLVM for optimisation and native code generation.  Clang is a new front end for LLVM.
+The latter two use the [http://llvm.org/ Low Level Virtual Machine] for code generation.  This is a BSD-licensed compiler infrastructure used by several other projects.  LLVM-GCC is a hybrid, using Apple's version of GCC for parsing and LLVM for optimisation and native code generation.  Clang is a new front end for LLVM.
 
 Currently, LLVM-GCC is based on Apple's GCC and so does not support the GNU runtime.  There is an effort underway to rewrite LLVM-GCC as a plugin for GCC 4.5, at which point it should support as much Objective-C as GCC currently does.
 
@@ -53,7 +53,7 @@ The answer to this question depends on the combination of compiler and runtime l
 
 If you compile with Clang then you have access to declared properties, fast enumeration, and blocks.  Note that both of these require some support from the runtime.  This must be provided either by the GNUstep runtime or by the ObjectiveC2 framework, which you can acquire from Étoilé subversion.  For blocks to work, you must also compile with -fblocks.
 
-If you link with the -fobjc-nonfragile-abi flag then you will use the new ABI.  This is only supported with the GNUstep runtime.  This adds:
+If you compile with the -fobjc-nonfragile-abi flag then you will use the new ABI.  This is only supported with the GNUstep runtime.  This adds:
 
 * Property introspection
 * Introspection on optional protocol methods

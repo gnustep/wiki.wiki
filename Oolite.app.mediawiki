@@ -1,9 +1,9 @@
 {{Application|
 shortdescription = Oolite is a space sim game, inspired by Elite |
 
-currentversion = [http://oolite.aegidian.org/download.shtml 1.65] |
+currentversion = [http://www.oolite.org/download/ 1.82] |
 
-releasedate = Aug 31, 2006 |
+releasedate = May 27, 2015 |
 
 license = [http://creativecommons.org/licenses/by-nc-sa/2.0/ Creative Commons License] |
 
@@ -23,7 +23,7 @@ Oolite features a new high-resolution collision engine, new equipment and graphi
 * Improvements to the intelligence of AI opponents and expanded scripting.
 * Many bugfixes and improvements to gameplay. |
 
-maintainer = oolite@aegidian.org |
+maintainer = [mailto:oolite@aegidian.org oolite@aegidian.org] |
 
 relatedlinks = 
 * [http://oolite.aegidian.org/ Official Page] |

@@ -1,7 +1,7 @@
 Here there is a theme for your GNUstep Apps. Mainly this theme are for people that use desktops like Gnome, KDE, Xfce,... You can set the theme with [[SystemPreferences.app]].
 
 * [[Silver.theme]] Theme with silvered controls and scrollbars at right side.
-* [https://github.com/nongio/rik.theme Rik theme]
+* [https://github.com/nongio/rik.theme Rik theme - A Mac-like theme for GNUstep.]
 
 == GNUstep SVN Themes ==
 

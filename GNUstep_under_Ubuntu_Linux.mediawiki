@@ -18,7 +18,7 @@ libjpeg-dev libtiff-dev libffi-dev libcairo-dev libx11-dev:i386 libxt-dev libXft
 cd ~
 git clone git://github.com/nickhutchinson/libdispatch.git
 svn co http://svn.gna.org/svn/gnustep/modules/core
-svn co http://svn.gna.org/svn/gnustep/libs/libobjc2/trunk libobjc2
+git clone https://github.com/gnustep/libobjc2
 svn co http://llvm.org/svn/llvm-project/llvm/trunk llvm
 cd llvm/tools
 svn co http://llvm.org/svn/llvm-project/cfe/trunk clang

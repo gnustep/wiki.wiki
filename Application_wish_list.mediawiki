@@ -271,3 +271,7 @@ Perhaps the CoreFoundation bits could be handled by [http://developer.apple.com/
 
 === Chess ===
 Port [http://www.gnu.org/software/xboard/ xboard] to GNUstep?
+
+=== Crosswords ===
+An application to generate (automatically or by hand) crosswords. Candidates to port from (review?):
+* [https://github.com/mattneub/crosswords opensource iPad application] by Matt Neuburg and Mark Alldritt

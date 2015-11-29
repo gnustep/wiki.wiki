@@ -1,12 +1,14 @@
  Objective-C under Ubuntu Linux
 
-== Compiling Everything from Scratch (Ubuntu 14.04) ==
+ Objective-C under Ubuntu Linux
 
-The following script installs everything from scratch.  It uses clang and libobjc2 for all the new Objective-C 2 features like ARC, Blocks, etc.  '''Reference manuals''' for GNUStep, including available APIs, etc, are available at http://www.gnustep.org/developers/documentation.html
+== Compiling Everything from Scratch (Ubuntu 14.04, 15.04) ==
 
-These instructions were tested on a fresh installation of Ubuntu 14.04 on May 31, 2015.
+The following script compiles and installs everything needed for Objective-C 2.0 from scratch.  The script uses clang and libobjc2 for all the awesome new features like ARC, blocks, etc.
 
-Note: If you are using Ubuntu 12.04, your version of CMake and/or g++ may be too old to handle the newer versions of LLVM.  See the bottom of this wiki page for instructions on how to get a newer version of CMake working on 12.04.
+''(See below for Ubuntu 12.04 help.)
+''
+
 <pre>
 #!/bin/bash
 
@@ -19,25 +21,26 @@ cd ~
 git clone git://github.com/nickhutchinson/libdispatch.git
 svn co http://svn.gna.org/svn/gnustep/modules/core
 git clone https://github.com/gnustep/libobjc2
+
+# OBTAIN, COMPILE, INSTALL THE LATEST LLVM/clang. (Doing apt-get install clang instead may or may not work.)
 svn co http://llvm.org/svn/llvm-project/llvm/trunk llvm
 cd llvm/tools
 svn co http://llvm.org/svn/llvm-project/cfe/trunk clang
-
 cd ~/llvm
 rm -rf build
 mkdir build
 cd build
 cmake ..
 make -j8   # 8=your number of build CPUs
-
 echo "export PATH=\$PATH:~/llvm/build/bin" >> ~/.bashrc
 echo "export CC=clang"  >> ~/.bashrc
 echo "export CXX=clang++" >> ~/.bashrc
 export PATH=$PATH:~/llvm/build/bin
+. ~/.bashrc
+
 export CC=clang
 export CXX=clang++
 
-. ~/.bashrc
 clang -v
 clang++ -v
 
@@ -226,8 +229,8 @@ openapp ./GUITest.app
 
 </pre>
 
-General Note: When compiling your own code, it is generally good to tell clang both the family and version of the runtime: -fobjc-runtime=gnustep-1.7
-(The current version number can be had by looking at the latest ANNOUNCE filename in http://svn.gna.org/svn/gnustep/libs/libobjc2/trunk/ (e.g., ANNOUNCE.1.7))
+General Note: When compiling your own code, it is generally good to tell clang both the family and version of the runtime: -fobjc-runtime=gnustep-1.8.1
+(The current version number can be had by looking at the latest ANNOUNCE filename in https://github.com/gnustep/libobjc2 (e.g., ANNOUNCE.1.8.1))
 
 <b>Ubuntu 12.04 Help</b>
 

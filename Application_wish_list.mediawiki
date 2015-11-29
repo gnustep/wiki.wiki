@@ -275,3 +275,10 @@ Port [http://www.gnu.org/software/xboard/ xboard] to GNUstep?
 === Crosswords ===
 An application to generate (automatically or by hand) crosswords. Candidates to port from (review?):
 * [https://github.com/mattneub/crosswords opensource iPad application] by Matt Neuburg and Mark Alldritt
+
+== Desktop settings ==
+
+Tools to configure simple desktop settings such as
+* xrandr (gnustep needs arandr ported to it, preferably as a SystemPreferences.app module) 
+* pulseaudio
+* network-manager

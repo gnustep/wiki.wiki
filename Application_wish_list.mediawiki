@@ -27,6 +27,11 @@ Port CVL.
 === ManOpen ===
 [http://www.clindberg.org/projects/ManOpen.html] Source is available and even an OpenSTEP variant. But not GNUstep.
 
+=== Terminal ===
+For [[Terminal.app]], write multi-tab support
+* File a bug [https://savannah.nongnu.org/bugs/?func=additem&group=gap here]?
+** For some reason Terminal is not in [http://svn.savannah.nongnu.org/viewvc/trunk/?root=gap the source tree] (?) --[[User:Svetlana|svetlana]] 00:20, 30 November 2015 (CET)
+
 == Graphics ==
 
 === Blender ===

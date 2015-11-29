@@ -7,20 +7,21 @@ An Objective-C implementation comes in two components:
 === How Many Runtimes Are there? ===
 ----------------------------
 
-If you have used Objective-C on Mac OS X, then you will have used one or both of Apple's two Objective-C runtimes.  The Apple legacy runtime is based on the version implemented by NeXT back in the '80s, although it has seen some improvements since that time and is often referred to as the NeXT runtime.  Apple's modern runtime is a complete rewrite, introduced with OS X 10.5.  The modern runtime is required for Objective-C 2 and is the default on 64-bit platforms.
+If you have used Objective-C on Mac OS X, then you will have used one or both of Apple's two Objective-C runtimes.  The Apple legacy runtime is based on the version implemented by NeXT back in the '80s, although it has seen some improvements since that time and is often referred to as the NeXT runtime.  Apple's modern runtime is a complete rewrite, introduced with OS X 10.5.  The modern runtime is required for modern Objective-C features such as properties, fast enumeration, or ARC (automated reference counting) and is the default on 64-bit platforms. The first set of new features (properties, dot-notation, fast enumeration, garbage collection) was originally marketed by Apple as ‘Objective-C 2’, even though the last version shipped by NeXT was actually Objective-C 4. 
 
-The implementation of Objective-C produced by NeXT was based on GCC and as such NeXT was required to release the relevant compiler changes.  The NeXT Objective-C runtime was not open sourced (it was later, after Apple bought NeXT, but the code is not particularly portable and so is not used on platforms other than Darwin) and so the GNU project created a new one, generally referred to as the GNU runtime.
+The implementation of Objective-C produced by NeXT was based on GCC and as such NeXT was required to release the relevant compiler changes. The NeXT Objective-C runtime was not open sourced (it was later, after Apple bought NeXT, but the code is not particularly portable and so is not used on platforms other than Darwin) and so the GNU project created a new one, generally referred to as the GNU runtime.
 
-In 2009, a fork of this was committed to GNUstep subversion repository as libobjc2.  This contains a lot of new features and removes a lot of legacy code, but is not yet considered production ready.  Unlike the original GNU runtime (which will be referred to as the GCC runtime, for differentiation), this can be built outside of the GCC tree and distributed independently.  The GNUstep runtime supports two ABIs.  One is compatible with the GCC runtime, the other is new and is designed to support Objective-C 2.
+In 2009, a fork of this was committed to GNUstep subversion repository as libobjc2. Its development has since moved to [https://github.com/gnustep/libobjc2 gnustep/libobjc2] on github. This contains a lot of new features and removes a lot of legacy code.  Unlike the original GNU runtime (which will be referred to as the GCC runtime, for differentiation), this can be built outside of the GCC tree and distributed independently.  The GNUstep runtime supports two ABIs.  One is compatible with the GCC runtime, the other is new and is designed to support the new language features added in recent years.
+
 
 === Which Runtime Should I use? ===
 ---------------------------
 
-If you are using a recent version of GCC to compile your code then you should have a copy of the Objective-C runtime library that came with your compiler.
+If you are using a very old version of GCC then you may need to use a newer version of GNU runtime.  If you experience problems with the version of runtime that came with your compiler and you don't need support for the modern language features, then you should install libobjc from GNUstep subversion (libs/libobjc/trunk).  This is a copy of version 1.6 of the GCC runtime which is modified to build outside the GCC tree.
 
-If you are using a very old version of GCC then you may need to use a newer version of GNU runtime.  If you experience problems with the version of runtime that came with your compiler, then you should install libobjc from GNUstep subversion (libs/libobjc/trunk).  This is a copy of version 1.6 of the GCC runtime which is modified to build outside the GCC tree.
+If you want to make use of fast enumeration or declared properties, you can use the GCC runtime and GCC 4.6 or later.
 
-For more advanced features, currently only supported if you compile with Clang, you will need the GNUstep runtime.  This is not currently considered production ready.  It should work as a drop-in replacement for the GCC runtime, but some of the advanced features are not well-tested.
+More advanced features, such as automatic reference counting (ARC), non-fragile instance variables, or blocks require that you use the GNUstep runtime and clang as the compiler.
 
 === What is or was the Étoilé Runtime? ===
 ----------------------------------
@@ -76,18 +77,11 @@ From release 1.20.0 of the base library onwards the new runtime APIs are built i
 === What About Garbage Collection? ===
 ------------------------------
 
-GNUstep has supported garbage collection via the [http://www.hboehm.info/gc/ Boehm GC] for some years.  Efforts are underway to bring this to closer compatibility with Apple's new implementation.
+GNUstep has supported garbage collection via the [http://www.hboehm.info/gc/ Boehm GC] for some years. The GNUstep runtime also supports a GC mode similar to the one by introduced by Apple. Since Apple has deprecated the GC mode in Mac OS X 10.8 in favour of ARC, it should no longer be used.
 
 === Where can I get it ===
 ------------------------------
 
-You may obtain the code for the modern Objective-C runtime from subversion at the following
-subversion branch:
+You may obtain the code for the modern Objective-C runtime from github:
 
-svn://svn.gna.org/svn/gnustep/libs/libobjc2/releases/1.7
-
-Alternatively, a tarball is available from:
-
-[http://download.gna.org/gnustep/libobjc2-1.7.txz txz]
-[http://download.gna.org/gnustep/libobjc2-1.7.tar.bz2 bz2]
-[http://download.gna.org/gnustep/libobjc2-1.7.tgz tgz]
+https://github.com/gnustep/libobjc2/releases

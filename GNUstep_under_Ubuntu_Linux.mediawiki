@@ -1,7 +1,5 @@
  Objective-C under Ubuntu Linux
 
- Objective-C under Ubuntu Linux
-
 == Compiling Everything from Scratch (Ubuntu 14.04, 15.04) ==
 
 The following script compiles and installs everything needed for Objective-C 2.0 from scratch.  The script uses clang and libobjc2 for all the awesome new features like ARC, blocks, etc.

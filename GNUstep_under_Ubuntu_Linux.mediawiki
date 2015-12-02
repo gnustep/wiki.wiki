@@ -7,6 +7,8 @@ The following script compiles and installs everything needed for Objective-C 2.0
 ''(See below for Ubuntu 12.04 help.)
 ''
 
+Reference manuals for GNUStep, including available APIs, etc, are available at http://www.gnustep.org/developers/documentation.html
+
 <pre>
 #!/bin/bash
 

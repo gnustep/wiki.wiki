@@ -6,6 +6,9 @@ What applications do you want for GNUstep? Please check the [[:Category:Applicat
 
 A desktop software (like [http://sourceforge.net/projects/pgaccess/ PgAccess] for example) to manage database. This program could use the GDL2 (Gnustep Database Library). It could be a good exercise and demonstration of this very good library.
 
+[https://github.com/sequelpro/sequelpro SequelPro] - MySQL database management for Mac OS X (Objective-C). 
+* gnustep libraries are not complete enough to make Sequel pro work?
+
 == Development ==
 
 === Project Management app ===

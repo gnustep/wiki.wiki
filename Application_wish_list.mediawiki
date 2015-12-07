@@ -126,8 +126,9 @@ And other instant messengers.
 Seems to be a popular request :).
 
 * Work is on the way to bring [[SimpleWebKit]], a small WebKit compatible library up to working condition.  [[SimpleWebKit]] is part of the GNUstep project and can be found in the SVN.  This library will allow the creation of a simple web browser, such as [[Vespucci.app]].
-
 * The WebKit project has also offered their support to anyone who wishes to port WebKit to GNUstep, [http://lists.gnu.org/archive/html/discuss-gnustep/2007-03/msg00290.html see this e-mail].  This framework would allow the creation of a fully functional web browser.
+* [https://chromium.googlesource.com/chromium/src/+/master/docs/mac_build_instructions.md the OS X version of Chromium] (no porting in progress to my knowledge)
+* "Apple's version of WebKit on which a clone of Safari can be built"
 
 === Web services app ===
 A [http://www.karelia.com/watson/ Watson] / Sherlock clone would be useful to me.

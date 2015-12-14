@@ -30,7 +30,7 @@ cd ~/llvm
 rm -rf build
 mkdir build
 cd build
-cmake ..
+cmake -D CMAKE_BUILD_TYPE:STRING=Release ..    # If you don't choose Release, it defaults to Debug which takes lots more space
 make -j8   # 8=your number of build CPUs
 echo "export PATH=\$PATH:~/llvm/build/bin" >> ~/.bashrc
 echo "export CC=clang"  >> ~/.bashrc

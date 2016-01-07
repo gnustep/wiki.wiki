@@ -15,7 +15,7 @@ Installation can be easy or complex, depending on the system you use. If you enc
 * [http://svn.gna.org/svn/etoile/trunk/Etoile/INSTALL.Ubuntu GNUstep and Étoilé dependency list]
 * [[Building GNUstep with Clang]]
 * [http://artinamessage.wordpress.com/2013/06/03/gnustep-install-with-clang-blocks-and-grand-central-dispatch-gcd/ Building GNUstep with clang, blocks, and Grand Central Dispatch]
-* [Raspbian]
+* [[Raspbian Install| Raspbian Install]]
 
 == Using GNUstep ==
 

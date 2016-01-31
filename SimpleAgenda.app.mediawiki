@@ -15,12 +15,11 @@ SimpleAgenda requires the latest GNUstep stable release.|
 
 features =
 
-Check the project [http://coyote.octets.fr/simpleagenda/ homepage] for detailed features. |
+Check the project [https://github.com/poroussel/simpleagenda homepage] for detailed features. |
 
 maintainer = [mailto:p.o.roussel@free.fr Philippe Roussel] |
 
 relatedlinks =
-* [http://coyote.octets.fr/simpleagenda/ official homepage]
 * [http://sourceforge.net/projects/freeassociation/ libical homepage on sourceforge]
 
 [[Image:SimpleAgenda.png]] |

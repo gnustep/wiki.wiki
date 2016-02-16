@@ -289,5 +289,10 @@ An application to generate (automatically or by hand) crosswords. Candidates to 
 
 Tools to configure simple desktop settings such as
 * xrandr (gnustep needs arandr ported to it, preferably as a SystemPreferences.app module) 
-* pulseaudio
-* network-manager
+* sound management
+** [[VolumeControl.app]] already exists
+** porting pavucontrol as a system preferences module to the wishlist item for pulseaudio? pavucontrol handles device and volume selection for pulseaudio. (jcarthew on the mailing list [http://lists.gnu.org/archive/html/discuss-gnustep/2016-02/msg00031.html])
+* network management
+** nm-applet under the wishlist item for network-manager. We don't need to port the entirety of network-manager or pulseaudio, just the user facing frontends. (jcarthew on the mailing list [http://lists.gnu.org/archive/html/discuss-gnustep/2016-02/msg00031.html])
+** wicd?
+** another?

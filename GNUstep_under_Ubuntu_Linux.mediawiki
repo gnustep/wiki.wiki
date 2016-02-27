@@ -12,6 +12,7 @@ Reference manuals for GNUStep, including available APIs, etc, are available at h
 <pre>
 #!/bin/bash
 
+sudo dpkg --add-architecture i386
 sudo apt-get update
 sudo apt-get -y install build-essential git subversion ninja cmake libffi-dev libxml2-dev \
 libgnutls-dev libicu-dev libblocksruntime-dev libkqueue-dev libpthread-workqueue-dev autoconf libtool \

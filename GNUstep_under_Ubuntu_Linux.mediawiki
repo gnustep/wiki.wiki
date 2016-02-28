@@ -18,7 +18,7 @@ sudo apt-get -y install build-essential git subversion ninja cmake libffi-dev li
 libgnutls-dev libicu-dev libblocksruntime-dev libkqueue-dev libpthread-workqueue-dev autoconf libtool \
 libjpeg-dev libtiff-dev libffi-dev libcairo-dev libx11-dev:i386 libxt-dev libXft-dev
 
-sudo apt-get -y install python-dev libncurses5-dev doxygen swig
+sudo apt-get -y install python-dev libncurses5-dev doxygen swig libedit-dev
 
 
 cd ~

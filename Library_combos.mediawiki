@@ -3,19 +3,22 @@
 There are three libraries that can be linked to. The [[Objective-C runtime]], the [[Foundation]] implementation, and the [[AppKit]] implementation.
 
 Specifying which libraries to use is done with <code>./configure --with-library-combo=</code>objcruntime-foundation-applicationkit. Each of the three could have either the value <tt>gnu</tt> or <tt>apple</tt>, but not all of these are implemented.
+To use the GNUstep runtime for ObjectiveC-2 with all the latest cutting edge changes, you should specify the 'ng' (Next Generation) runtime library (which also implies use of a recent clang compiler) 
 
 The following options are supported:
 {|
 |-
 ! Runtime !! Foundation !! AppKit 
 |-
-| GNU || GNU || GNU
+| gnu || gnu || gnu
 |-
-| Apple || GNU || GNU
+| ng || gnu || gnu
 |-
-| Apple || Apple || GNU
+| apple || gnu || gnu
 |-
-| Apple || Apple || Apple
+| apple || apple || gnu
+|-
+| apple || apple || apple
 |}
 
-Of these, the first and last options are recommended (all GNU or all Apple). The default when building on Darwin and OS X is <tt>apple-apple-apple</tt>. Even when GNUstep apps use the all Apple option, GNUstep extensions are available to the app.
+Of these, the first two, and the last option are recommended (all GNU or all Apple). The default when building on Darwin and OS X is <tt>apple-apple-apple</tt>. Even when GNUstep apps use the all Apple option, GNUstep extensions are available to the app.

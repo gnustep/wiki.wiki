@@ -18,7 +18,7 @@ To send and receive the SOAP messages, DB uses the WebServices (GSWS) available 
 
 
 features = 
-* Reusable core library
+* Reusable core library (DataBasinKit)
 * Threadable core library
 * Session and User inspectors
 * connect via http or https

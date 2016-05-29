@@ -56,4 +56,3 @@ Installation can be easy or complex, depending on the system you use. If you enc
 * [http://www.cafepress.com/openlogic "Openlogic" GNUstep store] - A portion of these proceeds go to the FSF and GNUstep.
 * The GNUstep project does not sponsor or benefit from these items:
 ** [http://www.cafepress.com/gnustep "GNUstep" store]
-** [http://www.cafepress.com/opengnustep "OPENGNUstep" store]

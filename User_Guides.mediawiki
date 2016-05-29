@@ -30,7 +30,7 @@ Installation can be easy or complex, depending on the system you use. If you enc
 == Other Info ==
 
 * News and info:
-** [http://freshmeat.net/browse/806/?topic_id=806 Freshmeat]
+** [http://freecode.com/tags/objective-c Freshmeat] ->Freecode Effective 2014-06-18 Freecode is no longer being updated (content may be stale).
 ** [http://www.gnustep.wordpress.com/ GNUstep en español] - Noticias e información
 * Projects:
 ** [[:Category:Desktop Environments|Desktop Environments]]

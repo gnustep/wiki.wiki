@@ -1,6 +1,6 @@
 === Jun 19 2016  ===
 * '''Windows Installer update'''
-: ([http://www.gnustep.org/experience/Windows.html 0.35.0 Release])
+: ([http://www.gnustep.org/windows/installer.html 0.35.0 Release])
 
 === Apr 5 2015 ===
 

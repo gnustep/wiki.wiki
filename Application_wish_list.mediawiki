@@ -8,6 +8,7 @@ A desktop software (like [http://sourceforge.net/projects/pgaccess/ PgAccess] fo
 
 [https://github.com/sequelpro/sequelpro SequelPro] - MySQL database management for Mac OS X (Objective-C). 
 * gnustep libraries are not complete enough to make Sequel pro work?
+** They need help: https://github.com/sequelpro/sequelpro/issues/362
 
 == Development ==
 

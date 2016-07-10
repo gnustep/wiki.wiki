@@ -1,3 +1,8 @@
+=== July 09 2016 ===
+
+* '''[[GWorkspace]] release'''
+: Improved translations, improved threading in thumbnails and image inspectors
+
 === Jun 19 2016  ===
 * '''Windows Installer update'''
 : ([http://www.gnustep.org/windows/installer.html 0.35.0 Release])

@@ -3,7 +3,7 @@
 {{Application|
 shortdescription = EdenMath is a scientific calculator originally written for Mac OS X. |
 
-currentversion = [http://rburns.paiges.net/software/edenmath/files/EdenMath_GNUstep-1.1.1.tar.gz 1.1.1] |
+currentversion = [https://www.eskimo.com/~pburns/EdenMath/files/EdenMath_GNUstep-1.1.1.tar.gz 1.1.1] |
 
 releasedate = May 11, 2005 |
 
@@ -18,7 +18,10 @@ maintainer =
 * Chad Armstrong -- OSX Version  |
 
 relatedlinks = 
-* [http://rburns.paiges.net/software/edenmath/ GNUstep version]
+* [https://www.eskimo.com/~pburns/EdenMath/ GNUstep version]
+**[http://rburns.paiges.net/software/edenmath/ GNUstep version (old site, 404)]
+***[http://web.archive.org/web/20090502143556/http://rburns.paiges.net/software/edenmath GNUstep version (old site) archive from 2009]
+*** [http://rburns.paiges.net/software/edenmath/files/EdenMath_GNUstep-1.1.1.tar.gz Initial link to release (404)]
 * [http://www.edenwaith.com/products/edenmath/ OSX version] |
 
 category = [[Category:Science Applications]]

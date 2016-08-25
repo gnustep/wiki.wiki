@@ -1,13 +1,222 @@
  Objective-C under Ubuntu Linux
 
-== Compiling Everything from Scratch (Ubuntu 14.04, 15.04) ==
+== Compiling Everything from Scratch  ==
 
-The following script compiles and installs everything needed for Objective-C 2.0 from scratch.  The script uses clang and libobjc2 for all the awesome new features like ARC, blocks, etc.
-
-''(See below for Ubuntu 12.04 help.)
-''
+The following scripts compiles and installs everything needed for Objective-C 2.0 from scratch.  The script uses clang and libobjc2 for all the awesome new features like ARC, blocks, etc.
 
 Reference manuals for GNUStep, including available APIs, etc, are available at http://www.gnustep.org/developers/documentation.html
+
+
+=== 16.04 ===
+
+In addition to building everything, this script also provides the ability to build the most recent version of four apps: Project Center, Gorm, GWorkspace, and System Preferences.  
+
+<pre>
+#!/bin/bash
+
+# Set colors
+GREEN=`tput setaf 2`
+NC=`tput sgr0` # No Color
+
+# Set to true to also build and install apps
+APPS=true
+
+# Set to true to pause after each build to verify successful build and installation
+PROMPT=true
+
+# Install Requirements
+sudo apt update
+
+# compare to dependencies on scripts
+echo -e "\n\n${GREEN}Installing dependencies...${NC}"
+sudo apt -y install clang git ninja cmake libffi-dev libxml2-dev \
+libgnutls-dev libicu-dev libblocksruntime-dev libkqueue-dev libpthread-workqueue-dev autoconf libtool \
+libjpeg-dev libtiff-dev libffi-dev libcairo-dev libx11-dev:i386 libxt-dev libxft-dev
+
+# Create build directory
+mkdir GNUstep-build
+cd GNUstep-build
+
+# Set clang as compiler
+export CC=clang
+export CXX=clang++
+
+# Checkout sources
+echo -e "\n\n${GREEN}Checking out sources...${NC}"
+git clone https://github.com/nickhutchinson/libdispatch.git
+git clone https://github.com/gnustep/libobjc2.git
+git clone https://github.com/gnustep/make
+git clone https://github.com/gnustep/base.git
+git clone https://github.com/gnustep/gui.git
+git clone https://github.com/gnustep/back.git
+
+if [ "$APPS" = true ] ; then
+  git clone https://github.com/gnustep/projectcenter.git
+  git clone https://github.com/gnustep/gorm.git
+  git clone https://github.com/gnustep/gworkspace.git
+ 	curl -O ftp://ftp.gnustep.org/pub/gnustep/usr-apps/SystemPreferences-1.2.0.tar.gz
+  tar xvzf SystemPreferences-1.2.0.tar.gz
+fi
+
+if [ "$PROMPT" = true ] ; then
+  echo -e "\n\n"
+  read -p "${GREEN}Press enter to continue...${NC}"
+fi
+
+# Build GNUstep make first time
+echo -e "\n\n"
+echo -e "${GREEN}Building GNUstep-make for the first time...${NC}"
+cd make
+./configure --enable-debug-by-default --with-layout=gnustep --enable-objc-nonfragile-abi --enable-objc-arc
+make -j8
+sudo -E make install
+
+. /usr/GNUstep/System/Library/Makefiles/GNUstep.sh
+echo ". /usr/GNUstep/System/Library/Makefiles/GNUstep.sh" >> ~/.bashrc
+
+if [ "$PROMPT" = true ] ; then
+  echo -e "\n\n"
+  read -p "${GREEN}Press enter to continue...${NC}"
+fi
+
+# Build libdispatch
+echo -e "\n\n"
+echo -e "${GREEN}Building libdispatch...${NC}"
+cd ../libdispatch
+rm -rf build
+mkdir build && cd build
+../configure  --prefix=/usr
+make
+sudo make install
+sudo ldconfig
+
+if [ "$PROMPT" = true ] ; then
+  echo -e "\n\n"
+  read -p "${GREEN}Press enter to continue...${NC}"
+fi
+
+# Build libobjc2
+echo -e "\n\n"
+echo -e "${GREEN}Building libobjc2...${NC}"
+cd ../../libobjc2
+mkdir build && cd build
+cmake ../ -DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clang -DCMAKE_ASM_COMPILER=clang -DCMAKE_ASM_FLAGS=-c -DTESTS=OFF
+cmake --build .
+sudo -E make install
+sudo ldconfig
+
+export LDFLAGS=-ldispatch
+
+if [ "$PROMPT" = true ] ; then
+  echo -e "\n\n"
+  read -p "${GREEN}Press enter to continue...${NC}"
+fi
+
+OBJCFLAGS="-fblocks -fobjc-nonfragile-abi"
+
+# Build GNUstep make second time
+echo -e "\n\n"
+echo -e "${GREEN}Building GNUstep-make for the second time...${NC}"
+cd ../../make
+./configure --enable-debug-by-default --with-layout=gnustep --enable-objc-nonfragile-abi --enable-objc-arc
+make -j8
+sudo -E make install
+
+. /usr/GNUstep/System/Library/Makefiles/GNUstep.sh
+
+if [ "$PROMPT" = true ] ; then
+  echo -e "\n\n"
+  read -p "${GREEN}Press enter to continue...${NC}"
+fi
+
+# Build GNUstep base
+echo -e "\n\n"
+echo -e "${GREEN}Building GNUstep-base...${NC}"
+cd ../base/
+./configure
+make -j8
+sudo -E make install
+
+if [ "$PROMPT" = true ] ; then
+  echo -e "\n\n"
+  read -p "${GREEN}Press enter to continue...${NC}"
+fi
+
+# Build GNUstep GUI
+echo -e "\n\n"
+echo -e "${GREEN} Building GNUstep-gui...${NC}"
+cd ../gui
+./configure
+make -j8
+sudo -E make install
+
+if [ "$PROMPT" = true ] ; then
+  echo -e "\n\n"
+  read -p "${GREEN}Press enter to continue...${NC}"
+fi
+
+# Build GNUstep back
+echo -e "\n\n"
+echo -e "${GREEN}Building GNUstep-back...${NC}"
+cd ../back
+./configure
+make -j8
+sudo -E make install
+
+if [ "$PROMPT" = true ] ; then
+  echo -e "\n\n"
+  read -p "${GREEN}Press enter to continue...${NC}"
+fi
+
+source ~/.bashrc
+
+if [ "$APPS" = true ] ; then
+  echo -e "${GREEN}Building ProjectCenter...${NC}"
+  cd ../projectcenter/
+  make -j8
+  sudo -E make install
+
+  if [ "$PROMPT" = true ] ; then
+    echo -e "\n\n"
+    read -p "${GREEN}Press enter to continue...${NC}"
+  fi
+
+  echo -e "${GREEN}Building Gorm...${NC}"
+  cd ../gorm/
+  make -j8
+  sudo -E make install
+
+  if [ "$PROMPT" = true ] ; then
+    echo -e "\n\n"
+    read -p "${GREEN}Press enter to continue...${NC}"
+  fi
+
+  echo -e "\n\n"
+  echo -e "${GREEN}Building GWorkspace...${NC}"
+  cd ../gworkspace/
+  ./configure
+  make -j8
+  sudo -E make install
+
+  if [ "$PROMPT" = true ] ; then
+    echo -e "\n\n"
+    read -p "${GREEN}Press enter to continue...${NC}"
+  fi
+
+  echo -e "\n\n"
+  echo -e "${GREEN}Building SystemPreferences...${NC}"
+  cd ../SystemPreferences-1.2.0/
+  make -j8
+  sudo -E make install
+
+fi
+
+echo -e "\n\n"
+echo -e "${GREEN}Install is done. Open a new terminal or type source ~/.bashrc to use.${NC}"
+</pre>
+
+
+=== 14.04 & 15.04 ===
 
 <pre>
 #!/bin/bash
@@ -92,7 +301,41 @@ sudo -E make install
 echo "Install is done. Open a new terminal or type source ~/.bashrc"
 </pre>
 
-=== Test Code ===
+
+=== 12.04 ===
+
+This uses the same as the 14.04 & 15.04 except there are some additional requirements.
+
+On Ubuntu 12.04, the default installed version of CMake is 2.8.7 but you need 2.8.8 or later to compile LLVM.  And the default installed version of GCC and G++ is 4.6 but you need 4.8 or later to compile LLVM.
+
+For CMake, the solution is to download and compile CMake yourself.  Use the existing CMake 2.8.7 and then replace it:
+
+# Download the latest CMake version from the CMake web site (http://www.cmake.org/cmake/resources/software.html), and uncompress it in a folder.
+# Create a _build directory in the CMake sources folder. 
+# From the _build directory, run the following commands to build and install CMake from sources:
+
+<pre>
+cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr
+make
+cpack -G DEB
+sudo apt-get remove cmake cmake-data
+sudo dpkg -i cmake*.deb
+</pre>
+
+To get GCC and G++ 4.8, do the following:
+
+<pre>
+sudo add-apt-repository ppa:ubuntu-toolchain-r/test
+sudo apt-get update
+sudo apt-get install gcc-4.8 g++-4.8
+sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.8 50
+sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.8 50
+</pre>
+
+Now run the 14.04 & 15.04 script.
+
+
+== Test Code ==
 
 The following is some Objective-C source code from the internet.  
 It demonstrates blocks, Grand Central Dispatch, and the use of GNUStep GUI.
@@ -236,33 +479,3 @@ openapp ./GUITest.app
 
 General Note: When compiling your own code, it is generally good to tell clang both the family and version of the runtime: -fobjc-runtime=gnustep-1.8.1
 (The current version number can be had by looking at the latest ANNOUNCE filename in https://github.com/gnustep/libobjc2 (e.g., ANNOUNCE.1.8.1))
-
-<b>Ubuntu 12.04 Help</b>
-
-On Ubuntu 12.04, the default installed version of CMake is 2.8.7 but you need 2.8.8 or later to compile LLVM.  And the default installed version of GCC and G++ is 4.6 but you need 4.8 or later to compile LLVM.
-
-For CMake, the solution is to download and compile CMake yourself.  Use the existing CMake 2.8.7 and then replace it:
-
-# Download the latest CMake version from the CMake web site (http://www.cmake.org/cmake/resources/software.html), and uncompress it in a folder.
-# Create a _build directory in the CMake sources folder. 
-# From the _build directory, run the following commands to build and install CMake from sources:
-
-<pre>
-cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr
-make
-cpack -G DEB
-sudo apt-get remove cmake cmake-data
-sudo dpkg -i cmake*.deb
-</pre>
-
-To get GCC and G++ 4.8, do the following:
-
-<pre>
-sudo add-apt-repository ppa:ubuntu-toolchain-r/test
-sudo apt-get update
-sudo apt-get install gcc-4.8 g++-4.8
-sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.8 50
-sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.8 50
-</pre>
-
-You should be good to go.

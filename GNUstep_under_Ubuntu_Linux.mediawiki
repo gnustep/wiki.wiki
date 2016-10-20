@@ -7,7 +7,7 @@ The following scripts compiles and installs everything needed for Objective-C 2.
 Reference manuals for GNUStep, including available APIs, etc, are available at http://www.gnustep.org/developers/documentation.html
 
 
-=== 16.04 ===
+=== 16.04 & 16.10===
 
 In addition to building everything, this script also provides the ability to build the most recent version of four apps: Project Center, Gorm, GWorkspace, and System Preferences.  
 
@@ -38,7 +38,7 @@ sudo apt update
 
 echo -e "\n\n${GREEN}Installing dependencies...${NC}"
 sudo apt -y install clang git ninja cmake libffi-dev libxml2-dev \
-libgnutls-dev libicu-dev libblocksruntime-dev libkqueue-dev libpthread-workqueue-dev autoconf libtool \
+libgnutls28-dev libicu-dev libblocksruntime-dev libkqueue-dev libpthread-workqueue-dev autoconf libtool \
 libjpeg-dev libtiff-dev libffi-dev libcairo-dev libx11-dev:i386 libxt-dev libxft-dev
 
 if [ "$APPS" = true ] ; then

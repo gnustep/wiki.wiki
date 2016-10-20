@@ -14,6 +14,15 @@ In addition to building everything, this script also provides the ability to bui
 <pre>
 #!/bin/bash
 
+# Show prompt function
+function showPrompt()
+{
+  if [ "$PROMPT" = true ] ; then
+    echo -e "\n\n"
+    read -p "${GREEN}Press enter to continue...${NC}"
+  fi
+}
+
 # Set colors
 GREEN=`tput setaf 2`
 NC=`tput sgr0` # No Color
@@ -27,11 +36,14 @@ PROMPT=true
 # Install Requirements
 sudo apt update
 
-# compare to dependencies on scripts
 echo -e "\n\n${GREEN}Installing dependencies...${NC}"
 sudo apt -y install clang git ninja cmake libffi-dev libxml2-dev \
 libgnutls-dev libicu-dev libblocksruntime-dev libkqueue-dev libpthread-workqueue-dev autoconf libtool \
 libjpeg-dev libtiff-dev libffi-dev libcairo-dev libx11-dev:i386 libxt-dev libxft-dev
+
+if [ "$APPS" = true ] ; then
+  sudo apt -y install curl
+fi
 
 # Create build directory
 mkdir GNUstep-build
@@ -58,10 +70,7 @@ if [ "$APPS" = true ] ; then
   tar xvzf SystemPreferences-1.2.0.tar.gz
 fi
 
-if [ "$PROMPT" = true ] ; then
-  echo -e "\n\n"
-  read -p "${GREEN}Press enter to continue...${NC}"
-fi
+showPrompt
 
 # Build GNUstep make first time
 echo -e "\n\n"
@@ -74,45 +83,37 @@ sudo -E make install
 . /usr/GNUstep/System/Library/Makefiles/GNUstep.sh
 echo ". /usr/GNUstep/System/Library/Makefiles/GNUstep.sh" >> ~/.bashrc
 
-if [ "$PROMPT" = true ] ; then
-  echo -e "\n\n"
-  read -p "${GREEN}Press enter to continue...${NC}"
-fi
+showPrompt
 
 # Build libdispatch
 echo -e "\n\n"
 echo -e "${GREEN}Building libdispatch...${NC}"
 cd ../libdispatch
-rm -rf build
+rm -Rf build
 mkdir build && cd build
 ../configure  --prefix=/usr
 make
 sudo make install
 sudo ldconfig
 
-if [ "$PROMPT" = true ] ; then
-  echo -e "\n\n"
-  read -p "${GREEN}Press enter to continue...${NC}"
-fi
+showPrompt
 
 # Build libobjc2
 echo -e "\n\n"
 echo -e "${GREEN}Building libobjc2...${NC}"
 cd ../../libobjc2
+rm -Rf build
 mkdir build && cd build
-cmake ../ -DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clang -DCMAKE_ASM_COMPILER=clang -DCMAKE_ASM_FLAGS=-c -DTESTS=OFF
+cmake ../ -DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clang -DCMAKE_ASM_COMPILER=clang -DTESTS=OFF
 cmake --build .
 sudo -E make install
 sudo ldconfig
 
 export LDFLAGS=-ldispatch
 
-if [ "$PROMPT" = true ] ; then
-  echo -e "\n\n"
-  read -p "${GREEN}Press enter to continue...${NC}"
-fi
+showPrompt
 
-OBJCFLAGS="-fblocks -fobjc-nonfragile-abi"
+OBJCFLAGS="-fblocks -fobjc-runtime=gnustep-1.8.1"
 
 # Build GNUstep make second time
 echo -e "\n\n"
@@ -124,10 +125,7 @@ sudo -E make install
 
 . /usr/GNUstep/System/Library/Makefiles/GNUstep.sh
 
-if [ "$PROMPT" = true ] ; then
-  echo -e "\n\n"
-  read -p "${GREEN}Press enter to continue...${NC}"
-fi
+showPrompt
 
 # Build GNUstep base
 echo -e "\n\n"
@@ -137,10 +135,7 @@ cd ../base/
 make -j8
 sudo -E make install
 
-if [ "$PROMPT" = true ] ; then
-  echo -e "\n\n"
-  read -p "${GREEN}Press enter to continue...${NC}"
-fi
+showPrompt
 
 # Build GNUstep GUI
 echo -e "\n\n"
@@ -150,10 +145,7 @@ cd ../gui
 make -j8
 sudo -E make install
 
-if [ "$PROMPT" = true ] ; then
-  echo -e "\n\n"
-  read -p "${GREEN}Press enter to continue...${NC}"
-fi
+showPrompt
 
 # Build GNUstep back
 echo -e "\n\n"
@@ -163,12 +155,9 @@ cd ../back
 make -j8
 sudo -E make install
 
-if [ "$PROMPT" = true ] ; then
-  echo -e "\n\n"
-  read -p "${GREEN}Press enter to continue...${NC}"
-fi
+showPrompt
 
-source ~/.bashrc
+. /usr/GNUstep/System/Library/Makefiles/GNUstep.sh
 
 if [ "$APPS" = true ] ; then
   echo -e "${GREEN}Building ProjectCenter...${NC}"
@@ -176,20 +165,14 @@ if [ "$APPS" = true ] ; then
   make -j8
   sudo -E make install
 
-  if [ "$PROMPT" = true ] ; then
-    echo -e "\n\n"
-    read -p "${GREEN}Press enter to continue...${NC}"
-  fi
+  showPrompt
 
   echo -e "${GREEN}Building Gorm...${NC}"
   cd ../gorm/
   make -j8
   sudo -E make install
 
-  if [ "$PROMPT" = true ] ; then
-    echo -e "\n\n"
-    read -p "${GREEN}Press enter to continue...${NC}"
-  fi
+  showPrompt
 
   echo -e "\n\n"
   echo -e "${GREEN}Building GWorkspace...${NC}"
@@ -198,10 +181,7 @@ if [ "$APPS" = true ] ; then
   make -j8
   sudo -E make install
 
-  if [ "$PROMPT" = true ] ; then
-    echo -e "\n\n"
-    read -p "${GREEN}Press enter to continue...${NC}"
-  fi
+  showPrompt
 
   echo -e "\n\n"
   echo -e "${GREEN}Building SystemPreferences...${NC}"
@@ -212,9 +192,8 @@ if [ "$APPS" = true ] ; then
 fi
 
 echo -e "\n\n"
-echo -e "${GREEN}Install is done. Open a new terminal or type source ~/.bashrc to use.${NC}"
+echo -e "${GREEN}Install is done. Open a new terminal to start using.${NC}"
 </pre>
-
 
 === 14.04 & 15.04 ===
 

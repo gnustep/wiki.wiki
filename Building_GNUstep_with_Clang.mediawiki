@@ -1,6 +1,6 @@
 1) Build using the instructions here: http://clang.llvm.org/get_started.html
 
-2) Once that's done, download the latest version of Hans Boehm's garbage collector here: http://www.hpl.hp.com/personal/Hans_Boehm/gc/
+2) Once that's done, download the latest version of Hans Boehm's garbage collector here: http://www.hboehm.info/gc/
 
 3) Untar, Build and install boehm-gc.... it should be gc-7.1.tar.gz
     build it with clang like so:

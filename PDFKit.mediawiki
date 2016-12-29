@@ -12,6 +12,7 @@ Please note that since it is based on xpdf, it incorporates  dual licensed GPLv2
 It is used by [[GWorkspace.app]] for the PDF content inspector.
 |
 maintainer = * GNUstep Application Team |
-relatedlinks = [http://www.foolabs.com/xpdf xpdf] |
+relatedlinks = * [http://gap.nongnu.org/pdfkit/index.html Offical Page]
+* [http://www.foolabs.com/xpdf xpdf] |
 category = [[Category:Graphics Frameworks]] 
 }}

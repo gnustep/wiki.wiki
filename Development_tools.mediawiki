@@ -45,6 +45,8 @@ GNUstep is blessed with a number of unit test frameworks:
 
 * [http://www.sente.ch/ Sen:te] have provided a unit testing environment called [http://www.sente.ch/software/ocunit/ OCUnit] which apparently works under GNUstep, although there are comments in the mailing lists about difficulty getting it working.
 
+* Perhaps [[ObjcUnit]] is also relevant? --[[User:Svetlana|svetlana]] 01:26, 16 January 2017 (CET)
+
 ----
 
 See also:

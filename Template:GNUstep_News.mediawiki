@@ -1,3 +1,8 @@
+=== April 09 2017 ===
+
+* '''[[PDFKit]] release'''
+: 1.0.1 release with fixes in the Obj-C C++ bridge
+
 === December 29 2016 ===
 
 * '''[[PDFKit]] release'''

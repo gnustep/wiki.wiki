@@ -53,10 +53,10 @@ make install
 </pre>
 
 == Backend Library ==
-The most stable GNUstep [[backend]] currently is the one dependent on libart, but is no longer actively developed.  The libcairo has become the official backend but is still unstable.
+The most stable GNUstep [[backend]] currently is the one dependent on cairo. The libart backend is no longer actively developed. You may want to try one of the different backends by using the configure option "--enable-graphics=" with either art, xlib, opal or cairo as parameter.
 <pre>
 cd core/back
-./configure --enable-graphics=cairo   #for standard backend leave this line out
+./configure
 make
 make install
 </pre>

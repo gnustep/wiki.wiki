@@ -1,3 +1,14 @@
+=== April 22 2017 ===
+
+* '''GNUstep [[Make]]  2.7.0 stable release'''
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-make-2.7.0.tar.gz Download Make])
+* '''GNUstep [[Base]]  1.25.0 stable release'''
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-base-1.25.0.tar.gz Download Base])
+* '''GNUstep [[Gui]]  0.25.1 stable release'''
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-gui-0.25.1.tar.gz Download Gui])
+* '''GNUstep [[Back]]  0.25.1 stable release'''
+: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-back-0.25.1.tar.gz Download Back])
+
 === April 09 2017 ===
 
 * '''[[PDFKit]] release'''

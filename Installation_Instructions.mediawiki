@@ -1,15 +1,5 @@
 It is often reported that users find GNUstep difficult to install. This may be a result of lacking information.
 
-== Generic installation instructions ==
-To install a standard configuration you need only 3 steps:
-# Download the package "GNUstep [[Startup]]" (i. e. the current stable version gnustep-startup-0.18.3.tar.bz) from the download page (http://wwwmain.gnustep.org/resources/downloads.php). Unpack it into a directory of your choice.
-# cd into that directory. To build and install, type: <tt>sudo ./InstallGNUstep</tt>
-# add the following line to your ~/.bashrc: <tt>. /usr/GNUstep/System/Library/Makefiles/GNUstep.sh</tt>
-
-This is all.
-
-GNUstep Applications and additional libs can be installed via <tt>sudo make install</tt>.
-
 == Platform specific installation information ==
 For information on how to install [[Dependencies]] or even GNUstep itself with your native packaging system, or about installation on exotic systems (like [[Windows]]), see
 <big>[[Platform compatibility]]</big>!

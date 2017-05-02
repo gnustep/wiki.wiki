@@ -2,11 +2,11 @@
 {{Application|
 shortdescription = Cenon is a vector graphics tool for GNUstep. It is built upon a modular graphical core, and offers a variety of applications beyond desktop publishing. |
 
-currentversion = [http://www.vhf-group.com/vhfInterservice/download/source/Cenon-3.83.tar.bz2 3.83] |
+currentversion = [http://www.cenon.zone/download/source/Cenon-4.0.2.tar.bz2 4.02] |
 
-releasedate = Dec 18, 2006 |
+releasedate = Oct 29, 2016 |
 
-license = Unknown |
+license = vhf Public License |
 
 overview =  |
 

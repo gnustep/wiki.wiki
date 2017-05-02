@@ -2,7 +2,7 @@
 
 {{Application|
 
-shortdescription = VolumeControl is a GNUstep program for adjusting the audio mixer on systems that use the OSS API. |
+shortdescription = VolumeControl is a GNUstep program for adjusting the audio mixer. |
 
 currentversion = [https://github.com/alexmyczko/VolumeControl.app/archive/0.6.tar.gz 0.6] |
 

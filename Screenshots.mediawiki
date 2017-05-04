@@ -12,6 +12,8 @@ Image:Projectcenter-060.png|[[ProjectCenter]]
 Image:SimpleAgenda.png|[[SimpleAgenda.app]]
 Image:EmacsApp.png|[[Emacs.app]]
 Image:Databasin_01_debian.png|[[DataBasin.app]]
+Image:Chess.png|[[Chess.app]]
+Image:TextEdit.png|[[TextEdit.app]]
 </gallery>
 
 === GNUstep on Windows ===

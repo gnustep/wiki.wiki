@@ -14,6 +14,7 @@ Image:EmacsApp.png|[[Emacs.app]]
 Image:Databasin_01_debian.png|[[DataBasin.app]]
 Image:chess.png|[[Chess.app]]
 Image:textedit.png|[[TextEdit.app]]
+Image:fontmanager.png|[[FontManager.app]]
 </gallery>
 
 === GNUstep on Windows ===

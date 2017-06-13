@@ -11,6 +11,8 @@ Reference manuals for GNUStep, including available APIs, etc, are available at h
 
 In addition to building everything, this script also provides the ability to build the most recent version of four apps: Project Center, Gorm, GWorkspace, and System Preferences.  
 
+'''NOTE: there is a bug that causes a crash when launch apps. It seems to be due to a recent change in the code. It is being investigated.'''
+
 <pre>
 #!/bin/bash
 

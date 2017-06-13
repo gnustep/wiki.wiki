@@ -6,6 +6,10 @@ The following scripts compiles and installs everything needed for Objective-C 2.
 
 Reference manuals for GNUStep, including available APIs, etc, are available at http://www.gnustep.org/developers/documentation.html
 
+NOTE: Unless you have a need for the above features, its recommended to install from the default repos as often the scripts below have issues.
+
+<pre>sudo apt install gnustep</pre>
+
 
 === 16.04, 16.10, & 17.04===
 
@@ -313,7 +317,6 @@ sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.8 50
 </pre>
 
 Now run the 14.04 & 15.04 script.
-
 
 == Test Code ==
 

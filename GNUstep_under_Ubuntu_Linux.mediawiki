@@ -15,8 +15,6 @@ NOTE: Unless you have a need for the above features, its recommended to install 
 
 In addition to building everything, this script also provides the ability to build the most recent version of four apps: Project Center, Gorm, GWorkspace, and System Preferences.  
 
-'''NOTE: there is a bug that causes a crash when launch apps. It seems to be due to a recent change in the code. It is being investigated.'''
-
 <pre>
 #!/bin/bash
 
@@ -81,7 +79,7 @@ showPrompt
 echo -e "\n\n"
 echo -e "${GREEN}Building GNUstep-make for the first time...${NC}"
 cd tools-make
-git checkout `git rev-list -1 --first-parent --before=2017-04-06 master`
+git checkout `git rev-list -1 --first-parent --before=2017-04-06 master` # fixes segfault, should probably be looked at.
 ./configure --enable-debug-by-default --with-layout=gnustep --enable-objc-nonfragile-abi --enable-objc-arc
 make -j8
 sudo -E make install

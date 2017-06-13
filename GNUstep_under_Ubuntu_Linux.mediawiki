@@ -81,6 +81,7 @@ showPrompt
 echo -e "\n\n"
 echo -e "${GREEN}Building GNUstep-make for the first time...${NC}"
 cd tools-make
+git checkout `git rev-list -1 --first-parent --before=2017-04-06 master`
 ./configure --enable-debug-by-default --with-layout=gnustep --enable-objc-nonfragile-abi --enable-objc-arc
 make -j8
 sudo -E make install

@@ -2,7 +2,7 @@
 {{Application|
 shortdescription = A PDF reader. |
 
-currentversion = [http://download.gna.org/gsimageapps/Vindaloo/Vindaloo-0.2.tar.gz 0.2] |
+currentversion = [http://web.archive.org/web/20140529223053/download.gna.org/gsimageapps/Vindaloo/Vindaloo-0.2.tar.gz 0.2] |
 
 releasedate = July 20, 2005 |
 

@@ -43,6 +43,7 @@ Bugs reported by Fred Kiefer:
 
 ===Future===
 Future versions are planned, help is welcome and needed that gnustep-make,base,gui,back in Debian packages are updated to the latest tarball releases.
+It's about time for a new version... work has started. I'd like to have Emacs.app, Chess.app, and TextEdit.app updated... feedback and discussion, preferably on the official #gnustep irc channel.
 
 == ALT Linux GNUstep starterkit ==
 * Blame: Michael Shigorin, Eugene Rostovtsev, Aleksey Novodvorsky of [http://en.altlinux.org/ALT_Linux_Team ALT Linux Team]

@@ -11,7 +11,7 @@ license = GPL 2.0 |
 overview = [[Image:Gnumail.jpg|300px|thumb|GNUMail]]
 The current version of GNUMail.app is already quite stable and rich in functionalities and will work well for a day-to-day MUA use. |
 
-features = Please check the project's [http://home.gna.org/gnustep-nonfsf/gnumail.html homepage (fork)] for a complete feature overview.
+features = Please check the project's [http://www.nongnu.org/gnustep-nonfsf/gnumail/index.html homepage (fork)] for a complete feature overview.
 
 GNUMail also uses an extensive number of bundles, some which are more mature than others. These can be disabled simply by either removing or changing their names such as 
 mv /usr/lib/GNUstep/ApplicationSupport/GNUMail/PGP.bundle/ ./PGP.bundle.hide

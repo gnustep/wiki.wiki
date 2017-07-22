@@ -2,7 +2,7 @@
 {{Application|
 shortdescription = GNUMail is the official GNUstep mail application and a clone of NeXT's Mail.app. This is a fork of the original project that has several years without activity. |
 
-currentversion = [http://download.gna.org/gnustep-nonfsf/GNUMail-1.2.2.tar.gz 1.2.2] |
+currentversion = [http://savannah.nongnu.org/download/gnustep-nonfsf/GNUMail-1.2.2.tar.gz 1.2.2] |
 
 releasedate = October 26, 2014 |
 
@@ -27,11 +27,11 @@ Account preferences are stored in ~/GNUstep/Defaults/.GNUstepDefaults
 maintainer = 
 * Original author [mailto:ludovic@sophos.ca Ludovic Marcotte] 
 * [mailto:german@xelalug.org Germán A. Arias]
-* [mailto:riccardo.mottola@libero.it Riccardo Mottola]|
+* [mailto:rm@gnu.org Riccardo Mottola]|
 
 relatedlinks = 
+* [http://www.nongnu.org/gnustep-nonfsf/gnumail/index.html GNUMail's fork website]
 * [http://www.collaboration-world.com/gnumail/ GNUMail's Official Web Site (currently unavailable)]
-* [http://home.gna.org/gnustep-nonfsf/gnumail.html GNUMail's fork website]
 * [[Pantomime]] |
 
 category = [[Category:Mail Applications]]

@@ -1,7 +1,7 @@
 There are several efforts to create Live CDs of GNUstep
 
 ==GNUSTEP live CD==
-of Gürkan Myczko, [http://www.aiei.ch/gnustep/ Version 2.0] released on December 10, 2009
+of Alex Myczko, [http://www.aiei.ch/gnustep/ Version 2.5] released on July 25, 2017
 
 ===Supported architectures===
 * i686

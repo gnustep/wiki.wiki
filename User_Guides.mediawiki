@@ -38,7 +38,7 @@ Installation can be easy or complex, depending on the system you use. If you enc
 *** [http://www.etoile-project.org/ Étoilé] - GNUstep based user environment
 *** [http://www.nongnu.org/gap/ GAP] - GNUstep Application Project
 ** Live CDs
-*** [http://io.debian.net/~tar/gnustep/ GNUstep Live CD Project] - based on Debian
+*** [http://livecd.gnustep.org/ GNUSTEP Live CD] - based on Debian
 *** ALT Linux based (i586/x86_64, BIOS/UEFI, considerable number of GNUstep/Étoilé apps):
 **** [http://en.altlinux.org/Starterkits/gnustep GNUstep starterkit] - updated quarterly (as of June 2014) using stable package branch
 **** [http://en.altlinux.org/Regular#experimental Regular GNUstep] - updated [http://nightly.altlinux.org/sisyphus/flavours/gnustep/ weekly] using unstable development branch

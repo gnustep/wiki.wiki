@@ -11,7 +11,7 @@ The GnomeTheme has recently been renamed Gtk.theme since it really is a Gtk them
 
 http://svn.gna.org/svn/gnustep/plugins/themes/Gtk
 
-WinUXTheme is the theme for Windows. You can active this on installation or with [[SystemPreferences.app]].
+WinUXTheme is the theme for Windows. You can activate this on installation or with [[SystemPreferences.app]].
 
 == Gap Themes ==
 You find more at [http://www.nongnu.org/gap/themes/index.html GAP].

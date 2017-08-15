@@ -279,10 +279,7 @@ Perhaps the CoreFoundation bits could be handled by [http://developer.apple.com/
 == Games ==
 
 === Chess ===
-[[Chess.app]] exists, but not as a FICS (freechess.org) client. 
-* Port [http://www.gnu.org/software/xboard/ xboard]?
-* Port [https://github.com/raptor-fics-interface/raptor Raptor Cocoa version]?
-* Perhaps a challenge is to have each user and each fics channel in a separate tab or window, which none of the existing clients provide ''at all''...
+[[Chess.app]] exists, but not as a FICS (freechess.org) client.  Port [http://www.gnu.org/software/xboard/ xboard]? Port [https://github.com/raptor-fics-interface/raptor Raptor Cocoa version]? Perhaps a challenge is to have each user and each fics channel in a separate tab or window, which none of the existing clients provide ''at all''...
 
 === Crosswords ===
 An application to generate (automatically or by hand) crosswords. Candidates to port from (review?):

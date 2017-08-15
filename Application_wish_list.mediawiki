@@ -1,4 +1,6 @@
-What applications do you want for GNUstep? Please check the [[:Category:Applications|list of applications]] before adding.
+What applications do you want for GNUstep? Please check the [[:Category:Applications|list of applications]] before adding. 
+
+'''To get started developing an app, please see the [[Developer Guides]].'''
 
 == Database ==
 

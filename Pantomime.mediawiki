@@ -11,7 +11,7 @@ overview = Pantomime provides a set of Objective-C classes that model a mail sys
 
 Pantomime is almost entirely written in Objective-C. The C language is only used where performance is critical. Pantomime uses a little bit of ELM code.
 
-Pantomime is used in the project [[GNUMail]] and [[LuserNET]]. It has been included since the release 0.7.0pre2 of GNUMail.app. |
+Pantomime is used in the project [[GNUMail]] and [[LuserNET.app]]. It has been included since the release 0.7.0pre2 of GNUMail.app. |
 
 features =
 * A full MIME encoder and decoder

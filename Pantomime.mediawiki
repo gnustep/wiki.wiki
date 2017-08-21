@@ -1,9 +1,9 @@
 {{Framework|
 shortdescription = The Pantomime framework supports the major mail protocols: POP3, IMAP, and SMTP. |
 
-currentversion = [http://download.gna.org/gnustep-nonfsf/Pantomime-1.2.2.tar.gz 1.2.2)] |
+currentversion = [http://download.savannah.nongnu.org/releases/gnustep-nonfsf/Pantomime-1.2.3.tar.gz 1.2.3)] |
 
-releasedate = October 12, 2014 |
+releasedate = August 21, 2017 |
 
 license = LGPL2.1 |
 
@@ -11,7 +11,7 @@ overview = Pantomime provides a set of Objective-C classes that model a mail sys
 
 Pantomime is almost entirely written in Objective-C. The C language is only used where performance is critical. Pantomime uses a little bit of ELM code.
 
-Pantomime is used in the project [[GNUMail]]. It has been included since the release 0.7.0pre2 of GNUMail.app. |
+Pantomime is used in the project [[GNUMail]] and [[LuserNET]]. It has been included since the release 0.7.0pre2 of GNUMail.app. |
 
 features =
 * A full MIME encoder and decoder

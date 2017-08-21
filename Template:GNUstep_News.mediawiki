@@ -1,3 +1,7 @@
+=== Aug 21 2017 ===
+* '''[[GNUMail]] [[Pantomime]] 1.2.3 release'''
+: Bug fixes, speed improvements, code clean-up, some old GS specific patches removed, new home
+
 === Aug 02 2017 ===
 * '''[[Terminal.app]] version 0.9.9'''
 :Tabs support, improved localizations (French, Italian), white on black display fixes. Other code and make files improvements and fixes. 

@@ -24,14 +24,12 @@ If you add a site to this list, please shortly specify the audience of the site,
 
 * English [LinuxFormat|http://www.linuxformat.co.uk]
 * French [Da Linux French Page|http://linuxfr.org]
-* German [Symlink|http://www.symlink.ch]
 * German [ProLinux|http://www.prolinux.de]
 * German [MacTechNews|http://www.mactechnews.de/]
 * German [MacNews.de|http://www.macnews.de/]
 * German [OnlinePC|http://www.onlinepc.ch] redaktion@onlinepc.ch
 * German [Heise|http://www.heise.de]
 * German [Easylinux|http://www.easylinux.de]
-* German [Proglinux|http://www.proglinux.de/]
 * Japanese [Slashdot|http://slashdot.jp/]
 * Hong Kong [http://www.linux.org.hk]
 * South Africa [http://www.tectonic.co.za/]

@@ -12,8 +12,6 @@ If you add a site to this list, please shortly specify the audience of the site,
 * [http://www.lwn.net LWN] - Linux Weekly News
 * [http://www.osnews.com OSNews] - It has GNUstep news regularly. It reports news about OS and other interesting things.
 * [http://www.advogato.org Advogato]
-* [http://www.daemonnews.org DaemonNews] - BSD's gone global
-* [http://www.kuro5hin.org/ Kuro5hin] - Kuro5hin
 * [http://linuxtoday.com/ LinuxToday] - Linux Today
 * [http://rootprompt.org/ RootPrompt] - Root Prompt
 * [http://www.4osx.com/ 4 OS X]

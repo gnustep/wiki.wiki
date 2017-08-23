@@ -13,11 +13,8 @@ If you add a site to this list, please shortly specify the audience of the site,
 * [http://www.advogato.org Advogato]
 * [http://linuxtoday.com/ LinuxToday] - Linux Today
 * [http://rootprompt.org/ RootPrompt] - Root Prompt
-* [http://www.4osx.com/ 4 OS X]
-* [http://www.osxfaq.com/ OS X FAQ]
 * [http://www.macminer.com/ MacMiner]
 * [http://www.macdevcenter.com/mac/ MacDevCenter]
-* [http://www.userinstinct.com/aboutus UserInstinct]
 
 == Language-specific News sites (general computer news) ==
 

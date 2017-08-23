@@ -8,7 +8,7 @@ Sounds interesting? Have a look at the more in-depth [[Introduction to GNUstep|i
 
 * '''Download Stable Core Packages :''' [http://ftpmain.gnustep.org/pub/gnustep/core/gnustep-make-2.7.0.tar.gz Make v2.7.0], [http://ftpmain.gnustep.org/pub/gnustep/core/gnustep-base-1.25.0.tar.gz Base v1.25.0], [http://ftpmain.gnustep.org/pub/gnustep/core/gnustep-gui-0.25.1.tar.gz GUI v0.25.1], [http://ftpmain.gnustep.org/pub/gnustep/core/gnustep-back-0.25.1.tar.gz Back v0.25.1]
 
-* '''Download Unstable Core packages : ''' (NOTE: Now only in the [https://gna.org/svn/?group=gnustep SVN software repository])
+* '''Download Unstable Core packages : ''' (NOTE: Now only in the [https://gna.org/svn/?group=gnustep SVN software repository]) (GNA APPEARS DEAD, CAN WE LINK TO GITHUB?)
 
 * '''Developer applications:''' [[Gorm.app|Gorm 1.2.22]], [[ProjectCenter.app| ProjectCenter 0.6.2]]
 

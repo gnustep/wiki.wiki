@@ -7,7 +7,6 @@ If you add a site to this list, please shortly specify the audience of the site,
 == News sites with audience that might be interested in GNUstep ==
 
 * [http://slashdot.org Slashdot]
-* [http://freshmeat.net Freshmeat] - for release announcements
 * [http://www.macslash.org MacSlash] - Why not? They should know that their applications can be ported to other environments as well.
 * [http://www.lwn.net LWN] - Linux Weekly News
 * [http://www.osnews.com OSNews] - It has GNUstep news regularly. It reports news about OS and other interesting things.

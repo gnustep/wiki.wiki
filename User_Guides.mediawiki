@@ -48,7 +48,7 @@ Installation can be easy or complex, depending on the system you use. If you enc
 ** [http://www.advogato.org/proj/GNUstep/ Advogato] - basic GNUstep project info and links to some developer diaries
 ** [http://www.collaboration-world.com/ Collaboration World] - home to GNUMail, Affiche and more
 ** [http://www.roard.com/docs/ GNUstep HelpCenter]
-** [http://freshmeat.net/projects/gnustep-icons/ GNUstep Icons project]
+** [http://www.aiei.ch/gnustep/icons/icons.html GNUstep Icons project]
 * [[Success_Stories | GNUstep Success Stories]]
 
 == Stores ==

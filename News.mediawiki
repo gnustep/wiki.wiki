@@ -48,4 +48,4 @@ If you add a site to this list, please shortly specify the audience of the site,
 
 == Radio or TV media ==
 
-* LugRadio [LugRadio|http://lugradio.org/contact.php]
+* LugRadio [LugRadio|http://lugradio.org/]

@@ -3,7 +3,7 @@ shortdescription = GNUstepWeb is a web application library |
 
 currentversion = [http://gnustep.org] |
 
-releasedate = use SVN |
+releasedate = use git |
 
 license = LGPL2|
 
@@ -11,8 +11,8 @@ overview =  GNUstepWeb is a development framework for web applications written i
 
 features = This library is a component of the [[GNUstep]] project in the dev-libs section and is available in the standard ways - such as the [ftp://ftp.gnustep.org/pub/daily-snapshots/dev-libs.current.tar.bz2 GNUstep ftp site].
 
-David Wetzel recommends using the current version that can be obtained by executing the following [[SVN]] check out in an empty directory
- svn co http://svn.gna.org/svn/gnustep/libs/gsweb/trunk 
+David Wetzel recommends using the current version that can be obtained by executing the following [[GIT]] check out in an empty directory
+ git clone https://github.com/gnustep/libs-gsweb 
 
 |
 
@@ -33,7 +33,6 @@ Installation tips =
 
 relatedlinks = 
 * Apple has [http://developer.apple.com/legacy/mac/library/documentation/LegacyTechnologies/WebObjects/WebObjects_4.5/webobjects.html#//apple_ref/doc/uid/TP40006775 legacy WebObjects 4.5 documentation] available. Find all other legacy documentation [http://developer.apple.com/legacy/mac/library/navigation/index.html here], just filter for WebObjects.
-* David Wetzel runs a low-volume mailing list called [http://lists.turbocat.net/mailman/listinfo.cgi/gswhackers gswhackers].
 * [[Creating A Simple GSWeb Application]] is very easy. |
 
 category = [[Category:GNUstepWeb]] [[Category:Networking_Frameworks]]

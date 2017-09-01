@@ -8,6 +8,7 @@ of Alex Myczko, [http://www.aiei.ch/gnustep/ Version 2.5] released on July 25, 2
 * AMD64
 * PowerPC
 * UltraSPARC
+* ARM (Raspberry Pi)
 (all with multiple CPUs)
 
 ===Minimal Requirements===

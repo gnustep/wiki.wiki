@@ -1,7 +1,7 @@
 {{stub}}
 {{Application|
 shortdescription = Graphical front-end to the command-line BSD fortune. |
-currentversion = [http://io.debian.net/~tar/debian/fortunate/fortunate-3.1.tar.gz 3.1] |
+currentversion = [https://github.com/alexmyczko/Fortunate.app 3.1] |
 releasedate = Mar 26, 2006 |
 license = Public Domain |
 overview = < ... > |

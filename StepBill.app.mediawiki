@@ -3,7 +3,7 @@
 {{Application|
 shortdescription=This is a port of the MacBill, which is based on xbill, source to GNUstep. |
 
-currentversion=[http://www.linuks.mine.nu/stepbill/ 2.4] |
+currentversion=[http://www.aiei.ch/gnustep/stepbill/ 2.4] |
 
 releasedate=August 1, 2005 (?) |
 
@@ -16,7 +16,7 @@ If one of the people reaches a computer, it will attempt to replace your operati
 features=|
 
 maintainer=
-* [mailto:gurkan@linuks.mine.nu Gürkan Sengün]|
+* [mailto:alex@aiei.ch Alex Myczko]|
 
 relatedlinks=
 * [http://www.linuks.mine.nu/stepbill/ Official Page]

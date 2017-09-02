@@ -19,7 +19,7 @@ maintainer=
 * [mailto:alex@aiei.ch Alex Myczko]|
 
 relatedlinks=
-* [http://www.linuks.mine.nu/stepbill/ Official Page]
+* [https://github.com/alexmyczko/StepBill.app Official Page]
 * [http://www.geocities.co.jp/SiliconValley-PaloAlto/8861/mac/#macbill MacBill]
 * [http://www.xbill.org/ XBill] |
 

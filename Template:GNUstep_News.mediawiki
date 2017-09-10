@@ -1,5 +1,5 @@
 === Aug 31 2017 ===
-* '''[[FTP]] 0.6 release'''
+* '''[[FTP.app]] 0.6 release'''
 : Bug fixes, speed improvements, code clean-up
 
 === Aug 21 2017 ===

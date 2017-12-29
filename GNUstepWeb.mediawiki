@@ -7,9 +7,9 @@ releasedate = use git |
 
 license = LGPL2|
 
-overview =  GNUstepWeb is a development framework for web applications written in Objective-C which is designed to be source-code compatible with [http://www.apple.com/webobjects/ WebObjects] 4.5 - a product originally developed by NeXT Inc, whose newer versions have been released by Apple and are Java-based. |
+overview =  GNUstepWeb is a development framework for web applications written in Objective-C which is designed to be source-code compatible with [https://en.wikipedia.org/wiki/WebObjects WebObjects] 4.5 - a product originally developed by NeXT Inc, whose newer versions have been released by Apple and are Java-based. |
 
-features = This library is a component of the [[GNUstep]] project in the dev-libs section and is available in the standard ways - such as the [ftp://ftp.gnustep.org/pub/daily-snapshots/dev-libs.current.tar.bz2 GNUstep ftp site].
+features = This library is a component of the [[GNUstep]] project in the dev-libs section and is available in the standard ways - such as the [https://github.com/gnustep/libs-gsweb GNUstep GitHub Repository].
 
 David Wetzel recommends using the current version that can be obtained by executing the following [[GIT]] check out in an empty directory
  git clone https://github.com/gnustep/libs-gsweb 

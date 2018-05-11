@@ -35,6 +35,9 @@ Port CVL.
 === ManOpen ===
 [http://www.clindberg.org/projects/ManOpen.html] Source is available and even an OpenSTEP variant. But not GNUstep.
 
+=== GitUp ===
+* Git frontend? [https://github.com/git-up/GitUp/issues/160#issuecomment-246147441 relevant issue]
+
 == Graphics ==
 
 === Blender ===

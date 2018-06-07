@@ -1,3 +1,7 @@
+=== June 8 2018 ===
+* '''[[OresmeKit]] 0.1 release'''
+: First public release of the plotting framework
+
 === Aug 31 2017 ===
 * '''[[FTP.app]] 0.6 release'''
 : Bug fixes, speed improvements, code clean-up

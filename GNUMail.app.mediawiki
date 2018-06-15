@@ -2,9 +2,9 @@
 {{Application|
 shortdescription = GNUMail is the official GNUstep mail application and a clone of NeXT's Mail.app. This is a fork of the original project that has several years without activity. |
 
-currentversion = [http://download.savannah.nongnu.org/releases/gnustep-nonfsf/GNUMail-1.2.3.tar.gz 1.2.3] |
+currentversion = [http://download.savannah.nongnu.org/releases/gnustep-nonfsf/GNUMail-1.3.0.tar.gz 1.3.o] |
 
-releasedate = August 21, 2017 |
+releasedate = June 15, 2018 |
 
 license = GPL 2.0 |
 

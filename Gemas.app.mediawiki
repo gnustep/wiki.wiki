@@ -21,6 +21,6 @@ features =
 * Menu options ''App'' and ''Tool'' to create a simple App or Tool |
 maintainer = [mailto:germanandre@gmx.es Germán A. Arias] |
 relatedlinks = [http://www.gnustep.org/softwareindex/showdetail.php?app=123 Gemas at Software Index] 
-[http://home.gna.org/gnustep-nonfsf/gemas.html Official Website]|
+[http://www.nongnu.org/gnustep-nonfsf/gemas/index.html Official Website]|
 category = [[Category: Development Applications]][[Category:Editor Applications]]
 }}

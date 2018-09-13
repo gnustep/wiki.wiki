@@ -1,6 +1,6 @@
 {{Application|
 shortdescription = A simple code editor for GNUstepers |
-currentversion = [http://download.gna.org/gnustep-nonfsf/Gemas-0.4.tar.gz 0.4]|
+currentversion = [http://download.savannah.nongnu.org/releases/gnustep-nonfsf/Gemas-0.4.tar.gz 0.4]|
 releasedate = Feb 8, 2014 |
 license = GPLv3 |
 overview = [[Image:GemasWM.jpg|Gemas.app running on WindowMaker|230px]]
@@ -8,7 +8,7 @@ overview = [[Image:GemasWM.jpg|Gemas.app running on WindowMaker|230px]]
 [[Image:GemasWindows.jpg|Gemas.app running on Windows 7|230px]]
 
 
-This is a simple code editor with highlight syntax and auto indentation. Gemas depends on [[HighlighterKit]] framework of Saso Kiselkov. On Windows, when you launch Gemas, it open a new document for Objective-C. If you want other type of document, create the appropriate new document from menu. This is because currently you can't change the highlight syntax once you open a document. There are also a couple of themes for the syntax highlighter: [http://download.gna.org/gnustep-nonfsf/HKThemes-1.1.tar.gz HKThemes 1.1]|
+This is a simple code editor with highlight syntax and auto indentation. Gemas depends on [[HighlighterKit]] framework of Saso Kiselkov. On Windows, when you launch Gemas, it open a new document for Objective-C. If you want other type of document, create the appropriate new document from menu. This is because currently you can't change the highlight syntax once you open a document. There are also a couple of themes for the syntax highlighter: [http://download.savannah.nongnu.org/releases/gnustep-nonfsf/HKThemes-1.0.tar.gz HKThemes 1.0]|
 features = 
 * Highlight syntax for languages C, C++, Obj-C, Obj-C++, GSmarkup.
 * Highlight syntax to edit Strings, Plist, GNUmakefile, ChangeLog files and Plain text.

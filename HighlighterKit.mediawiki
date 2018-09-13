@@ -1,6 +1,6 @@
 {{Framework|
 shortdescription = Framework needed by Gemas and Project Manager. |
-currentversion = [http://download.gna.org/gnustep-nonfsf/HighlighterKit-0.1.3.tar.gz 0.1.3] |
+currentversion = [http://download.savannah.nongnu.org/releases/gnustep-nonfsf/HighlighterKit-0.1.3.tar.gz 0.1.3] |
 releasedate = Feb 8, 2014 |
 license = GPL / FDL |
 overview = HighlighterKit provides a framework for highlighting and coloring syntax in code editors. The Project Manager IDE and code editor [[Gemas.app]] makes use of it, yet it can be included in other applications. |
@@ -8,7 +8,5 @@ features = * Configurable font.
 * The theme for the syntax highlighter is also configurable. |
 maintainer = * S. Kiselkov (Original author)
 * [mailto:germanandre@gmx.es Germán A. Arias] (Current maintainer)|
-relatedlinks =
-* http://gna.org/projects/gnustep-nonfsf |
 category = [[Category:TextProcessing Frameworks]]
 }}

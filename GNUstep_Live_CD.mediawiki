@@ -47,7 +47,7 @@ Future versions are planned, help is welcome and needed that gnustep-make,base,g
 It's about time for a new version... work has started. I'd like to have Emacs.app, Chess.app, and TextEdit.app updated... feedback and discussion, preferably on the official #gnustep irc channel.
 
 == ALT Linux GNUstep starterkit ==
-* Blame: Michael Shigorin, Eugene Rostovtsev, Aleksey Novodvorsky of [http://en.altlinux.org/ALT_Linux_Team ALT Linux Team]
-* Releases: March/April/June 2014 so far, joined [http://nightly.altlinux.org/p7/release/ quarterly starterkits]
-* Platforms: i586/x86_64 (BIOS/UEFI)
-* [http://en.altlinux.org/Starterkits/gnustep Wiki page] (info, screenshots, downloads...)
+* '''[http://en.altlinux.org/starterkits/gnustep Homepage]''' (info, screenshots, downloads...)
+* Blame: Michael Shigorin, <span style="border-style: solid; border-width: 1px;">Eugene Rostovtsev</span>, Aleksey Novodvorsky of [http://en.altlinux.org/ALT_Linux_Team ALT Linux Team]
+* Releases: started [http://nightly.altlinux.org/p7/ChangeLog March 2014], joined [http://nightly.altlinux.org/p8/release/ quarterly starterkits] since
+* Platforms: i586/x86_64 (BIOS/[http://en.altlinux.org/UEFI_SecureBoot_mini-HOWTO UEFI])

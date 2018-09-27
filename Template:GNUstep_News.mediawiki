@@ -1,3 +1,7 @@
+=== Sep 26 2018 ===
+* '''[[StepSync]] 1.0 released'''
+: First release for the new file-sync tool
+
 === Jun 15 2018 ===
 * '''[[GNUMail]] [[Pantomime]] 1.3.0 release'''
 : Many Bug fixes, code clean-up, some old GS specific patches removed, interface tweaks

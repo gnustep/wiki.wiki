@@ -1,0 +1,27 @@
+{{Application|
+
+shortdescription = StepSync is a File Synchronization application |
+
+currentversion = [http://savannah.nongnu.org/download/gap/StepSync-1.0.tar.gz 1.0] |
+
+releasedate = Sep 26, 2018 |
+
+license = GPL 2+ |
+
+overview =  StepSync allows keeping two folders synchronized, it can be thus used as a back-up utility.
+
+StepSync manages two trees, starting from a folder as root and recursing in them.
+
+ 
+|
+
+features = StepSync first allows a comparison of source and destination trees. StepSync determines which files were added or removed or changed (based on last modification date) as well as addition or deletion of folders. Then it allows, distinctly, to insert new files, to update or delete. It allows also to apply changes from target to source. |
+
+maintainer = The GNUstep Application Project
+* [mailto:rm@gnu.org Riccardo Mottola] |
+
+relatedlinks = *[http://gap.nongnu.org/stepsync/index.html StepSync.app Website]
+*[http://www.nongnu.org/gap/index.html GNUstep Application Project]|
+
+category = [[Category:System Tools]][[Category:GAP]]
+}}

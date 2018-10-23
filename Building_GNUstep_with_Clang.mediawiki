@@ -1,15 +1,22 @@
 1) Build using the instructions here: http://clang.llvm.org/get_started.html
 
-2) Build libobj2 and install it:
-        make CC=clang CXX=clang++
+2) Build a bootstrap version of gnustep-make (so libobjc2 will know where to install):
+
+        ./configure
+        make install
+
+3) Build libobj2 and install it:
+        mkdir Build
+        cd Build
+        cmake ..
         make install
               
-3) Build gnustep-make like so and install it:
+4) Build gnustep-make like so (the ng runtime means new clang/libobnjc2 features) and install it:
 
         ./configure --with-library-combo=ng-gnu-gnu
         make install
 
-4) Build base, gui and back and install them using:
+5) Build base, gui and back and install them using:
  
         make install
 

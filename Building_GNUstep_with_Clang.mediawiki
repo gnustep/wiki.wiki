@@ -9,7 +9,7 @@
         ./configure --with-library-combo=ng-gnu-gnu
         make install
 
-5) Build base, gui and back and install them using:
+4) Build base, gui and back and install them using:
  
         make install
 

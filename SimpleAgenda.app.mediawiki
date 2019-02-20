@@ -1,9 +1,9 @@
 {{Application|
 shortdescription = SimpleAgenda is a simple calendar and agenda application. |
 
-currentversion = [http://coyote.octets.fr/pub/gnustep/SimpleAgenda-0.43.tar.gz 0.43] |
+currentversion = [https://github.com/poroussel/simpleagenda/archive/v0.44.zip 0.44] |
 
-releasedate = Sep 15, 2012 |
+releasedate = Nov 20, 2017 |
 
 license = GPL 2 or later |
 
@@ -20,7 +20,7 @@ Check the project [https://github.com/poroussel/simpleagenda homepage] for detai
 maintainer = [mailto:p.o.roussel@free.fr Philippe Roussel] |
 
 relatedlinks =
-* [http://sourceforge.net/projects/freeassociation/ libical homepage on sourceforge]
+* [https://github.com/libical/libical libical homepage on GitHub]
 
 [[Image:SimpleAgenda.png]] |
 

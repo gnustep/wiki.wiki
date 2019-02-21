@@ -1,11 +1,13 @@
+{{Unmaintained}}
 {{stub}}
 {{Application|
 shortdescription = Get pictures from a digital camera. |
-currentversion = [http://heanet.dl.sourceforge.net/sourceforge/cameratransfer/CameraTransfer-0.3.tar.gz 0.3] |
+currentversion = [http://prdownloads.sourceforge.net/cameratransfer/CameraTransfer-0.3.tar.gz?download 0.3] |
 releasedate = Feb 02, 2004 |
-license = GPL |
-overview = < ... > |
-features = < ... > |
+license = GPL2 |
+overview = CameraTransfer is a free software that is used to get pictures from a digital camera.|
+features = 
+* Uses libGPhoto2, thus, all cameras known by libGPhoto2 will be known by CameraTransfer |
 maintainer =  Nicolas Sanchez |
 relatedlinks =
 * http://cameratransfer.sourceforge.net/ |

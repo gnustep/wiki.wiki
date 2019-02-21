@@ -1,7 +1,7 @@
 {{Unmaintained}}
 {{Application|
 
-shortdescription = This application is unmantained and show problems with the current GNUstep. You can use [[ProjectCenter.app]] instead.
+shortdescription = This application is unmaintained and show problems with the current version of GNUstep. You can use [[ProjectCenter.app]] instead.
 
 
 ProjectManager is an alternative Integrated Development Environment (IDE) for GNUstep. It aims to provide a simple, but very usable development environment for all a programmer's everyday needs. |

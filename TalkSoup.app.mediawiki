@@ -24,7 +24,8 @@ relatedlinks =
 **[http://web.archive.org/web/20131015081715/http://talksoup.aeruder.net/ Archive]
 * [https://github.com/aeruder/talksoup original Source code at GitHub]
 * [http://svn.savannah.nongnu.org/viewvc/trunk/user-apps/TalkSoup/?root=gap new Source code in GAP]
-* [http://gnustep.blogspot.com/2008/02/stepchat-talksoup-and-grouch.html StepChat, TalkSoup and Grouch] |
+* [http://gnustep.blogspot.com/2008/02/stepchat-talksoup-and-grouch.html StepChat, TalkSoup and Grouch]
+**[https://web.archive.org/web/20120206233702/http://gnustep.blogspot.com/2008/02/stepchat-talksoup-and-grouch.html Archive] |
 
 category = [[Category:Network_Applications]]
 }}

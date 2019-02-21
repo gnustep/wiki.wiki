@@ -1,16 +1,30 @@
 {{Application|
-shortdescription='''Cynthiune''' is the first free and romantic music player for GNUstep and Mac OS X.|
-currentversion=[http://organact.mine.nu/~wolfgang/cynthiune/Cynthiune-0.9.5.tar.gz 0.9.5]|
-releasedate=March 31, 2006|
+shortdescription=[[Image:Cynthiune.app.jpg|thumb|0.9.5 Overview]]Cynthiune is a versatile music player able to play a lot of different audio formats.|
+currentversion=[http://savannah.nongnu.org/download/gap/Cynthiune-1.0.0.tar.gz 1.0.0]|
+releasedate=January 13, 2014|
 license=GPL 2.0|
-overview= From the README file:<br/>
-Cynthiune is a free software and romantic music player for GNUstep and MacOSX. [...] For the moment, it looks pretty much like XMMS, Winamp and similar software.
-Even though it has far less features than those, the essential components of a
-usable and user-friendly program are there in my opinion.|
-features= Cynthiune supports mp3, ogg, mod, xm, wav, au, flac, wma, asf ... |
+overview=
+Cynthiune was initially written by Wolfgang Sourdeau. It looks pretty much like XMMS, WinAmp and similar software.|
+features= 
+* MP3 support (via libid3tag and libmad)
+* Ogg Vorbis support (via libvorbis and libogg)
+* Musepack support (via libmpcdec)
+* wav, au and many other uncompressed file formats (via libaudiofile)
+* FLAC support (via libflac)
+* wma and asf support (via libaudiofile)
+* taglib support (required for mp3 and musepack, via libtaglib)
+* esound output support (via libesd)
+* arts output support (via aRts)
+* OSS output support (via libossaudio)
+* OpenBSD sndio output support (via libsndio)
+* Windows port
+* Macintosh port |
 maintainer=
-* Wolfgang Sourdeau|
+* [http://gap.nongnu.org/ GNUstep Application Project]
+* Wolfgang Sourdeau (up until 0.9.5)|
 relatedlinks=
-* http://freshmeat.net/projects/cynthiune/
-* http://organact.mine.nu/~wolfgang/cynthiune/|
+* [http://gap.nongnu.org/cynthiune/ New Website at the GNUstep Application Project]
+* [http://freshmeat.net/projects/cynthiune/ Original Freecode Page (Static)]
+* [http://organact.mine.nu/~wolfgang/cynthiune/
+** [https://web.archive.org/web/20100210070947/http://organact.mine.nu/~wolfgang/cynthiune/ Archive]|
 category=[[Category:Audio_Applications]]}}

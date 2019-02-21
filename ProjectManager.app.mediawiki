@@ -8,9 +8,11 @@ ProjectManager is an alternative Integrated Development Environment (IDE) for GN
 currentversion = [http://download.gna.org/pmanager/0.2/ 0.2] |
 releasedate = July 16, 2006 |
 license = GPL 2.0 |
-overview =  |
+overview =  <...> |
 features = For an up-to-date list of features please go to: [http://home.gna.org/pmanager/features.html Application Features]. |
 maintainer = * [https://gna.org/users/saso Sašo Kiselkov] |
-relatedlinks = * [http://home.gna.org/pmanager/ Official ProjectManager Web Site] |
+relatedlinks = 
+* [http://home.gna.org/pmanager/ Official ProjectManager Web Site]
+** [https://web.archive.org/web/20110517005038/http://home.gna.org/pmanager/ Archive] |
 category = [[Category:Development_Applications]]
 }}

@@ -25,6 +25,6 @@ maintainer=
 relatedlinks=
 * [http://gap.nongnu.org/cynthiune/ New Website at the GNUstep Application Project]
 * [http://freshmeat.net/projects/cynthiune/ Original Freecode Page (Static)]
-* [http://organact.mine.nu/~wolfgang/cynthiune/
+* http://organact.mine.nu/~wolfgang/cynthiune/
 ** [https://web.archive.org/web/20100210070947/http://organact.mine.nu/~wolfgang/cynthiune/ Archive]|
 category=[[Category:Audio_Applications]]}}

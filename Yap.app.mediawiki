@@ -4,9 +4,9 @@
 
 shortdescription = A PostScript/PDF previewer and front end to the a2ps text formatting tool. |
 
-currentversion = [http://www.gnustep.it/marko/GPSText/Yap.tgz 0.2] |
+currentversion = [http://debian.physik.uni-essen.de/misc/GNUstep/Apps/GPSText/Yap2.tgz 0.2] |
 
-releasedate = February 4, 2007 |
+releasedate = August 27, 2008 |
 
 license = GPL 2 |
 
@@ -29,7 +29,9 @@ features =
 
 maintainer = [mailto:markoriedelde@yahoo.de Marko Riedel] |
 
-relatedlinks = * [http://www.gnustep.it/marko/GPSText/index.html Official Page] |
+relatedlinks = 
+* [http://www.gnustep.it/marko/GPSText/index.html Official Page]
+** [https://web.archive.org/web/20100124150238/http://www.gnustep.it/marko/GPSText/index.html Archive] |
 
 category = [[Category:TextProcessing Applications]]
 }}

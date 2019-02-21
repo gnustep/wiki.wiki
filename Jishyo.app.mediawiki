@@ -2,7 +2,7 @@
 
 shortdescription = Jishyo is an English to Japanese dictionary. |
 
-currentversion = 0.1 |
+currentversion = [http://www.gnu-darwin.org/distfiles/Jishyo-0.1.tar.gz 0.1] |
 
 releasedate = Jun 7, 2005 |
 
@@ -16,7 +16,8 @@ features = * exact', 'similar', and 'related' queries, that return successively 
 maintainer = [mailto:rburns@paiges.net Rob Burns] |
 
 relatedlinks = 
-* [http://rburns.paiges.net/software/dictionaries/ Homepage] |
+* [http://rburns.paiges.net/software/dictionaries/ Homepage] 
+** [https://web.archive.org/web/20090503212255/http://rburns.paiges.net/software/dictionaries/ Archive]|
 
 category = [[Category:TextProcessing Applications]]
 }}

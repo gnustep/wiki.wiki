@@ -11,7 +11,7 @@ overview =
 
 Based on libical, SimpleAgenda handles multiple local and distant (through webcal) calendars. You can share your calendars with Mozilla Calendar, Evolution and possibly others. It works for me but backup your data if it's really important !
 
-SimpleAgenda requires the latest GNUstep stable release.|
+SimpleAgenda requires the latest GNUstep stable release. The last version of libical that works with it is [https://github.com/libical/libical/archive/v0.48.tar.gz 0.48] due to API breakage.|
 
 features =
 

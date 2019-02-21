@@ -1,6 +1,5 @@
-{{stub}}
 {{Application|
-shortdescription = MPlayer is a GNUstep port of [http://mplayerosx.sourceforge.net/ MPlayerOSX]. |
+shortdescription = [[Image:Mplayer.app.png|thumb|Overview]]Mplayer.app is a GNUstep port of [http://mplayerosx.sourceforge.net/ MPlayerOSX]. |
 
 currentversion = [http://web.archive.org/web/20070103202135/http://www.sonappart.net/gnustep/mplayer/Mplayer-0.4-1.tar.gz  0.4.1 (from archive)] ([http://www.sonappart.net/gnustep/mplayer/Mplayer-0.4-1.tar.gz original URL (404)])
 |
@@ -9,7 +8,7 @@ releasedate = May 2, 2005 |
 
 license = GPL2 |
 
-overview =  |
+overview = Mplayer.app is a front-end/controller for MPlayer, using its --slave API. It supports queuing of media-formats supported by MPlayer in a playlist. The playback window it spawns is that of regular MPlayer. |
 
 features =
 * PlayList

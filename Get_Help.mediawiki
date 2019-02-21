@@ -2,7 +2,7 @@ Like many free software projects, the mailing lists are the main means of gettin
 
 == Mailing Lists ==
 
-To subscribe to, unsubscribe from or view the archives of any of the mailing lists, just click on the links below and follow the instructions. Alternatively, most of them are also archived at [http://www.nabble.com/GNUstep-f1880.html Nabble] and [http://news.gmane.org/search.php?match=gnustep GMANE], and questions you post there will get forwarded to the corresponding mailing list.
+To subscribe to, unsubscribe from or view the archives of any of the mailing lists, just click on the links below and follow the instructions. Alternatively, most of them are also archived at [http://gnustep.8.n7.nabble.com/ Nabble] and [http://news.gmane.org/search.php?match=gnustep GMANE], and questions you post there will get forwarded to the corresponding mailing list.
 
 === For Users and Developers ===
 
@@ -42,7 +42,7 @@ To subscribe to, unsubscribe from or view the archives of any of the mailing lis
 
 Some, but not all, GNUstep developers can also be reached through IRC at [irc://irc.freenode.net/gnustep]. If that link doesn't work for you, connect manually to <tt>irc.freenode.net</tt> (or <tt>irc.gnu.org</tt> or <tt>irc.debian.org</tt>, same network) and <tt>/join #GNUstep</tt>.
 
-Examples of IRC clients you can use: [http://www.xchat.org/ xchat] (UNICES and Windows), [http://www.pidgin.im/ Pidgin] (UNICES and Windows), [http://www.mirc.com/ mirc] (Windows) or [http://www.aeruder.net/talksoup/ TalkSoup] on GNUstep's [http://livecd.gnustep.org/ LiveCD for Intel] or irssi from a bash shell.
+Examples of IRC clients you can use: [http://www.xchat.org/ xchat] (UNICES and Windows), [http://www.pidgin.im/ Pidgin] (UNICES and Windows), [http://www.mirc.com/ mirc] (Windows) or [http://gap.nongnu.org/talksoup/ TalkSoup] on GNUstep's [http://livecd.gnustep.org/ LiveCD for Intel] or irssi from a bash shell.
 
 == Newsgroups ==
 

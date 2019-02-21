@@ -1,11 +1,12 @@
-{{stub}}
 {{Application|
-shortdescription = Configurable GNUstep timer application. |
+shortdescription = [[Image:GNUWash.app.png|thumb|Overview]]Configurable GNUstep timer application. |
 currentversion = [http://www.gnu-darwin.org/distfiles/gnuwash.app_0.1.orig.tar.gz 0.1] |
 releasedate = Jun 03, 2004 |
 license = GPL2 |
 overview = GNUWash is a simple timer that reminds you when your pizza, tea or laundry is done. |
-features = |
+features = 
+* Configurable presets
+* Support for images for easy identification of timers|
 maintainer = Mathias Menzel-Nielsen|
 relatedlinks =
 *  [http://freshmeat.net/projects/gnuwash/ Freshmeat project site]|

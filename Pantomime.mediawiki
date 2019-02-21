@@ -1,7 +1,7 @@
 {{Framework|
 shortdescription = The Pantomime framework supports the major mail protocols: POP3, IMAP, and SMTP. |
 
-currentversion = [http://download.savannah.nongnu.org/releases/gnustep-nonfsf/Pantomime-1.3.0.tar.gz 1.3.0)] |
+currentversion = [http://download.savannah.nongnu.org/releases/gnustep-nonfsf/Pantomime-1.3.0.tar.gz 1.3.0] |
 
 releasedate = June 15, 2018 |
 

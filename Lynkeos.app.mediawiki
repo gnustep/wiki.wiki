@@ -1,21 +1,24 @@
 {{stub}}
 {{Application|
-shortdescription = Lynkeos is an application dedicated to the processing of astronomical (mainly planetary) images taken with a webcam through a telescope. |
+shortdescription = Lynkeos.app is a port of Lynkeos to GNUstep. |
 
-currentversion = [http://christophe.jalady.free.fr/lynkeos/archive/Lynkeos-Linux-1.2.tgz 1.2] (MacOS only: [http://lynkeos.sourceforge.net/english/download.html 1.4])|
+currentversion = [https://web.archive.org/web/20061201072812/http://christophe.jalady.free.fr/lynkeos/archive/Lynkeos-Linux-1.2.tgz 1.2] (MacOS only: [http://sourceforge.net/projects/lynkeos/files/lynkeos/3.1/Lynkeos-App-3-1.zip/download 3.1])|
 
-releasedate = April 17, 2005  (1.4: Sep 02, 2006) |
+releasedate = April 17, 2005  (3.1: Dec 15, 2018) |
 
 license = GPL |
 
-overview = You might want to take a look at the [http://lynkeos.sourceforge.net/english/help.html tutorial]. |
+overview = Lynkeos is an application dedicated to the processing of astronomical (mainly planetary) images taken with a webcam through a telescope. You might want to take a look at the [https://lynkeos.sourceforge.io/wiki/index.php/Help:Tutorial tutorial]. |
 
-features =  |
+features = 
+* Uses QuickTime on OS X, ffmpeg on GNUstep |
 
 maintainer = Christophe Jalady
 (MacOS version: Jean-Etienne Lamiaud) |
 
-relatedlinks = *[http://christophe.jalady.free.fr/lynkeos GNUstep port]
+relatedlinks = 
+*[http://christophe.jalady.free.fr/lynkeos GNUstep port site]
+**[https://web.archive.org/web/20100109041510/http://christophe.jalady.free.fr/lynkeos/ Archive]
 *[http://lynkeos.sourceforge.net/ MacOS/Cocoa version] |
 
 category = [[Category:Science Applications]]

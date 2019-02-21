@@ -30,7 +30,7 @@ maintainer = `Enry the `Ermit |
 
 relatedlinks = 
 * [http://nethack.org nethack]
-* [http://github.com/enrytheermit/ghack/tree/master/screenshots screenshots]|
+* [https://github.com/enrytheermit/ghack/tree/967094231bc2e943a177b87341d4ae7df015e359/screenshots screenshots]|
 
 category = [[Category:Games Applications]]
 }}

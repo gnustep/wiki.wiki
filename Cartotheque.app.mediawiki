@@ -1,3 +1,4 @@
+{{Unmaintained}}
 {{stub}}
 {{Application|
 shortdescription = Managing notes on small cards. |

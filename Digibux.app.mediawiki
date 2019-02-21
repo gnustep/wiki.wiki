@@ -1,7 +1,7 @@
 {{stub}}
 {{Application|
 shortdescription = Reader for editions of Digitale Bibliothek. <small>(Digitale Bibliotkek is a serial of text/book editions on CD and DVD in German, primary for scientific enquiry. It includes for example a yearly German Wikipedia offline-distribution, or Luther's Bible translation in different revisions.)</small> |
-currentversion = [http://gnu.ethz.ch/repository/digibux/digibux_1.0.4+CVS20060118.orig.tar.gz 1.0.4] |
+currentversion = [http://www.gnu-darwin.org/distfiles/digibux_1.0.4+CVS20060118.orig.tar.gz 1.0.4] |
 releasedate = Oct 23, 2006 |
 license = GPL2 |
 overview = |

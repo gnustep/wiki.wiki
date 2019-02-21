@@ -4,7 +4,7 @@
 
 shortdescription = Graphical nethack. |
 
-currentversion = [https://github.com/enrytheermit/ghack.git 0.2.5]|
+currentversion = 0.2.5|
 
 releasedate = 2014-03-28 |
 
@@ -18,19 +18,17 @@ Since 0.2.4 the game supports mouse clicks for moving.
 
 The game is in early stages of development and will feature races such as elves, gnomes, dwarfs and humans. There are now 5 major parts in encountered NPCs which are priest, wizard, mana-using item wielders, thieves and equipment. NPCs can also level up and there might be networked code.
 
-== Links ==
+Feedback and response can be sent later on when the game is developed further.|
 
-Feedback and response can be sent later on when the game is developed further.
-
-Source code is at [http://github.com/enrytheermit/ghack.git github] |
-
-features = Minimal tile engine graphics support and mouseclick movement of player character. Xpm image pixel processor |
+features = 
+Minimal tile engine graphics support and mouseclick movement of player character. Xpm image pixel processor |
 
 maintainer = `Enry the `Ermit |
 
 relatedlinks = 
-* [http://nethack.org nethack]
-* [https://github.com/enrytheermit/ghack/tree/967094231bc2e943a177b87341d4ae7df015e359/screenshots screenshots]|
+* [https://github.com/enrytheermit/gnustep GitHub]
+* [https://github.com/enrytheermit/gnustep/tree/master/ghack/screenshots Screenshots]
+* [http://nethack.org Original NetHack]|
 
 category = [[Category:Games Applications]]
 }}

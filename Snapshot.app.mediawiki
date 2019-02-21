@@ -1,0 +1,15 @@
+{{Application|
+shortdescription = [[Image:Snapshot.app.jpg|thumb|Overview]]Snapshot.app is an application to preview photos on your digital camera and
+to download them to your PC. |
+currentversion = [https://github.com/schik/snapshot/archive/snapshot_v0.2.0.tar.gz 0.2.0] |
+releasedate = March 25th 2015 |
+license = GPL2 |
+overview = It is based on GNUstep and [[CameraKit]], the camera
+framework for GNUstep. This application was only tested on Linux/GNUstep. |
+features = 
+* Transfer photos from your Camera to your PC
+* Inspect image properties right within Snapshot.app |
+maintainer = [mailto:andreas@shik.de Andreas Schik] |
+relatedlinks = [https://github.com/schik/snapshot GitHub Repository] |
+category = [[Category:Graphics Applications]]
+}}

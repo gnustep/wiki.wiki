@@ -14,7 +14,7 @@ Jishyo is an English to Japanese dictionary.
 
 Currently it only supports English queries. Jishyo is based in large part on code from Jim Breen's xjdic. It also uses the dictionary data from the same software. |
 
-features = * exact', 'similar', and 'related' queries, that return successively greater number of results.
+features = * 'exact', 'similar', and 'related' queries, that return successively greater number of results.
 * Localized for Thai and Japanese. |
 
 maintainer = [mailto:rburns@softhome.net Rob Burns] |

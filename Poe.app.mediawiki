@@ -1,6 +1,6 @@
 {{Application|
 shortdescription = '''Poe''', or ''"a Pugnacious Ogg Editor"'', is a vorbis comment editor. |
-currentversion = [http://rburns.paiges.net/software/poe/files/Poe-0.5.1.tar.gz 0.5.1] |
+currentversion = [http://www.eskimo.com/~pburns/Poe/files/Poe-0.5.1.tar.gz 0.5.1] |
 releasedate = Nov 7, 2005 |
 license = GPL2.0 |
 overview =
@@ -14,7 +14,9 @@ features =
 * Allows editing of all the comment fields in a file, not just the ones Poe is aware of. |
 maintainer = [[User: Rburns|Rob Burns]] |
 relatedlinks = 
-* [http://rburns.paiges.net/software/poe Homepage] 
+* [http://www.eskimo.com/~pburns/Poe/ Homepage]
+* [http://rburns.paiges.net/software/poe Old Homepage] 
+** [https://web.archive.org/web/20090503212330/http://rburns.paiges.net/software/poe/ Archive]
 * [http://packages.debian.org/poe.app Debian package(s)] |
 category = [[Category:Audio_Applications]]
 }}

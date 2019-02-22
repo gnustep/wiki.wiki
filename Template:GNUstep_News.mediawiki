@@ -1,3 +1,7 @@
+=== Feb 07 2019 ===
+* '''[[Gorm]] 1.2.24 released'''
+: Fix for issue where Gorm was referencing private variables. This caused a crash when built with Clang.
+
 === Sep 26 2018 ===
 * '''[[StepSync]] 1.0 released'''
 : First release for the new file-sync tool

@@ -6,7 +6,7 @@ currentversion = [https://www.eskimo.com/~pburns/Dictionaries/files/Jishyo-0.1.t
 
 releasedate = Jun 7, 2005 |
 
-license = GPL |
+license = GPL2 |
 
 overview = 
 [[Image:Jishyo_icon.gif|left]]

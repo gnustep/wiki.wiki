@@ -1,7 +1,5 @@
-{{stub}}
-
 {{Application|
-shortdescription = Affiche is a little application that allows people to "stick" little notes on their computer desktop. |
+shortdescription = [[Image:Affiche.app.png|thumb|Overview]]Affiche is a little application that allows people to "stick" little notes on their computer desktop. |
 
 currentversion = [http://www.gnu-darwin.org/distfiles/Affiche-0.6.0.tar.gz 0.6.0] |
 
@@ -11,7 +9,12 @@ license = GPL |
 
 overview = The goal of this little application is to provide a good example on how to develop cross-platform applications between GNUstep and Apple Mac OS X while providing a useful application at the same time. |
 
-features =  |
+features = 
+* Create sticky notes and move them around freely on your display
+* Choose between 5 appealing colors for each note
+* Customize the text font and size
+* Set titles for each sticky note
+* Save to/load from disk text formats |
 
 maintainer = Ludovic Marcotte |
 

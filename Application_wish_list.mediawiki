@@ -18,7 +18,7 @@ An SQLite browser ? --[[User:Svetlana|svetlana]] 11:58, 25 February 2017 (CET)
 
 === Project Management app ===
 
-Something like [http://www.simpleprojectmanagement.com/planner/home.html Planner]. It has to be simple, not overbloated as MS Project.
+Something like [https://wiki.gnome.org/action/show/Apps/Planner Planner]. It has to be simple, not overbloated as MS Project.
 
 === nib2gmodel/nib2gorm without OPENSTEP/MacOSX ===
 GORM can open NIB files created with MacOSX 10.2 and later.  OPENSTEP/MacOSX is still needed for older NIB files.

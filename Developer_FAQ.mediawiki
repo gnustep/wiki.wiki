@@ -189,8 +189,8 @@ Apple has recently added new functionality to their runtime, including built-in 
 
 gcc.gnu.org or llvm.org.   Both compilers have Objective-C support.  LLVM/Clang is more up to date with Objective-C 2.0 features included.
 
-=== How I can compile my own gcc compiler with Objective-C support? ===
-* TBA.
+
+
 === How I check if my gcc compiler has good Objective-C environment? ===
 * TBA.
 

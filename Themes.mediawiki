@@ -16,7 +16,7 @@ WinUXTheme is the theme for Windows. You can activate this on installation or wi
 == Gap Themes ==
 You find more at [http://www.nongnu.org/gap/themes/index.html GAP].
 
-== Etoile Themes ==
+== Etoile Themes (outdated) ==
 * [[Camaelon]]
 
 * [http://etoileos.com/etoile/mockups/narcissus/ Narcissus]

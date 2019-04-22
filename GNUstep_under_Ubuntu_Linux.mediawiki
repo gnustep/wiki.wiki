@@ -11,7 +11,7 @@ NOTE: Unless you have a need for the above features, its recommended to install 
 <pre>sudo apt install gnustep</pre>
 
 
-=== 16.04, 16.10, & 17.04===
+=== Ubuntu 19.04 ===
 
 In addition to building everything, this script also provides the ability to build the most recent version of four apps: Project Center, Gorm, GWorkspace, and System Preferences.  
 
@@ -62,7 +62,11 @@ export CXX=clang++
 
 # Checkout sources
 echo -e "\n\n${GREEN}Checking out sources...${NC}"
-git clone https://github.com/nickhutchinson/libdispatch.git
+#git clone https://github.com/nickhutchinson/libdispatch.git
+git clone https://github.com/plaurent/libdispatch.git
+cd libdispatch
+  git checkout fix_major_missing_symbol_for_ubuntu1904
+cd ..
 git clone https://github.com/gnustep/libobjc2.git
 git clone https://github.com/gnustep/tools-make.git
 git clone https://github.com/gnustep/libs-base.git
@@ -82,8 +86,8 @@ showPrompt
 echo -e "\n\n"
 echo -e "${GREEN}Building GNUstep-make for the first time...${NC}"
 cd tools-make
-git checkout `git rev-list -1 --first-parent --before=2017-04-06 master` # fixes segfault, should probably be looked at.
-./configure --enable-debug-by-default --with-layout=gnustep --enable-objc-nonfragile-abi --enable-objc-arc
+# git checkout `git rev-list -1 --first-parent --before=2017-04-06 master` # fixes segfault, should probably be looked at.
+./configure --enable-debug-by-default --with-layout=gnustep  --enable-objc-arc  --with-library-combo=ng-gnu-gnu
 make -j8
 sudo -E make install
 
@@ -120,13 +124,13 @@ export LDFLAGS=-ldispatch
 
 showPrompt
 
-OBJCFLAGS="-fblocks -fobjc-runtime=gnustep-1.8.1"
+OBJCFLAGS="-fblocks -fobjc-runtime=gnustep-1.9"
 
 # Build GNUstep make second time
 echo -e "\n\n"
 echo -e "${GREEN}Building GNUstep-make for the second time...${NC}"
 cd ../../tools-make
-./configure --enable-debug-by-default --with-layout=gnustep --enable-objc-nonfragile-abi --enable-objc-arc
+./configure --enable-debug-by-default --with-layout=gnustep --enable-objc-arc --with-library-combo=ng-gnu-gnu
 make -j8
 sudo -E make install
 
@@ -202,26 +206,9 @@ echo -e "\n\n"
 echo -e "${GREEN}Install is done. Open a new terminal to start using.${NC}"
 </pre>
 
-=== 14.04 & 15.04 ===
+On older versions of Ubuntu you won't have a recent enough clang.  To build clang yourself (instead of apt install clang), use:
 
 <pre>
-#!/bin/bash
-
-sudo dpkg --add-architecture i386
-sudo apt-get update
-sudo apt-get -y install build-essential git subversion ninja cmake libffi-dev libxml2-dev \
-libgnutls-dev libicu-dev libblocksruntime-dev libkqueue-dev libpthread-workqueue-dev autoconf libtool \
-libjpeg-dev libtiff-dev libffi-dev libcairo-dev libx11-dev:i386 libxt-dev libXft-dev
-
-sudo apt-get -y install python-dev libncurses5-dev doxygen swig libedit-dev
-
-
-cd ~
-git clone git://github.com/nickhutchinson/libdispatch.git
-svn co http://svn.gna.org/svn/gnustep/modules/core
-git clone https://github.com/gnustep/libobjc2
-
-# OBTAIN, COMPILE, INSTALL THE LATEST LLVM/clang. (Doing apt-get install clang instead may or may not work.)
 svn co http://llvm.org/svn/llvm-project/llvm/trunk llvm
 cd llvm/tools
 svn co http://llvm.org/svn/llvm-project/cfe/trunk clang
@@ -240,85 +227,7 @@ export PATH=$PATH:~/llvm/build/bin
 
 export CC=clang
 export CXX=clang++
-
-clang -v
-clang++ -v
-
-cd ~/libobjc2
-rm -rf build
-mkdir build
-cd build
-cmake ..
-make -j8
-sudo -E make install
-
-cd ~/core/make
-./configure --enable-debug-by-default --with-layout=gnustep --enable-objc-nonfragile-abi
-make && sudo -E make install
-echo ". /usr/GNUstep/System/Library/Makefiles/GNUstep.sh" >> ~/.bashrc
-
-. /usr/GNUstep/System/Library/Makefiles/GNUstep.sh
-
-sudo /sbin/ldconfig
-
-cd ~/core/base/
-./configure
-make -j8
-sudo -E make install
-
-cd ~/libdispatch
-rm -rf libdispatch-build
-mkdir libdispatch-build && cd libdispatch-build
-../configure
-make
-sudo make install
-sudo ldconfig
-
-cd ~/core/gui
-./configure
-make -j8
-sudo -E make install
-
-cd ~/core/back
-./configure
-make -j8
-sudo -E make install
-
-echo "Install is done. Open a new terminal or type source ~/.bashrc"
 </pre>
-
-
-=== 12.04 ===
-
-This uses the same as the 14.04 & 15.04 except there are some additional requirements.
-
-On Ubuntu 12.04, the default installed version of CMake is 2.8.7 but you need 2.8.8 or later to compile LLVM.  And the default installed version of GCC and G++ is 4.6 but you need 4.8 or later to compile LLVM.
-
-For CMake, the solution is to download and compile CMake yourself.  Use the existing CMake 2.8.7 and then replace it:
-
-# Download the latest CMake version from the CMake web site (http://www.cmake.org/cmake/resources/software.html), and uncompress it in a folder.
-# Create a _build directory in the CMake sources folder. 
-# From the _build directory, run the following commands to build and install CMake from sources:
-
-<pre>
-cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr
-make
-cpack -G DEB
-sudo apt-get remove cmake cmake-data
-sudo dpkg -i cmake*.deb
-</pre>
-
-To get GCC and G++ 4.8, do the following:
-
-<pre>
-sudo add-apt-repository ppa:ubuntu-toolchain-r/test
-sudo apt-get update
-sudo apt-get install gcc-4.8 g++-4.8
-sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.8 50
-sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.8 50
-</pre>
-
-Now run the 14.04 & 15.04 script.
 
 == Test Code ==
 
@@ -326,6 +235,7 @@ The following is some Objective-C source code from the internet.
 It demonstrates blocks, Grand Central Dispatch, and the use of GNUStep GUI.
 
 <pre>
+
 
 cat > blocktest.m << EOF
 #include <stdio.h>
@@ -438,11 +348,14 @@ EOF
 
 # Using COMMAND LINE
 
-clang `gnustep-config --objc-flags` `gnustep-config --objc-libs` -fobjc-runtime=gnustep -fblocks -fobjc-arc -lobjc  blocktest.m
+clang `gnustep-config --objc-flags` `gnustep-config --objc-libs` -lobjc  blocktest.m
+./a.out
 
-clang `gnustep-config --objc-flags` `gnustep-config --objc-libs` -fobjc-runtime=gnustep -fblocks -lobjc -ldispatch -lgnustep-base  Fraction.m helloGCD_objc.m
+clang `gnustep-config --objc-flags` `gnustep-config --objc-libs` -lobjc -ldispatch -lgnustep-base  Fraction.m helloGCD_objc.m
+./a.out
 
-clang `gnustep-config --objc-flags` `gnustep-config --objc-libs`  -fobjc-runtime=gnustep -fblocks -lobjc -fobjc-arc -ldispatch -lgnustep-base -lgnustep-gui  guitest.m
+clang `gnustep-config --objc-flags` `gnustep-config --objc-libs` -lobjc -fobjc-arc -ldispatch -lgnustep-base -lgnustep-gui  guitest.m
+./a.out
 
 # Using MAKEFILE
 
@@ -457,10 +370,7 @@ EOF
 
 make
 openapp ./GUITest.app
-
-
-
 </pre>
 
-General Note: When compiling your own code, it is generally good to tell clang both the family and version of the runtime: -fobjc-runtime=gnustep-1.8.1
+General Note: When compiling your own code, it is generally good to tell clang both the family and version of the runtime: -fobjc-runtime=gnustep-2.0
 (The current version number can be had by looking at the latest ANNOUNCE filename in https://github.com/gnustep/libobjc2 (e.g., ANNOUNCE.1.8.1))

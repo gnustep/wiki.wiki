@@ -235,7 +235,7 @@ The following is some Objective-C source code from the internet.
 It demonstrates blocks, Grand Central Dispatch, and the use of GNUStep GUI.
 
 <pre>
-
+#!/bin/bash
 
 cat > blocktest.m << EOF
 #include <stdio.h>

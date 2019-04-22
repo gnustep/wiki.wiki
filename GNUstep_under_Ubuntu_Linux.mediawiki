@@ -206,7 +206,7 @@ echo -e "\n\n"
 echo -e "${GREEN}Install is done. Open a new terminal to start using.${NC}"
 </pre>
 
-=== Older versions of Ubuntu (e.g., 18.04) ===
+=== Older versions of Ubuntu (18.04 or earlier) ===
 
 On older versions of Ubuntu (including 18.04) you won't have a recent enough clang.  If you want to build on an older Ubuntu (like 18.04) you should:
 

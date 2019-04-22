@@ -35,7 +35,7 @@ NC=`tput sgr0` # No Color
 APPS=true
 
 # Set to true to pause after each build to verify successful build and installation
-PROMPT=true
+PROMPT=false
 
 # Install Requirements
 sudo apt update
@@ -124,7 +124,7 @@ export LDFLAGS=-ldispatch
 
 showPrompt
 
-OBJCFLAGS="-fblocks -fobjc-runtime=gnustep-1.9"
+OBJCFLAGS="-fblocks -fobjc-runtime=gnustep-2.0"
 
 # Build GNUstep make second time
 echo -e "\n\n"

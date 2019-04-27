@@ -1,0 +1,1 @@
+Hey Pakl, this is Letterus, I forked your script for installing on Ubuntu for installing on Debian. See https://github.com/Letterus/gnustep-build-debian. Would you like to start a GitHub repo, so we can fork and branch and tag versions? Contact me at johannes (the at coming here) codingpastor dot de.

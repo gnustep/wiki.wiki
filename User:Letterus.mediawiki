@@ -1,0 +1,5 @@
+This is Letterus, I am interested in [http://wiki.gnustep.org/index.php/Platform:Linux#Install_from_source:_Dependencies| compiling on GNU/Linux] and [http://wiki.gnustep.org/index.php/XIB|desktop cross platform development for GNU/Linux and macOS].
+
+* GitHub: https://github.com/letterus
+* Website (German): http://codingpastor.de/
+* Mastodon (German): https://kirche.social/@letterus

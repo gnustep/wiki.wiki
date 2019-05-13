@@ -7,7 +7,7 @@ The following repo contains scripts that  compile and install everything needed 
 For example, to build GNUstep under Ubuntu 19.04, do:
 
 
- https://github.com/plaurent/gnustep-build
+ git clone https://github.com/plaurent/gnustep-build
  cd ubuntu-19.04-clang-8.0-runtime-2.0
  ./GNUstep-buildon-ubuntu1904.sh
 

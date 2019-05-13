@@ -11,6 +11,7 @@ For example, to build GNUstep under Ubuntu 19.04, do:
  cd gnustep-build/ubuntu-19.04-clang-8.0-runtime-2.0/
  ./GNUstep-buildon-ubuntu1904.sh
 
+The demo.sh and demo-gui.sh scripts show example code and compilation examples (using command line as well as the recommended GNUmakefile approach.)
 
 Reference manuals for GNUStep, including available APIs, etc, are available at http://www.gnustep.org/developers/documentation.html
 

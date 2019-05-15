@@ -1,4 +1,8 @@
- Objective-C under Ubuntu Linux
+Usually it is a good a idea to just use the package manager of your distribution to get a stable and well integrated GNUstep environment:
+
+ sudo apt-get install gnustep gnustep-devel
+
+If you want to develop new apps and try the newest features consider the approach described below.
 
 == Compiling Everything from Scratch  ==
 

@@ -35,7 +35,7 @@ As Ubuntu is Debian-based you can likewise install gnustep libraries (and their 
 apt will also suggest a lot of apps to install.
 
 === Install from source: Dependencies ===
-See [[GNUstep_under_Ubuntu_Linux]] for detailed instructions for Ubuntu and Debian. There are efforts to collect scripts that are able to build a working GNUstep runtime in the GitHub repository mentioned there (Ubuntu and Debian currently). The script for Debian shows how to install themes as well.
+See [[GNUstep_under_Ubuntu_Linux]] for detailed instructions for Ubuntu and Debian. At the repository mentioned there you will see efforts to collect scripts that are able to build a working GNUstep runtime under different GNU/Linux distributions (Ubuntu and Debian currently).
 
 If you want to compile from source install the following [[Dependencies]] packages (applies to both Debian and Ubuntu):
 

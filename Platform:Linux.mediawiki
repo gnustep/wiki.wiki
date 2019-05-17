@@ -37,7 +37,7 @@ apt will also suggest a lot of apps to install.
 === Install from source ===
 See [[GNUstep_under_Ubuntu_Linux]] for detailed instructions for Ubuntu and Debian. At the repository mentioned there you will see efforts to collect scripts that are able to build a working GNUstep runtime under different GNU/Linux distributions (Ubuntu and Debian currently).
 
-There is also a comprehensive guide on how to build GNUstep from scratch at [[Building GNUstep under Debian FreeBSD|Building GNUstep under Debian and FreeBSD using runtime 2.0 with clang and supports for blocks, Grand Central Dispatch and ARC]].
+There is also a comprehensive guide on how to build GNUstep from scratch at [[Building GNUstep under Debian FreeBSD|Building GNUstep under Debian and FreeBSD using runtime 2.0 with clang and support for blocks, Grand Central Dispatch and ARC]].
 
 There are some general, but somewhat outdated instructions using the old SVN at [[GNUstep_SVN_installation_guide]].
 

@@ -308,7 +308,7 @@ There is one test which will fail. For our usage this is not vital.
 
     cd back
     ./configure
-    make -j
+    make -j8
     make install
     ldconfig
     cd ..

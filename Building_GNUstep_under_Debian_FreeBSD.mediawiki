@@ -122,16 +122,18 @@ Note: clang-7 has a bug which makes gnustep-base fail during its ./configure pha
 Under FreeBSD we use the clang compiler which comes with FreeBSD12.
 If you use CentOS 7 or the like, you probably have to compile the clang compiler from source. this is time consuming and can be done like tis:
 
-  git clone https://git.llvm.org/git/llvm.git/ cd llvm/tools
-  git clone https://git.llvm.org/git/clang.git/ cd ../projects
-  git clone https://git.llvm.org/git/compiler-rt.git/ cd ..
+  git clone https://git.llvm.org/git/llvm.git/
+  cd llvm/tools
+  git clone https://git.llvm.org/git/clang.git/
+  cd ../projects
+  git clone https://git.llvm.org/git/compiler-rt.git/
+  cd ..
   mkdir BUILD
   cd BUILD
   cmake .. -DCMAKE_BUILD_TYPE=Release make -j8
   make install
 
 (note this installs your compiler in /usr/local/bin so you have to change the path on the later stages below)
-
 
 == Download GNUSTEP ==
 

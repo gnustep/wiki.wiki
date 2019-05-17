@@ -67,7 +67,7 @@ References:
 
 === Building from scratch ===
 
-There is a comprehensive guide on how to build GNUstep from scratch at [[Building GNUstep under Debian FreeBSD|Building GNUstep under Debian and FreeBSD using runtime 2.0 with clang and supports for blocks, Grand Central Dispatch and ARC]].
+There is a comprehensive guide on how to build GNUstep from scratch at [[Building GNUstep under Debian FreeBSD|Building GNUstep under Debian and FreeBSD using runtime 2.0 with clang and support for blocks, Grand Central Dispatch and ARC]].
 
 == FreeBSD-Kernel w/ GNU userland, and GNU C library ==
 It was reported that this runs GNUstep as well. For more details see the topic of

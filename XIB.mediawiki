@@ -15,7 +15,7 @@ To provide cross platform compatability, review the "XIB fields" section of the 
 
 == Compatibility to Cocoa/macOS ==
 
-As of version 1.2.24 Gorm is able to read xib and nib files from Xcode up to file version of Xcode 4 (to some extend). Gorm can save nib files, but this nib files currently cannot be read by Xcode 3 and above. This means for development of cross platform xibs/nibs you need to use Xcode up to version 5 (Xcode 5 can save xibs in file version of Xcode 4). This means you can use a Mac OS X version up 10.10. macOS 10.11 and newer won't run Xcode 5 anymore.
+As of version 1.2.24 Gorm is able to read xib and nib files from Xcode up to file version of Xcode 4 (to some extend). Gorm can save nib files, but this nib files currently cannot be read by Xcode 3 and above. This means for development of cross platform xibs/nibs you need to use Xcode up to version 5 (Xcode 5 can save xibs in file version of Xcode 4). So you can use a Mac OS X version up 10.10. macOS 10.11 and newer won't run Xcode 5 anymore.
 
 == Using .nib and .gorm files in parallel ==
 

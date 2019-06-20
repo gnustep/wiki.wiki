@@ -1,9 +1,10 @@
 Here there is a theme for your GNUstep Apps. Mainly this theme are for people that use desktops like Gnome, KDE, Xfce,... You can set the theme with [[SystemPreferences.app]].
 
 * [[Silver.theme]] Theme with silvered controls and scrollbars at right side.
-* [https://github.com/nongio/rik.theme Rik theme - A Mac-like theme for GNUstep.]. And there is the same theme with new icons from [https://github.com/BertrandDekoninck/rik.theme Bertrand Dekoninck]
+* [https://github.com/AlessandroSangiuliano/rik.theme Rik theme - A Mac-like theme for GNUstep.].
 * [https://github.com/BertrandDekoninck/NarcissusRik NarcissusRik] - The Narcissus theme from Etoile project (see below) using Rik icons.
 * [https://github.com/BertrandDekoninck/NesedahRik NesedahRik] - The Nesedah theme using Rik icons.
+* [https://github.com/BertrandDekoninck/Sombre] - A fresh dark theme from Bertrand Dekoninck.
 
 == GNUstep SVN Themes ==
 

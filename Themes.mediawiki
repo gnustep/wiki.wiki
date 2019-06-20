@@ -4,7 +4,7 @@ Here there is a theme for your GNUstep Apps. Mainly this theme are for people th
 * [https://github.com/AlessandroSangiuliano/rik.theme Rik theme - A Mac-like theme for GNUstep.].
 * [https://github.com/BertrandDekoninck/NarcissusRik NarcissusRik] - The Narcissus theme from Etoile project (see below) using Rik icons.
 * [https://github.com/BertrandDekoninck/NesedahRik NesedahRik] - The Nesedah theme using Rik icons.
-* [https://github.com/BertrandDekoninck/Sombre] - A fresh dark theme from Bertrand Dekoninck.
+* [https://github.com/BertrandDekoninck/Sombre Sombre] - A fresh dark theme from Bertrand Dekoninck.
 
 == GNUstep SVN Themes ==
 

@@ -12,7 +12,7 @@ Here there is a theme for your GNUstep Apps. Mainly this theme are for people th
 
 The GnomeTheme has recently been renamed Gtk.theme since it really is a Gtk theme.  It is available in GNUstep's SVN repository under the plugins directory.   Check it out here:
 
-http://svn.gna.org/svn/gnustep/plugins/themes/Gtk
+http://svn.gna.org/svn/gnustep/plugins/themes/Gtk (FIXME: 404)
 
 WinUXTheme is the theme for Windows. You can activate this on installation or with [[SystemPreferences.app]].
 

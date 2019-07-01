@@ -1,4 +1,12 @@
-Here there is a theme for your GNUstep Apps. Mainly this theme are for people that use desktops like Gnome, KDE, Xfce,... You can set the theme with [[SystemPreferences.app]].
+Here is a list of themes for your GNUstep Apps. This will help integrate GNUstep with your desktop environment of choice.
+
+You can set the themes using [[SystemPreferences.app]], or using the command:
+
+<code>
+defaults write NSGlobalDomain GSTheme THEME-NAME
+</code>
+
+== User Maintained Themes ==
 
 * [[Silver.theme]] Theme with silvered controls and scrollbars at right side.
 * [https://github.com/AlessandroSangiuliano/rik.theme Rik] - A Mac-like theme for GNUstep.
@@ -6,18 +14,21 @@ Here there is a theme for your GNUstep Apps. Mainly this theme are for people th
 * [https://github.com/BertrandDekoninck/NesedahRik NesedahRik] - The Nesedah theme using Rik icons.
 * [https://github.com/BertrandDekoninck/Sombre Sombre] - A fresh dark theme from Bertrand Dekoninck.
 
-== GNUstep SVN Themes ==
+== GNUstep Maintained Themes ==
 
-[http://dl.dropbox.com/u/3377727/GnomeTheme-Glossy.png GnomeTheme] (FIXME: 404) is a plugin to make a GNUstep theme based on the active Gnome theme. Is under development.
+The GnomeTheme has been renamed to Gtk.theme.
+It will read the current Gtk theme and apply style information to your current GNUstep setup.
+It is available on the official GNUstep GitHub:
 
-The GnomeTheme has recently been renamed Gtk.theme since it really is a Gtk theme.  It is available in GNUstep's SVN repository under the plugins directory.   Check it out here:
+https://github.com/gnustep/plugins-themes-Gtk
 
-http://svn.gna.org/svn/gnustep/plugins/themes/Gtk (FIXME: 404)
 
-WinUXTheme is the theme for Windows. You can activate this on installation or with [[SystemPreferences.app]].
+WinUXTheme is the theme for a Windows-like look and feel:
 
-== Gap Themes ==
-You find more at [http://www.nongnu.org/gap/themes/index.html GAP].
+https://github.com/gnustep/plugins-themes-WinUXTheme
+
+== GNUstep Application Project Themes ==
+You find more at [http://www.nongnu.org/gap/themes/ GAP].
 
 == Etoile Themes (outdated) ==
 * [[Camaelon]]

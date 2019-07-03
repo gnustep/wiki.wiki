@@ -1,12 +1,23 @@
-{{stub}}
 {{Application|
-shortdescription = Create GNUstep app-wrappers of non-GNUstep applications. |
-currentversion = [ftp://ftp.raffael.ch/software/GNUstepWrapper/GNUstepWrapper-0.1.0.tar.gz 0.1.0] |
+shortdescription = [[Image:WrapperFactory.app.png|thumb|Overview]]Create GNUstep app-wrappers of non-GNUstep applications. |
+currentversion = [ 0.1.0] |
+
+currentversion = [https://people.freebsd.org/~dinoex/distfiles/GNUstepWrapper-0.1.0.tar.gz  0.1.0 (mirror)] ([ftp://ftp.raffael.ch/software/GNUstepWrapper/GNUstepWrapper-0.1.0.tar.gz original URL])
+|
+
 releasedate = Aug 20, 2004 |
 license = GPL2 |
-overview = < ... > |
-features = < ... > |
-maintainer = Raffael Herzog |
-relatedlinks = < ... > |
+
+overview = WrapperFactory.app is an easy way to wrap any non-GNUstep application into your GNUstep environment. It allows for tighter integration with [[GWorkspace]] features by allowing filetypes to be registered with the wrappers - including custom icons, roles and more. |
+
+features =
+* Easy to use interface
+* Wrap any application into an easy to use GNUstep app
+* Associate file-types with your bundles
+* Customize your bundle with icons for both the app itself and associated filetypes 
+* Each file-type you create can have a custom icon |
+
+maintainer = * [mailto:herzog@raffael.ch Raffael Herzog] |
+relatedlinks = None |
 category = [[Category:Workspace Applications]]
 }}

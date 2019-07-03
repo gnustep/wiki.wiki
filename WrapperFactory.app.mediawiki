@@ -8,7 +8,9 @@ currentversion = [https://people.freebsd.org/~dinoex/distfiles/GNUstepWrapper-0.
 releasedate = Aug 20, 2004 |
 license = GPL2 |
 
-overview = WrapperFactory.app is an easy way to wrap any non-GNUstep application into your GNUstep environment. It allows for tighter integration with [[GWorkspace]] features by allowing filetypes to be registered with the wrappers - including custom icons, roles and more. |
+overview = 
+[[Image:WrapperFactory_icon.png|left]]
+WrapperFactory.app is an easy way to wrap any non-GNUstep application into your GNUstep environment. It allows for tighter integration with [[GWorkspace]] features by allowing filetypes to be registered with the wrappers - including custom icons, roles and more. |
 
 features =
 * Easy to use interface

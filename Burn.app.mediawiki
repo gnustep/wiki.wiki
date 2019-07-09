@@ -4,7 +4,7 @@
 
 shortdescription = Burn ist a front-end for Jörg Schilling's [http://www.fokus.gmd.de/usr/schilling/cdrecord.html cdrtools], [http://cdrdao.sourceforge.net/ cdrdao], and [http://www.xiph.org/paranoia cdparanoia]. |
 
-currentversion = [http://easynews.dl.sourceforge.net/sourceforge/gsburn/burn-0.4.1.tar.gz 0.4.1] |
+currentversion = [https://sourceforge.net/projects/gsburn/files/burn/burn-0.4.1/burn-0.4.1.tar.gz/download 0.4.1] |
 
 releasedate = May 21, 2005 |
 

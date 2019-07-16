@@ -25,10 +25,14 @@ features =
 * SSL/TLS support for IMAP, POP3 and SMTP
 * and more! |
 
-maintainer = [mailto:ludovic@sophos.ca Ludovic Marcotte] |
+maintainer =
+* [mailto:german@xelalug.org Germán A. Arias]
+* [mailto:rm@gnu.org Riccardo Mottola]
+Original author [mailto:ludovic@sophos.ca Ludovic Marcotte]|
 
-relatedlinks =
-* [http://www.collaboration-world.com/cgi-bin/project/index.cgi?pid=3 Official Page] |
+relatedlinks = 
+* [http://www.nongnu.org/gnustep-nonfsf/gnumail/ Official website]
+* [http://www.collaboration-world.com/gnumail/ GNUMail's original website (currently unavailable)]|
 
 category = [[Category:Networking Frameworks]]
 }}

@@ -15,6 +15,9 @@ Image:Databasin_01_debian.png|[[DataBasin.app]]
 Image:chess.png|[[Chess.app]]
 Image:textedit.png|[[TextEdit.app]]
 Image:fontmanager.png|[[FontManager.app]]
+Image:Mplayer.app.png|[[Mplayer.app]]
+Image:PikoPixel.app.jpg|[[PikoPixel.app]]
+Image:LaternaMagica.app.jpg|[[LaternaMagica.app]]
 </gallery>
 
 === GNUstep on Windows ===

@@ -20,7 +20,7 @@ features =
 |
 
 maintainer = 
-* [mailto:yjchenx@gmail Yen-Ju Chen]
+* [mailto:yjchenx@gmail.com Yen-Ju Chen]
 * Original author [mailto:guenther@unix-ag.uni-kl.de Guenther Noak] 
 |
 

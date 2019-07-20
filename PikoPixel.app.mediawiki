@@ -1,0 +1,32 @@
+{{Application|
+shortdescription = [[Image:PikoPixel.app.jpg|thumb|Overview]]'''PikoPixel''' is a free, open-source application for drawing & editing pixel-art images.
+|
+
+currentversion = [http://twilightedge.com/downloads/PikoPixel.Sources.1.0-b9e.tar.gz 1.0b9e] |
+releasedate =  November 10, 2018 |
+license = AGPL v3 |
+|
+
+overview =
+[[Image:PikoPixel_Icon.png|left]]
+PikoPixel runs on both Mac OS X and any other UNIX-like system running GNUstep. Its straightforward nature and advanced editing capabilities make it a good candidate for editing small images, especially icons. It's another great example of achievable portability and compatibility between Mac and GNUstep sources.
+|
+
+features =  
+* Easy to use
+* Unlimited undo
+* Supports multiple layers
+* Customizable canvas background
+* Hotkey-activated popup panels
+* Export upscaled images
+* Supports linear (gamma-correct) spacecolor blending
+|
+
+maintainer = 
+* [http://twilightedge.com/contact/ Twilight Edge Software] |
+
+relatedlinks = 
+* [http://twilightedge.com/mac/pikopixel/ PikoPixel's Official Web Site]
+|
+category = [[Category:Graphics_Applications]]]
+}}

@@ -21,3 +21,9 @@ Adding bindings support for existing classes; for example NSTextField, NSPopUpBu
 == Progress ==
 
 None (project not officially started)
+
+== Status as of summer 2019 (mail by David Chisnall) ==
+
+KVO works.  There is a cleaner way of implementing it on the GNUstep runtime (which WinObjC does, but GNUstep doesn't yet).
+
+Regarding Cocoa bindings: Some of the bindings work, but several of the NS*Controller classes are missing functionality.  Apple is quietly trying to forget Cocoa bindings if they were ever a thing (they're not supported by UIKit at all and no longer seem to be recommended by the AppKit tutorials). I don't think anything in implementing the missing parts is difficult, it's all just work. Debugging bindings is basically impossible on macOS, so don't expect debugging the implementation of bindings is going to be easier.

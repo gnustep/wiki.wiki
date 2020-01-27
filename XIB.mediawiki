@@ -13,9 +13,15 @@ To provide cross platform compatability, review the "XIB fields" section of the 
 *[http://developer.apple.com/library/mac/#documentation/Cocoa/Conceptual/KeyValueObserving/KeyValueObserving.html#//apple_ref/doc/uid/10000177i Apple on KVO] -KVO explains how to decode KVC objects.
 *[http://www.monobjc.net/xib-file-format.html XIB File Format Definition as understod by MonoObjc]
 
-== Compatibility to Cocoa/macOS ==
+== Gorm compatibility to Xcode ==
 
-As of version 1.2.24 Gorm is able to read xib and nib files from Xcode up to file version of Xcode 4 (to some extend). Gorm can save nib files, but this nib files currently cannot be read by Xcode 3 and above. This means for development of cross platform xibs/nibs you need to use Xcode up to version 5 (Xcode 5 can save xibs in file version of Xcode 4). So you can use a Mac OS X version up 10.10. macOS 10.11 and newer won't run Xcode 5 anymore.
+As of version 1.2.24 Gorm is able to read xib and nib files from Xcode up to file version of Xcode 4 (to some extend). Gorm can save nib files, but this nib files currently cannot be read by Xcode 3 and above. This means for development of xibs/nibs you want to open using Gorm you need to use Xcode up to version 5 (Xcode 5 can save xibs in file version of Xcode 4). So you can use a Mac OS X version up 10.10. macOS 10.11 and newer won't run Xcode 5 anymore.
+
+Gorm did not yet follow up the changes of gnustep-gui described below.
+
+== libs-gui/AppKit compatibility to Cocoa/macOS ==
+
+As of 2020-01-24 the code base at the [https://github.com/gnustep/libs-gui master branch] of gnustep-gui is able to interpret xib files created by a concurrent version of Xcode (Xcode 11 at the time writing this). Even Cocoa bindings (using KVC/KVO) will work to some extend. These changes are not yet released.
 
 == Using .nib and .gorm files in parallel ==
 

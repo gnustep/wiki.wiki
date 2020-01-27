@@ -19,7 +19,7 @@ As of version 1.2.24 Gorm is able to read xib and nib files from Xcode up to fil
 
 Gorm did not yet follow up the changes of gnustep-gui described below.
 
-== gnustep-gui/AppKit compatibility to Cocoa/macOS ==
+== gnustep-gui/AppKit compatibility to Cocoa/AppKit regarding xib files ==
 
 As of 2020-01-24 the code base at the [https://github.com/gnustep/libs-gui master branch] of gnustep-gui is able to interpret xib files created by a concurrent version of Xcode (Xcode 11 at the time writing this). Even Cocoa bindings (using KVC/KVO) will work to some extend. These changes are not yet released.
 

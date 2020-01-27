@@ -1,15 +1,8 @@
-As of MacOS 10.3 Apple moved away from the binary encoded nib files, and towards the xml encoded XIB files, for their interface definitions. As of 10.9 (Xcode 5) Apple changed the xib file format totally. That format is not supported by Gorm currently.
+As of MacOS 10.3 Apple moved away from the binary encoded nib files, and towards the xml encoded XIB files, for their interface definitions. As of 10.9 (Xcode 5) Apple changed the xib file format totally. Support for "XIB 5" files and above by Gorm is currently prepared.
 
 == Xib file format ==
 
-The xib file format is actually quite easy to understand, it is the responsability of the object encodeing and decoding, it to insure that it's attributes are read correctly.
-
-To provide cross platform compatability, review the "XIB fields" section of the gnustep wiki article on the interface you intend to provide a codec for.  Also be sure to read the apple article on [[#See Also|KVC]].
-
-=== See Also ===
-*[http://developer.apple.com/library/mac/#documentation/Cocoa/Conceptual/KeyValueCoding/Articles/Overview.html Apple on KVC] - Encoded objects must be KVC complient
-*[http://developer.apple.com/library/mac/#documentation/Cocoa/Conceptual/KeyValueObserving/KeyValueObserving.html#//apple_ref/doc/uid/10000177i Apple on KVO] -KVO explains how to decode KVC objects.
-*[http://www.monobjc.net/xib-file-format.html XIB File Format Definition as understod by MonoObjc]
+The xib file format is actually quite easy to understand as it is a human readable xml file. For a reference see [http://www.monobjc.net/xib-file-format.html XIB File Format Definition as understod by MonoObjc].
 
 == Gorm compatibility to Xcode ==
 
@@ -20,6 +13,10 @@ Gorm did not yet follow up the changes of gnustep-gui described below.
 == gnustep-gui/AppKit compatibility to Cocoa/AppKit regarding xib files ==
 
 As of 2020-01-24 the code base at the [https://github.com/gnustep/libs-gui master branch] of gnustep-gui is able to interpret xib files created by a concurrent version of Xcode (Xcode 11 at the time writing this). Even [https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/CocoaBindings/CocoaBindings.html Cocoa bindings] (using KVC/KVO) will work to some extend. These changes are not yet released.
+
+=== See Also ===
+*[http://developer.apple.com/library/mac/#documentation/Cocoa/Conceptual/KeyValueCoding/Articles/Overview.html Apple on KVC]
+*[http://developer.apple.com/library/mac/#documentation/Cocoa/Conceptual/KeyValueObserving/KeyValueObserving.html#//apple_ref/doc/uid/10000177i Apple on KVO]
 
 == Using .nib and .gorm files in parallel ==
 

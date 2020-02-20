@@ -254,11 +254,11 @@ with
 
 Please note: Instead of editing the make file you can set the runtime version using the env variable as well:
 
-  RUNTIME_VERSION=gnustep-2.0
+  export RUNTIME_VERSION=gnustep-2.0
 
 or
 
-  RUNTIME_VERSION=gnustep-1.9
+  export RUNTIME_VERSION=gnustep-1.9
 
 For the older runtime.
 Then you can install make

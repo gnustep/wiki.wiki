@@ -1,6 +1,27 @@
 = Packages needed =
 
 Be very sure to install the packages correct for your architecture. The Guide refers to intel-64bit. Using the same procedure with the respective packages for 32bit failed currently.
+One package is msys, the other for mingw64
+
+Be sure to work in the correct ''shell'': for the 64bit example, launch and work inside <code>MSYS2 MinGW 64-bit</code>
+
+Essential tools:
+<code>
+msys/make 4.3-1 (base-devel) [installed]
+</code>
+
+Essential base libraries, headers included:
+<code>
+msys/libxslt-devel 1.1.34-1 (development) [installed]
+msys/libxslt 1.1.34-1 (libraries) [installed]
+mingw64/mingw-w64-x86_64-libxslt 1.1.34-2 [installed]
+
+msys/libffi 3.2.1-3 (libraries) [installed]
+mingw64/mingw-w64-x86_64-libffi 3.2.1-4 [installed]
+msys/libffi-devel 3.2.1-3 (development) [installed]
+
+
+</code>
 
 == For GCC ==
 

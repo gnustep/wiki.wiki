@@ -12,15 +12,17 @@ msys/make 4.3-1 (base-devel) [installed]
 
 Essential base libraries, headers included:
 <code>
-msys/libxslt-devel 1.1.34-1 (development) [installed]
-msys/libxslt 1.1.34-1 (libraries) [installed]
-mingw64/mingw-w64-x86_64-libxslt 1.1.34-2 [installed]
+ msys/libxslt-devel 1.1.34-1 (development) [installed]
+ msys/libxslt 1.1.34-1 (libraries) [installed]
+ mingw64/mingw-w64-x86_64-libxslt 1.1.34-2 [installed]
 
-msys/libffi 3.2.1-3 (libraries) [installed]
-mingw64/mingw-w64-x86_64-libffi 3.2.1-4 [installed]
-msys/libffi-devel 3.2.1-3 (development) [installed]
+ msys/libffi 3.2.1-3 (libraries) [installed]
+ mingw64/mingw-w64-x86_64-libffi 3.2.1-4 [installed]
+ msys/libffi-devel 3.2.1-3 (development) [installed]
 
-
+ msys/libxml2-devel 2.9.10-2 (development) [installed]
+ msys/libxml2 2.9.10-2 (libraries) [installed]
+ mingw64/mingw-w64-x86_64-libxml2 2.9.10-3 [installed]
 </code>
 
 == For GCC ==

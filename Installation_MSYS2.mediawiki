@@ -49,5 +49,15 @@ Please apply following proposed fix:
 = Build instructions =
 
 == Make ==
+
+Configure as:
+<pre>
+./configure --with-layout=gnustep 
+</pre>
+
+then, remember, to source the script from the respective MinGW shell version, e.g. the 64 bit is in:
+
+<pre>. /mingw64/System/Library/Makefiles/GNUstep.sh</pre>
+
 == Base ==
 == Gui ==

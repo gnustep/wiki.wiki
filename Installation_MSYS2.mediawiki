@@ -23,6 +23,10 @@ Essential base libraries, headers included:
  msys/libxml2-devel 2.9.10-2 (development) [installed]
  msys/libxml2 2.9.10-2 (libraries) [installed]
  mingw64/mingw-w64-x86_64-libxml2 2.9.10-3 [installed]
+
+ msys/libgnutls-devel 3.6.11.1-1 (development) [installed]
+ msys/libgnutls 3.6.11.1-1 (libraries) [installed]
+ mingw64/mingw-w64-x86_64-gnutls 3.6.11.1-1 [installed]
 </code>
 
 == For GCC ==

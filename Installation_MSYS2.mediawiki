@@ -29,6 +29,17 @@ Essential base libraries, headers included:
  mingw64/mingw-w64-x86_64-gnutls 3.6.11.1-1 [installed]
 </code>
 
+Essential gui libraries:
+<code>
+ mingw64/mingw-w64-x86_64-libjpeg-turbo 2.0.4-1 [installed]
+
+ mingw64/mingw-w64-x86_64-libtiff 4.1.0-1 [installed]
+
+ mingw64/mingw-w64-x86_64-libpng 1.6.37-3 [installed]
+
+ mingw64/mingw-w64-x86_64-giflib 5.2.1-1 [installed]
+</code>
+
 == For GCC ==
 
 <code>

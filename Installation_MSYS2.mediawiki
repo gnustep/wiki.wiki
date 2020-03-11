@@ -74,11 +74,19 @@ If all dependencies are installed, no difficulties.
 
 Essential gui libraries:
 <code>
- mingw64/mingw-w64-x86_64-libjpeg-turbo 2.0.4-1 [installed]
+ mingw64/mingw-w64-x86_64-libjpeg-turbo
 
- mingw64/mingw-w64-x86_64-libtiff 4.1.0-1 [installed]
+ mingw64/mingw-w64-x86_64-libtiff
 
- mingw64/mingw-w64-x86_64-libpng 1.6.37-3 [installed]
+ mingw64/mingw-w64-x86_64-libpng
 
- mingw64/mingw-w64-x86_64-giflib 5.2.1-1 [installed]
+ mingw64/mingw-w64-x86_64-giflib
+</code>
+
+
+Then installation is as simple as:
+
+<code>
+ ./configure
+ make install
 </code>

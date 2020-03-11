@@ -9,7 +9,8 @@ Essential tools:
 <code>
  msys/make
  mingw64/mingw-w64-x86_64-pkg-config 
- msys/pkg-config 
+ msys/pkg-config
+ msys/tar
 </code>
 
 

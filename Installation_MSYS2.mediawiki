@@ -7,7 +7,9 @@ Be sure to work in the correct ''shell'': for the 64bit example, launch and work
 
 Essential tools:
 <code>
-msys/make 4.3-1 (base-devel) [installed]
+ msys/make
+ mingw64/mingw-w64-x86_64-pkg-config 
+ msys/pkg-config 
 </code>
 
 

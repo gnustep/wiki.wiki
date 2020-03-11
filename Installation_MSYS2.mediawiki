@@ -73,4 +73,12 @@ then, remember, to source the script from the respective MinGW shell version, e.
 <pre>. /mingw64/System/Library/Makefiles/GNUstep.sh</pre>
 
 == Base ==
+
+If all dependencies are installed, no difficulties.
+
+<code>
+ ./configure
+ make install
+</code>
+
 == Gui ==

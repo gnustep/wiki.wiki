@@ -92,3 +92,18 @@ Then installation is as simple as:
  ./configure
  make install
 </code>
+
+== Back ==
+
+Essential back libraries:
+<code>
+</code>
+
+Then installation for the 'native windows' backend is as simple as:
+
+<code>
+ ./configure --enable-graphics=winlib
+ make install
+</code>
+
+You may want to try cairo if you prefer, install also cairo libraries before.

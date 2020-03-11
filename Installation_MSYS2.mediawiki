@@ -97,6 +97,7 @@ Then installation is as simple as:
 
 Essential back libraries:
 <code>
+ mingw64/mingw-w64-x86_64-freetype
 </code>
 
 Then installation for the 'native windows' backend is as simple as:

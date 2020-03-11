@@ -54,12 +54,10 @@ mingw32/mingw-w64-i686-gcc-libs 9.2.0-2 (mingw-w64-i686-toolchain) [installed]
 TBD
 
 = Patches needed =
-[http://www.example.com shlwapi.h Fix]
+[https://sourceforge.net/p/mingw-w64/bugs/820/ shlwapi.h Fix]
 
 For a successful build, MSYS2 headers need to be patched.
 Please apply following proposed fix:
-
-
 
 = Build instructions =
 

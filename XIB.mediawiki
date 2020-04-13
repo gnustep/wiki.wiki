@@ -12,7 +12,7 @@ Gorm did not yet follow up the changes of gnustep-gui described below.
 
 == gnustep-gui/AppKit compatibility to Cocoa/AppKit regarding xib files ==
 
-As of 2020-01-24 the code base at the [https://github.com/gnustep/libs-gui master branch] of gnustep-gui is able to interpret xib files created by a concurrent version of Xcode (Xcode 11 at the time writing this). Even [https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/CocoaBindings/CocoaBindings.html Cocoa bindings] (using KVC/KVO) will work to some extend. These changes are not yet released.
+As of release [https://github.com/gnustep/libs-gui/releases/tag/gui-0_28_0 0.28.0] gnustep-gui is able to interpret xib files created by a concurrent version of Xcode (Xcode 11 at the time writing this). Even [https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/CocoaBindings/CocoaBindings.html Cocoa bindings] (using KVC/KVO) will work to some extend.
 
 === See Also ===
 *[http://developer.apple.com/library/mac/#documentation/Cocoa/Conceptual/KeyValueCoding/Articles/Overview.html Apple on KVC]

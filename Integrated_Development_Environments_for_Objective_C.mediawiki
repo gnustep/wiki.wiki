@@ -22,7 +22,7 @@ The IDEs below usually rely on clang. So you benefit most from using them if you
 
 === JetBrains CLion ===
 
-[https://www.jetbrains.com/clion/ JetBrains CLion] is a proprietary, full featured IDE for C and C++ (the framework is well known for Java developers), but also [https://www.jetbrains.com/help/clion/objective-c-c-support.html supporting Objective C].
+[https://www.jetbrains.com/clion/ JetBrains CLion] is a proprietary, full featured IDE for C and C++ (the framework is well known to Java developers), but also [https://www.jetbrains.com/help/clion/objective-c-c-support.html supporting Objective C].
 
 === Xcode ===
 

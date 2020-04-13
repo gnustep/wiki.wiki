@@ -57,6 +57,10 @@ Contributing to the core libraries is what everyone loves you for the most ... b
 
 When you read the information on [[Contributing to GNUstep core libraries]], please keep in mind that while it was written primarily form the point of view of contributing  code to the gnustep-base library, the principles all apply to the gnustep-gui library (and other library code too).  Also, a lot of the information is also relevant to contributions to application/tool code, not just library code.
 
+=== [[Integrated Development Environments for Objective C]] ===
+
+Besides the official GNUstep project tools there are some more IDEs that can help you to get into developing GNUstep and Objective C very easily.
+
 == Graphical Applications ==
 
 === Simple Graphical Application Design ===

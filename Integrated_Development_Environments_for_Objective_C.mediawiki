@@ -6,7 +6,7 @@ Independent of the IDE you want to use you probably want to rely on [[Gorm]] or 
 
 Besides ProjectCenter there are some more IDEs, that might offer some features more, run under Free Software environments and offer support for developing with Objective C.
 
-The IDEs below usually rely on clang. So you benefit most from using them if you develop your applications using clang and the new (ng) GNUstep runtime.
+The IDEs below usually rely on clang. So you benefit most from using them if you develop your applications using clang and the new (ng) GNUstep runtime ([[ObjC2_FAQ]] | [[Building GNUstep under Debian FreeBSD]]).
 
 == Free Software or Open Source ==
 

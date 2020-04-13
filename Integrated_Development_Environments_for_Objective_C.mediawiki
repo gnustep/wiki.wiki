@@ -23,3 +23,7 @@ The IDEs below usually rely on clang. So you benefit most from using them if you
 === JetBrains CLion ===
 
 [https://www.jetbrains.com/clion/ JetBrains CLion] is a proprietary, full featured IDE for C and C++ (the framework is well known for Java developers), but also [https://www.jetbrains.com/help/clion/objective-c-c-support.html supporting Objective C].
+
+=== Xcode ===
+
+You are not able to install Xcode using a Free Software environment. But of course it is possible to use Apple's Xcode to develop apps that are based on Foundation and AppKit. Xcode won't create a proper makefile for you. You will have to do that yourself or let ProjectCenter do the work for you. But if you use Xcode's interface builder (formerly "Interface Builder") to create graphical user interfaces utilizing [[XIB]] files instead of storyboards, GNUstep will be able to load and execute these [[XIB]] files as well.

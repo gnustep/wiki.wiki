@@ -43,6 +43,7 @@ Installation can be easy or complex, depending on the system you use. If you enc
 *** [http://www.nongnu.org/backbone/ Backbone] - GNUstep Desktop project
 *** [http://www.etoile-project.org/ Étoilé] - GNUstep based user environment
 *** [http://www.nongnu.org/gap/ GAP] - GNUstep Application Project
+*** [https://trunkmaster.github.io/ Nextspace] - GNUstep based Desktop project
 ** Live CDs
 *** [http://livecd.gnustep.org/ GNUSTEP Live CD] - based on Debian
 *** ALT Linux based (i586/x86_64, BIOS/UEFI, considerable number of GNUstep/Étoilé apps):

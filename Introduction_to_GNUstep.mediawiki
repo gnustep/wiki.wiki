@@ -51,6 +51,7 @@ GNUstep provides an excellent, mature framework for writing good applications. T
 
 GNUstep works with GNOME, KDE (See [[IconManager.app]]), as well as many X11-based window managers. GNUstep runs on top of X11. You can still do programming in C (since Objective-C is a pure superset of C), and GCC version 4.1 and newer even supports the mixing of C++ and Objective-C. GNUstep frees you to develop cross-platform applications without the work of developing an OS independent framework from scratch. It gives you lots of functionality, including Font Panels, Unicode strings, and even Distributed Objects.
 
+
 == What development tools can I use? ==
 
 See page [[Development tools]] for this.

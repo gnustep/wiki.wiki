@@ -127,7 +127,6 @@ Manually create <code>/usr/local/bin/libgnutls-config</code> with the following 
   #!/bin/bash
   pkg-config $1 gnutls
 
-
 ==== Set environment variables ==== 
 
 Make sure these variables are set before installing gnustep-make ([https://github.com/gnustep/tools-make tools-make]) and before compiling [https://github.com/gnustep/libs-base gnustep-base additions]. You might want to add them to your <code>~/.bash_profile</code>.

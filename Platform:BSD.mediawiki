@@ -167,7 +167,7 @@ After this you should be finished. Add the following line to your <code>~/.bash_
 
   . /Library/GNUstep/Makefiles/GNUstep.sh
 
-If you have sourced GNUstep.sh you can <code>cd</code> to any typical GNUstep projekt and build it using <code>make</code>.
+If you have sourced GNUstep.sh you can <code>cd</code> to any typical GNUstep project and build it using <code>make</code>.
 
 See also the [[Platform:BSD#Darwin|Darwin / PowerPC]] section.
 

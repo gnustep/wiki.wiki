@@ -120,13 +120,6 @@ Default - clang. There is no gcc anymore.
   brew install pkgconfig
   brew install icu4c
 
-==== Preparations / Fixes ==== 
-
-Manually create <code>/usr/local/bin/libgnutls-config</code> with the following content:
-
-  #!/bin/bash
-  pkg-config $1 gnutls
-
 ==== Set environment variables ==== 
 
 Make sure these variables are set before installing gnustep-make ([https://github.com/gnustep/tools-make tools-make]) and before compiling [https://github.com/gnustep/libs-base gnustep-base additions]. You might want to add them to your <code>~/.bash_profile</code>.
@@ -138,7 +131,7 @@ Make sure these variables are set before installing gnustep-make ([https://githu
 
   export LDFLAGS="${LDFLAGS} -L/usr/local/opt/icu4c/lib"
   export CPPFLAGS="${CPPFLAGS} -I/usr/local/opt/icu4c/include"
-  export PKG_CONFIG_PATH=/usr/local/opt/icu4c/lib/pkgconfig:"$PKG_CONFIG_PATH"
+  export PKG_CONFIG_PATH="/usr/local/opt/icu4c/lib/pkgconfig:/usr/local/opt/gnutls/lib/pkgconfig:$PKG_CONFIG_PATH"
 
   export PATH="/usr/local/opt/icu4c/bin:$PATH"
   export PATH="/usr/local/opt/icu4c/sbin:$PATH"

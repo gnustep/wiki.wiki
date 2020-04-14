@@ -21,9 +21,8 @@ Many GNUstep [[:Category:Applications|applications]] have been written to provid
 
 Here are some current ones:
 
-* [http://www.nongnu.org/backbone/ Project Backbone]
-* [http://www.etoile-project.org/ Etoile]
-
+* [http://www.nongnu.org/gap/ GNUstep Application Project]
+* [https://trunkmaster.github.io/ Nextspace]
 
 == GNUstep is not a window manager ==
 

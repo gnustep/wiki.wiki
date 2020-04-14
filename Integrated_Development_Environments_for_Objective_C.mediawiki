@@ -2,7 +2,7 @@
 
 There is an official IDE from the GNUstep project, which is [[ProjectCenter]]. It is actively maintained and developed. For its up- and downsides you may consult the [[ProjectCenter FAQ]].
 
-Independent of the IDE you may want to use you probably want to rely on [[Gorm]] or [[Renaissance]] for developing graphical user interfaces. For more information on Gorm and ProjectCenter see [[Development tools]].
+Independent of the IDE you may want to use you probably want to rely on [[Gorm]] or [[Renaissance]] for developing graphical user interfaces. For more information on Gorm and ProjectCenter also see [[Development tools]].
 
 Besides ProjectCenter there are some more IDEs, that run under Free Software environments and offer support for developing with Objective C.
 

@@ -35,8 +35,7 @@ ProjectCenter is GNUstep's integrated developement environment (IDE). It is base
 
 === [[Integrated Development Environments for Objective C]] ===
 
-Besides ProjectCenter there are several [[Integrated Development Environments for Objective C]].
-
+Besides ProjectCenter there are several IDEs - [[Integrated Development Environments for Objective C]].
 
 === Unit Testing ===
 

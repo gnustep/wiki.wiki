@@ -145,7 +145,7 @@ Download tools-make and gnustep-base - either the tarballs or from git. Let's as
           --with-library-combo=apple-apple-apple
   sudo -E make install
 
-'''Don't''' use <code>--disable-importing-config-file</code>, that option will break the setup.
+It migh be better to ''don't'' use <code>--disable-importing-config-file</code>, as that option might break the setup (10.14).
 
   . /Library/GNUstep/Makefiles/GNUstep.sh
   cd ../libs-base

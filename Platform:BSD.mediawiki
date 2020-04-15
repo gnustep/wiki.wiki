@@ -116,8 +116,8 @@ Default - clang. There is no gcc anymore.
 # Install [https://brew.sh/ homebrew].
 #
 
-  brew install gnutls
   brew install pkgconfig
+  brew install gnutls
   brew install icu4c
 
 ==== Set environment variables ==== 

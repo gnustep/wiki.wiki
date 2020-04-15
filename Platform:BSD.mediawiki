@@ -150,7 +150,7 @@ It migh be better to ''don't'' use <code>--disable-importing-config-file</code>,
   . /Library/GNUstep/Makefiles/GNUstep.sh
   cd ../libs-base
   ./configure
-  make -j8 debug=yes base=no add=yes
+  make -j8
   sudo -E make install
 
 After this you should be finished. Add the following line to your <code>~/.bash_profile</code>:

@@ -105,7 +105,7 @@ See [https://github.com/ericwa/gnustep-macports-fixes Macport Patches] for patch
 
 This section is for building the GNUstep extensions (base additions) only. Use this if, for instance, if you want to build something based on GNUstep, such as GSWeb or GNUMail. If you want to build the complete GNUstep system independant of Mac OS X, see the Full Install section above or Darwin/PowerPC section.
 
-Currently tested on macOS 10.14.
+Currently tested on macOS 10.14, 10.15.
 
 ==== Recommended compiler ====
 

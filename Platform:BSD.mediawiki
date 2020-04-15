@@ -133,9 +133,6 @@ Make sure these variables are set before installing gnustep-make ([https://githu
   export CPPFLAGS="${CPPFLAGS} -I/usr/local/opt/icu4c/include"
   export PKG_CONFIG_PATH="/usr/local/opt/icu4c/lib/pkgconfig:/usr/local/opt/gnutls/lib/pkgconfig:$PKG_CONFIG_PATH"
 
-  export PATH="/usr/local/opt/icu4c/bin:$PATH"
-  export PATH="/usr/local/opt/icu4c/sbin:$PATH"
-
 ==== Install and compile ==== 
 
 Download tools-make and gnustep-base - either the tarballs or from git. Let's assume they are in directories named <code>tools-make</code> and <code>libs-base</code>.

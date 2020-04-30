@@ -1,7 +1,7 @@
-It is often reported that users find GNUstep difficult to install. This may be a result of lacking information.
+Please see [[User Guides]] for some general and up to date instructions on how to install GNUstep.
 
 == Platform specific installation information ==
-For information on how to install [[Dependencies]] or even GNUstep itself with your native packaging system, or about installation on exotic systems (like [[Windows]]), see
+For information on how to install [[Dependencies]] or or about installation on exotic systems (like [[Windows]]), see
 <big>[[Platform compatibility]]</big>!
 
 == Links ==

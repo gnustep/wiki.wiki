@@ -12,8 +12,6 @@ We start with an empty Debian9 or FreeBSD 12 VM.
 we install these packages under Debian as they are coming up as dependencies anyhow
 
   apt-get install dirmngr
-  apt-key adv --recv-keys --keyserver keyserver.ubuntu.com \
-           15CF4D18AF4F7421
   sudo apt -y install build-essential git subversion \
   libpthread-workqueue0 libpthread-workqueue-dev \
   libxml2 libxml2-dev \
@@ -66,7 +64,6 @@ we install these packages under Debian as they are coming up as dependencies any
   libportaudiocpp0 portaudio19-dev \
   libstdc++-6-dev libstdc++-6-doc libstdc++-6-pic \
   libstdc++6 wmaker cmake cmake-curses-gui xpdf
-
 
 == Dependencies under FeeBSD 12 ==
 

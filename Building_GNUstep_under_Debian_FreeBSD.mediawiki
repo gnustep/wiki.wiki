@@ -134,7 +134,7 @@ If you use CentOS 7 or the like, you probably have to compile the clang compiler
 
 == Download GNUSTEP ==
 
-We download the sources we need:
+We download the sources we need. Make sure you use <code>--recursive</code> for libobjc2 to get the git submodule(s) as well:
 
     mkdir gnustep
     cd gnustep
@@ -142,7 +142,7 @@ We download the sources we need:
     git clone https://github.com/apple/swift-corelibs-libdispatch
     git clone https://github.com/gnustep/scripts
     git clone https://github.com/gnustep/make
-    git clone https://github.com/gnustep/libobjc2
+    git clone --recursive https://github.com/gnustep/libobjc2
     git clone https://github.com/gnustep/base
     git clone https://github.com/gnustep/corebase
     git clone https://github.com/gnustep/gui
@@ -150,7 +150,6 @@ We download the sources we need:
     ./scripts/install-dependencies
 
 The last step should basically not show any additional dependency we have not already covered. On FreeBSD , the last step has to be skipped as the script is not prepared for FreeBSD yet.
-
 
 == libiconv ==
 

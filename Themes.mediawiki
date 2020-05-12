@@ -1,6 +1,10 @@
 Here is a list of themes for your GNUstep Apps. This will help integrate GNUstep with your desktop environment of choice.
 
-You can set the themes using [[SystemPreferences.app]], or using the command:
+== Install ==
+
+If the theme needs to be compiled, install it by using <code>make install</code>. If you have a simple .theme-Bundle, simply copy the whole bundle to <code><GNUstepdir>/Local/Library/Themes/</code>.
+
+Then you should be able set the themes using [[SystemPreferences.app]], or using the command:
 
 <code>
 defaults write NSGlobalDomain GSTheme THEME-NAME

@@ -1,3 +1,10 @@
+=== Apr 14 2020 ===
+* '''[[Gorm]] 1.2.26 released'''
+: Stability fixes, refactoring of user interface with many usability tweaks
+
+=== Apr 14 2020 ===
+: New Releases of make, base, gui and back
+
 === Feb 07 2019 ===
 * '''[[Gorm]] 1.2.24 released'''
 : Fix for issue where Gorm was referencing private variables. This caused a crash when built with Clang.

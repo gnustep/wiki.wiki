@@ -3,7 +3,8 @@
 : Stability fixes, refactoring of user interface with many usability tweaks
 
 === Apr 14 2020 ===
-: New Releases of make, base, gui and back
+* '''[[Make]] [[Base]] [[Gui]] [[Back]]'''
+: New Releases of all core packages
 
 === Feb 07 2019 ===
 * '''[[Gorm]] 1.2.24 released'''

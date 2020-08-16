@@ -96,7 +96,7 @@ Then installation is as simple as:
  make install
 </code>
 
-== Back ==
+== Back / winlib ==
 
 Essential back libraries:
 <code>
@@ -110,4 +110,19 @@ Then installation for the 'native windows' backend is as simple as:
  make install
 </code>
 
-You may want to try cairo if you prefer, install also cairo libraries before.
+You may want to try cairo if you prefer, install also cairo libraries before...
+
+== Back / cairo ==
+
+Essential back libraries:
+<code>
+ mingw64/mingw-w64-x86_64-freetype
+ mingw64/mingw-w64-x86_64-cairo
+</code>
+
+Then install like this...
+
+<code>
+ ./configure --enable-graphics=cairo
+ make install
+</code>

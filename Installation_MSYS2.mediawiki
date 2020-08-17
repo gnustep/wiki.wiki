@@ -28,7 +28,7 @@ Essential tools:
 
 This will install clang and the latest gcc, since clang gets it's headers from that installation...   This is the instance of clang usable from MSYS2, you will need to install another later for use under Windows to build libobjc2...
 <code>
-  pacman -S mingw-w64-x86_64-clang
+   ./tools-scripts/install-dependencies-msys2-64bit
 </code>
 
 Go to chocolatey software and follow the instructions there:

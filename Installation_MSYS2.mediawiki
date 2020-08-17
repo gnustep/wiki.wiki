@@ -26,10 +26,71 @@ Essential tools:
 
 == For Clang + libobjc2 ==
 
-This will install clang and the latest gcc, since clang gets it's headers from that installation...
+This will install clang and the latest gcc, since clang gets it's headers from that installation...   This is the instance of clang usable from MSYS2, you will need to install another later for use under Windows to build libobjc2...
 <code>
   pacman -S mingw-w64-x86_64-clang
 </code>
+
+Go to chocolatey software and follow the instructions there:
+ https://chocolatey.org/docs/installation
+
+Here is the script used in Azure CI to build the library, you can follow this pretty easily:
+
+<code>
+ - job: Windows
+    displayName: Windows-2016
+    pool:
+      vmImage: vs2017-win2016
+    strategy:
+      matrix:
+        Debug-32:
+          BuildType: Debug
+          Arch: x64_x86
+          Flags: -m32
+        Release-32:
+          BuildType: Release
+          Arch: x64_x86
+          Flags: -m32
+        Debug-64:
+          BuildType: Debug
+          Arch: x64
+          Flags: -m64
+        Release-64:
+          BuildType: Release
+          Arch: x64
+          Flags: -m64
+    steps:
+    - checkout: self
+      submodules: true
+    - script: |
+        choco.exe install ninja
+        choco.exe install llvm
+    - script: |
+        echo Creating build directory...
+        mkdir build
+        cd build
+        echo Importing visual studio environment variables...
+        call "C:\Program Files (x86)\Microsoft Visual Studio\2017\Enterprise\VC\Auxiliary\Build\vcvars64.bat" $(Arch)
+        echo Checking that we're calling the correct link.exe
+        where link.exe
+        set CFLAGS=$(Flags)
+        set CXXFLAGS=$(Flags)
+        echo Running cmake...
+        cmake .. -G Ninja -DTESTS=ON -DCMAKE_C_COMPILER="c:/Program Files/LLVM/bin/clang-cl.exe" -DCMAKE_CXX_COMPILER="c:/Program Files/LLVM/bin/clang-cl.exe" -DCMAKE_BUILD_TYPE=$(BuildType)
+        echo CMake completed.
+      failOnStderr: false
+      displayName: 'CMake'
+    - script: |
+        cd build
+        echo Importing visual studio environment variables...
+        call "C:\Program Files (x86)\Microsoft Visual Studio\2017\Enterprise\VC\Auxiliary\Build\vcvars64.bat" $(Arch)
+        set CCC_OVERRIDE_OPTIONS=x-TC x-TP x/TC x/TP
+        echo Running ninja...
+        ninja
+        echo Ninja completed.
+</code>
+
+Once this is complete you should have a build of libobjc2 in the build dir.
 
 = Patches needed =
 [https://sourceforge.net/p/mingw-w64/bugs/820/ shlwapi.h Fix]

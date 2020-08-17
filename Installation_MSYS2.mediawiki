@@ -27,7 +27,9 @@ Essential tools:
 == For Clang + libobjc2 ==
 
 This will install clang and the latest gcc, since clang gets it's headers from that installation...
-pacman -S mingw-w64-x86_64-clang
+<code>
+  pacman -S mingw-w64-x86_64-clang
+</code>
 
 = Patches needed =
 [https://sourceforge.net/p/mingw-w64/bugs/820/ shlwapi.h Fix]

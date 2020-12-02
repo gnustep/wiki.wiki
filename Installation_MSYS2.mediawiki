@@ -93,6 +93,10 @@ Here is the script used in Azure CI to build the library, you can follow this pr
 Once this is complete you should have a build of libobjc2 in the build dir.
 
 = Patches needed =
+
+'''git master needs no patches'''
+
+'''For release, please:'''
 [https://sourceforge.net/p/mingw-w64/bugs/820/ shlwapi.h Fix]
 
 For a successful build, MSYS2 headers need to be patched.

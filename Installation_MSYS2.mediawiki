@@ -3,6 +3,8 @@
 Be very sure to install the packages correct for your architecture. The Guide refers to intel-64bit. Using the same procedure with the respective packages for 32bit failed currently.
 One package is msys, the other for mingw64
 
+Use 'pacman -S packagename' to install a package.
+
 Be sure to work in the correct ''shell'': for the 64bit example, launch and work inside <code>MSYS2 MinGW 64-bit</code>
 
 Essential tools:

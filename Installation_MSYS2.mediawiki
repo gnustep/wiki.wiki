@@ -106,9 +106,10 @@ Please apply following proposed fix:
 
 == Make ==
 
-Configure as:
+Configure and install as:
 <pre>
 ./configure --with-layout=gnustep 
+make install
 </pre>
 
 then, remember, to source the script from the respective MinGW shell version, e.g. the 64 bit is in:

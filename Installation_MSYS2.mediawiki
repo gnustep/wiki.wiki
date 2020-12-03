@@ -21,7 +21,7 @@ Essential tools:
  mingw64/mingw-w64-x86_64-gcc-objc
 
  msys/gcc-libs 9.1.0-2
- mingw32/mingw-w64-i686-gcc-libs
+ mingw64/mingw-w64-x86_64-gcc-libs
 </code>
 
 == For Clang + libobjc2 ==

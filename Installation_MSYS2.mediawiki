@@ -137,6 +137,8 @@ Essential base libraries, headers included:
  msys/libgnutls-devel 3.6.11.1-1 (development) [installed]
  msys/libgnutls 3.6.11.1-1 (libraries) [installed]
  mingw64/mingw-w64-x86_64-gnutls 3.6.11.1-1 [installed]
+
+ mingw64/mingw-w64-x86_64-icu 67.1-1 [installed]
 </code>
 
 

@@ -45,7 +45,7 @@ If you use Manjaro it is possible you need to switch to the testing or unstable 
 === Debian ===
 Since Debian ''Sarge'' (3.1) you can use '''apt-get''' to obtain GNUstep packages.
 
- # apt-get install x-window-system-core wmaker gnustep gnustep-devel gnustep-games
+ # apt-get install wmaker gnustep gnustep-devel gnustep-games
 
 to install GNUstep, X11 and Window Maker.
 

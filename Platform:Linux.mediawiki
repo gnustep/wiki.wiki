@@ -19,7 +19,7 @@ For make and base there are official [https://www.archlinux.org/packages/?q=GNUs
 
 For all the other libraries and apps there are packaging sources at the [https://aur.archlinux.org/packages/?K=gnustep AUR].
 
-There is a repo with prebuilt, currently unstable packages using libobjc2 over there: [https://gnustep.app gnustep.app]
+There is a repo with prebuilt, currently unstable packages using libobjc2 over there: [https://gnustep.app gnustep.app], [https://build.opensuse.org/project/show/home:letterus:gnustep-ngr list of packages]
 
 == Debian / Ubuntu ==
 === Debian ===

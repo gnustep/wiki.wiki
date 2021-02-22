@@ -13,13 +13,33 @@ and start deploying apps you'd like to see:
 
 There's an installable [http://en.altlinux.org/Starterkits/gnustep LiveCD] as well.
 
-== Archlinux ==
+== Arch Linux / Manjaro ==
+
+=== Offical packages ===
 
 For make and base there are official [https://www.archlinux.org/packages/?q=GNUstep Packages].
 
+=== User package sources (build yourself) ===
+
 For all the other libraries and apps there are packaging sources at the [https://aur.archlinux.org/packages/?K=gnustep AUR].
 
+=== Prebuilt unstable packages for x86_64 ===
+
 There is a repo with prebuilt, currently unstable packages using libobjc2 over there: [https://gnustep.app gnustep.app], [https://build.opensuse.org/project/show/home:letterus:gnustep-ngr list of packages]
+
+Installing packages should be as easy as:
+
+Add the following lines to your /etc/pacman.conf with <code>sudo nano /etc/pacman.conf</code>:
+
+ [home_letterus_gnustep-ngr_Arch]
+ SigLevel = Optional TrustAll
+ Server = https://download.opensuse.org/repositories/home:/letterus:/gnustep-ngr/Arch/$arch
+
+Install the basic package groups:
+
+ sudo pacman -Syy gnustep-ngr gnustep-ngr-dev gnustep-ngr-desktop
+
+If you use Manjaro it is possible you need to switch to the testing or unstable branch as that repo is built against Arch packages/dependencies. Currently you are ok with stable.
 
 == Debian / Ubuntu ==
 === Debian ===

@@ -15,7 +15,11 @@ There's an installable [http://en.altlinux.org/Starterkits/gnustep LiveCD] as we
 
 == Archlinux ==
 
-[https://www.archlinux.org/packages/?q=GNUstep Packages]
+For make and base there are official [https://www.archlinux.org/packages/?q=GNUstep Packages].
+
+For all the other libraries and apps there are packaging sources at the [https://aur.archlinux.org/packages/?K=gnustep AUR]
+
+There is a repo with prebuilt, currently unstable packages using libobjc2 over there: [https://gnustep.app]
 
 == Debian / Ubuntu ==
 === Debian ===

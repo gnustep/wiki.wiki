@@ -65,7 +65,7 @@ There is also a comprehensive guide on how to build GNUstep from scratch at [[Bu
 
 There are some general, but somewhat outdated instructions using the old SVN at [[GNUstep_SVN_installation_guide]].
 
-=== Dependencies ===
+=== Dependencies for building with gcc ===
 
 If you want to compile from source install the following [[Dependencies]] packages (applies to both Debian and Ubuntu):
 

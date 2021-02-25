@@ -118,6 +118,12 @@ then, remember, to source the script from the respective MinGW shell version, e.
 
 <pre>. /mingw64/System/Library/Makefiles/GNUstep.sh</pre>
 
+On the 64bit it appears that the host is forced to mingw32, so to avoid issues, it needs to be forced during configure:
+
+<pre>
+./configure --with-layout=gnustep --host=mingw64
+</pre>
+
 == Base ==
 
 Essential base libraries, headers included:

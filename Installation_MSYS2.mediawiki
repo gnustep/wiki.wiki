@@ -1,6 +1,8 @@
 = Packages needed =
 
-Be very sure to install the packages correct for your architecture. The Guide refers to intel-64bit. Using the same procedure with the respective packages for 32bit failed currently.
+Be very sure to install the packages correct for your architecture. The Guide refers to intel-64bit. The 32bit packages have "i686" as architecture in the name: using them works also perfectly.
+One can also have both 32bit and 64bit versions on a 64bit machine, for testing and build purposes, since they live in /mingw32 and /mingw64. However ''beware that applications cannot run together, since the daemons will not work. Run at once either all 64bit or all 32bit apps, do not mix.''
+
 One package is msys, the other for mingw64
 
 Use 'pacman -S packagename' to install a package.

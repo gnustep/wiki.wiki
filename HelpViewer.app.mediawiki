@@ -1,20 +1,30 @@
-{{stub}}
 {{Application|
 shortdescription = HelpViewer is an online help viewer for GNUstep applications. It uses XML files, and its goal is to be fast and easy to use. |
 
-currentversion = [http://www.roard.com/helpviewer/download/HelpViewer-0.3.tgz 0.3] |
+currentversion = [http://savannah.nongnu.org/download/gap/HelpViewer-0.4.tar.gz 0.4] |
 
-releasedate = April 05, 2003 |
+releasedate = May 25, 2021 |
 
 license = GPL2 |
 
-overview = |
+overview = HelpViewer for GNUstep which allows application to show an enhanced help compared to the standard RTF based viewer.
 
-features = For an up-to-date list of features please go to: [http://www.roard.com/helpviewer/ HelpViewer Web Site]. |
+After a long hiatus, HelpViewer was adopted by the GNUstep Application Project ([[GAP]]) and saved from bitrot, updating the code to current GNUstep and improving portability. |
 
-maintainer = * [mailto:nicolas@roard.com Nicolas Roard] |
 
-relatedlinks = * [http://www.roard.com/helpviewer/ HelpViewer Official Web Site] |
+features = * XML format
+* Bundle format to contain several resources like images and further help files
+* customized rendition of comments, notes and other useful information
+* table of contents, chapters and tree structure navigation |
+
+
+maintainer =
+* Riccardo Mottola
+* [mailto:nicolas@roard.com Nicolas Roard] |
+
+relatedlinks = 
+* [http://gap.nongnu.org/helpviewer/index.html GAP Web Site]
+* [http://www.roard.com/helpviewer/ HelpViewer Original Web Site] |
 
 category = [[Category:Workspace Applications]]
 }}

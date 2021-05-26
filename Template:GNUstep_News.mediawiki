@@ -1,3 +1,16 @@
+=== May 25 2021 ===
+* '''[[PDFKit]] 1.2.0 released'''
+* '''[[HelpViewer]] 0.4 released'''
+* '''[[Heritage]] and [[Sleek]] Themes released
+
+=== May 09 2021 ===
+* '''[[Gorm]] 1.2.28 released'''
+: Inferface improvements for NSMatrix, other inspector fixes
+
+=== May 07 2021 ===
+* '''[[Make]] [[Base]] [[Gui]] [[Back]]'''
+: New Releases of all core packages
+
 === Apr 14 2020 ===
 * '''[[Gorm]] 1.2.26 released'''
 : Stability fixes, refactoring of user interface with many usability tweaks

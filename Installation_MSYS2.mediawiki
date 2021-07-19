@@ -98,9 +98,9 @@ Once this is complete you should have a build of libobjc2 in the build dir.
 
 = Patches needed =
 
-'''git master needs no patches'''
+'''git master and current release needs no patches'''
 
-'''For release, please:'''
+'''For old releases release, please:'''
 [https://sourceforge.net/p/mingw-w64/bugs/820/ shlwapi.h Fix]
 
 For a successful build, MSYS2 headers need to be patched.

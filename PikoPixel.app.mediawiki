@@ -2,8 +2,8 @@
 shortdescription = [[Image:PikoPixel.app.jpg|thumb|Overview]]'''PikoPixel''' is a free, open-source application for drawing & editing pixel-art images.
 |
 
-currentversion = [http://twilightedge.com/downloads/PikoPixel.Sources.1.0-b9e.tar.gz 1.0b9e] |
-releasedate =  November 10, 2018 |
+currentversion = [http://twilightedge.com/downloads/PikoPixel.Sources.1.0-b10.tar.gz 1.0b10] |
+releasedate =  January 5, 2021 |
 license = AGPL v3 |
 |
 

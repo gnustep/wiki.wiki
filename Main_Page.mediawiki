@@ -6,11 +6,11 @@
 
 Sounds interesting? Have a look at the more in-depth [[Introduction to GNUstep|introduction]]!
 
-* '''Download Stable Core Packages :''' [http://ftpmain.gnustep.org/pub/gnustep/core/gnustep-make-2.8.0.tar.gz Make v2.8.0], [ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-base-1.27.0.tar.gz Base v1.27.0], [ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-gui-0.28.0.tar.gz GUI v0.28.0], [ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-back-0.28.0.tar.gz Back v0.28.0]
+* '''Download Stable Core Packages :''' [http://ftpmain.gnustep.org/pub/gnustep/core/gnustep-make-2.9.0.tar.gz Make v2.9.0], [http://ftpmain.gnustep.org/pub/gnustep/core/gnustep-base-1.28.0.tar.gz Base v1.28.0], [http://ftpmain.gnustep.org/pub/gnustep/core/gnustep-gui-0.29.0.tar.gz GUI v0.29.0], [http://ftpmain.gnustep.org/pub/gnustep/core/gnustep-back-0.29.0.tar.gz Back v0.29.0]
 
 * '''Download Unstable Core packages : ''' [https://github.com/gnustep Git Repository]
 
-* '''Developer applications:''' [[Gorm.app|Gorm 1.2.24]], [[ProjectCenter.app| ProjectCenter 0.6.2]]
+* '''Developer applications:''' [[Gorm.app|Gorm 1.2.28]], [[ProjectCenter.app| ProjectCenter 0.6.2]]
 
 New [[ObjC2_FAQ|Objective-C 2.0 FAQ]]
 

@@ -1,0 +1,21 @@
+{{Application|
+shortdescription=[[Image:MediaPlayer_overview.png|thumb|Overview]]A simple frontend for mpv.|
+
+currentversion=[https://github.com/anthonyc-r/MediaPlayer/archive/refs/heads/master.zip 0.1] |
+
+releasedate=December 24, 2019 |
+
+license=GPL3 |
+
+overview=A frontend for mpv. It's very simple and offers no native controls for playback. However, you can pause playback with the right mouse button. Unlike [[Mplayer.app]] it directly links against mpv itself.|
+
+features= * Simple by design
+* Plays everything mpv is built to support |
+
+maintainer = * [https://github.com/anthonyc-r Anthony Cohn-Richardby ] |
+
+relatedlinks=
+* [https://github.com/anthonyc-r/MediaPlayer Official Page]|
+
+category = [[Category:Video Applications]]
+}}

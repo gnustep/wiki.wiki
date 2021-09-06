@@ -1,0 +1,24 @@
+{{Application|
+
+shortdescription =  [[Image:redoomed_screenshot2.png|thumb|Overview]] Port of “DoomEd”, id Software’s Doom map editor for NeXTSTEP (1993)|
+currentversion = [http://twilightedge.com/downloads/ReDoomEd.Sources.0.92.1-b1.tar.gz 0.92.1-b1] |
+
+releasedate = Jan 7, 2020 |
+
+license = GPL3 |
+
+overview = 
+[[Image:ReDoomEd_icon.png|left]] 
+ReDoomEd is an independently-developed port of DoomEd from NeXTSTEP to Mac/Linux/BSD. It uses DoomEd's original source code (released publicly in 2015), modified to run on Cocoa. |
+
+features = * Create levels for DOOM and DOOM II
+* Runs on Mac OS X 10.4 Tiger and later
+* Experience what making DOOM levels in 1993 must have been like |
+
+maintainer = [http://twilightedge.com/contact/ Josh Freeman of Twilight Edge Software] |
+
+relatedlinks = 
+* [http://twilightedge.com/mac/redoomed/ Official Website]|
+
+category = [[Category:Development Applications]]
+}}

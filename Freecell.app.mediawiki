@@ -18,7 +18,7 @@ features = * Solitaire for GNUstep
 maintainer = [mailto:alex@aiei.ch Alex Myczko ] |
 
 relatedlinks = 
-* [https://github.com/alexmyczko/Freecell.app Official Website] |
+[https://github.com/alexmyczko/Freecell.app Official Website] |
 
 category = [[Category:Games Applications]]
 }}

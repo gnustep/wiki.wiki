@@ -1,5 +1,3 @@
-{{stub}}
-
 {{Application|
 shortdescription = [[Image:NeXTGo_overview.png|thumb|Overview]] '''NeXTGo''' is the classic Go game for OPENSTEP. |
 

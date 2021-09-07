@@ -1,8 +1,7 @@
-{{Unmaintained}}
 {{stub}}
 
 {{Application|
-shortdescription = '''NeXTGo''' is the classic Go game |
+shortdescription = [[Image:NeXTGo_overview.png|thumb|Overview]] '''NeXTGo''' is the classic Go game for OPENSTEP. |
 
 currentversion = [http://savannah.nongnu.org/download/gap/NeXTGo-3.0.tar.gz 3.0] |
 
@@ -10,9 +9,14 @@ releasedate = Nov 5, 2005  |
 
 license = GPL 2 |
 
-overview = < ... > |
+overview = [[Image:NeXTGo_icon.png|left]] 
+The two-player board game arrives with NeXTGo. It can be played alone against a computer opponent, or against another player. It's been adopted into the GNUstep Application Project!|
 
-features = < ... > |
+features = * Variable board sizes, from 9-19 units
+* Handicap modes
+* Includes support for the Chinese and Japanese scoring systems...
+* ...as well as support for the American Go Association scoring system
+* Save your game in-progress at any time to your disk  |
 
 maintainer = Gregory John Casamento |
 

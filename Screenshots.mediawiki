@@ -18,11 +18,19 @@ Image:fontmanager.png|[[FontManager.app]]
 Image:Mplayer.app.png|[[Mplayer.app]]
 Image:PikoPixel.app.jpg|[[PikoPixel.app]]
 Image:LaternaMagica.app.jpg|[[LaternaMagica.app]]
+Image:Freecell_overview.png|[[Freecell.app]]
+Image:MediaPlayer_overview.png|[[MediaPlayer.app]]
+Image:Redoomed_screenshot2.png|[[ReDoomEd.app]]
+Image:NeXTGo_overview.png|[[NeXTGo.app]]
+Image:Cynthiune.app.jpg|[[Cynthiune.app]]
+Image:Affiche.app.png|[[Affiche.app]]
+Image:Duncan.app.png|[[Duncan.app]]
 </gallery>
 
 === GNUstep on Windows ===
 <gallery>
 Image:BeanInkWindows.png|[[Bean and Ink on Windows]]
+Image:GemasWindows.jpg|[[Gemas.app]]
 </gallery>
 
 === GNUstep inside other Environments ===

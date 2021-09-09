@@ -1,8 +1,6 @@
-{{stub}}
-
 {{Application|
 
-shortdescription = Tool for inspecting the contents of a compressed archive. |
+shortdescription = [[Image:Zipper_overview.png|thumb|Overview]]Tool for inspecting the contents of a compressed archive. |
 
 currentversion = [http://savannah.nongnu.org/download/gap/Zipper-1.5.tar.gz 1.5] |
 
@@ -10,7 +8,9 @@ releasedate = April 21, 2013 |
 
 license = GPL v2 or later |
 
-overview = Zipper consists only of a single window, displaying the contents of the selected archive. Currently, you can view and extract .tar, .tar.gz, .tar.bz2, .rar, .lha, .lhz and .zip archives. 
+overview = 
+[[Image:Zipper_icon.png|left]]
+Zipper consists only of a single window, displaying the contents of the selected archive. Currently, you can view and extract .tar, .tar.gz, .tar.bz2, .rar, .lha, .lhz and .zip archives. 
 
 Since Version 1.4, Zipper moved to GAP in accordance to the original Author and changed its license to GPL v2+
 |

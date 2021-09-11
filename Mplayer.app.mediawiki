@@ -1,14 +1,21 @@
 {{Application|
 shortdescription = [[Image:Mplayer.app.png|thumb|Overview]]Mplayer.app is a GNUstep port of [http://mplayerosx.sourceforge.net/ MPlayerOSX]. |
 
-currentversion = [http://web.archive.org/web/20070103202135/http://www.sonappart.net/gnustep/mplayer/Mplayer-0.4-1.tar.gz  0.4.1 (from archive)] ([http://www.sonappart.net/gnustep/mplayer/Mplayer-0.4-1.tar.gz original URL (404)])
-|
+currentversion = [https://github.com/eukara/MPlayer/archive/refs/heads/master.zip  0.5 (GitHub fork)]|
 
 releasedate = May 2, 2005 |
 
 license = GPL2 |
 
-overview = Mplayer.app is a front-end/controller for MPlayer, using its --slave API. It supports queuing of media-formats supported by MPlayer in a playlist. The playback window it spawns is that of regular MPlayer. |
+overview = 
+[[Image:MPlayer_Icon.png|left]]
+Mplayer.app is a front-end/controller for MPlayer, using its --slave API.
+It is based off MPlayerOSX and contains changes towards building it on GNUstep.
+
+It supports queuing of media-formats supported by MPlayer in a playlist.
+The playback window it spawns is that of regular MPlayer. 
+
+Thanks to the Internet Archive, its source-code was discovered and fixed up by a new maintainer. Aside from fixes, file-type extension icons were added as well as a new icon in the style of GNUstep. |
 
 features =
 * PlayList
@@ -19,9 +26,10 @@ features =
 * Full source code available
 * Settings and Preferences Panel |
 
-maintainer = * [mailto:fabien@sonappart.net Fabien Vallon] |
+maintainer = * [mailto:marco@icculus.org Marco Hladik] |
 
 relatedlinks =
+* [https://github.com/eukara/MPlayer GitHub Fork]
 * [http://www.sonappart.net/gnustep/mplayer/ Official Page (404)] ([http://web.archive.org/web/20070613135742/http://www.sonappart.net/gnustep/mplayer/ archived version from 2007])
 * [http://mplayerosx.sourceforge.net/ MPlayer OSX] |
 

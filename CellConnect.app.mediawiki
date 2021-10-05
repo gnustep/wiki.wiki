@@ -1,0 +1,25 @@
+{{Application|
+
+shortdescription = [[Image:CellConnect.app.jpg|thumb|Overview]]Frontend to KDE Connect |
+
+currentversion = [https://github.com/eukara/CellConnect.app/archive/refs/heads/master.zip Latest] |
+
+releasedate = Sep 23, 2021 |
+
+license = ISC |
+
+overview = 
+[[Image:CellConnect_icon.gif|left]]
+CellConnect is a minimal frontend for KDE Connect. It requires KDE Connect to be installed on your host computer and your phone. |
+
+features = * Send pings to your phone
+* Call your phone in order to find it
+* Send files with a graphical file picker |
+
+maintainer = [mailto:marco@icculus.org Marco Hladik] |
+
+relatedlinks = 
+[https://github.com/eukara/CellConnect.app GitHub]|
+
+category = [[Category:Network Applications]]
+}}

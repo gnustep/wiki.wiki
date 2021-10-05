@@ -10,7 +10,11 @@ license = ISC |
 
 overview = 
 [[Image:CellConnect_icon.gif|left]]
-CellConnect is a minimal frontend for KDE Connect. It requires KDE Connect to be installed on your host computer and your phone. |
+CellConnect is a minimal frontend for KDE Connect.
+
+It requires KDE Connect to be installed on your host computer and your phone.
+
+Mainly created to save time typing everything manually. |
 
 features = * Send pings to your phone
 * Call your phone in order to find it

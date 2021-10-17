@@ -1,9 +1,9 @@
 {{Application|
 shortdescription = SimpleAgenda is a simple calendar and agenda application. |
 
-currentversion = [https://github.com/poroussel/simpleagenda/archive/v0.44.zip 0.44] |
+currentversion = [https://github.com/poroussel/simpleagenda/archive/refs/tags/v0.45.tar.gz 0.45] |
 
-releasedate = Nov 20, 2017 |
+releasedate = Oct 16, 2021 |
 
 license = GPL 2 or later |
 

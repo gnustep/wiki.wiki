@@ -1,14 +1,15 @@
 {{Unmaintained}}
 {{Application|
-shortdescription = Gridlock is a collection of over 30 grid-based strategy games, including Ataxx, Reversi, Checkers, Gomoku, Connect Four, and more. |
+shortdescription = [[Image:Gridlock.app.png|thumb|Overview]]Gridlock is a collection of over 30 grid-based strategy games, including Ataxx, Reversi, Checkers, Gomoku, Connect Four, and more. |
 
-currentversion = [http://www.dozingcatsoftware.com/Gridlock/Gridlock-gnustep-1.10.tar.gz 1.10] |
+currentversion = [http://mirror.yandex.ru/gentoo-distfiles/distfiles/Gridlock-gnustep-1.10.tar.gz 1.10] |
 
 releasedate = Nov 26 2005 |
 
-license = MIT |
+license = (1.x) MIT, (2.x) GPL3  |
 
-overview = See the [http://www.dozingcatsoftware.com/Gridlock/readme.html Readme] for a detailed description. |
+overview = 
+[[Image:Gridlock.icon.png|left]] See the [http://web.archive.org/web/20090221024258/http://www.dozingcatsoftware.com/Gridlock/readme.html Readme] for a detailed description. |
 
 features =  * 31 different games
 * network play|
@@ -17,7 +18,7 @@ maintainer =
 * [mailto:brian@dozingcatsoftware.com Brian Nenninger] |
 
 relatedlinks = 
-* [http://www.dozingcatsoftware.com/Gridlock/readme.html Official Page] |
+* [http://www.dozingcatsoftware.com/Gridlock/index.html Official Page] |
 
 category = [[Category:Games Applications]]
 }}

@@ -1,24 +1,34 @@
-{{stub}}
-
 {{Application|
 
-shortdescription = A CD player with CDDB support. |
+shortdescription = [[Image:CDPlayer.app.png|thumb|Overview]]
+CDPlayer is a small CD Audio Player for GNUstep. |
 
-currentversion = [http://easynews.dl.sourceforge.net/sourceforge/gsburn/cdplayer-0.4.2.tar.gz 0.4.2] |
+currentversion = [https://github.com/schik/cdplayer/archive/refs/tags/v0.6.0.tar.gz 0.6] |
 
-releasedate = Nov 9, 2004 |
+releasedate = Apr 9, 2015 |
 
 license = GPL |
 
-overview = < ... > |
+overview = 
+[[Image:CDPlayer.icon.png|left]]
+This application runs on Linux and OpenBSD, with libcdio to handle disc reading.
 
-features = < ... > |
+Older versions were using the old CD-ROM drive based CDDA reading capabilities that'd connect to your sound-card and mainboard. 
 
-maintainer = < ... > |
+This new version thus works with new USB based CD-Drive readers as well.
+
+It comes with plenty of desirable features that you'd want with any CD player! |
+
+features = * Play back Compact Disc Digital Audio
+* Uses Cynthiune's output bundles
+* Able to display cover art
+* Supports reading CD-TEXT
+* Supports querying CDDB/MusicBrainz |
+
+maintainer = [mailto:andreas%20at%20schik%20dot%20de Andreas Schik] |
 
 relatedlinks =
-* http://www.andreasheppel.de/en/software.html
-* http://gsburn.cvs.sourceforge.net/gsburn/CDPlayer/ |
+[https://github.com/schik/cdplayer CDPlayer on GitHub]|
 
 category = [[Category:Audio Applications]]
 }}

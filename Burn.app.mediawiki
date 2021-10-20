@@ -1,23 +1,29 @@
-{{stub}}
-
 {{Application|
 
-shortdescription = Burn ist a front-end for Jörg Schilling's [http://www.fokus.gmd.de/usr/schilling/cdrecord.html cdrtools], [http://cdrdao.sourceforge.net/ cdrdao], and [http://www.xiph.org/paranoia cdparanoia]. |
+shortdescription = [[Image:Burn.app.png|thumb|Overview]]
+Burn (fka GSburn.app) is a GNUstep based CD burning program.|
 
-currentversion = [https://sourceforge.net/projects/gsburn/files/burn/burn-0.4.1/burn-0.4.1.tar.gz/download 0.4.1] |
+currentversion = [https://github.com/schik/burn/archive/refs/tags/burn_v0.6.0.tar.gz 0.60] |
 
 releasedate = May 21, 2005 |
 
 license = GPL |
 
-overview = CD burning program |
+overview = 
+[[Image:Burn.icon.png|left]]
+Burn ist a front-end for Jörg Schilling's [http://www.fokus.gmd.de/usr/schilling/cdrecord.html cdrtools], [http://cdrdao.sourceforge.net/ cdrdao], and [http://www.xiph.org/paranoia cdparanoia]. 
 
-features = < ... > |
+With Burn you compile your CD by point-and-click operation and save your projects for later reuse.|
 
-maintainer = Andreas Heppel |
+features = * Integrates with [[GWorkspace]], drag and drop, etc.
+* Works in cooperation with [[CDPlayer.app]] to read Table-of-Contents of AudioCDs
+* Simple interface
+* Save and load your Burn-profiles for reproducible discs |
+
+maintainer = [mailto:andreas%20at%20schik%20dot%20de Andreas Schik] |
 
 relatedlinks =
-* http://gsburn.sourceforge.net/ |
+[https://github.com/schik/burn Burn on GitHub] |
 
 category = [[Category:Workspace Applications]]
 }}

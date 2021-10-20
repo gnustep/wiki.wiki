@@ -1,13 +1,30 @@
-{{stub}}
 {{Application|
-shortdescription = Application to track your expense. |
-currentversion = [http://www.gnu-darwin.org/distfiles/Expense-0.1.tar.gz 0.1] |
+shortdescription = [[Image:Expenses.app.png|thumb|Overview]]
+Application to track your expense. |
+
+currentversion = [http://www.eskimo.com/~pburns/Expense/files/Expense-0.1.tar.gz 0.1] |
+
 releasedate =  Apr 4, 2004 |
+
 license = GPL2 |
-overview = < ... > |
-features = < ... > |
+
+overview = 
+[[Image:Expenses.icon.gif|left]]
+Expense is a very lightweight application to track your expenses,
+much like you might expect to find on a PDA.
+
+It is built upon the code found in Yen-ju Chen's excellent Money.app tutorial.|
+
+features = 
+* Date, category, and item filters, generated from the contents of your expenses.
+* Localized for Thai.
+* Full source code available.|
+
 maintainer = Rob Burns |
+
 relatedlinks =
-* [https://web.archive.org/web/20090503212306/http://rburns.paiges.net/software/expense/ Homepage (Archived)] |
+* [http://www.eskimo.com/~pburns/Expense/ Homepage]
+* [https://web.archive.org/web/20090503212306/http://rburns.paiges.net/software/expense/ Old Homepage (Archived)] |
+
 category = [[Category:PIM Applications]]
 }}

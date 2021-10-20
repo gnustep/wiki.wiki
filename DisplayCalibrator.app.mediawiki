@@ -1,13 +1,15 @@
-{{stub}}
 {{Application|
-shortdescription = DisplayCalibrator - Frontend to xgamma. |
-currentversion = [http://www.linuks.mine.nu/displaycalibrator/displaycalibrator-0.7.tar.gz 0.7] |
+shortdescription =  [[Image:DisplayCalibrator.app.jpg|thumb|Overview]]
+DisplayCalibrator - Frontend to xgamma. |
+currentversion = [http://web.archive.org/web/20070123155923/http://www.linuks.mine.nu/displaycalibrator/displaycalibrator-0.7.tar.gz 0.7] |
 releasedate = Nov 28, 2004 |
-license = unknown |
-overview = < ... > |
-features = < ... > |
+license = GPL |
+overview = Basic frontend to xgamma with sliders and some test patterns. |
+features = * Adjusts gamma
+* Color levels
+* Has pretty patterns |
 maintainer = Gürkan Sengün |
 relatedlinks =
-* http://www.linuks.mine.nu/displaycalibrator/ |
+* [http://web.archive.org/web/20070818031140/http://www.linuks.mine.nu/displaycalibrator/ Website] |
 category = [[Category:Workspace Applications]]
 }}

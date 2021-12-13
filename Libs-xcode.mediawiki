@@ -1,0 +1,1 @@
+This library looks at an xcodeproj package and interprets its buildphases directly.  It functions like xcodebuild on the mac.  The front end to this library is buildtool.

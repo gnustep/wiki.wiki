@@ -1,3 +1,1 @@
-buildtool
-=
 This tool is used as an interface to the [[libs-xcode]] library which interprets .xcodeproj packages directly.

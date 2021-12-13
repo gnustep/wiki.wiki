@@ -25,6 +25,9 @@ The GNUstep Roadmap represents where the team sees GNUstep going in future relea
 ** In-window menu support for Windows (working)
 ** Nib support in gui, complete keyed archiving support. (In progress)
 *** Phase 1: Nib reading (Percent complete: 100%)
+*** Phase 2: Nib writing (Percent complete: 75%)
+*** Phase 3: Xib reading (Percent complete: 100%)
+*** Phase 4: Storyboard reading (Percent compleete 90%)
 
 * Back
 **  Better Windows Support (''see [[Roadmap to Windows#Gui|Gui on Windows]]'')
@@ -38,7 +41,8 @@ The GNUstep Roadmap represents where the team sees GNUstep going in future relea
 **  Gorm 1.4.x
 **  ProjectCenter 0.6.x
 ** Create an "xcodebuild" like tool, perhaps called simply "codebuild" which will allow users to build xcodeprojects on a GNUstep system without having to resort to writing GNUmakefiles.  
-*** 80% Done: see [[pbxbuild]].
+*** 80% Done: see [[pbxbuild]]. (Deprecated)
+*** 95% Done: see [[buildtool]] and [[libs-xcode]]
 
 * User apps
 **  GWorkspace 0.9.x

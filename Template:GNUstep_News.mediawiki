@@ -1,3 +1,8 @@
+=== Dec 24 2021 ===
+
+* '''[[GWorkspace]] 1.0.0 released'''
+: Interface enhancements, build system improvements, more translations and refined graphics
+
 === May 25 2021 ===
 * '''[[PDFKit]] 1.2.0 released'''
 * '''[[HelpViewer]] 0.4 released'''

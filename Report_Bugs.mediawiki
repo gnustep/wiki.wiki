@@ -1,20 +1,41 @@
-Please report bugs via the [https://savannah.gnu.org/bugs/?group=gnustep GNUstep Bug Tracking database]. You can then query the database any time to see the status of your bug report. Due to spam being sent through bug reports, you now have to be a registered user before submitting a bug. Alternatively, you may report bugs by sending a message to [http://mail.gnu.org/mailman/listinfo/bug-gnustep bug-gnustep@gnu.org].
+The original savannah bug tracker [https://savannah.gnu.org/bugs/?group=gnustep GNUstep Bug Tracking database] is considered legacy, it is there only as reference and to gradually close bugs, but please do not add new ones.
+
+Bugs should be reported as issues on GitHub, each sub-project has its own issue tracker.
+
+
+As a convenience, here some shortcuts to the most used projects:
+
+Core libraries:
+* [https://github.com/gnustep/libs-base/issues Base Issues]
+* [https://github.com/gnustep/libs-gui/issues Gui Issues]
+* [https://github.com/gnustep/libs-back/issues Backend Issues]
+* [https://github.com/gnustep/libobjc2/issues Objective-C 2 runtime library Issues]
+
+Development tools:
+* [https://github.com/gnustep/apps-gorm Gorm issues]
+* [https://github.com/gnustep/apps-projectcenter ProjectCenter issues]
+
+User tools:
+* [https://github.com/gnustep/apps-gworkspace GWorkspace issues]
+* [https://github.com/gnustep/apps-systempreferences SystemPreferences issues]
+
+Alternatively, you may report bugs by sending a message to [http://mail.gnu.org/mailman/listinfo/bug-gnustep bug-gnustep@gnu.org].
 
 User testing is vital for improving GNUstep, so please report any bugs you find!
 
 == What to Report ==
 
 Please include as much of this information as possible when submitting your report:
-* GNUstep version and snapshot date or date of last update from CVS (ideally, on finding a bug you should update your system to the latest version in the CVS repository, in order to avoid reporting problems that have already been fixed).
+* GNUstep version and snapshot date or date of last update from GIT (ideally, on finding a bug you should update your system to the latest version in the GIT repository, in order to avoid reporting problems that have already been fixed).
 * Machine/Operating system on which you are running
-* Compiler version you use
+* Compiler version and Runtime you use (GCC, CLang)
 * A description of the problem, along with either a test program to demonstrate the problem, or a description of how to make the problem appear in one of the test programs that come as part of the GNUstep distribution. 
 ** If you have a problem configuring the libraries, please send the config.log file
 ** If you have a problem compiling a library or application, please send the complete output of make or at least enough to show what went wrong. If you are using sh or bash, do this: <tt>make messages=yes > output.txt 2>&1</tt>
 
-The provision of a test/demonstration program is very important for getting the bug fixed quickly. Often, with no test program, we will not do anything with the report for a long time unless it is immediately obvious what the problem is.  If possible, the test program should be in the form of a testcase (to be built/run using the gnustep-tests script) for inclusion into the testsuites - such testcases can readily be run on MacOSX as a reference platform so that we can tell what the correct behavior is.
+The provision of a test/demonstration program is very important for getting the bug fixed quickly. Often, with no test program, we will not do anything with the report for a long time unless it is immediately obvious what the problem is.  If possible, the test program should be in the form of a testcase (to be built/run using the gnustep-tests script) for inclusion into the testsuites - such testcases can readily be run on MacOS as a reference platform so that we can tell what the correct behavior is.
 
-If your problem is that some API from OSX 10.5 or later is unimplemented, please report it as a 'Change Request' rather than a 'Bug', and (ideally) contribute an implementation of the missing functionality.  In this case please provide documentation for the missing API and a test case to demonstrate what it does.
+If your problem is that some API from OSX 10.5 or later is unimplemented, please label it as a 'Feature Request' rather than a 'Bug', and (ideally) contribute an implementation of the missing functionality.  In this case please provide documentation for the missing API and a test case to demonstrate what it does.
 
 == Sending Fixes ==
 

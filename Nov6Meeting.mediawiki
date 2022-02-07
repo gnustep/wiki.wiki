@@ -1,0 +1,10 @@
+Notes from GNUstep meeting 2021/11/06
+
+* Funding
+** Abdullah Alsabi
+*** Going to discuss what
+* New themes…
+** poseAs: issues.  ??? (NO)
+* DND
+** Drag and drop issues in GNUstep and integration between other desktops.
+** Wayland DND protocol compatible with FreeDesktop

@@ -1,0 +1,25 @@
+* Wolfgang email
+** libobjc2
+*** PR for windows
+**** exceptions not working.
+*** fragility on other platforms.
+*** linker dependencies
+* Xcode-lib
+** Put solution files into instructions. — Frederick Seiffert	
+* Commit hook for @gnustep twitter account
+** GITHUB Action 
+*** build with clang
+**** build .deb files.
+**** build .rpm files.
+**** NIGHTLY BUILD
+* talk to Nicola Pero about gcc enhancements 
+** RMS
+*** Write about participation — 
+* Phase ARC into core libraries — RFM
+* ROADMAP to move to clang if GCC is not up to spec
+* Reference implementation
+* VOID LINUX — Hugo
+* FRED TOPICS
+** Spring release — Mention on list
+** TOPIC INVOLVING RICCARDO — Need to have a call
+** Updated Fred UBS

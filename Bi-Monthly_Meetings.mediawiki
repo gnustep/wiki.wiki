@@ -3,4 +3,5 @@ The quaterly meetings happen on the first saturday of the second month of each q
 == Meeting notes ==
 What follows are the notes for each meeting thus far.  I have tried to take decent notes.
 
-* The meeting notes for the Aug 6 2021 meeting are [[ Aug6Meeting | here ]].
+* The meeting notes for the Aug 6 2021 meeting are [[Aug6Meeting | here]].
+* The meeting notes for the Nov 6 2021 meeting are [[Nov6Meeting | here]]

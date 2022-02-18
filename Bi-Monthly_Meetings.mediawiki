@@ -6,3 +6,4 @@ What follows are the notes for each meeting thus far.  I have tried to take dece
 * The meeting notes for the Aug 6 2021 meeting are [[Aug6Meeting | here]].
 * The meeting notes for the Nov 6 2021 meeting are [[Nov6Meeting | here]]
 * The meeting notes for the Feb 5 2022 meeting are [[Feb_5_2022_Meeting | here]]
+* The meeting notes for the Feb 15 2022 meeting are [[Feb_15_2022_Meeting | here]]

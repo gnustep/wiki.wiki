@@ -8,5 +8,3 @@
 Though I'm not a programmer by trade, my main interest is in providing frameworks for [[KoKit#KoCrypt|cryptography]],  [[KoKit#KoNet|BSD socket networking]], and a [[KoKit|framework collection]], that extends the functionality of [http://www.gnustep.org/ GNUstep]'s [[Foundation]] and [[AppKit]].
 
 I also wrote [[Tryst]], a preliminary GNUstep support for [http://www.apple.com/macosx/features/bonjour/ Bonjour]&trade; (formerly known as Rendezvous).
-
-Currently, I'm (again) working on ''KoWM'', a GNUstep based Desktop Manager, that also acts as a window manager.

@@ -1,0 +1,5 @@
+My name is Marco Cawthorne. I'm a fellow user from the NeXT/OPENSTEP community who uses OpenBSD and Slackware Linux.
+
+GNUstep helps me get work done by offering the development and application environment I'm used to. It continues to help me in shipping my open-source/free-software projects and helped ship one commercial game called '''The Wastes'''.
+
+[https://icculus.org/~marco WWW Home-page]

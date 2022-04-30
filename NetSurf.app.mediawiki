@@ -1,0 +1,20 @@
+{{Application|
+shortdescription =  [[Image:NetSurf.app.jpg|thumb|Overview]]
+NetSurf - Small as a mouse, fast as a cheetah and available for free. NetSurf is a multi-platform web browser for RISC OS, UNIX-like platforms (including Linux), Mac OS X, and more.  |
+currentversion = [https://github.com/anthonyc-r/netsurf-gnustep/releases/tag/3.10-gnustep 3.10-gnustep] |
+releasedate = Apr 29, 2022 |
+license = GNU GPL 2 |
+overview = 
+[[Image:NetSurf_icon.gif|left]] [[Image:NetSurf-rik.app.jpg|thumb|NetSurf.app with Rik.theme]]
+The GNUstep port was done by Anthony Cohn-Richardby, based on the work of the original NetSurf Cocoa port by Sven Weidauer. It's identical in feature set to the Gtk interface for NetSurf. |
+features = * NetSurf, you can visit most of the WWW!
+* Bookmarks
+* Tabs
+* History
+* Download Manager
+* Search Engine integration |
+maintainer = Anthony Cohn-Richardby |
+relatedlinks =
+* [https://github.com/anthonyc-r/netsurf-gnustep/ Website] |
+category = [[Category:Network Applications]]
+}}

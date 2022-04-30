@@ -13,7 +13,7 @@ features = * NetSurf, you can visit most of the WWW!
 * History
 * Download Manager
 * Search Engine integration |
-maintainer = Anthony Cohn-Richardby |
+maintainer = * [https://github.com/anthonyc-r Anthony Cohn-Richardby ] |
 relatedlinks =
 * [https://github.com/anthonyc-r/netsurf-gnustep/ Website] |
 category = [[Category:Network Applications]]

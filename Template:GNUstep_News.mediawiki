@@ -1,6 +1,6 @@
 === Apr 29 2022 ===
 
-* '''[[NetSurf.app]] 3.10 released'''
+* '''[[NetSurf.app]] 3.10-gnustep released'''
 : Planned features completed. More or less feature parity with the Gtk port of NetSurf!
 
 === Dec 24 2021 ===

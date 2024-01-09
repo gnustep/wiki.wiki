@@ -10,37 +10,37 @@ Use 'pacman -S packagename' to install a package.
 Be sure to work in the correct ''shell'': for the 64bit example, launch and work inside <code>MSYS2 MinGW 64-bit</code>
 
 Essential tools:
-<code>
+<pre>
  msys/make
  mingw64/mingw-w64-x86_64-pkg-config 
  msys/pkg-config
  msys/tar
-</code>
+</pre>
 
 
 == For GCC ==
 
-<code>
+<pre>
  mingw64/mingw-w64-x86_64-gcc 
  mingw64/mingw-w64-x86_64-gcc-objc
 
  msys/gcc-libs 9.1.0-2
  mingw64/mingw-w64-x86_64-gcc-libs
-</code>
+</pre>
 
 == For Clang + libobjc2 ==
 
 This will install clang and the latest gcc, since clang gets it's headers from that installation...   This is the instance of clang usable from MSYS2, you will need to install another later for use under Windows to build libobjc2...
-<code>
-   ./tools-scripts/install-dependencies-msys2-64bit
-</code>
+<pre>
+ ./tools-scripts/install-dependencies-msys2-64bit
+</pre>
 
 Go to chocolatey software and follow the instructions there:
  https://chocolatey.org/docs/installation
 
 Here is the script used in Azure CI to build the library, you can follow this pretty easily:
 
-<code>
+<pre>
  - job: Windows
     displayName: Windows-2016
     pool:
@@ -92,7 +92,7 @@ Here is the script used in Azure CI to build the library, you can follow this pr
         echo Running ninja...
         ninja
         echo Ninja completed.
-</code>
+</pre>
 
 Once this is complete you should have a build of libobjc2 in the build dir.
 
@@ -121,7 +121,7 @@ then, remember, to source the script from the respective MinGW shell version, e.
 == Base ==
 
 Essential base libraries, headers included:
-<code>
+<pre>
  msys/libxslt-devel 1.1.34-1 (development) [installed]
  msys/libxslt 1.1.34-1 (libraries) [installed]
  mingw64/mingw-w64-x86_64-libxslt 1.1.34-2 [installed]
@@ -139,20 +139,20 @@ Essential base libraries, headers included:
  mingw64/mingw-w64-x86_64-gnutls 3.6.11.1-1 [installed]
 
  mingw64/mingw-w64-x86_64-icu 67.1-1 [installed]
-</code>
+</pre>
 
 
 If all dependencies are installed, no difficulties then:
 
-<code>
+<pre>
  ./configure
  make install
-</code>
+</pre>
 
 == Gui ==
 
 Essential gui libraries:
-<code>
+<pre>
  mingw64/mingw-w64-x86_64-libjpeg-turbo
 
  mingw64/mingw-w64-x86_64-libtiff
@@ -160,43 +160,43 @@ Essential gui libraries:
  mingw64/mingw-w64-x86_64-libpng
 
  mingw64/mingw-w64-x86_64-giflib
-</code>
+</pre>
 
 
 Then installation is as simple as:
 
-<code>
+<pre>
  ./configure
  make install
-</code>
+</pre>
 
 == Back / winlib ==
 
 Essential back libraries:
-<code>
+<pre>
  mingw64/mingw-w64-x86_64-freetype
-</code>
+</pre>
 
 Then installation for the 'native windows' backend is as simple as:
 
-<code>
+<pre>
  ./configure --enable-graphics=winlib
  make install
-</code>
+</pre>
 
 You may want to try cairo if you prefer, install also cairo libraries before...
 
 == Back / cairo ==
 
 Essential back libraries:
-<code>
+<pre>
  mingw64/mingw-w64-x86_64-freetype
  mingw64/mingw-w64-x86_64-cairo
-</code>
+</pre>
 
 Then install like this...
 
-<code>
+<pre>
  ./configure --enable-graphics=cairo
  make install
-</code>
+</pre>

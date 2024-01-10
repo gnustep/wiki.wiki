@@ -4,7 +4,7 @@ shortdescription = GNUMail is the official GNUstep mail application and a clone 
 
 currentversion = [http://download.savannah.nongnu.org/releases/gnustep-nonfsf/GNUMail-1.4.0.tar.gz 1.4.0] |
 
-releasedate = +*--*-February 11, 2023 |
+releasedate = February 11, 2023 |
 
 license = GPL 2.0 |
 

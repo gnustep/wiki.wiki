@@ -12,8 +12,7 @@
 ** Move over the website to the hosting
 ** Releases uploading to FTP, optimizing release pages - github actions
 *** download page PHP -- Connecting over FTP
-*** download.gnustep.org, bugs.gnustep.org -- Aggregator for all
-    github.com bug reporting
+*** download.gnustep.org, bugs.gnustep.org -- Aggregator for all github.com bug reporting
 ** Wayland backend
 ** Packaging
 *** We can create packages with different layouts

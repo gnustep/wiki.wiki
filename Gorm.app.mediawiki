@@ -3,13 +3,13 @@ shortdescription = Gorm (''Graphical Object Relationship Modeller'') is meant to
 
 currentversion = [https://github.com/gnustep/apps-gorm/releases Latest] |
 
-releasedate = May 9th 2021 |
+releasedate = See GitHub |
 
 license = GPL 3.0 |
 
 overview = Before NeXT Computer Inc. revolutionized software developement with its OpenStep API, a new way of designing graphical user interfaces was already introduced by NeXT at the beginning of the 90s. Its operating system NeXTstep featured Interface Builder, an application that for the first time allowed developers to quickly create nice user interfaces without having to code everything manually. Using drag & drop elements of windows such as buttons, sliders, textfields etc. were created and edited, then linked to functions and variables. Thus, Interface Builder helped developers to focus on the code for the actual functions without having to care about stuff not related to their project goal.
 
-Gorm allows developers to quickly create and edit graphical application interfaces using a whole lot of GUI elements: windows, menus, buttons, labels, sliders, tables, textfields, browsers, images, altert panels and more. Custom palettes can be dynamically loaded to add additional elements or functionality. |
+Gorm allows developers to quickly create and edit graphical application interfaces using a whole lot of GUI elements: windows, menus, buttons, labels, sliders, tables, text fields, browsers, images, alert panels, and more. Custom palettes can be dynamically loaded to add additional elements or functionality. |
 
 features = Currently Gorm gets extended with new elements and inspectors to get every common GUI object included in the standard palettes. Doing this is relatively easy now as all the inspectors are now created using Gorm itself.
 :'''Please Note'''

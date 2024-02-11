@@ -1,0 +1,25 @@
+== GNUstep Meeting 10/14/2023
+
+== Attendees:
+* Fred
+* Ivan
+* Lars
+* Hugo
+* Riccardo
+* Greg
+
+## Notes:
+* Move over the website to the hosting
+* Releases uploading to FTP, optimizing release pages - github actions
+  * download page PHP -- Connecting over FTP
+  * download.gnustep.org, bugs.gnustep.org -- Aggregator for all
+    github.com bug reporting
+* Wayland backend
+* Packaging
+  * We can create packages with different layouts
+* UnitKit
+* Possible to work with Hugo on his project for GNUstep
+* Ivan suggested we have integration with something that can upload statistics
+  about individual tests
+
+- Please make any changes/additions you feel that I missed.  Thanks.

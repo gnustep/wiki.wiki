@@ -1,7 +1,7 @@
 {{Framework|
 shortdescription = GOOD stands for GNUstep Object Oriented Diagramming. |
 
-currentversion = [http://cvs.savannah.nongnu.org/viewcvs/?root=good 0.0.1] |
+currentversion = [https://cvs.savannah.gnu.org/viewvc/good/good/ 0.0.1] |
 
 releasedate = Unknown |
 

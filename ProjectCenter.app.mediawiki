@@ -1,7 +1,7 @@
 {{Application|
 shortdescription = ProjectCenter is GNUstep's Integrated Development Environment (IDE). It is based in part on NeXT's original Project Builder application under OPENSTEP4.2/Mach. It assists you in starting new projects and lets you manage your project files using an intuitive and well-ordered graphical user interface. |
-currentversion = [https://github.com/gnustep/apps-projectcenter/releases Latest] |
-releasedate = See GitHub |
+currentversion = [http://ftp.gnustep.org/pub/gnustep/dev-apps/ProjectCenter-0.7.0.tar.gz  0.7.0] |
+releasedate = See February 3, 2023 |
 license = GPL |
 overview =
 Over a decade ago, NeXT Computer Inc. revolutionized application development by making two great developer tools available for their operating system OPENSTEP: Project Builder and Interface Builder. These applications made application development much easier and faster and took NeXT ahead of the other computer manufacturers and operating system vendors.

@@ -1,3 +1,8 @@
+=== Feb 03 2023 ===
+
+* '''[[ProjectCenter]] 0.7.0 released'''
+: Editor enhancements and fixes, improved templates, many other bug fixes and performance improvements. Windows and debugger fixes.
+
 === Apr 29 2022 ===
 
 * '''[[NetSurf.app]] 3.10-gnustep released'''

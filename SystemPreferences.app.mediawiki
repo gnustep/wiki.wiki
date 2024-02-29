@@ -9,7 +9,6 @@ features = Set color theme, timezone, media mount points, fonts, modifier keys a
 maintainer = Enrico Sersale |
 relatedlinks =
 * [http://www.gnustep.org/experience/systempreferences.html SystemPreferences at the GNUstep project]
-* [http://gnustep.blogspot.com/2008/01/system-preferences-and-theme.html SystemPreferences and theme]
 |
 category = [[Category:Workspace Applications]]
 }}

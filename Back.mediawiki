@@ -1,9 +1,9 @@
 {{Framework|
 shortdescription = '''GNUstep back''' is the core package required by GNUstep [[gui]] for drawing. |
 
-currentversion = [ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-back-0.12.1.tar.gz gnustep-back 0.12.1]  |
+currentversion = [ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-back-0.31.0.tar.gz gnustep-back 0.31.0]  |
 
-releasedate = December 30, 2007 |
+releasedate = May 29, 2024 |
 
 license = LGPL |
 

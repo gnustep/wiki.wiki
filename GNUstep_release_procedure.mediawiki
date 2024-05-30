@@ -17,13 +17,12 @@ and commit the changed files.
 
 5. Tag the release
 
- make svn-tag
-
-(or 'make svn-tag-stable' if you are making a bugfix release from a stable branch rather than a main release from trunk).
+ make git-tag
+ git push --tags
 
 6. Make a source distribution
 
- make svn-dist
+ make git-dist
 
 7. Administrative stuff (Note: Admin-only scripts that I use to make this easier are in brackets):
 
@@ -34,11 +33,11 @@ and commit the changed files.
 * Commit the web repository.
 * Make an announcement on info-gnustep@gnu.org, etc
 
-If the packages are used by the GNUstep umbrella package (runtime or development environment), then the ubrella package should be released too.
+If the packages are used by the GNUstep umbrella package (runtime or development environment), then the umbrella package should be released too.
 
 == Preparation ==
 
-It is desired that the release is made from SVN checkout. The release should correspond to a tagged state in the SVN.
+It is desired that the release is made from git checkout. The release should correspond to a tagged state in the git.
 
 Also it is required that all release test passed. If not, the release should not be created. For more information about the tests see [[Quality assurance]].
 

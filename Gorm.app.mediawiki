@@ -1,7 +1,7 @@
 {{Application|
 shortdescription = Gorm (''Graphical Object Relationship Modeller'') is meant to be the counter part to NeXT's [[Interface Builder]]. With Gorm designing tough and complex graphical interfaces for your applications can easy and quickly be done using drag & drop, powerful inspectors and teamwork with [[ProjectCenter]]. |
 
-currentversion = [https://github.com/gnustep/apps-gorm/releases Latest] |
+currentversion = [https://ftp.gnustep.org/pub/gnustep/dev-apps/gorm-1.4.0.tar.gz 1.4.0] |
 
 releasedate = See GitHub |
 

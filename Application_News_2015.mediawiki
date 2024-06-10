@@ -1,0 +1,18 @@
+=== Apr 5 2015 ===
+
+* '''[[TalkSoup.app]]''' 1.1 and corresponding [[netclasses]] released from GAP
+
+=== Mar 29 2015 ===
+
+* '''[[LuserNET.app]]''' 0.4.3 maintenance release
+
+=== Mar 05 2015 ===
+
+* '''[[FTP.app]]''' 0.5 release
+
+=== Jan 09 2015 ===
+* '''[[DataBasin.app]]''' 0.8 release
+: Split out core API into KIT, Improved CSV field output management, bug fixes
+
+=== Jan 08 2015 ===
+* '''[[PRICE.app]]''' 1.3.0 release

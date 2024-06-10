@@ -2,6 +2,10 @@
 * '''[[Gui]]'''
 : Minor fix release for correcting NIB loading
 
+=== May 30 2024 ===
+* '''[[Gorm]] 1.4.0 released'''
+: Fixes, XLIF support, gormtool addition
+
 === May 29 2024 ===
 * '''[[Make]] [[Base]] [[Gui]] [[Back]]'''
 : New Releases of all core packages

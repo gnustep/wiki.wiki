@@ -137,11 +137,6 @@
 * '''[[GNUMail]] release'''
 : Maintenance release, fixes crashes and SMTP on GNUstep.
 
-=== Oct 24 2014 ===
-
-* '''[[ProjectCenter]] release'''
-: Editor improvements, crash fixes.
-
 === Oct 12 2014 ===
 
 * '''[[Pantomime]] release'''
@@ -152,21 +147,6 @@
 * '''[[BatMon.app]] release'''
 : ([http://gap.nongnu.org/batmon/index.html Homepage] 0.8 Release
 
-=== Apr 28 2014 ===
-* '''[[DataBasin.app]] release'''
-: ([http://gap.nongnu.org/databasin/index.html 0.7 release])
-
-=== Jan 09 2014  ===
-* '''Windows Installer update'''
-: ([http://www.gnustep.org/experience/Windows.html 0.34.0 Release])
-
-=== Dec 24 2013 ===
-* '''GNUstep core release'''
-: ([http://www.gnustep.org/resources/downloads.php Christmas2013 Release])
-
-=== Dec 06 2013 ===
-* '''Windows Installer update'''
-: ([http://www.gnustep.org/experience/Windows.html 0.33.0 Release])
 
 === Oct 15 2013 ===
 * '''[[Graphos.app]] version 0.5'''
@@ -191,21 +171,3 @@
 === Apr 21 2013 ===
 * '''[[Zipper.app]] 1.5'''
 : ([http://gap.nongnu.org/zipper Zipper Homepage])
-
-=== Apr 02 2013 ===
-* '''GNUstep [[Gui]]  0.23.1 stable release'''
-: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-gui-0.23.1.tar.gz Download Gui])
-* '''GNUstep [[Make]]  2.6.4 stable release'''
-: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-make-2.6.4.tar.gz Download Make])
-* '''GNUstep [[Base]]  1.24.4 stable release'''
-: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-base-1.24.4.tar.gz Download Base])
-
-=== Mar 02 2013 ===
-* '''GNUstep [[Gui]]  0.23.0 stable release'''
-: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-gui-0.23.0.tar.gz Download Gui])
-* '''GNUstep [[Back]]  0.23.0 stable release'''
-: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-back-0.23.0.tar.gz Download Back])
-* '''GNUstep [[Make]]  2.6.3 stable release'''
-: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-make-2.6.3.tar.gz Download Make])
-* '''GNUstep [[Base]]  1.24.3 stable release'''
-: ([ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-base-1.24.3.tar.gz Download Base])

@@ -1,0 +1,32 @@
+=== Dec 31 2014 ===
+
+* '''[[GWorkspace]] release'''
+: Many file operation fixes, memory leaks&crashes fixes, new preference system to hold viewer status
+
+=== Oct 26 2014 ===
+
+* '''[[GNUMail]] release'''
+: Maintenance release, fixes crashes and SMTP on GNUstep.
+
+=== Oct 24 2014 ===
+
+* '''[[ProjectCenter]] release'''
+: Editor improvements, crash fixes.
+
+=== Oct 12 2014 ===
+
+* '''[[Pantomime]] release'''
+: Maintenance release, fixes NetBSD and many other crashers
+
+=== Sep 04 2014 ===
+
+* '''[[BatMon.app]] release'''
+: ([http://gap.nongnu.org/batmon/index.html Homepage] 0.8 Release
+
+=== Apr 28 2014 ===
+* '''[[DataBasin.app]] release'''
+: ([http://gap.nongnu.org/databasin/index.html 0.7 release])
+
+=== Jan 09 2014  ===
+* '''Windows Installer update'''
+: ([http://www.gnustep.org/experience/Windows.html 0.34.0 Release])

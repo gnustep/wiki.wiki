@@ -1,11 +1,14 @@
 = Adobe Crossbridge =
 [http://adobe-flash.github.io/crossbridge/ Adobe Crossbridge] CrossBridge is the open-source version of Adobe FlasCC (formerly the Alchemy project).
 
+= Apportable =
+[http://www.apportable.com Apportable] is a mobile platform for porting applications from iOS to Android.   Apportable has used [http://www.apportable.com/open_source GNUstep] to port many well known apps from the iOS app store to all kinds of Android based devices.
+
 = Brilliant Service =
 [http://www.brilliantservice.co.jp/viking/ Brilliant Service] is a vendor in Japan working on creating a platform for a Head Mounted Display.   They are using GNUstep as the basis for the Objective-C based programming environment.  Their press release is [http://hmdviking.blogspot.jp/ here].
 
-= Apportable =
-[http://www.apportable.com Apportable] is a mobile platform for porting applications from iOS to Android.   Apportable has used [http://www.apportable.com/open_source GNUstep] to port many well known apps from the iOS app store to all kinds of Android based devices.
+= Cenon =
+[http://www.cenon.info/ Cenon] is a vector graphics tool with a wide range of applications. It is built upon a modular graphical core, and offers a variety of applications beyond desktop publishing. Cenon can convert, import, and export many graphics formats. The modular concept allows the extension of Cenon for specialized applications.
 
 = eggPlant =
 Created by [http://www.testplant.com TestPlant], eggPlant is an application which is used by developers for user interface testing.   It is an image based testing program which includes an integrated VNC client which can connect to other machines which are running VNC servers to run it's scripts against them using it's scripting language known as SenseTalk.
@@ -13,11 +16,14 @@ Created by [http://www.testplant.com TestPlant], eggPlant is an application whic
 = GNUspeech =
 [http://www.gnu.org/software/gnuspeech/ GNUspeech] an extensible, text-to-speech package, based on real-time, articulatory, speech-synthesis-by-rules. That is, it converts text strings into phonetic descriptions, aided by a pronouncing dictionary, letter-to-sound rules, rhythm and intonation models; transforms the phonetic descriptions into parameters for a low-level articulatory synthesiser; and uses these to drive an articulatory model of the human vocal tract producing an output suitable for the normal sound output devices.
 
-= Cenon =
-[http://www.cenon.info/ Cenon] is a vector graphics tool with a wide range of applications. It is built upon a modular graphical core, and offers a variety of applications beyond desktop publishing. Cenon can convert, import, and export many graphics formats. The modular concept allows the extension of Cenon for specialized applications.
+= Oolite =
+[https://oolite.space/ Oolite] is a free and open source 3D space trading and combat simulator "in the spirit of" Elite, a similar game published in the 1980s. The name is a contraction of object oriented Elite, because it was written in Objective-C. Among Oolite's several similarities to its source, the gaming experience is enhanced by the context set in Elite's original manual, and the accompanying novella, The Dark Wheel.
 
 = RailML Editor =
 The [http://www.ivt.baug.ethz.ch/oev/railmleditor_d.html RailML Editor] was ported to GNUstep from OPENSTEP.  The RailML.org Initiative attempts to facilitate communication between railway applications.  RailML Editor is one of the many applications that follow the railML standard.
+
+= SOGo =
+[https://www.sogo.nu/ SOGo] is a fully supported and trusted groupware server with a focus on scalability and open standards. SOGo provides a rich AJAX-based Web interface and supports multiple native clients through the use of standard protocols such as CalDAV, CardDAV and GroupDAV, as well as Microsoft ActiveSync.
 
 = NetMage =
 NetMage is a client-server system developed completely in GNUstep and

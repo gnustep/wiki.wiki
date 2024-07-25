@@ -26,10 +26,13 @@ It is available on the official GNUstep GitHub:
 
 https://github.com/gnustep/plugins-themes-Gtk
 
-
 WinUXTheme is the theme for a Windows-like look and feel:
 
 https://github.com/gnustep/plugins-themes-WinUXTheme
+
+A place for more generic themes:
+
+https://github.com/gnustep/plugins-themes
 
 == GNUstep Application Project Themes ==
 You find more at [http://www.nongnu.org/gap/themes/ GAP].

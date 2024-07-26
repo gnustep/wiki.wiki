@@ -5,5 +5,3 @@
 [[Package management]]
 
 [[I18n|Internationalisation]]
-
-[[Subversion Migration]]

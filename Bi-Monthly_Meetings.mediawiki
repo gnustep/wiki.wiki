@@ -1,12 +1,21 @@
 The quaterly meetings happen on the first saturday of the second month of each quarter.  This means february, may, august, and november.  These meetings are set up so that the main developers and other interested people can attend and see what is going on with the project and we can discuss any issues surrounding development of this project.
 
 == Meeting notes ==
-What follows are the notes for each meeting thus far.  I have tried to take decent notes.
 
-* The meeting notes for the Aug 6 2021 meeting are [[Aug6Meeting | here]].
-* The meeting notes for the Nov 6 2021 meeting are [[Nov6Meeting | here]]
-* The meeting notes for the Feb 5 2022 meeting are [[Feb_5_2022_Meeting | here]]
-* The meeting notes for the Feb 15 2022 meeting are [[Feb_15_2022_Meeting | here]]
-* The meeting notes for the May 7 2022 meeting are [[May_7_2022_Meeting | here]]
-* The meeting notes for the Oct 14 2023 meeting are [[Oct_14_2023_Meeting | here]]
-* Next meeting is Apr 13 2024
+{| class="wikitable"
+! Date !! Notes
+|-
+| Apr 13 2024 || Next meeting
+|-
+| Oct 14 2023 || [[Oct_14_2023_Meeting | Meeting notes]]
+|-
+| May 7 2022 || [[May_7_2022_Meeting | Meeting notes]]
+|-
+| Feb 15 2022 || [[Feb_15_2022_Meeting | Meeting notes]]
+|-
+| Feb 5 2022 || [[Feb_5_2022_Meeting | Meeting notes]]
+|-
+| Nov 6 2021 || [[Nov6Meeting | Meeting notes]]
+|-
+| Aug 6 2021 || [[Aug6Meeting | Meeting notes]]
+|}

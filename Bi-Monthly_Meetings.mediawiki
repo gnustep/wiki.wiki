@@ -1,4 +1,6 @@
-The quaterly meetings happen on the first saturday of the second month of each quarter.  This means february, may, august, and november.  These meetings are set up so that the main developers and other interested people can attend and see what is going on with the project and we can discuss any issues surrounding development of this project.
+The project's meetings are held every 2 months (previously quarterly). These meetings are set up so that the main developers and other interested people can attend and see what is going on with the project and we can discuss any issues surrounding development of this project.
+
+Meetings are conducted online as a video/audio call using a Jitsi meeting: https://meet.jit.si/TheatricalNecessitiesFormulateNotably
 
 == Meeting notes ==
 

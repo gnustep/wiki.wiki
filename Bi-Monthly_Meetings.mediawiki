@@ -7,7 +7,11 @@ The meetings are held on the second Saturday of alternate months at 12:30 to 13:
 {| class="wikitable"
 ! Date !! Notes
 |-
-| Apr 13 2024 || Next meeting
+| Aug 10 2024 || Next meeting
+|-
+| Jun 8 2024 || 
+|-
+| Apr 13 2024 || 
 |-
 | Oct 14 2023 || [[Oct_14_2023_Meeting | Meeting notes]]
 |-

@@ -1,3 +1,4 @@
+{{Dated}}
 Here is a list of themes for your GNUstep Apps. This will help integrate GNUstep with your desktop environment of choice.
 
 == Install ==

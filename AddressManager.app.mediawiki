@@ -12,7 +12,7 @@ overview = AddressBook stores addresses, phone numbers, pictures, instant messag
 [[Image:Addresses_show.png]]
  |
 
-features = Provides editing to Data of [Addressess] framework. |
+features = Provides editing to Data of [[Addressess]] framework. |
 
 maintainer = * [mailto:bjoern@PLEASE.DELETE.ME.giesler.de Bjoern Giesler] |
 
@@ -24,8 +24,4 @@ relatedlinks =
 category = [[Category:Mail Applications]] [[Category:PIM Applications]] [[Category:GAP]]
 }}
 
-SCM repository: http://cvs.savannah.gnu.org/viewvc/gap/system-apps/Addresses/?root=gap
-
-Git clone command:
- git cvsimport -v -d :pserver:anonymous@cvs.sv.gnu.org:/sources/gap \
-   -C addresses -r cvs -k gap/system-apps/Addresses
+SCM repository: https://svn.savannah.gnu.org/viewvc/gap/trunk/system-apps/Addresses/

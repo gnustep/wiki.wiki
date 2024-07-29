@@ -1,4 +1,3 @@
-{{stub}}
 {{Application|
 shortdescription = AddressManager is a versatile address book application for managing contact information. |
 
@@ -8,12 +7,12 @@ releasedate = July 24, 2012 |
 
 license = LGPL |
 
-overview = It stores addresses, phone numbers, pictures, instant messaging information, email, homepages and whatever.
+overview = AddressBook stores addresses, phone numbers, pictures, instant messaging information, email, homepages and more. It handles multiple Books.
 
 [[Image:Addresses_show.png]]
  |
 
-features =  |
+features = Provides editing to Data of [Addressess] framework. |
 
 maintainer = * [mailto:bjoern@PLEASE.DELETE.ME.giesler.de Bjoern Giesler] |
 
@@ -22,7 +21,7 @@ relatedlinks =
 * [http://giesler.biz/bjoern/en/sw_addr.html Original Page]
 * [[Addresses]] |
 
-category = [[Category:Mail Applications]] [[Category:PIM Applications] [[Category:GAP]]
+category = [[Category:Mail Applications]] [[Category:PIM Applications]] [[Category:GAP]]
 }}
 
 SCM repository: http://cvs.savannah.gnu.org/viewvc/gap/system-apps/Addresses/?root=gap

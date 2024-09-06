@@ -144,3 +144,71 @@ Once it's started, you want to configure it a bit, to ensure a smooth experience
 Now Open the ''Project'' -> ''New'' menu, select a suitable place where you want to have your project reside. 
 Ensure '''Project Type''' is set to '''Application''' and give it a name. We'll name our project '''DocumentBasedApp''' as you can see in the screenshot below.
 (You may actually not want to choose /tmp as your destination folder ;)
+
+
+Voila, your first project.
+
+Now do some configurations, to add support for ARC, debugging, multiple languages...
+
+* Open the ''Project Inspector'' -> ''Project Languages'' 
+** and add a second language, i.e. ''German''
+* Open the ''Project Inspector'' -> ''Project Attributes'' 
+** switch the ''Language'' to ''German''
+** you may specify a bundle identifier, i.e. com.mydomain.documentbasedapp
+** open the ''Document Types...'' button
+*** activate the '''Document-based''' checkbox
+*** enter the fields below (always hit return when finished editing):
+**** ''Type'': MyDoc1
+***** As it's identified throughout the application in code
+**** ''Name'': My Doc 1
+***** Not exactly sure where this is used
+**** ''Icon'': not yet
+***** we don't need it yet
+**** ''Extension'': doc1
+***** the file extension for your document type, without the leading .
+**** ''Role'': Editor
+***** might be ''Editor'' or ''Viewer'' depending on whether your app will edit or only view your documents
+**** ''Class'': MyDoc1
+***** the class in your code, that will handle these types of documents
+*** finally hit the '''+''' sign to add it to the list of document types
+*** you may now do the same for a second document type in a similar way: MyDoc2, or do it later
+* Open the ''Project Inspector'' -> ''Build Attributes''
+** ''ObjC Compiler Flags'': -fobjc-arc -g
+*** to tell it to use ARC and add debugging symbols when building
+** ''Install Domain'': you may change it to ''User''
+* You may Open the ''Project Inspector'' -> ''Project Description''
+** update there as well as you see fit
+
+With that, your project should be well configured.
+
+=== ARC support finished ===
+* find the ''AppController.m'' in the ''Classes'' and remove the ''[super dealloc];'' line from the dealloc method
+* find the ''DocumentBasedApp_main.m'' in the ''Other Sources'' and add @autoreleasepool to it, so it looks alike:
+
+ int 
+ main(int argc, const char *argv[])
+ {
+   @autoreleasepool
+     {
+       return NSApplicationMain (argc, argv);
+     }
+ }
+
+With ARC, explicit calls to dealloc are prohibited, and the ''@autoreleasepool'' takes care about the memory management within your application.
+
+=== Build the app ===
+
+* open the build window
+** configure the ''Build Options''
+*** enable ''verbose output'''
+** hit the build button
+
+With a bit of luck and no typos, the build should have succeeded!
+
+=== Launch the app ===
+
+* from the main project window, hit the launcher icon to open the launcher window
+** NSLog output will show up here when you add it for your debugging aid
+* hit the launch icon
+
+Voila, your first (quite useless) app is up and running.

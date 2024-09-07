@@ -4,9 +4,13 @@ This tutorial is going to show off how to create a Document based app, it'll cov
 
 * simple overview about MVC and document based apps
 ** what classes to be used and how it fits into the MVC model
-* using ProjectCenter and Gorm
-** simple introduction into both tools, some tips 'n tricks
+** we'll use an ''AppDelegate'' to manage the main lifecycle
+* using ProjectCenter to manage the project and coding
+** simple introduction into PC, and some tips 'n tricks
 ** how to enable ARC in ProjectCenter
+* using Gorm to create the UI
+** main .gorm file for the menu
+** separate .gorm files for the document types
 * KVC/KVO to keep the UI in sync with the model
 * the App we're going to create will be localized
 ** we'll switch the default language to something else than English ;)
@@ -29,7 +33,7 @@ that don't exist, or it might guide you into the wrong direction.
 ** step by step, dealing with one type of document to be managed in the app
 * at the end, you should be able to implement handling of a second type of document
 
-Code for the example application can be found here: https://github.com/buzzdeee/DocumentBasedAppTutorial
+Code for the example application can be found here: https://github.com/buzzdeee/TestDocument
 
 == MVC and document based apps ==
 
@@ -212,3 +216,334 @@ With a bit of luck and no typos, the build should have succeeded!
 * hit the launch icon
 
 Voila, your first (quite useless) app is up and running.
+
+=== Add some classes we need ===
+We're going to add some initial classes, put in a number of stub methods, we'll fill in with code later on.
+We won't need all methods, but NSLog messages in them, will show the flow the application takes.
+
+
+==== Separate AppDelegate and AppController responsibilities ====
+GNUstep ProjectCenter default applications just provide a AppController class. We're going to 
+separate out some life-cycle management from the AppController into the AppDelegate.
+
+In a document-based application, both AppDelegate and AppController play essential roles in the lifecycle and behavior of the app, but they serve different purposes. Let's clarify their jobs:
+
+'''AppDelegate''':
+The AppDelegate class is responsible for handling the high-level app lifecycle and state transitions. It is defined in the Application Kit as a delegate for NSApplication. This class manages events such as the launch, termination, and background/foreground state of the application.
+In a document-based app, the AppDelegate is not directly involved with managing individual documents (that's the job of NSDocument and NSDocumentController), but it coordinates the application-wide behavior.
+
+We'll let the ''AppDelegate'' handle Application Lifecycle Events:
+* ''applicationDidFinishLaunching'': This method is called after the application has launched, and you can use it to perform setup tasks, like initializing application-wide data or settings.
+* ''applicationWillTerminate'': Called before the application terminates, and you can use it to save data or clean up resources.
+
+'''AppController''':
+The ''AppController'' class, though not a part of the default AppKit architecture, is a custom controller you can introduce. Its primary function is to act as the controller in the MVC pattern but on an application-wide level. This class often handles custom application logic that is not tied to a specific document or the app's lifecycle, unlike AppDelegate.
+
+In a document-based app, AppController might:
+
+* ''Coordinate Document Management'': It may interact with NSDocumentController to manage app-wide document-related features, like managing multiple types of documents or integrating additional functionality across all documents.
+* ''Setup Application-Specific Logic'': It could handle custom actions like opening recent documents, setting up application-wide notifications, or dealing with specific app-wide user interface elements.
+* ''Interface with UI Components'': It might be responsible for handling non-document-specific UI components like toolbars, menus, or status indicators that aren't directly tied to an individual document.
+
+==== Create AppDelegate ====
+
+* in the main project window select ''Classes''
+* from the ''File'' menu open ''New in Project''
+** select ''Objective-C class''
+** enter the name: ''AppDelegate''
+** activate checkbox: ''Add Header File''
+* click the create
+
+Find and open your AppDelegate.h in the ''Headers''
+
+Update it to include the following:
+
+<pre>
+#import <AppKit/AppKit.h>
+
+@class AppController;
+
+// the AppDelegate shall implement the NSApplicationDelegate protocol
+@interface AppDelegate : NSObject <NSApplicationDelegate>
+{
+
+}
+
+// to link up the AppController
+@property (nonatomic, strong) AppController *appController;
+
+@end
+</pre>
+
+Find the corresponding AppDelegate.m file in the ''Classes'' section.
+Update it to include the following:
+
+<pre>
+#import "AppDelegate.h"
+#import "AppController.h"
+
+@implementation AppDelegate
+
+- (void)applicationWillFinishLaunching:(NSNotification *)notification
+{
+  // Initialize app here
+  
+  NSLog(@"AppDelegate: applicationWillFinishLaunching: was called");
+}
+
+- (void)applicationDidFinishLaunching:(NSNotification *)notification
+{
+  // Initialize app here
+  NSLog(@"AppDelegate: applicationDidFinishLaunching: was called");
+
+  // link up the AppController 
+  self.appController = [[AppController alloc] init];  
+  [self.appController setupApplication];
+}
+
+// Invoked just before the application terminates. 
+// Use this method to perform cleanup tasks, save data, or release resources.
+- (void)applicationWillTerminate:(NSNotification *)notification
+{
+  NSLog(@"AppDelegate: applicationWillTerminate: %@", notification);
+}
+
+
+// Asks the delegate whether the application should terminate. 
+// Useful for prompting the user to save unsaved changes or cancel termination under certain conditions.
+- (NSApplicationTerminateReply)applicationShouldTerminate:(NSApplication *)sender
+{
+//    if ([self.appController hasUnsavedChanges]) {
+        // Prompt the user to save changes
+        // Return NSTerminateLater if waiting for user input
+//        return NSTerminateCancel; // Or NSTerminateNow based on user response
+//    }
+  NSLog(@"AppDelegate: applicationShouldTerminate: %@", sender);
+  return NSTerminateNow;
+}
+
+// Determines whether the application should quit when the last window is closed. 
+// Returning YES makes the app quit automatically, which is common for utility applications.
+- (BOOL)applicationShouldTerminateAfterLastWindowClosed:(NSApplication *)sender
+{
+  NSLog(@"AppDelegate: applicationShouldTerminateAfterLastWindowClosed: was called");
+  return NO; // Return YES if the app should quit after the last window closes
+}
+
+
+// Handles requests to open files, typically when the user double-clicks a 
+// file associated with your app or drags a file onto the app icon.
+- (void)application:(NSApplication *)sender openFiles:(NSArray<NSString *> *)filenames
+{
+  NSLog(@"AppDelegate: openFiles: was called");
+//    for (NSString *filename in filenames) {
+        // Open each file using your NSDocumentController
+//        [[NSDocumentController sharedDocumentController] openDocumentWithContentsOfURL:[NSURL fileURLWithPath:filename]
+//                                                                                display:YES
+//                                                                                  error:nil];
+//    }
+//    [sender replyToOpenOrPrint:NSApplicationDelegateReplySuccess];
+}
+
+
+// Handles opening multiple URLs (including files) in response to user actions.
+- (void)application:(NSApplication *)application openURLs:(NSArray<NSURL *> *)urls
+{
+  NSLog(@"AppDelegate: openURLs: was called");
+//    for (NSURL *url in urls) {
+        // Open each URL using your NSDocumentController
+//        [[NSDocumentController sharedDocumentController] openDocumentWithContentsOfURL:url
+//                                                                                display:YES
+//                                                                                  error:nil];
+//    }
+}
+
+// Called when the user tries to reopen the application (e.g., clicking the app icon in the Dock) 
+// while it’s already running. Useful for restoring windows or bringing the app to the foreground.
+- (BOOL)applicationShouldHandleReopen:(NSApplication *)sender hasVisibleWindows:(BOOL)flag
+{
+  NSLog(@"AppDelegate: applicationShouldHandleReopen: was called");
+//    if (!flag) {
+        // No visible windows, so open a new document window
+//        [[NSDocumentController sharedDocumentController] newDocument:self];
+//    }
+  return YES;
+}
+
+
+// Called when the application is about to become active. 
+// Useful for refreshing UI elements or updating data when the app gains focus.
+- (void)applicationWillBecomeActive:(NSNotification *)notification
+{
+  NSLog(@"AppDelegate: Application will become active.");
+  // Prepare for activation
+}
+
+// Called when the application has become active. 
+// Useful for refreshing UI elements or updating data when the app gains focus.
+- (void)applicationDidBecomeActive:(NSNotification *)notification
+{
+  NSLog(@"AppDelegate: Application did become active.");
+  // Refresh UI or data
+}
+
+// Called when the application is about to resign its active status. 
+// Useful for pausing ongoing tasks or saving transient state.
+- (void)applicationWillResignActive:(NSNotification *)notification
+{
+  NSLog(@"AppDelegate: Application will resign active.");
+  // Pause tasks or disable certain UI elements
+}
+
+// Called when the application has resigned its active status. 
+// Useful for pausing ongoing tasks or saving transient state.
+- (void)applicationDidResignActive:(NSNotification *)notification
+{
+  NSLog(@"AppDelegate: Application did resign active.");
+  // Perform actions after resigning active status
+}
+
+
+// Indicates whether the application supports secure state restoration. 
+// Returning YES allows your app to participate in state restoration, 
+// which can restore windows and their states after the app restarts.
+- (BOOL)applicationSupportsSecureRestorableState:(NSApplication *)app
+{
+  NSLog(@"AppDelegate: applicationSupportsSecureRestorableState was called");
+  return NO;
+}
+
+
+// Allows the delegate to encode additional information into the state restoration process.
+- (void)application:(NSApplication *)app willEncodeRestorableState:(NSCoder *)state
+{
+  NSLog(@"AppDelegate: willEncodeRestorableState was called");
+  // Encode additional state information
+}
+
+// Allows the delegate to respond after the state has been decoded.
+- (void)application:(NSApplication *)app didDecodeRestorableState:(NSCoder *)state
+{
+  NSLog(@"AppDelegate: didDecodeRestorableState was called");
+  // Decode and apply additional state information
+}
+
+// Handles registration for remote notifications (e.g., push notifications). 
+// While more common in iOS, macOS applications can also use these for similar purposes.
+- (void)application:(NSApplication *)application didRegisterForRemoteNotificationsWithDeviceToken:(NSData *)deviceToken
+{
+  NSLog(@"Registered for remote notifications with device token: %@", deviceToken);
+  // Send device token to server
+}
+
+// Handles registration for remote notifications (e.g., push notifications). 
+// While more common in iOS, macOS applications can also use these for similar purposes.
+- (void)application:(NSApplication *)application didFailToRegisterForRemoteNotificationsWithError:(NSError *)error
+{
+  NSLog(@"Failed to register for remote notifications: %@", error);
+  // Handle the failure
+}
+
+
+// Allows the delegate to customize error presentation to the user.
+- (NSError *)application:(NSApplication *)app willPresentError:(NSError *)error
+{
+  NSLog(@"AppDelegate: willPresentError");
+  // Customize error before it’s presented
+  return nil;
+}
+
+// Allows the delegate to customize to respond after an error has been presented to the user.
+- (void)application:(NSApplication *)app didPresentError:(NSError *)error
+{
+  NSLog(@"AppDelegate: didPresentError");
+  // Perform actions after error presentation
+}
+</pre>
+
+
+==== Clean-up and update AppController ====
+
+Open your ''AppController.h'' file, and clean-up methods we don't need, and add ''setupApplication'' method, so it will look like the following:
+
+<pre>
+#import <AppKit/AppKit.h>
+
+@interface AppController : NSObject
+{
+}
+
++ (void)  initialize;
+
+- (id) init;
+- (void) dealloc;
+
+- (void) showPrefPanel: (id)sender;
+
+// called by the AppDelegate on startup
+- (void)setupApplication;
+
+@end
+</pre>
+
+Clean-up and update your AppController.m class file as well, so it's going to look like this:
+
+<pre>
+#import "AppController.h"
+
+@implementation AppController
+
++ (void) initialize
+{
+  NSMutableDictionary *defaults = [NSMutableDictionary dictionary];
+
+  /*
+   * Register your app's defaults here by adding objects to the
+   * dictionary, eg
+   *
+   * [defaults setObject:anObject forKey:keyForThatObject];
+   *
+   */
+  
+  [[NSUserDefaults standardUserDefaults] registerDefaults: defaults];
+  [[NSUserDefaults standardUserDefaults] synchronize];
+}
+
+- (id) init
+{
+  if ((self = [super init]))
+    {
+    }
+  return self;
+}
+
+- (void) dealloc
+{
+}
+
+
+- (void) showPrefPanel: (id)sender
+{
+}
+
+- (void)setupApplication
+{
+  // Setup global settings, preferences, or shared resources here
+  NSLog(@"AppController is setting up the application");
+}
+
+@end
+</pre>
+
+Try building application, eventually it should succeed.
+
+Given that, the AppController will take care of the NSUserDefaults for the application, so the global configuration, taking care of the preferences Panel, and setting up global application specific stuff.
+
+=== Custom Document Controller ===
+Now we need to get our custom document controller into play.
+
+Important facts about the custom NSDocumentController:
+* It should be a subclass of NSDocumentController
+* it's a Singleton, means, there's ever only one NSDocumentController class or subclass thereof in your application
+* You might want to load it early, so the first instantiated NSDocumentController, will be your custom subclas.
+** We're using the ''CustomInitializer'' class to help with that.

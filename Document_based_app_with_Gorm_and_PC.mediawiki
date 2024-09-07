@@ -1,39 +1,21 @@
 == About ==
 
-This tutorial is going to show off how to create a Document based app, it'll cover the following:
+As a result of learning about document based applications, and how to implement
+them with PC and Gorm, I ended up with this, not overly useful, but working test application: https://github.com/buzzdeee/TestDocument
 
-* simple overview about MVC and document based apps
-** what classes to be used and how it fits into the MVC model
-** we'll use an ''AppDelegate'' to manage the main lifecycle
-* using ProjectCenter to manage the project and coding
-** simple introduction into PC, and some tips 'n tricks
-** how to enable ARC in ProjectCenter
-* using Gorm to create the UI
-** main .gorm file for the menu
-** separate .gorm files for the document types
-* KVC/KVO to keep the UI in sync with the model
-* the App we're going to create will be localized
-** we'll switch the default language to something else than English ;)
-* the app will handle multiple documents
+It features:
+* following MVC pattern
+* built with PC and Gorm
+* separate AppController and AppDelegate
+* support for multiple document types
+** separate .gorm files for each supported document type
+* KVC/KVO
+* ARC
+* using some modern syntax
+* Localization
+** and switched default language to something else than English
 
-This tutorial is not meant for long time Mac Cocoa Objective-C developers. It's more for people like me, lacking a Mac, but
-want to give the Cocoa Framework a try. To be honest, I read through "Cocoa Programming Developer's Handbook" by David Chisnall,
-but still, afterward it took me a couple of weeks with the help of ChatGPT to get the test app we're going over here, to finally 
-work and being well structured. Reading the book, is very helpful in the first place, and dramatically helps talking to ChatGPT.
-ChatGPT is actually not too bad, it's even aware of some differences between GNUstep and Cocoa, but sometimes hallucinates methods 
-that don't exist, or it might guide you into the wrong direction.
-
-== Structure ==
-
-* first there will be an overview about MVC, and the classes we're going to use in the App, and how these fit into the paradigm
-** how things are wiring up
-* then continue with a quick introduction into PC and Gorm
-** some small tips 'n tricks to make using them a bit easier
-* then we'll start implementing the application
-** step by step, dealing with one type of document to be managed in the app
-* at the end, you should be able to implement handling of a second type of document
-
-Code for the example application can be found here: https://github.com/buzzdeee/TestDocument
+I'll cover some topics here, that will help understanding the application, and it's workflow.
 
 == MVC and document based apps ==
 
@@ -76,7 +58,7 @@ In this way, each class in a Cocoa (GNUstep) document-based app has a clear resp
 
 == Development Environment ==
 
-This tutorial was developed on OpenBSD, with just the main GNUstep packages installed. If you're up to it, and it's probably one of the easiest ways to get a a modern GNUstep development environment supporting libobjc2 and ARC up and running ;)
+The application was developed on OpenBSD, with just the main GNUstep packages installed. If you're up to it, and it's probably one of the easiest ways to get a a modern GNUstep development environment supporting libobjc2 and ARC up and running ;)
 
 # Install OpenBSD on a spare machine or VM, enable xdm
 # install GNUstep as easy as: ''pkg_add gnustep-desktop''
@@ -129,65 +111,20 @@ GNUstep ProjectCenter and Gorm are tools for developing applications using the G
 
 Together, these tools streamline the development of GNUstep-based applications by providing a cohesive environment for both project management and user interface design.
 
-== Creating your Project ==
-With all that prepared, you're now ready to create the basic project:
 
-=== ProjectCenter ===
-With either just gnustep-desktop package(s) installed, or even built by yourself from ports, you should now be able to just
-start ProjectCenter from the command line, i.e. xterm window.
+== About ARC ==
 
-Once it's started, you want to configure it a bit, to ensure a smooth experience ;)
+Automatic Reference Counting (ARC) in Cocoa is a memory management feature that automatically manages the retain and release of objects. ARC ensures that objects are deallocated when they are no longer needed by automatically inserting the necessary memory management calls (retain, release, autorelease) at compile time. This reduces the risk of memory leaks and eliminates the need for developers to manually manage memory, making code cleaner and less error-prone, while improving performance by avoiding manual reference counting.
 
-* Open the '''Preferences''' Build menu
-** ensure '''External Build Tool''' points to ''/usr/local/bin/gmake'' or wherever your GNU Make is when you're not on OpenBSD. A BSD make just won't work.
-* Open the '''Preferences''' Miscellaneous menu
-** ensure '''Debugger''' points to ''/usr/local/bin/egdb'' or whatever is the right one for your platform
-** ensure '''Editor''' is ''ProjectCenter''. That should be the default, you may use others, i.e. Gemas...
+=== use ARC in your ProjectCenter application ===
 
+GNUstep PC doesn't default to use ARC when creating projects. Therefore you have to tweak the default Application
+a bit:
 
-Now Open the ''Project'' -> ''New'' menu, select a suitable place where you want to have your project reside. 
-Ensure '''Project Type''' is set to '''Application''' and give it a name. We'll name our project '''DocumentBasedApp''' as you can see in the screenshot below.
-(You may actually not want to choose /tmp as your destination folder ;)
-
-
-Voila, your first project.
-
-Now do some configurations, to add support for ARC, debugging, multiple languages...
-
-* Open the ''Project Inspector'' -> ''Project Languages'' 
-** and add a second language, i.e. ''German''
-* Open the ''Project Inspector'' -> ''Project Attributes'' 
-** switch the ''Language'' to ''German''
-** you may specify a bundle identifier, i.e. com.mydomain.documentbasedapp
-** open the ''Document Types...'' button
-*** activate the '''Document-based''' checkbox
-*** enter the fields below (always hit return when finished editing):
-**** ''Type'': MyDoc1
-***** As it's identified throughout the application in code
-**** ''Name'': My Doc 1
-***** Not exactly sure where this is used
-**** ''Icon'': not yet
-***** we don't need it yet
-**** ''Extension'': doc1
-***** the file extension for your document type, without the leading .
-**** ''Role'': Editor
-***** might be ''Editor'' or ''Viewer'' depending on whether your app will edit or only view your documents
-**** ''Class'': MyDoc1
-***** the class in your code, that will handle these types of documents
-*** finally hit the '''+''' sign to add it to the list of document types
-*** you may now do the same for a second document type in a similar way: MyDoc2, or do it later
 * Open the ''Project Inspector'' -> ''Build Attributes''
 ** ''ObjC Compiler Flags'': -fobjc-arc -g
-*** to tell it to use ARC and add debugging symbols when building
-** ''Install Domain'': you may change it to ''User''
-* You may Open the ''Project Inspector'' -> ''Project Description''
-** update there as well as you see fit
-
-With that, your project should be well configured.
-
-=== ARC support finished ===
 * find the ''AppController.m'' in the ''Classes'' and remove the ''[super dealloc];'' line from the dealloc method
-* find the ''DocumentBasedApp_main.m'' in the ''Other Sources'' and add @autoreleasepool to it, so it looks alike:
+* find the ''<YOUR APPLICATION>_main.m'' in the ''Other Sources'' and add @autoreleasepool to it, so it looks alike:
 
  int 
  main(int argc, const char *argv[])
@@ -198,32 +135,10 @@ With that, your project should be well configured.
      }
  }
 
-With ARC, explicit calls to dealloc are prohibited, and the ''@autoreleasepool'' takes care about the memory management within your application.
-
-=== Build the app ===
-
-* open the build window
-** configure the ''Build Options''
-*** enable ''verbose output'''
-** hit the build button
-
-With a bit of luck and no typos, the build should have succeeded!
-
-=== Launch the app ===
-
-* from the main project window, hit the launcher icon to open the launcher window
-** NSLog output will show up here when you add it for your debugging aid
-* hit the launch icon
-
-Voila, your first (quite useless) app is up and running.
-
-=== Add some classes we need ===
-We're going to add some initial classes, put in a number of stub methods, we'll fill in with code later on.
-We won't need all methods, but NSLog messages in them, will show the flow the application takes.
-
+With ARC, explicit calls to ''dealloc'' are prohibited, and the ''@autoreleasepool'' context takes care about the memory management within your application.
 
 ==== Separate AppDelegate and AppController responsibilities ====
-GNUstep ProjectCenter default applications just provide a AppController class. We're going to 
+GNUstep ProjectCenter default applications just provide a AppController class. To separate concerns, it might make sense to
 separate out some life-cycle management from the AppController into the AppDelegate.
 
 In a document-based application, both AppDelegate and AppController play essential roles in the lifecycle and behavior of the app, but they serve different purposes. Let's clarify their jobs:
@@ -245,302 +160,7 @@ In a document-based app, AppController might:
 * ''Setup Application-Specific Logic'': It could handle custom actions like opening recent documents, setting up application-wide notifications, or dealing with specific app-wide user interface elements.
 * ''Interface with UI Components'': It might be responsible for handling non-document-specific UI components like toolbars, menus, or status indicators that aren't directly tied to an individual document.
 
-==== Create AppDelegate ====
-
-* in the main project window select ''Classes''
-* from the ''File'' menu open ''New in Project''
-** select ''Objective-C class''
-** enter the name: ''AppDelegate''
-** activate checkbox: ''Add Header File''
-* click the create
-
-Find and open your AppDelegate.h in the ''Headers''
-
-Update it to include the following:
-
-<pre>
-#import <AppKit/AppKit.h>
-
-@class AppController;
-
-// the AppDelegate shall implement the NSApplicationDelegate protocol
-@interface AppDelegate : NSObject <NSApplicationDelegate>
-{
-
-}
-
-// to link up the AppController
-@property (nonatomic, strong) AppController *appController;
-
-@end
-</pre>
-
-Find the corresponding AppDelegate.m file in the ''Classes'' section.
-Update it to include the following:
-
-<pre>
-#import "AppDelegate.h"
-#import "AppController.h"
-
-@implementation AppDelegate
-
-- (void)applicationWillFinishLaunching:(NSNotification *)notification
-{
-  // Initialize app here
-  
-  NSLog(@"AppDelegate: applicationWillFinishLaunching: was called");
-}
-
-- (void)applicationDidFinishLaunching:(NSNotification *)notification
-{
-  // Initialize app here
-  NSLog(@"AppDelegate: applicationDidFinishLaunching: was called");
-
-  // link up the AppController 
-  self.appController = [[AppController alloc] init];  
-  [self.appController setupApplication];
-}
-
-// Invoked just before the application terminates. 
-// Use this method to perform cleanup tasks, save data, or release resources.
-- (void)applicationWillTerminate:(NSNotification *)notification
-{
-  NSLog(@"AppDelegate: applicationWillTerminate: %@", notification);
-}
-
-
-// Asks the delegate whether the application should terminate. 
-// Useful for prompting the user to save unsaved changes or cancel termination under certain conditions.
-- (NSApplicationTerminateReply)applicationShouldTerminate:(NSApplication *)sender
-{
-//    if ([self.appController hasUnsavedChanges]) {
-        // Prompt the user to save changes
-        // Return NSTerminateLater if waiting for user input
-//        return NSTerminateCancel; // Or NSTerminateNow based on user response
-//    }
-  NSLog(@"AppDelegate: applicationShouldTerminate: %@", sender);
-  return NSTerminateNow;
-}
-
-// Determines whether the application should quit when the last window is closed. 
-// Returning YES makes the app quit automatically, which is common for utility applications.
-- (BOOL)applicationShouldTerminateAfterLastWindowClosed:(NSApplication *)sender
-{
-  NSLog(@"AppDelegate: applicationShouldTerminateAfterLastWindowClosed: was called");
-  return NO; // Return YES if the app should quit after the last window closes
-}
-
-
-// Handles requests to open files, typically when the user double-clicks a 
-// file associated with your app or drags a file onto the app icon.
-- (void)application:(NSApplication *)sender openFiles:(NSArray<NSString *> *)filenames
-{
-  NSLog(@"AppDelegate: openFiles: was called");
-//    for (NSString *filename in filenames) {
-        // Open each file using your NSDocumentController
-//        [[NSDocumentController sharedDocumentController] openDocumentWithContentsOfURL:[NSURL fileURLWithPath:filename]
-//                                                                                display:YES
-//                                                                                  error:nil];
-//    }
-//    [sender replyToOpenOrPrint:NSApplicationDelegateReplySuccess];
-}
-
-
-// Handles opening multiple URLs (including files) in response to user actions.
-- (void)application:(NSApplication *)application openURLs:(NSArray<NSURL *> *)urls
-{
-  NSLog(@"AppDelegate: openURLs: was called");
-//    for (NSURL *url in urls) {
-        // Open each URL using your NSDocumentController
-//        [[NSDocumentController sharedDocumentController] openDocumentWithContentsOfURL:url
-//                                                                                display:YES
-//                                                                                  error:nil];
-//    }
-}
-
-// Called when the user tries to reopen the application (e.g., clicking the app icon in the Dock) 
-// while it’s already running. Useful for restoring windows or bringing the app to the foreground.
-- (BOOL)applicationShouldHandleReopen:(NSApplication *)sender hasVisibleWindows:(BOOL)flag
-{
-  NSLog(@"AppDelegate: applicationShouldHandleReopen: was called");
-//    if (!flag) {
-        // No visible windows, so open a new document window
-//        [[NSDocumentController sharedDocumentController] newDocument:self];
-//    }
-  return YES;
-}
-
-
-// Called when the application is about to become active. 
-// Useful for refreshing UI elements or updating data when the app gains focus.
-- (void)applicationWillBecomeActive:(NSNotification *)notification
-{
-  NSLog(@"AppDelegate: Application will become active.");
-  // Prepare for activation
-}
-
-// Called when the application has become active. 
-// Useful for refreshing UI elements or updating data when the app gains focus.
-- (void)applicationDidBecomeActive:(NSNotification *)notification
-{
-  NSLog(@"AppDelegate: Application did become active.");
-  // Refresh UI or data
-}
-
-// Called when the application is about to resign its active status. 
-// Useful for pausing ongoing tasks or saving transient state.
-- (void)applicationWillResignActive:(NSNotification *)notification
-{
-  NSLog(@"AppDelegate: Application will resign active.");
-  // Pause tasks or disable certain UI elements
-}
-
-// Called when the application has resigned its active status. 
-// Useful for pausing ongoing tasks or saving transient state.
-- (void)applicationDidResignActive:(NSNotification *)notification
-{
-  NSLog(@"AppDelegate: Application did resign active.");
-  // Perform actions after resigning active status
-}
-
-
-// Indicates whether the application supports secure state restoration. 
-// Returning YES allows your app to participate in state restoration, 
-// which can restore windows and their states after the app restarts.
-- (BOOL)applicationSupportsSecureRestorableState:(NSApplication *)app
-{
-  NSLog(@"AppDelegate: applicationSupportsSecureRestorableState was called");
-  return NO;
-}
-
-
-// Allows the delegate to encode additional information into the state restoration process.
-- (void)application:(NSApplication *)app willEncodeRestorableState:(NSCoder *)state
-{
-  NSLog(@"AppDelegate: willEncodeRestorableState was called");
-  // Encode additional state information
-}
-
-// Allows the delegate to respond after the state has been decoded.
-- (void)application:(NSApplication *)app didDecodeRestorableState:(NSCoder *)state
-{
-  NSLog(@"AppDelegate: didDecodeRestorableState was called");
-  // Decode and apply additional state information
-}
-
-// Handles registration for remote notifications (e.g., push notifications). 
-// While more common in iOS, macOS applications can also use these for similar purposes.
-- (void)application:(NSApplication *)application didRegisterForRemoteNotificationsWithDeviceToken:(NSData *)deviceToken
-{
-  NSLog(@"Registered for remote notifications with device token: %@", deviceToken);
-  // Send device token to server
-}
-
-// Handles registration for remote notifications (e.g., push notifications). 
-// While more common in iOS, macOS applications can also use these for similar purposes.
-- (void)application:(NSApplication *)application didFailToRegisterForRemoteNotificationsWithError:(NSError *)error
-{
-  NSLog(@"Failed to register for remote notifications: %@", error);
-  // Handle the failure
-}
-
-
-// Allows the delegate to customize error presentation to the user.
-- (NSError *)application:(NSApplication *)app willPresentError:(NSError *)error
-{
-  NSLog(@"AppDelegate: willPresentError");
-  // Customize error before it’s presented
-  return nil;
-}
-
-// Allows the delegate to customize to respond after an error has been presented to the user.
-- (void)application:(NSApplication *)app didPresentError:(NSError *)error
-{
-  NSLog(@"AppDelegate: didPresentError");
-  // Perform actions after error presentation
-}
-</pre>
-
-
-==== Clean-up and update AppController ====
-
-Open your ''AppController.h'' file, and clean-up methods we don't need, and add ''setupApplication'' method, so it will look like the following:
-
-<pre>
-#import <AppKit/AppKit.h>
-
-@interface AppController : NSObject
-{
-}
-
-+ (void)  initialize;
-
-- (id) init;
-- (void) dealloc;
-
-- (void) showPrefPanel: (id)sender;
-
-// called by the AppDelegate on startup
-- (void)setupApplication;
-
-@end
-</pre>
-
-Clean-up and update your AppController.m class file as well, so it's going to look like this:
-
-<pre>
-#import "AppController.h"
-
-@implementation AppController
-
-+ (void) initialize
-{
-  NSMutableDictionary *defaults = [NSMutableDictionary dictionary];
-
-  /*
-   * Register your app's defaults here by adding objects to the
-   * dictionary, eg
-   *
-   * [defaults setObject:anObject forKey:keyForThatObject];
-   *
-   */
-  
-  [[NSUserDefaults standardUserDefaults] registerDefaults: defaults];
-  [[NSUserDefaults standardUserDefaults] synchronize];
-}
-
-- (id) init
-{
-  if ((self = [super init]))
-    {
-    }
-  return self;
-}
-
-- (void) dealloc
-{
-}
-
-
-- (void) showPrefPanel: (id)sender
-{
-}
-
-- (void)setupApplication
-{
-  // Setup global settings, preferences, or shared resources here
-  NSLog(@"AppController is setting up the application");
-}
-
-@end
-</pre>
-
-Try building application, eventually it should succeed.
-
-Given that, the AppController will take care of the NSUserDefaults for the application, so the global configuration, taking care of the preferences Panel, and setting up global application specific stuff.
-
 === Custom Document Controller ===
-Now we need to get our custom document controller into play.
 
 Important facts about the custom NSDocumentController:
 * It should be a subclass of NSDocumentController

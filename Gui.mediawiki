@@ -1,7 +1,7 @@
 {{Framework|
 shortdescription = '''GNUstep GUI''' is the core package implementing the [[AppKit]]. |
 
-currentversion = [ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-gui-0.32.tar.gz gnustep-gui 0.32]  |
+currentversion = [ftp://ftp.gnustep.org/pub/gnustep/core/gnustep-gui-0.32.0.tar.gz gnustep-gui 0.32.0]  |
 
 releasedate = June 11, 2025 |
 

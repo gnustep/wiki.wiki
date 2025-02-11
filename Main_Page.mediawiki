@@ -26,8 +26,7 @@ If you find bugs, please refer how to [[ Report_Bugs | report bugs]].
 | All packages are collected in the searchable [http://www.gnustep.org/softwareindex/ Software Index] which also has an [http://www.gnustep.org/softwareindex/rss.php RSS feed].
 There are some [[Themes]] for the GNUstep apps.
 |}
-Here are the instructions for installing on Windows using MSYS64, it's a work in progress
-[[Installation_MSYS2]]
+
 
 == News ==
 <span class="plainlinks"><div style="text-align:right; vertical-align:top; font-size:10px;"><nowiki>[</nowiki>[{{SERVER}}{{localurl:Template:GNUstep_News|action=edit}} '''Add Entry''']<nowiki>]</nowiki></div></span>

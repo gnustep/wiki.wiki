@@ -1,3 +1,13 @@
+=== February 11 2025 ===
+* '''[[Gui]]'''
+* '''[[Back]]'''
+: Major releases, many fixes and enhancements for GUI
+
+=== February 19 2025 ===
+* '''[[Make]]'''
+* '''[[Base]]'''
+: Major release
+
 === June 6 2024 ===
 * '''[[Gui]]'''
 : Minor fix release for correcting NIB loading

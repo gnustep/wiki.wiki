@@ -17,8 +17,7 @@ features =
 maintainer = * [mailto:bjoern@PLEASE.DELETE.ME.giesler.de Bjoern Giesler] |
 
 relatedlinks = 
-* [http://giesler.biz/bjoern/en/sw_addr.html Official Page]
-* [http://gap.nongnu.org/addresses/index.html Original Page]
+* [http://gap.nongnu.org/addresses/index.html GAP Page]
 * [[AddressManager.app]] 
 * [http://gnustep.blogspot.com/2008/02/addresses-contact-manager.html Addresses, a contact manager]|
 

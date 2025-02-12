@@ -18,7 +18,6 @@ maintainer = * [mailto:bjoern@PLEASE.DELETE.ME.giesler.de Bjoern Giesler] |
 
 relatedlinks =
 * [http://gap.nongnu.org/addresses/index.html Official Page]
-* [http://giesler.biz/bjoern/en/sw_addr.html Original Page]
 * [[Addresses]] |
 
 category = [[Category:Mail Applications]] [[Category:PIM Applications]] [[Category:GAP]]

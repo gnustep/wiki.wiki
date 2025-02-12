@@ -1,9 +1,9 @@
 {{Application|
 shortdescription = AddressManager is a versatile address book application for managing contact information. |
 
-currentversion = [http://savannah.nongnu.org/download/gap/Addresses-0.4.8.tar.gz 0.4.8] |
+currentversion = [http://savannah.nongnu.org/download/gap/Addresses-0.5.0.tar.gz 0.5.0] |
 
-releasedate = July 24, 2012 |
+releasedate = January 12, 2025 |
 
 license = LGPL |
 

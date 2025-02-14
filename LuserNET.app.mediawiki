@@ -17,7 +17,9 @@ features = From the website:
 LuserNet was written by Alexander. After 10 years, to save it from bitrotting, it was imported into gnustep-nonfsf, most debian patches were applied and several fixes applied to get it running again. It was then updated to work with current [[Pantomime]].
 
 |
-maintainer = Alexander Malmberg |
+maintainer = 
+* Community Effort
+* ''previously:'' Alexander Malmberg |
 relatedlinks =
 * [http://web.telia.com/~u42308495/alex/LuserNET/LuserNET.html LuserNET website]|
 category = [[Category:Network Applications]]

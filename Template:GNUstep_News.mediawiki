@@ -1,3 +1,8 @@
+=== February 14 2025 ===
+
+* '''[[GWorkspace]] 1.1.0 released'''
+: Many fixes and enhancements, especially Inspectors and Drag&Drop
+
 === February 12 2025 ===
 * '''[[Addresses]]'''
 * '''[[AddressManager.app]]'''

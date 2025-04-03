@@ -81,7 +81,7 @@ Please have a look at [[Creating A Simple GSWeb Application]] to learn how to cr
 
 === Developer sites ===
 
-* [http://www.roard.com/docs/ GNUstep HelpCenter]
+* <please add>
 
 
 [[Category:Development]]

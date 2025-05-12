@@ -2,7 +2,7 @@ Camaelon is the first GNUstep theme engine created by Nicolas Roard (rIO).
 
 Home page: http://www.roard.com/camaelon/
 
-See the [http://www.etoile-project.org Etoile Project] for [http://www.etoile-project.org/etoile/mediawiki/index.php?title=Camaelon more recent information] (FIXME: 404).
+See the [http://www.etoileos.conm Etoile Project]).
 
 [[Category:Bundles]]
 [[Category:Themes]]

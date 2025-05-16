@@ -1,0 +1,2 @@
+== Summary ==
+Obtained from https://gap.nongnu.org/lapispuzzle/

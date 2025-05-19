@@ -2,7 +2,7 @@ This page is a categorized selection from the [[:Category:Screenshots|Screenshot
 
 === Development tools ===
 <gallery>
-Image:Projectcenter-060.png|[[ProjectCenter]]
+Image:Projectcenter-060.png|[[ProjectCenter.app]]
 
 </gallery>
 

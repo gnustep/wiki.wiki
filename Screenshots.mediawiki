@@ -13,7 +13,6 @@ Image:CDPlayer.app.png|[[CDPlayer.app]]
 Image:SimpleAgenda.png|[[SimpleAgenda.app]]
 Image:EmacsApp.png|[[Emacs.app]]
 Image:Databasin_01_debian.png|[[DataBasin.app]]
-Image:chess.png|[[Chess.app]]
 Image:Gemas.jpg|[[Gemas.app]]
 Image:textedit.png|[[TextEdit.app]]
 Image:FisicaLab.jpg|[[FisicaLab.app]]
@@ -21,7 +20,6 @@ Image:fontmanager.png|[[FontManager.app]]
 Image:Mplayer.app.png|[[Mplayer.app]]
 Image:PikoPixel.app.jpg|[[PikoPixel.app]]
 Image:LaternaMagica.app.jpg|[[LaternaMagica.app]]
-Image:Freecell_overview.png|[[Freecell.app]]
 Image:NetSurf-rik.app.jpg | [[NetSurf.app]]
 Image:MediaPlayer_overview.png|[[MediaPlayer.app]]
 Image:Redoomed_screenshot2.png|[[ReDoomEd.app]]
@@ -29,6 +27,14 @@ Image:NeXTGo_overview.png|[[NeXTGo.app]]
 Image:Cynthiune.app.jpg|[[Cynthiune.app]]
 Image:Affiche.app.png|[[Affiche.app]]
 Image:Duncan.app.png|[[Duncan.app]]
+</gallery>
+
+=== Games ===
+
+<gallery>
+Image:chess.png|[[Chess.app]]
+Image:Freecell_overview.png|[[Freecell.app]]
+Image:Lapispuzzle1.jpg|[[Lapispuzzle.app]]
 </gallery>
 
 === GNUstep on Windows ===

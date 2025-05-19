@@ -7,15 +7,17 @@ license = GPL2 |
 |
 
 overview =
-[[Image:LaternaMagica_Icon.png|left]]
+[[Image:LaternaMagica_Icon.png|left|Main window]]
 LaternaMagica is a single-window image viewer application which is capable of switching to full-screen mode.
 LaternaMagica maintains its image list in a window and the user selects which image to display, making it easy to assemble a show from different source directories.
 
+[[Image:Laternam 05 gs 1.png|thumb|right|With exporter]]
 |
 
 features =  
 * Fullscreen capability
 * Single windowed display for quick navigation
+* Mass export tool with resize and conversion
 * Works on GNUstep and on MacOS, same codebase
 * Keyboard navigation inside the list and fullscreen
 |

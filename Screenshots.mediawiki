@@ -34,6 +34,7 @@ Image:Duncan.app.png|[[Duncan.app]]
 Image:chess.png|[[Chess.app]]
 Image:Freecell_overview.png|[[Freecell.app]]
 Image:Lapispuzzle1.jpg|[[Lapispuzzle.app]]
+Image:NeXTGo_overview.png|[[NeXTGo.app]]
 </gallery>
 
 === GNUstep on Windows ===

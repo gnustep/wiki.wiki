@@ -1,0 +1,55 @@
+The Owner section is essentially who is currently maintaining it (or who has the most knowledge of the item) and can contain more than one person. To make it challenging, please keep the Summary to one sentence.
+
+Please only add things to this that are officially part of GNUstep, not GNUstep-adjacent (such as GSDE).
+
+
+{| class="wikitable"
+|+ Libraries
+|-
+! Name !! Owner !! Summary !! Status !! Notes
+|-
+| [https://github.com/gnustep/libs-base/ base] ||  ||  ||  ||
+|-
+| [https://github.com/gnustep/libs-gui/ gui] || Gregory Casamento ||  || Done? ||
+|-
+| [https://github.com/gnustep/libs-back/ back] ||  || Tells the system how to draw objects from libs-gui. ||  ||
+|-
+| [https://github.com/gnustep/libs-xcode/ xcode] ||  ||  ||  ||
+|-
+| [https://github.com/gnustep/libs-ruby/ rigs] ||  || Ruby bindings. || Not working ||
+|}
+
+
+{| class="wikitable"
+|+ Tools
+|-
+! Name !! Owner !! Summary !! Status !! Notes
+|-
+| make ||  ||  ||  ||
+|-
+| nib2xib ||  ||  || Done? ||
+|-
+| autogsdoc ||  || Generates HTML, XML, etc. documentation from source code. ||  || Part of base?
+|}
+
+{| class="wikitable"
+|+ Apps
+|-
+! Name !! Owner !! Summary !! Status !! Notes
+|-
+| System Preferences ||  ||  ||  ||
+|-
+| GORM ||  ||  ||  ||
+|-
+| ProjectCenter ||  ||  ||  || 
+|}
+
+{| class="wikitable"
+|+ Websites
+|-
+! Name !! Owner !! Summary !! Status !! Notes
+|-
+| gnustep.org ||  ||  ||  ||
+|-
+| wiki.gnustep.org || Ivan Vucica ||  ||  ||
+|}

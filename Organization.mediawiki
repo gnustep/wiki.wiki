@@ -29,7 +29,7 @@ Please only add things to this that are officially part of GNUstep, not GNUstep-
 |-
 | nib2xib ||  ||  || Done? ||
 |-
-| autogsdoc ||  || Generates HTML, XML, etc. documentation from source code. ||  || Part of base?
+| autogsdoc ||  || Generates HTML, XML, etc. reference documentation from source code. ||  || Part of base?
 |}
 
 {| class="wikitable"

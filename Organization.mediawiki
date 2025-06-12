@@ -17,6 +17,8 @@ Please only add things to this that are officially part of GNUstep, not GNUstep-
 | [https://github.com/gnustep/libs-xcode/ xcode] ||  ||  ||  ||
 |-
 | [https://github.com/gnustep/libs-ruby/ rigs] ||  || Ruby bindings. || Not working ||
+|-
+| [https://github.com/gnustep/gdl2/ gdl2] ||  || clone of the Enterprise Objects Framework (EOF) || compiles, but doesn’t currently build the postgresqladaptor (which is needed to make it work with PostgreSQL) without special configuration options ||
 |}
 
 

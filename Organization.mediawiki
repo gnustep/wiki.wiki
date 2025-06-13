@@ -8,15 +8,21 @@ Please only add things to this that are officially part of GNUstep, not GNUstep-
 |-
 ! Name !! Owner !! Summary !! Status !! Notes
 |-
-| [https://github.com/gnustep/libs-base/ base] ||  ||  ||  ||
+| [https://github.com/gnustep/libs-base/ base] || Richard Frith-MacDonald ||  ||  ||
 |-
-| [https://github.com/gnustep/libs-gui/ gui] || Gregory Casamento ||  || Done? ||
+| [https://github.com/gnustep/libs-gui/ gui] || Fred Kiefer ||  || Done? ||
 |-
-| [https://github.com/gnustep/libs-back/ back] ||  || Tells the system how to draw objects from libs-gui. ||  ||
+| [https://github.com/gnustep/libs-back/ back] || Fred Kiefer || Tells the system how to draw objects from libs-gui. ||  ||
 |-
-| [https://github.com/gnustep/libs-xcode/ xcode] ||  ||  ||  ||
+| [https://github.com/gnustep/libobjc2/ libobjc2] ||  || Objective-C runtime library for Clang.  ||  ||
 |-
-| [https://github.com/gnustep/libs-ruby/ rigs] ||  || Ruby bindings. || Not working ||
+| [https://github.com/gnustep/libs-xcode/ xcode] || Gregory Casamento ||  ||  ||
+|-
+| [https://github.com/gnustep/libs-quartzcore/ quartzcore] || Ivan Vucica || Implementation of Core Animation. ||  ||
+|-
+| [https://github.com/gnustep/libs-opal/ opal] ||  || Implementation of Quartz 2D built on top of Cairo. ||  ||
+|-
+| [https://github.com/gnustep/libs-ruby/ rigs] || Unmaintained || Ruby bindings. || Not working ||
 |-
 | [https://github.com/gnustep/gdl2/ gdl2] ||  || clone of the Enterprise Objects Framework (EOF) || compiles, but doesn’t currently build the postgresqladaptor (which is needed to make it work with PostgreSQL) without special configuration options ||
 |}
@@ -27,11 +33,11 @@ Please only add things to this that are officially part of GNUstep, not GNUstep-
 |-
 ! Name !! Owner !! Summary !! Status !! Notes
 |-
-| make ||  ||  ||  ||
+| make || Richard Frith-MacDonald ||  ||  ||
 |-
-| nib2xib ||  ||  || Done? ||
+| nib2xib || Gregory Casamento ||  || Not ready, in active development ||
 |-
-| autogsdoc ||  || Generates HTML, XML, etc. reference documentation from source code. ||  || Part of base?
+| autogsdoc ||  || Generates HTML, XML, etc. reference documentation from source code. ||  || Part of base
 |}
 
 {| class="wikitable"
@@ -39,11 +45,13 @@ Please only add things to this that are officially part of GNUstep, not GNUstep-
 |-
 ! Name !! Owner !! Summary !! Status !! Notes
 |-
-| System Preferences ||  ||  ||  ||
+| System Preferences || Gregory Casamento, Riccardo Mottola ||  ||  ||
 |-
-| GORM ||  ||  ||  ||
+| Gorm || Gregory Casamento || A clone of the Interface Builder app. ||  ||
 |-
-| ProjectCenter ||  ||  ||  || 
+| ProjectCenter || Riccardo Mottola || IDE (Integrated Development Environment). ||  || 
+|-
+| GWorkspace || Riccardo Mottola || File manager. ||  || 
 |}
 
 {| class="wikitable"
@@ -51,7 +59,9 @@ Please only add things to this that are officially part of GNUstep, not GNUstep-
 |-
 ! Name !! Owner !! Summary !! Status !! Notes
 |-
-| gnustep.org ||  ||  ||  ||
+| [https://www.gnustep.org/ gnustep.org] ||  || Official GNUstep website. ||  ||
 |-
-| wiki.gnustep.org || Ivan Vucica ||  ||  ||
+| [https://mediawiki.gnustep.org/ wiki.gnustep.org] || Ivan Vucica || GNUstep wiki. ||  ||
+|-
+| [https://gap.nongnu.org/ gap.nongnu.org] ||  || Collection of GNUstep apps. ||  ||
 |}

@@ -10,7 +10,7 @@ Sounds interesting? Have a look at the more in-depth [[Introduction to GNUstep|i
 
 * '''Developer applications:''' [[Gorm.app|Gorm]], [[ProjectCenter.app| ProjectCenter]]
 
-Here are the minutes from the latest [[quarterly_meetings|Monthly Meeting]].
+Here are the minutes from the latest [[Monthly Meetings]].
 
 New [[ObjC2_FAQ|Objective-C 2.0 FAQ]]
 

@@ -1,13 +1,21 @@
-The project's meetings are held every 2 months (previously quarterly). These meetings are set up so that the main developers and other interested people can attend and see what is going on with the project and we can discuss any issues surrounding development of this project.
+The project's meetings are held monthly (previously every 2 months). These meetings are set up so that the main developers and other interested people can attend and see what is going on with the project and we can discuss any issues surrounding development of this project.
 
-The meetings are held on the second Saturday of alternate months at 12:30 to 13:30 US Eastern Time. The recurring meeting ICS file is circulated on the [https://lists.gnu.org/mailman/listinfo/discuss-gnustep discuss-gnustep mailing list]. They are conducted online as a video/audio call using a Jitsi meeting: https://meet.jit.si/TheatricalNecessitiesFormulateNotably
+The meetings are held on the second Saturday of alternate months at 11:30 - 14:30 EST/EDT (US Eastern Time) (that is 16:30 GMT to 19:30 GMT during normal time and 15:30 GMT to 18:30 GMT during daylight saving time in summer). The recurring meeting ICS file is circulated on the [https://lists.gnu.org/mailman/listinfo/discuss-gnustep discuss-gnustep mailing list]. They are conducted online as a video/audio call using a Jitsi meeting: https://meet.jit.si/GNUstepOfficial
 
 == Meeting notes ==
 
 {| class="wikitable"
 ! Date !! Notes
 |-
-| Aug 10 2024 || Next meeting
+| Nov 8 2025 || Next meeting
+|-
+| Oct 11 2025 ||
+|-
+| Sep 13 2025 ||
+|-
+| … ||
+|-
+| Aug 10 2024 ||
 |-
 | Jun 8 2024 || 
 |-

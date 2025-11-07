@@ -3,7 +3,7 @@
 | '''[http://www.gnustep.org GNUstep]''' is a [[Portability|cross-platform]], object-oriented set of [[Frameworks|frameworks]] for desktop application  and command line tools [[Development tools|development]].
 
 
-This set of frameworks, based on [[Cocoa]] (previously [[OpenStep]]), enables developers to rapidly build sophisticated software by employing a large library of reusable software components. GNUstep is already used [[GNUstep in production|in production]] environments at several organizations.
+This set of frameworks, based on the [[Cocoa|Cocoa API]] (previously named [[OpenStep|OpenStep API]]), enables developers to rapidly build sophisticated software by employing a large library of reusable software components. GNUstep is already used [[GNUstep in production|in production]] environments at several organizations.
 
 
 Sounds interesting? Have a look at the more in-depth [[Introduction to GNUstep|introduction]]!

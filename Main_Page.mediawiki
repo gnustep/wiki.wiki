@@ -2,6 +2,7 @@
 |+
 | '''[http://www.gnustep.org GNUstep]''' is a [[Portability|cross-platform]], object-oriented set of [[Frameworks|frameworks]] for desktop application [[Development tools|development]].<br>This set of frameworks, based on [[Cocoa]] (previously [[OpenStep]]), enables developers to rapidly build sophisticated software by employing a large library of reusable software components. GNUstep is already used [[GNUstep in production|in production]] environments at several organizations.
 
+
 Sounds interesting? Have a look at the more in-depth [[Introduction to GNUstep|introduction]]!
 
 * '''Download Stable Core Packages :''' [https://github.com/gnustep/tools-make/releases Make], [https://github.com/gnustep/libs-base/releases Base], [https://github.com/gnustep/libs-gui/releases GUI], [https://github.com/gnustep/libs-back/releases Back]
@@ -10,12 +11,16 @@ Sounds interesting? Have a look at the more in-depth [[Introduction to GNUstep|i
 
 * '''Developer applications:''' [[Gorm.app|Gorm]], [[ProjectCenter.app| ProjectCenter]]
 
+
 Here are the minutes from the latest [[Monthly Meetings]].
+
 
 New [[ObjC2_FAQ|Objective-C 2.0 FAQ]]
 
+
 Here are the instructions for installing on Windows using MSYS64, it's a work in progress
 [[Installation_MSYS2]]
+
 
 If you find bugs, please refer how to [[ Report_Bugs | report bugs]]. 
 |}

@@ -25,7 +25,10 @@ Here are the instructions for installing on Windows using MSYS64, it's a work in
 [[Installation_MSYS2]]
 
 
-If you find bugs, please refer how to [[ Report_Bugs | report bugs]]. 
+If you find bugs, please refer how to [[ Report_Bugs | report bugs]].
+
+
+There is an GNUstep IRC channel on irc.libera.chat: [irc://irc.libera.chat/gnustep #gnustep] 
 |}
 
 {| style="border:1px solid black; background-color:lavender; padding:10pt; width:100%"

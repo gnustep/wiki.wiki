@@ -9,7 +9,9 @@ Those meetings are conducted online as a '''video/audio call''' using a '''Jitsi
 {| class="wikitable"
 ! Date !! Notes
 |-
-| Nov 8 2025 || Next meeting
+| Dec 13 2025 || Next meeting
+|-
+| Nov 8 2025 || 
 |-
 | Oct 11 2025 ||
 |-

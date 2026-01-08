@@ -1,6 +1,6 @@
 The project's meetings are held monthly (previously every 2 months). These meetings are set up so that the main developers and other interested people can attend and see what is going on with the project and we can discuss any issues surrounding development of this project.
 
-The meetings are held on '''the second Saturday of every month at 11:30 - 14:30 EST/EDT (US Eastern Time)''' (that is '''16:30 GMT to 19:30 GMT during normal time and 15:30 GMT to 18:30 GMT during daylight saving time''' in summer). The recurring meeting ICS file is circulated on the [https://lists.gnu.org/mailman/listinfo/discuss-gnustep discuss-gnustep mailing list]. 
+The meetings are held on '''the second Saturday of every month at 11:00 - 14:00 EST/EDT (US Eastern Time)''' (that is '''16:00 GMT to 19:00 GMT during normal time and 15:00 GMT to 18:00 GMT during daylight saving time''' in summer). The recurring meeting ICS file is circulated on the [https://lists.gnu.org/mailman/listinfo/discuss-gnustep discuss-gnustep mailing list]. 
 
 Those meetings are conducted online as a '''video/audio call''' using a '''Jitsi meeting''': https://meet.jit.si/GNUstepOfficial
 

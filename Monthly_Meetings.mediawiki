@@ -4,7 +4,7 @@ The meetings are held on '''the second Saturday of every month at 11:00 - 14:00 
 
 Those meetings are conducted online as a '''video/audio call''' using a '''Jitsi meeting''': https://meet.jit.si/GNUstepOfficial
 
-== Meeting notes ==
+== Past Meetings ==
 
 {| class="wikitable"
 ! Date !! Notes

@@ -9,7 +9,9 @@ Those meetings are conducted online as a '''video/audio call''' using a '''Jitsi
 {| class="wikitable"
 ! Date !! Notes
 |-
-| Feb 14 2026 || Next meeting
+| Mar 14 2026 || Next meeting
+|-
+| Feb 14 2026 || [https://www.youtube.com/watch?v=nqI8oANYqWQ Recording of the call part 1] [https://www.youtube.com/watch?v=BvmMMaSdO9U Recording of the call part 2]
 |-
 | Jan 10 2026 || [https://www.youtube.com/watch?v=DDwLzy8map8 Recording of the call]
 |-
